@@ -1,0 +1,487 @@
+[
+  {
+    "item_id": "D02-B11-001",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hỏi đường về sau giờ làm"
+    },
+    "reason": "Hai bên chỉ hỏi đáp đường đi qua siêu thị. Bỏ chi tiết nhờ mua đồ chưa hề nói.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-002",
+    "status": "FIXED",
+    "changes": {
+      "model_zh": "下班后我常去健身。",
+      "model_pinyin": "Xiàbān hòu wǒ cháng qù jiànshēn.",
+      "model_vi": "Tan làm tôi thường đi tập thể dục."
+    },
+    "reason": "Câu đáp cần gắn hoạt động với thời điểm sau giờ làm.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-003",
+    "status": "FIXED",
+    "changes": {
+      "qa_indirect": true,
+      "usage_note_vi": "果汁 là nước ép trái cây. Có thể hỏi xem còn món khác thay vì chọn một trong hai thức uống được mời."
+    },
+    "reason": "Đề nghị đồ uống thứ ba là một phản hồi gián tiếp hợp lệ, không ép chọn trà hay cà phê.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-004",
+    "status": "PASS",
+    "changes": {},
+    "reason": "一条毛巾 kết hợp đúng lượng từ cho khăn khi đi bơi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-005",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hỏi tần suất dùng cân",
+      "question_zh": "你每天都用这个秤吗？",
+      "question_pinyin": "Nǐ měitiān dōu yòng zhège chèng ma?",
+      "question_vi": "Ngày nào bạn cũng dùng cái cân này à?",
+      "usage_note_vi": "称体重 là cân trọng lượng cơ thể. Động từ 称 đọc chēng, danh từ 秤 đọc chèng."
+    },
+    "reason": "Điều chỉnh tiêu đề và câu hỏi để người học tự gọi tên việc cân, không lặp từ đích từ câu hỏi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-006",
+    "status": "PASS",
+    "changes": {},
+    "reason": "几件家具 có ví dụ bàn và giường cụ thể.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-007",
+    "status": "PASS",
+    "changes": {},
+    "reason": "逛逛 dùng âm nhẹ ở động từ lặp, lời rủ không nhất thiết phải mua đồ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-008",
+    "status": "FIXED",
+    "changes": {
+      "question_pinyin": "Nǐ de yàoshi zěnme yòu zhǎo bu dào le?",
+      "model_zh": "我老是忘记自己把钥匙放在哪儿了。",
+      "model_pinyin": "Wǒ lǎoshì wàngjì zìjǐ bǎ yàoshi fàng zài nǎr le."
+    },
+    "reason": "不 trong bổ ngữ khả năng 找不到 đọc nhẹ. Sửa câu đáp để rõ người nói quên vị trí đã để chìa khóa.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-009",
+    "status": "FIXED",
+    "changes": {
+      "question_vi": "Sao hôm nay trông bạn uể oải thế?"
+    },
+    "reason": "没精神 ở đây chỉ vẻ thiếu sức sống, không phải ý chí.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-010",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Chọn cách luyện nghe tiếng Trung",
+      "question_zh": "你平时怎么练习听力？",
+      "question_pinyin": "Nǐ píngshí zěnme liànxí tīnglì?",
+      "question_vi": "Bạn thường luyện nghe bằng cách nào?",
+      "model_zh": "我常看中文电视剧。",
+      "model_pinyin": "Wǒ cháng kàn Zhōngwén diànshìjù.",
+      "model_vi": "Tôi thường xem phim truyền hình tiếng Trung."
+    },
+    "reason": "Chuyển sang chọn tài liệu luyện nghe để tách khỏi việc kể phim đang xem.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-011",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "孩子在哪儿玩呢？",
+      "question_pinyin": "Háizi zài nǎr wán ne?",
+      "question_vi": "Bọn trẻ đang chơi ở đâu vậy?"
+    },
+    "reason": "Bỏ giới hạn trong nhà mâu thuẫn với câu trả lời chơi ngoài sân.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-012",
+    "status": "PASS",
+    "changes": {},
+    "reason": "灰色的毛衣 xác định màu và loại áo được chọn.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-013",
+    "status": "PASS",
+    "changes": {},
+    "reason": "Câu phủ định phân biệt rượu vang và nước nho, 不是 dùng biến điệu bú.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-014",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hỏi thời gian học đàn",
+      "model_zh": "一年了，他每天都花半个小时弹琴。",
+      "model_pinyin": "Yì nián le, tā měitiān dōu huā bàn ge xiǎoshí tán qín.",
+      "model_vi": "Một năm rồi, mỗi ngày em ấy dành nửa tiếng chơi đàn."
+    },
+    "reason": "Đổi bối cảnh thành hỏi thời gian học, sửa vị trí khoảng thời gian khi nói về việc chơi đàn.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-015",
+    "status": "PASS",
+    "changes": {},
+    "reason": "市区 đối lập 郊区, không đồng nhất với trung tâm.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-016",
+    "status": "PASS",
+    "changes": {},
+    "reason": "背包 thay vali cho chuyến ngắn, bēi đúng cách đọc mang trên lưng.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-017",
+    "status": "PASS",
+    "changes": {},
+    "reason": "球迷 nhận nghĩa cụ thể từ 足球比赛 trong câu hỏi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-018",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hỏi về biển treo trước nhà",
+      "question_zh": "楼下那套房子门口为什么挂着牌子？",
+      "question_pinyin": "Lóuxià nà tào fángzi ménkǒu wèishénme guàzhe páizi?",
+      "question_vi": "Sao trước cửa căn hộ tầng dưới lại treo biển?",
+      "model_zh": "房东想把那套房子出租。",
+      "model_pinyin": "Fángdōng xiǎng bǎ nà tào fángzi chūzū.",
+      "model_vi": "Chủ nhà muốn cho thuê căn hộ đó."
+    },
+    "reason": "Bỏ chữ 空 dễ gây hai cách đọc và dùng biển cho thuê để phân biệt hai vai thuê và cho thuê.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-019",
+    "status": "FIXED",
+    "changes": {
+      "model_vi": "Còn nửa tiếng nữa là tới đích rồi."
+    },
+    "reason": "Bỏ hiện tượng lặp từ đến trong tiếng Việt, giữ khoảng thời gian còn lại.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-020",
+    "status": "PASS",
+    "changes": {},
+    "reason": "健身房 là nơi tập trong nhà phù hợp khi trời mưa.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-021",
+    "status": "FIXED",
+    "changes": {
+      "question_vi": "Thấy một người bạn nói tiếng Trung lưu loát, bạn nghĩ thế nào?"
+    },
+    "reason": "Phân biệt 朋友 với người nghe trong câu hỏi tiếng Việt.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-022",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hỏi kế hoạch dịp Tết"
+    },
+    "reason": "Đây là câu hỏi về dự định dịp Tết chứ không hỏi nguyên quán.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-023",
+    "status": "PASS",
+    "changes": {},
+    "reason": "换开 dẫn tới dùng 零钱 để đổi tờ mệnh giá lớn.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-024",
+    "status": "PASS",
+    "changes": {},
+    "reason": "暖和 dùng âm nhẹ huo, lời đáp so sánh vị trí ngồi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-025",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Tìm đồ uống trong tủ lạnh",
+      "usage_note_vi": "汽水 là nước ngọt có ga. 矿泉水 là nước khoáng."
+    },
+    "reason": "Không gán yêu cầu chọn đồ không ga cho câu chỉ hỏi đồ uống sẵn có. Bỏ từ đối chiếu dễ nhầm.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-026",
+    "status": "PASS",
+    "changes": {},
+    "reason": "厨师 trả lời ai nấu qua mẫu 是…做的 ở căng tin.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-027",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Báo lịch ra ngoài làm việc"
+    },
+    "reason": "Nội dung thực là báo ra ngoài giải quyết công việc, không có thông tin về thủ tục.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-028",
+    "status": "PASS",
+    "changes": {},
+    "reason": "降低不合格率 nêu chỉ số chất lượng rõ ràng, không bịa mức định lượng.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-029",
+    "status": "PASS",
+    "changes": {},
+    "reason": "打招呼 được dùng tự nhiên với 跟他 trước bước tự giới thiệu.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-030",
+    "status": "PASS",
+    "changes": {},
+    "reason": "张 dùng cho biểu mẫu, 填在…里 nêu nơi ghi kết quả.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-031",
+    "status": "PASS",
+    "changes": {},
+    "reason": "减轻 cùng 负担 nói về lợi ích của gộp hai biểu mẫu.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-032",
+    "status": "PASS",
+    "changes": {},
+    "reason": "前方 và 门后面 kết hợp hai mốc giúp định vị chính xác.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-033",
+    "status": "PASS",
+    "changes": {},
+    "reason": "对交货时间不满 nêu cụ thể điều khách không hài lòng.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-034",
+    "status": "PASS",
+    "changes": {},
+    "reason": "优点 là lợi ích dễ tra cứu, khác mô tả trung tính 特点.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-035",
+    "status": "PASS",
+    "changes": {},
+    "reason": "按重量收费 minh họa căn cứ tính phí chuyển phát mẫu.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-036",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Nghe đồng nghiệp gọi khi đang làm việc",
+      "usage_note_vi": "抬头 là ngẩng đầu. 抬头看了一眼 là ngẩng lên nhìn thoáng qua."
+    },
+    "reason": "Bỏ nghĩa hóa đơn không liên quan. Xác định tình huống đồng nghiệp gọi và hành vi ngẩng đầu.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-037",
+    "status": "FIXED",
+    "changes": {
+      "model_zh": "新样品的特点是体积比原来小。",
+      "model_pinyin": "Xīn yàngpǐn de tèdiǎn shì tǐjī bǐ yuánlái xiǎo.",
+      "model_vi": "Đặc điểm của mẫu mới là thể tích nhỏ hơn trước."
+    },
+    "reason": "Thể hiện quan hệ so sánh với mẫu cũ rõ hơn ở cả hai ngôn ngữ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-038",
+    "status": "PASS",
+    "changes": {},
+    "reason": "性别 gắn với biểu mẫu tự nguyện và cho phép bỏ qua.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-039",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hỏi cách chuyển bản gốc hợp đồng"
+    },
+    "reason": "Đổi báo cáo thành hợp đồng đúng với 合同原件.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-040",
+    "status": "FIXED",
+    "changes": {
+      "model_vi": "Lần kiểm tra này phát hiện hai bản ghi thiếu thông tin."
+    },
+    "reason": "记录 nêu bản ghi chung, không đủ cơ sở để thu hẹp thành biên bản.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-041",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "每个班可以选几名学生参加比赛？",
+      "question_pinyin": "Měi ge bān kěyǐ xuǎn jǐ míng xuésheng cānjiā bǐsài?",
+      "question_vi": "Mỗi lớp được chọn mấy học sinh tham gia cuộc thi?"
+    },
+    "reason": "Đổi trọng tâm câu hỏi sang số người mỗi lớp được chọn để đáp án đúng thông tin cần hỏi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-042",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "去看各种花草树木，能学到什么？",
+      "question_pinyin": "Qù kàn gè zhǒng huācǎo shùmù, néng xué dào shénme?",
+      "question_vi": "Đi xem các loại cây cỏ, hoa lá thì có thể học được gì?"
+    },
+    "reason": "Tránh để câu hỏi đọc sẵn từ 植物. Mô tả hoạt động tham quan bằng dấu hiệu cây và hoa.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-043",
+    "status": "PASS",
+    "changes": {},
+    "reason": "少年 đọc shàonián, độ tuổi mô tả đối tượng một hoạt động cụ thể.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-044",
+    "status": "PASS",
+    "changes": {},
+    "reason": "全国各地 mô tả nguồn tác phẩm, khác địa điểm diễn ra triển lãm.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-045",
+    "status": "PASS",
+    "changes": {},
+    "reason": "想起快乐的童年 diễn đạt ký ức do album gợi lên.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-046",
+    "status": "PASS",
+    "changes": {},
+    "reason": "歌声 nhận xét giọng hát, 动听 phù hợp ấn tượng thính giác.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-047",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Đoán tên con vật qua tranh",
+      "question_zh": "画里这只像大猫、身上有黑色条纹的动物叫什么？",
+      "question_pinyin": "Huà lǐ zhè zhī xiàng dà māo, shēnshang yǒu hēisè tiáowén de dòngwù jiào shénme?",
+      "question_vi": "Con vật trong tranh trông như mèo lớn, trên mình có sọc đen, tên là gì?",
+      "model_zh": "这是一只老虎。",
+      "model_pinyin": "Zhè shì yì zhī lǎohǔ.",
+      "model_vi": "Đây là một con hổ.",
+      "usage_note_vi": "老虎 là hổ. Dùng lượng từ 只 khi đếm, chẳng hạn 一只老虎."
+    },
+    "reason": "Chuyển khỏi vườn thú đã có ở bài gốc. Đưa dấu hiệu nhận diện để câu hỏi luyện hiểu thay cho đoán cảm tính.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-048",
+    "status": "PASS",
+    "changes": {},
+    "reason": "越来越多 nêu biến chuyển số lượng mây theo thời gian.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-049",
+    "status": "PASS",
+    "changes": {},
+    "reason": "最难忘的是 nhấn mạnh cảnh bình minh để lại ấn tượng nhất.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B11-050",
+    "status": "PASS",
+    "changes": {},
+    "reason": "南部 xác định khu vực trong phạm vi một nước, 位置 đọc nhẹ zhi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  }
+]

@@ -1,0 +1,110 @@
+@airport|Sân bay: thông báo đổi cổng nối chuyến|notification|g_hsk4_2025_p392_02
+L|*|各位 旅客 ， 去 首都 的 航班 将要 降落 ， 请 准备 好 证件 。|Kính thưa quý hành khách, chuyến bay đến thủ đô sắp hạ cánh, xin chuẩn bị giấy tờ.
+L||需要 转机 的 旅客 ， 请 先 到 大厅 查看 信息 ， 再 通过 安检 。|Hành khách cần nối chuyến xin xem thông tin tại sảnh trước, sau đó qua kiểm tra an ninh.
+L||请 注意 广播 ， 新 的 登机 时间 是 下午 四 点 ， 原来 的 时间 已 改变 。|Xin chú ý thông báo phát thanh, giờ lên máy bay mới là bốn giờ chiều; giờ ban đầu đã thay đổi.
+L||请 不要 走 到 出口 外面 ， 否则 重新 进入 可能 来不及 。|Không đi ra ngoài lối ra, nếu không có thể không kịp vào lại.
+L||有 签证 问题 的 旅客 可以 直接 找 工作 人员 ， 我们 会 提供 帮助 。|Hành khách có vấn đề về thị thực có thể trực tiếp tìm nhân viên để được hỗ trợ.
+L||登机 之后 ， 请 按照 票 上 的 座位 号码 就座 。|Sau khi lên máy bay, xin ngồi theo số ghế trên vé.
+Q|旅客应该在哪里查看转机信息？|Khách nên xem thông tin nối chuyến ở đâu?|在出口外面~在大厅~在飞机座位上|Ngoài lối ra~Trong sảnh~Trên ghế máy bay|1|Thông báo yêu cầu khách nối chuyến xem thông tin tại sảnh.
+Q|关于下一班飞机，哪项正确？|Điều nào đúng về chuyến bay tiếp theo?|下午四点登机~不需要通过安检~不用准备证件|Lên máy bay lúc bốn giờ chiều~Không cần qua an ninh~Không cần chuẩn bị giấy tờ|0|Thông báo nêu giờ lên máy bay mới là 4 giờ chiều.
+R|各位 旅客~请~准备 好 证件|各位旅客，请准备好证件。|Kính thưa quý hành khách, hãy chuẩn bị giấy tờ.
+S|Hãy thông báo cho một nhóm hành khách về giờ lên máy bay, kiểm tra an ninh, nối chuyến và cách nhận hỗ trợ.|航班=>chuyến bay~转机=>nối chuyến~安检=>kiểm tra an ninh~登机时间=>giờ lên máy bay|各位旅客，请注意。我们乘坐的航班很快就要降落。如果您需要转机，请先去大厅查看信息，然后再通过安检。今天新的登机时间是下午四点。请准备好证件，遇到签证问题可以找工作人员。登机以后，请按照机票上的座位号码就座。|Kính thưa hành khách, chuyến bay sắp hạ cánh. Nếu cần nối chuyến, hãy xem thông tin ở sảnh rồi qua kiểm tra an ninh. Giờ lên máy bay mới là 4 giờ chiều. Hãy chuẩn bị giấy tờ, hỏi nhân viên nếu có vấn đề thị thực, và ngồi theo số ghế trên vé.
+@scholarship|Thư khoa: học bổng và đăng ký cao học|email|g_hsk4_2025_p394_19
+L||本 学院 将 举办 一 场 硕士 专业 介绍 活动 。|Học viện sẽ tổ chức một buổi giới thiệu ngành thạc sĩ.
+L||欢迎 本科 毕业生 以及 想 继续 研究 学习 的 学生 参加 。|Chào mừng sinh viên tốt nghiệp đại học và người định tiếp tục nghiên cứu học tập tham gia.
+L||教授 将 说明 报考 条件 、 笔试 内容 和 学费 。|Giáo sư sẽ giải thích điều kiện dự tuyển, nội dung thi viết và học phí.
+L|*|想 申请 奖学金 的 考生 请 先 准备 分数 证明 ， 否则 无法 完成 报名 。|Thí sinh muốn xin học bổng hãy chuẩn bị giấy chứng nhận điểm trước, nếu không không thể đăng ký xong.
+L||我们 学校 部分 优秀 研究生 也 会 介绍 自己 的 学习 经验 。|Một số học viên cao học xuất sắc của trường cũng sẽ giới thiệu kinh nghiệm học tập.
+L||如果 对 博士 学习 有 什么 问题 ， 可以 在 活动 最后 问 老师 。|Nếu có thắc mắc về chương trình tiến sĩ, có thể đặt câu hỏi ở cuối hoạt động.
+Q|教授会介绍哪些信息？|Giáo sư sẽ giới thiệu thông tin nào?|报考条件、笔试内容和学费~入学时间、学费和住宿条件~奖学金金额、报名日期和研究方向|Điều kiện dự tuyển, thi viết và học phí~Thời gian nhập học, học phí và chỗ ở~Số tiền học bổng, ngày đăng ký và hướng nghiên cứu|0|Câu thứ ba nêu đủ ba nội dung.
+Q|申请奖学金前需要准备什么？|Cần chuẩn bị gì trước khi xin học bổng?|老师的同意书~分数证明~报名费用的证明|Giấy đồng ý của giáo viên~Giấy chứng nhận điểm~Giấy chứng nhận phí đăng ký|1|Không có chứng nhận điểm sẽ không hoàn tất đăng ký.
+R|否则 无法 完成 报名~想 申请 奖学金 的 考生~请 先 准备 分数 证明|想申请奖学金的考生请先准备分数证明，否则无法完成报名。|Thí sinh muốn xin học bổng hãy chuẩn bị chứng nhận điểm, nếu không không thể hoàn tất đăng ký.
+S|Bạn muốn xin học bổng thạc sĩ. Trình bày các thông tin cần tìm hiểu và kế hoạch chuẩn bị hồ sơ.|报考条件=>điều kiện dự tuyển~笔试=>thi viết~奖学金=>học bổng~分数证明=>chứng nhận điểm|我本科毕业之后想继续学习，希望报考一所大学的硕士专业。我需要先了解报考条件、笔试内容和学费。如果想申请奖学金，还要提前准备分数证明，否则报名可能无法完成。我计划参加学院的介绍活动，向教授和研究生了解更多学习经验，再决定自己的学习方向。|Tốt nghiệp đại học xong, tôi muốn học thạc sĩ. Trước hết cần tìm hiểu điều kiện dự tuyển, thi viết và học phí. Nếu xin học bổng, tôi phải chuẩn bị chứng nhận điểm trước, nếu không có thể không đăng ký được. Tôi dự định dự buổi giới thiệu, hỏi kinh nghiệm từ giáo sư và nghiên cứu sinh rồi xác định hướng học.
+@sports|Nhật ký đội bóng: giải đấu của trường|story|g_hsk4_2025_p394_15
+L||昨天 学校 在 操场 举行 排球 大赛 ， 有 八 支 球队 参赛 。|Hôm qua trường tổ chức giải bóng chuyền tại sân vận động, có tám đội tham gia.
+L||比赛 前 我 很 紧张 ， 队长 让 我 不要 害怕 输 。|Trước trận đấu tôi rất căng thẳng, đội trưởng bảo tôi đừng sợ thua.
+L|*|尽管 对方 队员 很 强 ， 但是 在 教练 的 鼓励 下 ， 我们 仍然 赢得 了 比赛 。|Dù các thành viên đối phương rất mạnh, nhờ sự động viên của huấn luyện viên chúng tôi vẫn giành chiến thắng.
+L||最后 我们 打败 了 对方 ， 取得 了 好 成绩 ， 获得 了 奖金 。|Cuối cùng chúng tôi đánh bại đối phương, đạt thành tích tốt và nhận được tiền thưởng.
+L||老师 表扬 了 我们 在 场 上 的 表现 ， 我 听 了 十分 激动 。|Thầy khen phần thể hiện trên sân của chúng tôi; tôi nghe rất xúc động.
+L||这 次 经历 给 了 我 信心 ， 也 使 我 更加 喜欢 运动 。|Trải nghiệm này tiếp thêm tự tin, khiến tôi càng yêu thích vận động.
+Q|比赛前队长对作者说了什么？|Trước trận đấu, đội trưởng nói gì với tác giả?|不要害怕输~别去操场参加比赛~准备好奖金|Đừng sợ thua~Đừng tới sân tham gia trận đấu~Chuẩn bị tiền thưởng|0|队长让他不要害怕输。
+Q|比赛结束后作者有什么变化？|Sau trận đấu, tác giả thay đổi gì?|不想再参加体育活动~有了信心，也更喜欢运动~只想获得更高的奖金|Không muốn tham gia thể thao nữa~Có tự tin và thích vận động hơn~Chỉ muốn tiền thưởng cao hơn|1|Đoạn cuối nhấn mạnh sự tự tin và yêu thích vận động.
+R|我们 仍然 赢得 了 比赛~尽管 对方 队员 很 强~但是|尽管对方队员很强，但是我们仍然赢得了比赛。|Dù đối phương mạnh, chúng tôi vẫn chiến thắng.
+S|Kể lại một trận đấu, cảm xúc trước trận, vai trò của đồng đội và bài học sau trận.|参赛=>tham gia thi đấu~对方=>đối phương~赢得比赛=>thắng trận~信心=>sự tự tin|昨天我和同学参加了学校的排球比赛。比赛开始以前，我因为对方很强而感到紧张。尽管我们有些担心，但是队长和教练一直鼓励大家。最后我们取得了好成绩，老师也表扬了大家的表现。这次经历让我知道，同学之间的帮助很重要，我也更加有信心参加下一次比赛。|Hôm qua tôi cùng bạn tham gia giải bóng chuyền trường. Trước trận tôi lo vì đối phương mạnh. Dù hơi lo, đội trưởng và huấn luyện viên luôn động viên chúng tôi. Cuối cùng nhóm đạt thành tích tốt, thầy khen phần thể hiện. Tôi hiểu giúp đỡ nhau quan trọng và tự tin hơn cho lần thi tới.
+@cooking|Bếp nhà: nấu bữa tối thanh đạm|story|g_hsk4_2025_p394_08
+L||妈妈 正在 厨房 准备 晚餐 ， 我 想 跟 她 学 做 菜 。|Mẹ đang chuẩn bị bữa tối trong bếp, tôi muốn học nấu cùng mẹ.
+L|*|首先 把 西红柿 洗 干净 ， 然后 用 刀 切 成 小 片 。|Trước hết rửa sạch cà chua, sau đó dùng dao cắt thành lát nhỏ.
+L||锅 里 放 少量 的 油 ， 油 热 了 再 放 西红柿 。|Cho ít dầu vào nồi, đợi dầu nóng rồi cho cà chua.
+L||妈妈 告诉 我 ， 鸡蛋 一定 要 做 熟 ， 盐 不 能 放 得 太 多 。|Mẹ dặn trứng phải chín kỹ, không cho quá nhiều muối.
+L||我 尝 了 一点儿 ， 觉得 有点儿 酸 ， 但是 很 香 ， 一点儿 也 不 咸 。|Tôi nếm thử, hơi chua nhưng rất thơm và không mặn chút nào.
+L||我们 还 烤 了 面包 ， 买 了 馒头 和 葡萄 ， 一 家 人 共同 吃 了 一 顿 晚餐 。|Chúng tôi còn nướng bánh mì, mua màn thầu và nho, cả nhà cùng ăn một bữa tối.
+Q|做菜时应该先做什么？|Khi nấu món này phải làm gì trước?|先把油放进锅里~先洗西红柿~先把鸡蛋做熟|Cho dầu vào nồi trước~Rửa cà chua trước~Nấu trứng chín trước|1|Câu thứ hai nêu trình tự rửa rồi cắt cà chua.
+Q|作者觉得菜的味道怎样？|Tác giả thấy món ăn có vị thế nào?|太咸了~很苦，不香~有点酸，但很香、不咸|Quá mặn~Đắng và không thơm~Hơi chua nhưng thơm, không mặn|2|Người kể nếm thấy hơi chua, thơm và không mặn.
+R|然后 用 刀 切 成 小 片~首先 把 西红柿 洗 干净|首先把西红柿洗干净，然后用刀切成小片。|Trước hết rửa sạch cà chua, sau đó dùng dao cắt thành lát nhỏ.
+S|Giới thiệu một món dễ nấu và quy trình chuẩn bị, khẩu vị, lý do giảm muối.|厨房=>nhà bếp~首先……然后……=>trước hết… sau đó~少量的油=>ít dầu~做熟=>nấu chín|我平常在家里做晚餐，今天想介绍一道用西红柿和鸡蛋做的菜。首先把西红柿洗干净，用刀切成小片，然后在锅里放少量的油。等油热了，再把西红柿和鸡蛋放进去。鸡蛋要做熟，盐不要太多。我喜欢这个菜的味道，因为有点酸，也很香。|Tôi thường nấu tối ở nhà, hôm nay giới thiệu món cà chua với trứng. Trước hết rửa sạch và cắt lát, sau đó cho ít dầu vào nồi. Đợi dầu nóng mới cho cà chua và trứng. Trứng phải chín kỹ, không quá nhiều muối. Tôi thích vị hơi chua và thơm của món ăn.
+@theater|Thông báo rạp hát: cuối tuần nghệ thuật|announcement|g_hsk4_2025_p394_11
+L||本 周末 剧院 将 举办 民族 艺术 活动 ， 欢迎 各地 游客 来 观看 。|Cuối tuần này nhà hát tổ chức hoạt động nghệ thuật dân tộc, hoan nghênh khách các nơi đến xem.
+L|*|活动 不仅 有 精彩 的 京剧 演出 ， 还 有 一 部 年轻 演员 演 的 话剧 。|Hoạt động không chỉ có buổi diễn kinh kịch đặc sắc mà còn có vở kịch do diễn viên trẻ biểu diễn.
+L||著名 歌手 也 将 演唱 两 首 歌 ， 大家 可以 一起 听 到 他们 的 歌声 。|Ca sĩ nổi tiếng cũng sẽ hát hai ca khúc, mọi người có thể cùng nghe giọng hát của họ.
+L||大厅 内 会 有 几 幅 画 和 著名 作家 的 作品 ， 观众 可以 免费 参观 。|Trong sảnh sẽ có vài bức tranh và tác phẩm của các nhà văn nổi tiếng, khán giả có thể tham quan miễn phí.
+L||进入 剧院 后 ， 请 安静 ， 不要 影响 其他 观众 。|Vào nhà hát xin giữ yên lặng, đừng ảnh hưởng khán giả khác.
+L||活动 结束 后 ， 工作 人员 会 把 大家 的 意见 发 给 作者 。|Sau khi hoạt động kết thúc, nhân viên sẽ chuyển tới tác giả ý kiến của mọi người.
+Q|这个活动有哪些内容？|Hoạt động gồm nội dung gì?|京剧、话剧、演唱和作品参观~只有作家的图片展览~只有一场歌手演唱会|Kinh kịch, kịch nói, ca hát và xem tác phẩm~Chỉ triển lãm hình của nhà văn~Chỉ một buổi ca sĩ biểu diễn|0|Thông báo nêu nhiều loại hình nghệ thuật.
+Q|观众参观大厅里的作品需要做什么？|Khán giả xem tác phẩm trong sảnh cần làm gì?|先交参观费用~可以免费参观~必须购买演出视频|Trả phí tham quan trước~Có thể tham quan miễn phí~Phải mua video biểu diễn|1|Câu thứ tư nói rõ miễn phí.
+R|还 有 一部 话剧~活动 不仅 有 京剧 演出|活动不仅有京剧演出，还有一部话剧。|Hoạt động không chỉ có kinh kịch mà còn có một vở kịch nói.
+S|Giới thiệu một chương trình nghệ thuật cho bạn bè, nêu nội dung, lý do muốn xem và quy định.|京剧=>kinh kịch~演出=>biểu diễn~作品=>tác phẩm~观众=>khán giả|我想和朋友一起参加这个周末的艺术活动。这个活动不仅有精彩的京剧演出，还有年轻演员演的话剧。我特别想听著名歌手演唱，也想参观大厅里的艺术作品，因为这些内容都很有趣。进入剧院以后，我们要保持安静，不能影响其他观众。结束之后，我们可以交流各自的感受。|Tôi muốn đi cùng bạn đến chương trình cuối tuần. Không chỉ có kinh kịch mà còn có kịch nói của diễn viên trẻ. Tôi đặc biệt muốn nghe ca sĩ nổi tiếng và xem tác phẩm ở sảnh vì rất thú vị. Vào nhà hát cần yên lặng, không làm phiền khán giả. Sau chương trình, chúng tôi có thể trao đổi cảm nhận.
+@traffic|Thông báo giao thông: sửa đường|notification|g_hsk4_2025_p394_20
+L||此次 公路 修理 将 从 明天 开始 ， 前方 十字路口 附近 的 道路 暂停 通车 。|Đợt sửa đường lần này bắt đầu ngày mai; đoạn đường gần ngã tư phía trước tạm dừng lưu thông.
+L||交警 会 在 路口 指出 可以 走 的 方向 ， 请 注意 他们 的 手势 。|Cảnh sát giao thông sẽ chỉ hướng đi được ở giao lộ, xin chú ý hiệu lệnh.
+L||乘坐 公共 汽车 的 乘客 需要 到 对面 的 站 等 车 。|Hành khách đi xe buýt cần sang trạm đối diện đợi xe.
+L||停车场 内 原来 的 车位 暂时 不 能 使用 ， 禁止 在 道路 上 停车 。|Các chỗ đỗ trong bãi hiện không sử dụng được, cấm đỗ xe trên đường.
+L|*|要是 骑 电动车 经过 这里 ， 就 请 降低 车速 ， 不要 进入 危险 的 地方 。|Nếu đi xe điện qua đây thì xin giảm tốc và không đi vào nơi nguy hiểm.
+L||道路 修 好 之后 ， 我们 会 再次 发出 通知 。|Sau khi sửa xong đường, chúng tôi sẽ ra thông báo lần nữa.
+Q|乘公共汽车的乘客应该去哪里等车？|Hành khách xe buýt nên chờ ở đâu?|对面的站~原停车场里~正在修理的路口|Trạm đối diện~Trong bãi đỗ cũ~Giao lộ đang sửa|0|Thông báo hướng dẫn sang trạm đối diện.
+Q|骑电动车的人应该怎样通过附近道路？|Người đi xe điện nên đi qua khu vực gần đó thế nào?|提高车速快点儿过去~降低车速，远离危险地方~把车停在路口|Tăng tốc đi qua nhanh~Giảm tốc, tránh nơi nguy hiểm~Đỗ xe ở giao lộ|1|Câu điều kiện yêu cầu giảm tốc và không đi vào nơi nguy hiểm.
+R|要是 骑 电动车 经过 这里~就 请 降低 车速|要是骑电动车经过这里，就请降低车速。|Nếu đi xe điện qua đây thì xin giảm tốc độ.
+S|Thông báo đường sửa chữa cho người đi xe buýt, lái xe và đi xe điện.|公路修理=>sửa đường~十字路口=>ngã tư~停车场=>bãi đỗ xe~降低车速=>giảm tốc|各位，请注意。附近的公路明天开始修理，十字路口暂时不能通车。乘坐公共汽车的乘客请到对面的车站等车。原来的停车场不能使用，不要在路上停车。要是骑电动车经过这里，就请降低车速，并听从交警的指引。等道路修好之后，我们会再次发出通知。|Mọi người chú ý, đường gần đây ngày mai sửa, giao lộ tạm ngừng thông xe. Khách xe buýt sang trạm đối diện đợi. Bãi đỗ cũ không dùng được, không đỗ xe trên đường. Người đi xe điện hãy giảm tốc và nghe hiệu lệnh cảnh sát giao thông. Khi đường sửa xong sẽ có thông báo mới.
+@childhood|Nhớ về quê: một ngày Tết tuổi thơ|story|g_hsk4_2025_p394_09
+L||我 的 老家 在 农村 ， 那里 有 一 个 安静 的 小 村 ， 我 的 童年 就 是 在 那里 过 的 。|Quê tôi ở nông thôn, có một ngôi làng yên tĩnh; tuổi thơ tôi ở nơi ấy.
+L||父母 工作 很 忙 ， 小时候 常 由 爷爷 和 奶奶 照顾 我 。|Bố mẹ rất bận, lúc nhỏ thường do ông bà nội chăm sóc.
+L||奶奶 在 院子 里 种 了 几 棵 树 ， 早上 常 带 我 到 树林 里 散步 。|Bà trồng vài cây trong sân, sáng thường đưa tôi đi dạo trong rừng cây.
+L||过年 的 时候 ， 亲戚 都 来 家 里 ， 大人 给 孙子 和 孙女 发 红包 。|Dịp Tết, họ hàng đều đến nhà, người lớn lì xì cho các cháu trai và gái.
+L|*|我 很 久 没有 回 老家 了 ， 于是 今年 假日 决定 和 父亲 母亲 一起 回去 。|Tôi lâu rồi chưa về quê, thế là năm nay vào dịp nghỉ quyết định về cùng cha mẹ.
+L||和 大家 一起 吃 饭 、 聊天 的 日子 是 我 最 难忘 的 回忆 。|Những ngày cùng mọi người ăn cơm, trò chuyện là kỷ niệm khó quên nhất của tôi.
+Q|作者小时候主要由谁照顾？|Ai chăm sóc tác giả lúc nhỏ là chính?|学校老师~祖父母~邻居|Giáo viên~Ông bà nội~Hàng xóm|1|Lời kể nêu ông bà nội vì cha mẹ bận.
+Q|作者今年假日打算做什么？|Tác giả định làm gì vào dịp nghỉ năm nay?|自己去别的城市工作~不回老家，留在家里学习~和父母一起回老家|Tự đi thành phố khác làm việc~Không về quê, ở nhà học~Cùng bố mẹ về quê|2|Người kể quyết định cùng cha mẹ trở về.
+R|今年 假日 决定 和 父母 一起 回去~我 很久 没 回 老家 了~于是|我很久没回老家了，于是今年假日决定和父母一起回去。|Lâu rồi tôi chưa về quê, nên kỳ nghỉ này quyết định về cùng cha mẹ.
+S|Hãy kể về quê hương, người chăm sóc lúc nhỏ, một kỷ niệm và dịp bạn muốn trở về.|老家=>quê nhà~童年=>tuổi thơ~亲戚=>họ hàng~难忘的回忆=>kỷ niệm khó quên|我的童年是在农村度过的，老家是一个安静的小村。那时候父母工作忙，我常和爷爷奶奶住在一起。奶奶喜欢在院子里种树，也常带我出去散步。过年的时候，家里亲戚很多，大家一起吃饭聊天。这些日子是我特别难忘的回忆。我希望下次假日和父母一起回家看看。|Tuổi thơ tôi ở nông thôn, quê là một làng nhỏ yên tĩnh. Khi ấy bố mẹ bận, tôi thường ở cùng ông bà nội. Bà thích trồng cây trong sân và đưa tôi đi dạo. Dịp Tết họ hàng đông, mọi người ăn cơm, trò chuyện. Những ngày đó rất khó quên. Tôi mong kỳ nghỉ tới về quê cùng bố mẹ.
+@library|Thư bạn học: thói quen đọc và tự học|email|g_hsk4_2025_p394_07
+L||这个 学期 我 开始 自学 汉语 ， 每 天 晚上 会 到 图书馆 上 自习 。|Học kỳ này tôi bắt đầu tự học tiếng Trung, mỗi tối đến thư viện tự học.
+L||那里 有 许多 杂志 和 小说 ， 吸引 了 很 多 读者 。|Ở đó có nhiều tạp chí và tiểu thuyết, thu hút đông độc giả.
+L|*|我 首先 查找 需要 的 资料 ， 其次 阅读 文章 ， 把 不 懂 的 词语 记 下来 。|Trước hết tôi tìm tài liệu cần thiết, tiếp đó đọc bài, ghi lại từ chưa hiểu.
+L||如果 遇到 复杂 的 文字 ， 就 找 两 个 例子 看 一下 ， 或者 请 老师 举例 说明 。|Nếu gặp chữ viết phức tạp, tôi tìm hai ví dụ hoặc nhờ giáo viên nêu ví dụ giải thích.
+L||我 以前 基础 不 好 ， 现在 写 作文 时 基本上 可以 自己 完成 。|Nền tảng trước kia của tôi không tốt, nay viết bài văn cơ bản đã có thể tự hoàn thành.
+L||不过 我 的 口语 还 不 够 流利 ， 打算 下 个 学期 更加 重视 预习 和 练习 。|Tuy nhiên khẩu ngữ chưa đủ lưu loát, tôi định học kỳ sau chú trọng hơn việc chuẩn bị bài và luyện tập.
+Q|作者在图书馆常看什么？|Tác giả thường đọc gì ở thư viện?|杂志、小说和文章~词典和练习题~只读课本上的课文|Tạp chí, tiểu thuyết và bài viết~Từ điển và bài tập~Chỉ đọc bài khóa trong giáo trình|0|Có tạp chí/tiểu thuyết và tác giả đọc bài, tìm tài liệu.
+Q|作者接下来最想提高哪方面？|Tác giả muốn cải thiện phương diện nào tiếp theo?|已经基本能完成的作文~还不够流利的口语~查找资料的速度|Bài văn cơ bản đã làm được~Khẩu ngữ chưa đủ lưu loát~Tốc độ tìm tài liệu|1|Câu cuối nêu điểm cần cải thiện là khẩu ngữ.
+R|其次 阅读 文章~我 首先 查找 需要 的 资料~把 不懂 的 词语 记 下来|我首先查找需要的资料，其次阅读文章，把不懂的词语记下来。|Trước hết tôi tìm tài liệu, tiếp đó đọc bài và ghi lại từ chưa hiểu.
+S|Nói về thói quen đọc hoặc tự học: cách tìm tài liệu, xử lý từ mới, và những kỹ năng muốn cải thiện.|自学=>tự học~查找资料=>tìm tài liệu~举例=>nêu ví dụ~口语流利=>khẩu ngữ lưu loát|我喜欢在图书馆自学汉语，因为那里有许多杂志和小说。首先我会查找需要的资料，其次认真阅读，把文章中的重点和不懂的词语记下来。如果还是不理解，就看看例子，或者请老师举例说明。我的阅读水平已经提高了，但是口语还需要多练习。我希望自己的表达越来越流利。|Tôi thích tự học tiếng Trung ở thư viện vì có nhiều tạp chí, tiểu thuyết. Trước hết tìm tài liệu, tiếp đó đọc kỹ, ghi trọng điểm và từ chưa hiểu. Nếu vẫn chưa hiểu, tôi xem ví dụ hoặc hỏi thầy. Đọc đã tiến bộ nhưng khẩu ngữ cần luyện thêm, tôi mong diễn đạt ngày một lưu loát.
+@coldweather|Tin nhắn: chuẩn bị cho đợt rét|message|g_hsk4_2025_p392_06
+L||明天 北部 的 气温 会 下降 到 零下 五 摄氏度 ， 气候 比 今天 更加 寒冷 。|Ngày mai phía bắc nhiệt độ xuống âm năm độ C, thời tiết lạnh hơn hôm nay.
+L||由于 低温 ， 早晨 出行 的 人 请 注意 道路 情况 。|Do nhiệt độ thấp, người ra ngoài buổi sáng cần chú ý tình hình đường sá.
+L||我们 的 房间 还 比较 暖和 ， 但是 外出 时 应该 戴 帽子 ， 穿 好 毛衣 和 外套 。|Phòng của chúng ta vẫn khá ấm, nhưng ra ngoài cần đội mũ, mặc áo len và áo khoác.
+L||如果 袜子 湿 了 ， 请 马上 换 一 双 干 的 ， 不要 让 脚 太 冷 。|Nếu tất bị ướt, hãy đổi ngay đôi khô, đừng để chân quá lạnh.
+L|*|老年人 尤其 需要 注意 身体 ， 不要 在 寒冷 的 地方 待 太 久 。|Người cao tuổi đặc biệt cần chú ý cơ thể, đừng ở nơi lạnh quá lâu.
+L||天气 暖和 之后 ， 再 安排 出门 散步 吧 。|Khi thời tiết ấm hơn, hãy sắp xếp ra ngoài đi dạo.
+Q|明天北部地区的气温是多少？|Ngày mai nhiệt độ khu vực phía bắc là bao nhiêu?|零下五摄氏度~五摄氏度~零下十摄氏度|Âm 5°C~5°C~Âm 10°C|0|Thông báo ghi nhiệt độ âm năm độ C.
+Q|这条消息尤其提醒谁注意身体？|Tin nhắn đặc biệt nhắc ai chú ý sức khỏe?|下午开车的人~老年人~只提醒儿童|Người lái xe buổi chiều~Người cao tuổi~Chỉ nhắc trẻ em|1|Câu năm nhấn mạnh người cao tuổi.
+R|尤其 需要 注意 身体~老年人~不要 在 寒冷 的 地方 待 太 久|老年人尤其需要注意身体，不要在寒冷的地方待太久。|Người cao tuổi đặc biệt cần chú ý cơ thể, đừng ở nơi lạnh quá lâu.
+S|Nói về đợt rét và cách chuẩn bị quần áo, chăm sóc bản thân và người lớn tuổi.|气温下降=>nhiệt độ giảm~零下=>âm (độ)~毛衣和外套=>áo len và áo khoác~尤其=>đặc biệt|听说明天的气温会下降到零下五摄氏度，比今天更加寒冷。我们在家里比较暖和，但是外出要准备好毛衣、外套和帽子。如果袜子湿了，就换一双干的。我觉得老年人尤其要注意身体，天气太冷时不要在外面待得太久。等天气暖和了，我们再出去散步。|Nghe nói mai nhiệt độ sẽ xuống âm năm độ C, lạnh hơn hôm nay. Trong nhà khá ấm, nhưng ra ngoài phải chuẩn bị áo len, áo khoác và mũ. Tất ướt thì thay đôi khô. Tôi nghĩ người cao tuổi đặc biệt cần giữ sức khỏe, trời quá lạnh không nên ở ngoài lâu. Khi trời ấm chúng ta lại đi dạo.
+@officeit|Tin nhắn văn phòng: máy in và gửi tài liệu|work_message|g_hsk4_2025_p394_16
+L||办公室 的 打印机 今天 坏 了 ， 暂时 无法 打印 和 复印 文件 。|Máy in văn phòng hôm nay hỏng, tạm thời không thể in và sao tài liệu.
+L||我 已经 请 技术 部门 的 工作 人员 来 修理 了 。|Tôi đã nhờ nhân viên bộ phận kỹ thuật đến sửa.
+L|*|我们 本来 打算 让 大家 在 办公室 看 文件 ， 然而 现在 要 先 通过 互联网 发送 。|Ban đầu định để mọi người xem tài liệu tại văn phòng, tuy nhiên giờ cần gửi qua Internet trước.
+L||如果 手机 信号 不 好 ， 可以 等到 有 信号 的 时候 再 查看 信息 。|Nếu sóng điện thoại không tốt, có thể chờ có sóng rồi xem thông tin.
+L||使用 新 网页 时 ， 请 先 阅读 说明书 ， 认真 输入 密码 。|Khi sử dụng trang web mới, hãy đọc hướng dẫn và nhập mật khẩu cẩn thận.
+L||网页 上 还 有 一 段 视频 ， 可以 帮助 大家 快速 熟悉 新 的 办公 方式 。|Trên web còn video giúp mọi người nhanh chóng làm quen phương thức làm việc mới.
+Q|为什么今天不能打印文件？|Vì sao hôm nay không in được tài liệu?|工作人员没有来上班~打印机坏了~大家都不需要文件|Nhân viên không đi làm~Máy in hỏng~Mọi người không cần tài liệu|1|Câu đầu khẳng định máy in bị hỏng.
+Q|工作人员暂时怎样发送材料？|Nhân viên tạm thời gửi tài liệu thế nào?|要等到纸张送来~请所有人到办公室取~先通过互联网发送|Chờ giấy được đưa tới~Yêu cầu mọi người đến văn phòng lấy~Gửi qua Internet trước|2|Câu ba nói thay đổi sang gửi qua mạng.
+R|然而 现在 要 先 通过 互联网 发送~我们 本来 打算 让 大家 在 办公室 看 文件|我们本来打算让大家在办公室看文件，然而现在要先通过互联网发送。|Ban đầu chúng tôi định để mọi người xem tài liệu tại văn phòng, tuy nhiên giờ cần gửi qua Internet trước.
+S|Báo cáo sự cố máy in, cách gửi tài liệu tạm thời, và hướng dẫn đồng nghiệp sử dụng trang mới.|打印机=>máy in~技术部门=>bộ phận kỹ thuật~通过互联网=>qua Internet~说明书=>hướng dẫn sử dụng|今天办公室的打印机坏了，暂时不能打印和复印材料。我已经联系技术部门，请他们过来修理。我们本来准备在办公室看文件，然而现在决定先通过互联网发送。如果手机信号不好，可以晚一点查看。第一次使用新网页时，请认真看说明书，输入密码，也可以观看网页上的视频。|Hôm nay máy in văn phòng hỏng, tạm chưa thể in và sao tài liệu. Tôi đã liên hệ bộ phận kỹ thuật đến sửa. Ban đầu dự định xem hồ sơ ở văn phòng, tuy nhiên nay gửi qua mạng trước. Nếu sóng yếu có thể xem sau. Khi dùng trang mới lần đầu, đọc kỹ hướng dẫn, nhập mật khẩu hoặc xem video trên trang.

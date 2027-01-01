@@ -1,0 +1,20 @@
+stream	item_id	zh	pinyin	vi	reason_vi	native_reviewed
+D02	D02-B01-002	嗯，可以。	Ǹg, kěyǐ.	Ừ, được.	Câu hẹn giờ hợp ý, nhưng cách ghi ǹg khác en4/en5 trong nguồn đối chiếu. Cần xác nhận âm và nghĩa trước khi dùng.	false
+D02	D02-B01-006	我不会弄，你教我吧。	Wǒ bú huì nòng, nǐ jiāo wǒ ba.	Tôi không biết làm, bạn chỉ tôi nhé.	Câu đáp gián tiếp: chờ xác nhận mức phù hợp/sắc thái theo câu hỏi.	false
+D02	D02-B01-014	我能接受你的意见。	Wǒ néng jiēshòu nǐ de yìjiàn.	Tôi có thể chấp nhận ý kiến của bạn.	Câu đáp gián tiếp: chờ xác nhận mức phù hợp/sắc thái theo câu hỏi.	false
+D02	D02-B01-027	今天我管他们的培训。	Jīntiān wǒ guǎn tāmen de péixùn.	Hôm nay tôi phụ trách đào tạo họ.	Câu đáp gián tiếp: chờ xác nhận mức phù hợp/sắc thái theo câu hỏi.	false
+D02	D02-B02-028	负责人昨天面试了他，最后是谁选的，我不清楚。	Fùzérén zuótiān miànshì le tā, zuìhòu shì shéi xuǎn de, wǒ bù qīngchu.	Hôm qua người phụ trách đã phỏng vấn anh ấy. Tôi không rõ cuối cùng ai là người chọn.	Câu đáp gián tiếp: chờ xác nhận mức phù hợp/sắc thái theo câu hỏi.	false
+D02	D02-B02-042	店多了，竞争也更激烈了。	Diàn duō le, jìngzhēng yě gèng jīliè le.	Quán nhiều hơn, cạnh tranh cũng gay gắt hơn.	Câu đáp gián tiếp: chờ xác nhận mức phù hợp/sắc thái theo câu hỏi.	false
+D02	D02-B02-048	老师能举个例子吗？	Lǎoshī néng jǔ ge lìzi ma?	Thầy/cô có thể nêu một ví dụ không?	Câu đáp gián tiếp: chờ xác nhận mức phù hợp/sắc thái theo câu hỏi.	false
+D02	D02-B03-022	太热了，我实在受不了。	Tài rè le, wǒ shízài shòubuliǎo.	Nóng quá, tôi thực sự không chịu nổi.	Câu đáp gián tiếp: chờ xác nhận mức phù hợp/sắc thái theo câu hỏi.	false
+D02	D02-B03-027	我带了一身干净的工作服，上班前可以换上。	Wǒ dài le yì shēn gānjìng de gōngzuòfú, shàngbān qián kěyǐ huànshang.	Tôi mang theo một bộ đồ làm việc sạch để thay trước khi vào ca.	Câu đáp gián tiếp: chờ xác nhận mức phù hợp/sắc thái theo câu hỏi.	false
+D02	D02-B03-031	这一整排都还没数。	Zhè yì zhěng pái dōu hái méi shǔ.	Cả dãy này vẫn chưa đếm.	Câu đáp gián tiếp: chờ xác nhận mức phù hợp/sắc thái theo câu hỏi.	false
+D02	D02-B03-038	具体的数还要再确认一下。	Jùtǐ de shù hái yào zài quèrèn yíxià.	Con số cụ thể vẫn cần xác nhận lại.	Câu đáp gián tiếp: chờ xác nhận mức phù hợp/sắc thái theo câu hỏi.	false
+D02	D02-B05-015	这是大家的共同责任。	Zhè shì dàjiā de gòngtóng zérèn.	Đây là trách nhiệm chung của mọi người.	Câu đáp gián tiếp: chờ xác nhận mức phù hợp/sắc thái theo câu hỏi.	false
+D02	D02-B05-032	现在还不能确定这种说法是否正确。	Xiànzài hái bù néng quèdìng zhè zhǒng shuōfǎ shìfǒu zhèngquè.	Hiện chưa thể xác định cách giải thích này có đúng không.	Câu đáp gián tiếp: chờ xác nhận mức phù hợp/sắc thái theo câu hỏi.	false
+D02	D02-B09-006	我带了两包饼干。	Wǒ dài le liǎng bāo bǐnggān.	Tôi mang hai gói bánh quy.	Câu đáp gián tiếp: chờ xác nhận mức phù hợp/sắc thái theo câu hỏi.	false
+D02	D02-B09-023	门旁边有一面镜子。	Mén pángbiān yǒu yí miàn jìngzi.	Bên cạnh cửa có một cái gương.	Câu đáp gián tiếp: chờ xác nhận mức phù hợp/sắc thái theo câu hỏi.	false
+D02	D02-B11-003	有果汁吗？我想喝一杯果汁。	Yǒu guǒzhī ma? Wǒ xiǎng hē yì bēi guǒzhī.	Có nước ép trái cây không? Tôi muốn uống một cốc.	Câu đáp gián tiếp: chờ xác nhận mức phù hợp/sắc thái theo câu hỏi.	false
+D05	D05-B01-015-C01	这台机器可以减轻工人的劳动负担。	Zhè tái jīqì kěyǐ jiǎnqīng gōngrén de láodòng fùdān.	Chiếc máy này có thể giảm nhẹ gánh nặng lao động cho công nhân.	减少劳动负担 cũng có thể đúng; câu chọn một đáp án chưa đủ phân biệt với 减轻.	false
+D05	D05-B02-015-C03	这周的任务是完成两份报告，下周就不用做这件事了。	Zhè zhōu de rènwu shì wánchéng liǎng fèn bàogào, xià zhōu jiù bú yòng zuò zhè jiàn shì le.	Nhiệm vụ tuần này là hoàn thành hai báo cáo, tuần sau không phải làm việc đó nữa.	责任 cũng có thể chỉ trách nhiệm hoàn thành báo cáo trong tuần; cần bối cảnh loại trừ.	false
+D05	D05-B02-018-C02	他这么做到底有什么目的？	Tā zhème zuò dàodǐ yǒu shénme mùdì?	Rốt cuộc anh ấy làm vậy có mục đích gì?	有什么目标 và 有什么目的 đều có thể đúng trong câu hỏi thiếu bối cảnh.	false

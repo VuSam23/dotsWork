@@ -1,0 +1,29 @@
+{
+  "items": 657,
+  "unique_source_cues": 657,
+  "unique_source_models": 657,
+  "source_topics": {
+    "daily": 329,
+    "work": 197,
+    "hsk": 131
+  },
+  "status": {
+    "PASS": 344,
+    "HOLD": 1,
+    "FIXED": 312
+  },
+  "runtime_items": 656,
+  "runtime_topics": {
+    "daily": 328,
+    "work": 197,
+    "hsk": 131
+  },
+  "lessons": 76,
+  "clips": 1312,
+  "missing_mp3": 0,
+  "seconds": 3755.38,
+  "ledger": {
+    "hold_reading_conflict": 1,
+    "proposed_only": 95
+  }
+}

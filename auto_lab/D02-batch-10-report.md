@@ -1,0 +1,9 @@
+# Luồng 1 · Vòng 45 · D-02 lô 10 (50 tình huống)
+**GREEN kiểm định tĩnh; native_reviewed:false, chưa audio.** Lũy kế 500/657 (250 đời thường/150 công việc/100 HSK4), còn 157. 50 ID singleton đều nhóm daily theo D01; tách source_priority_group=daily và topic_group 25/15/10. Chọn theo ưu tiên trong nhóm ngữ cảnh tự nhiên, không đổi nhóm nguồn.
+- Đời thường: vận động, nhạc cụ, xu hướng quần áo, nghỉ phép, hạ cánh, tình cờ gặp bạn, võ thuật, nhật ký, ngắm sao, gặp bác sĩ, đội bóng, tìm đường, tính khí vs tính cách, cây, nhà hát, cảm động, khó chịu, cháu nội trai, vị chua, ngại ngùng, sức lực, tất, làng.
+- Công việc: phát thanh, giao tiếp nhóm, kiểm nhãn thực phẩm, lối vào, tạm dừng họp, tiếp nhận phê bình, khách sắp tới, dịch vụ tận nơi, nhận diện vật liệu nhựa, biển chỉ dẫn, độ dày mẫu, hỏi thợ lành nghề, môi trường, giấy tờ khách, giảm số lượng theo đơn. Tình huống giả định, không suy đoán thông số hoặc quy định thật.
+- HSK: 有着 (miêu tả), 不论…都…, 友好/友谊 (tính từ/danh từ), 观看, 西部, 街道, 丰富, 作者, 海洋. D04 là hướng luyện, không tuyên bố phủ toàn nhiệm vụ. Câu AI tự viết, không sử dụng Tatoeba hoặc app thương mại.
+- Rà cách đọc và từ loại: 弹 tán, 大夫 dàifu, 种 zhòng, 得/地 trợ từ tùy câu, 谁 shéi, 哪儿/一会儿 erhua; 功夫/工夫, 脾气/性格, 孙子/外孙, 感动, 入口, 将要, 减 + số lượng giảm vs 减到 + số còn. Không chứng thực người bản ngữ.
+- Ledger 96/96 đã đối chiếu lô09, 95 proposed/1 hold (嗯), 0 unchecked; byte-identical lô10. Không sửa nghĩa gốc hay tạo lời xác nhận.
+- Gate: 50/50 JSON–TSV, 500 ID riêng xuyên lô, 100 câu mới không trùng nguyên văn lô trước/catalog, nguồn/task/line đúng; 12 negative fixtures chặn (kể cả sai nhóm và gắn audio cũ), pinyin 92/100 âm chữ cái +8 ngoại lệ contextual đã đối chiếu thủ công. Preserve PASS, diff vùng khóa/L100D/WORK_MAP/ledger 0. Không chạy UI hay đo cải thiện học thật.
+- Bàn giao Codex file lô10, report và append needs_native_review; nghe chờ edge-tts. Không merge, không deploy. 157 ID remaining đều daily nguồn, tiếp lô11.

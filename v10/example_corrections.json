@@ -1,0 +1,30 @@
+{
+  "v_hsk25_1363": {
+    "zh": "我们要降低手机使用频率。",
+    "pinyin": "Wǒmen yào jiàngdī shǒujī shǐyòng pínlǜ.",
+    "vi": "Chúng ta cần giảm tần suất sử dụng điện thoại.",
+    "old_zh": "要降低手机的使用时间。",
+    "correction_zh": "要减少手机的使用时间。",
+    "note_vi": "Câu cũ nói về giảm lượng thời gian, tự nhiên hơn là 减少手机的使用时间。 Ví dụ mới dùng đúng 降低 với mức như 使用频率、温度、价格。",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  "v_hsk25_1771": {
+    "zh": "我们以质量为标准。",
+    "pinyin": "Wǒmen yǐ zhìliàng wéi biāozhǔn.",
+    "vi": "Chúng tôi lấy chất lượng làm tiêu chuẩn.",
+    "old_zh": "他是为大家服务的医生。",
+    "note_vi": "Câu nguồn đọc 为 là wèi, khác mục wéi đang học. Giữ ví dụ thay thế v0.5 sử dụng 以…为… đọc wéi.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  "v_hsk25_1951": {
+    "zh": "他指着地图告诉我怎么走。",
+    "pinyin": "Tā zhǐzhe dìtú gàosu wǒ zěnme zǒu.",
+    "vi": "Anh ấy chỉ vào bản đồ và nói cho tôi cách đi.",
+    "old_zh": "他指着地图告诉路。",
+    "note_vi": "Câu nguồn ghép 告诉路 không tự nhiên. Ví dụ thay thế dùng 告诉我怎么走, giữ đúng nghĩa 指着地图.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  }
+}

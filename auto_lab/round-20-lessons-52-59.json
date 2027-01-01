@@ -1,0 +1,2215 @@
+{
+  "schema": "hanzi-lab-content-proposals-v1",
+  "round": 20,
+  "base_commit": "f54ffef1afae31738dceef72174c6c488894f835",
+  "scope": {
+    "first": 52,
+    "last": 59
+  },
+  "native_reviewed": false,
+  "status": "proposal_only_not_applied",
+  "lessons": [
+    {
+      "lesson": 52,
+      "pack_id": "ctx_x_school_new_term_011",
+      "topic": "Trường học: hoạt động và nếp sinh hoạt",
+      "grammar_id": "g_hsk4_2025_p392_02",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 138,
+        "dialogue_lines": 6,
+        "hsk4_ids": 14,
+        "passage": "l06 完成活动计划 có thể hiểu là hoàn thành kế hoạch/việc đã lên kế hoạch, không suy diễn là đã tổ chức xong. l04 普通话 là tiếng Phổ thông Trung Quốc.",
+        "reading_questions": 2,
+        "reading": "Q1 hỏi cách chọn hoạt động, nhưng các nhiễu cũ hỏi người được tham gia hoặc thời hạn. Đổi thành cách chọn khác. Q2 khóa ngắn so với lựa chọn lạc chủ đề.",
+        "listening": "Nhiễu cùng tình huống, sai dữ kiện nguồn.",
+        "cloze": "Gợi nghĩa khôi phục từ nguồn; ví dụ khác không phải khóa.",
+        "reorder": "5 cụm → 7 cụm; giữ mẫu.",
+        "writing": "3–5 câu theo ngữ pháp riêng từng bài, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_school_new_term_011_l03",
+            "zh": "各班都可以自己选择活动内容，任何人都有机会参加。",
+            "vi": "Mỗi lớp đều có thể tự chọn nội dung hoạt động, bất kỳ ai cũng có cơ hội tham gia."
+          },
+          "after": {
+            "line_id": "ctx_x_school_new_term_011_l03",
+            "options_vi": [
+              "Mỗi lớp đều có thể tự chọn nội dung hoạt động, nhưng chỉ học sinh giỏi có cơ hội tham gia.",
+              "Mỗi lớp đều có thể tự chọn nội dung hoạt động, bất kỳ ai cũng có cơ hội tham gia.",
+              "Các lớp phải chọn cùng một nội dung hoạt động; bất cứ ai cũng có cơ hội tham gia."
+            ],
+            "correct_index": 1,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "任何人都有机会 là bất kỳ ai, không chỉ học sinh giỏi.",
+              "1": "Khớp câu nguồn.",
+              "2": "各班都可以自己选择 là mỗi lớp tự chọn, không phải cùng một nội dung."
+            }
+          },
+          "reason_vi": "Nhiễu dựa theo dữ kiện nguồn, không thay audio.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_school_new_term_011_l03"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_school_new_term_011_l01",
+            "target_id": "v_hsk25_1285",
+            "zh": "寒假结束后，新的一学期开始了，学校的师生都很高兴。",
+            "answer": "寒假",
+            "cloze_zh": " ___ 结束后，新的一学期开始了，学校的师生都很高兴。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: kỳ nghỉ đông). Từ khác có thể hợp ngữ pháp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1285",
+            "answer": "寒假",
+            "possible_other_fill_example": "假期",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Gợi nghĩa và phân biệt nhớ từ mẫu với diễn đạt khác.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_school_new_term_011_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p392_02",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 各、各位、各种、任何、此. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "可以自己选择",
+              "人都有",
+              "各班都",
+              "活动内容任何",
+              "机会参加"
+            ],
+            "answer_zh": "各班都可以自己选择活动内容，任何人都有机会参加。",
+            "answer_vi": "Mỗi lớp đều có thể tự chọn nội dung hoạt động, bất kỳ ai cũng có cơ hội tham gia."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p392_02",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 各、各位、各种、任何、此. Có thể thêm dấu câu. Phân biệt 各 (từng lớp) và 任何 (bất kỳ ai), giữ thứ tự mẫu.",
+            "chunks_zh": [
+              "都可以",
+              "活动内容",
+              "都有",
+              "各班",
+              "自己选择",
+              "任何人",
+              "机会参加"
+            ],
+            "answer_zh": "各班都可以自己选择活动内容，任何人都有机会参加。",
+            "answer_vi": "Mỗi lớp đều có thể tự chọn nội dung hoạt động, bất kỳ ai cũng có cơ hội tham gia."
+          },
+          "reason_vi": "Tách theo ngữ đoạn, giữ mẫu; không tự chấm mọi câu tiếng Trung khác sai.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_02",
+            "answer_order_indices": [
+              3,
+              0,
+              4,
+              1,
+              5,
+              2,
+              6
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Trường học: hoạt động và nếp sinh hoạt",
+            "example_vocab_ids": [
+              "v_hsk25_1285",
+              "v_hsk25_1655",
+              "v_hsk25_1312",
+              "v_hsk25_1244"
+            ],
+            "grammar_id": "g_hsk4_2025_p392_02",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu giới thiệu hoạt động đầu học kỳ: lớp chọn gì, ai được tham gia và chuẩn bị khi nào. Dùng 各 và 任何, ít nhất hai từ gợi ý.",
+            "grammar_id": "g_hsk4_2025_p392_02",
+            "suggested_vocab_ids": [
+              "v_hsk25_1285",
+              "v_hsk25_1655",
+              "v_hsk25_1312",
+              "v_hsk25_1244"
+            ],
+            "self_check_vi": [
+              "3–5 câu liên kết đúng tình huống",
+              "Ít nhất hai từ mới đúng nghĩa",
+              "Ngữ pháp đúng chức năng và sắc thái",
+              "Tự đối chiếu chữ, dấu câu và ý; không chấm điểm tự động"
+            ]
+          },
+          "reason_vi": "Đầu ra theo tình huống và cấu trúc, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_02"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[0]",
+          "before": {
+            "question_zh": "学校让各班怎样选择活动？",
+            "question_vi": "Trường cho mỗi lớp chọn hoạt động thế nào?",
+            "options_zh": [
+              "只有教师参加",
+              "自己选择内容",
+              "按成绩选学生",
+              "等暑假以后再选",
+              "所有班必须画画"
+            ],
+            "options_vi": [
+              "Chỉ giáo viên tham gia",
+              "Tự chọn nội dung",
+              "Chọn học sinh theo điểm",
+              "Chờ sau nghỉ hè",
+              "Tất cả phải vẽ"
+            ],
+            "answer_index": 1,
+            "explanation_vi": "Dòng 3 nói mỗi lớp tự chọn và bất kỳ ai cũng có thể tham gia."
+          },
+          "after": {
+            "question_zh": "学校让各班怎样选择活动？",
+            "question_vi": "Trường cho mỗi lớp chọn hoạt động thế nào?",
+            "options_zh": [
+              "教师决定内容",
+              "自己选择内容",
+              "按成绩选内容",
+              "各班选同一项",
+              "按学校的安排选"
+            ],
+            "options_vi": [
+              "Giáo viên quyết định nội dung",
+              "Tự chọn nội dung",
+              "Chọn nội dung theo điểm",
+              "Các lớp chọn cùng một hoạt động",
+              "Chọn theo sắp xếp của trường"
+            ],
+            "answer_index": 1,
+            "explanation_vi": "Dòng 3 nói mỗi lớp tự chọn và bất kỳ ai cũng có thể tham gia."
+          },
+          "reason_vi": "Nhiễu cùng câu hỏi và tình huống, sai chi tiết; giữ khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": true
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[1]",
+          "before": {
+            "question_zh": "大家在食堂做了什么？",
+            "question_vi": "Mọi người làm gì ở căng tin?",
+            "options_zh": [
+              "和老师一起练普通话",
+              "按班级介绍活动内容",
+              "自己选择座位直接吃饭",
+              "排队等午餐",
+              "一起讨论暑假的计划"
+            ],
+            "options_vi": [
+              "Luyện tiếng phổ thông cùng giáo viên",
+              "Giới thiệu hoạt động theo lớp",
+              "Tự chọn chỗ ngồi ăn ngay",
+              "Xếp hàng chờ ăn trưa",
+              "Cùng bàn kế hoạch nghỉ hè"
+            ],
+            "answer_index": 3,
+            "explanation_vi": "Dòng 5 cho biết mọi người tự giác xếp hàng."
+          },
+          "after": {
+            "question_zh": "大家在食堂做了什么？",
+            "question_vi": "Mọi người làm gì ở căng tin?",
+            "options_zh": [
+              "排队参加比赛",
+              "排队介绍活动",
+              "就座直接吃饭",
+              "排队等午餐",
+              "讨论活动计划"
+            ],
+            "options_vi": [
+              "Xếp hàng tham gia cuộc thi",
+              "Xếp hàng giới thiệu hoạt động",
+              "Ngồi xuống ăn ngay",
+              "Xếp hàng chờ ăn trưa",
+              "Thảo luận kế hoạch hoạt động"
+            ],
+            "answer_index": 3,
+            "explanation_vi": "Dòng 5 cho biết mọi người tự giác xếp hàng."
+          },
+          "reason_vi": "Nhiễu cùng câu hỏi và tình huống, sai chi tiết; giữ khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": false
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 53,
+      "pack_id": "ctx_x_language_club_011",
+      "topic": "Lớp tiếng Trung: luyện nói vượt qua e ngại",
+      "grammar_id": "g_hsk4_2025_p394_13",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 133,
+        "dialogue_lines": 6,
+        "hsk4_ids": 20,
+        "passage": "l02 怕生 là ngại người lạ; l05 表现 trong ngữ cảnh là phần thể hiện, không phải triệu chứng. Luyện nói hai phút trong bài không phải số đo học viên thật.",
+        "reading_questions": 2,
+        "reading": "Q1 khóa duy nhất đề cập sợ/ngại; nhiễu cần cùng lý do tâm lý. Q2 có nhiều lựa chọn cực đoan, thêm mức thời lượng/kỹ năng khác.",
+        "listening": "Nhiễu cùng tình huống, sai dữ kiện nguồn.",
+        "cloze": "Gợi nghĩa khôi phục từ nguồn; ví dụ khác không phải khóa.",
+        "reorder": "6 cụm → 8 cụm; giữ mẫu.",
+        "writing": "3–5 câu theo ngữ pháp riêng từng bài, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_language_club_011_l04",
+            "zh": "我以前连在同学面前用汉语说一句都不敢，现在能讲两分钟了。",
+            "vi": "Trước đây tôi ngay cả nói một câu tiếng Trung trước bạn học cũng không dám, giờ đã nói được hai phút."
+          },
+          "after": {
+            "line_id": "ctx_x_language_club_011_l04",
+            "options_vi": [
+              "Trước đây tôi đã nói được hai phút trước bạn học, bây giờ chỉ dám nói một câu tiếng Trung.",
+              "Trước đây tôi ngay cả nói một câu tiếng Trung trước bạn học cũng không dám, bây giờ đã nói được mười phút.",
+              "Trước đây tôi ngay cả nói một câu tiếng Trung trước bạn học cũng không dám, giờ đã nói được hai phút."
+            ],
+            "correct_index": 2,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "以前…一句都不敢, 现在…两分钟, hai giai đoạn bị đảo.",
+              "1": "两分钟 là hai phút, không phải mười.",
+              "2": "Khớp câu nguồn."
+            }
+          },
+          "reason_vi": "Nhiễu dựa theo dữ kiện nguồn, không thay audio.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_language_club_011_l04"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_language_club_011_l01",
+            "target_id": "v_hsk25_1563",
+            "zh": "我们的普通话老师很幽默，上课时经常讲笑话，有的笑话非常好笑。",
+            "answer": "普通话",
+            "cloze_zh": "我们的 ___ 老师很幽默，上课时经常讲笑话，有的笑话非常好笑。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: tiếng Phổ thông Trung Quốc). Từ khác có thể hợp ngữ pháp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1563",
+            "answer": "普通话",
+            "possible_other_fill_example": "汉语",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Gợi nghĩa và phân biệt nhớ từ mẫu với diễn đạt khác.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_language_club_011_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p394_13",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 连……也/都……，……更……. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "都不敢",
+              "能讲两分钟了",
+              "连在同学面前",
+              "现在",
+              "我以前",
+              "用汉语说一句"
+            ],
+            "answer_zh": "我以前连在同学面前用汉语说一句都不敢，现在能讲两分钟了。",
+            "answer_vi": "Trước đây tôi ngay cả nói một câu tiếng Trung trước bạn học cũng không dám, giờ đã nói được hai phút."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p394_13",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 连……也/都……，……更……. Có thể thêm dấu câu. Dùng 连…都… để nhấn mức tối thiểu trước đây; 现在 nối kết quả mới.",
+            "chunks_zh": [
+              "连",
+              "用汉语",
+              "都不敢",
+              "能讲两分钟了",
+              "我以前",
+              "在同学面前",
+              "说一句",
+              "现在"
+            ],
+            "answer_zh": "我以前连在同学面前用汉语说一句都不敢，现在能讲两分钟了。",
+            "answer_vi": "Trước đây tôi ngay cả nói một câu tiếng Trung trước bạn học cũng không dám, giờ đã nói được hai phút."
+          },
+          "reason_vi": "Tách theo ngữ đoạn, giữ mẫu; không tự chấm mọi câu tiếng Trung khác sai.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_13",
+            "answer_order_indices": [
+              4,
+              0,
+              5,
+              1,
+              6,
+              2,
+              7,
+              3
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Lớp tiếng Trung: luyện nói vượt qua e ngại",
+            "example_vocab_ids": [
+              "v_hsk25_1563",
+              "v_hsk25_1882",
+              "v_hsk25_1817",
+              "v_hsk25_1292"
+            ],
+            "grammar_id": "g_hsk4_2025_p394_13",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu kể một lần vượt qua ngại nói: trước đây không dám làm gì, luyện thế nào và giờ làm được gì. Dùng 连…都…, ít nhất hai từ gợi ý.",
+            "grammar_id": "g_hsk4_2025_p394_13",
+            "suggested_vocab_ids": [
+              "v_hsk25_1563",
+              "v_hsk25_1882",
+              "v_hsk25_1817",
+              "v_hsk25_1292"
+            ],
+            "self_check_vi": [
+              "3–5 câu liên kết đúng tình huống",
+              "Ít nhất hai từ mới đúng nghĩa",
+              "Ngữ pháp đúng chức năng và sắc thái",
+              "Tự đối chiếu chữ, dấu câu và ý; không chấm điểm tự động"
+            ]
+          },
+          "reason_vi": "Đầu ra theo tình huống và cấu trúc, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_13"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[0]",
+          "before": {
+            "question_zh": "为什么说话人以前不敢开口？",
+            "question_vi": "Vì sao trước đây người kể không dám mở lời?",
+            "options_zh": [
+              "觉得课堂太简单",
+              "不喜欢老师讲笑话",
+              "已经会说得很快",
+              "没有机会参加考试",
+              "怕生，又怕打扰别人"
+            ],
+            "options_vi": [
+              "Thấy lớp quá dễ",
+              "Không thích thầy kể chuyện",
+              "Đã nói rất nhanh",
+              "Không được thi",
+              "Ngại người lạ, sợ làm phiền người khác"
+            ],
+            "answer_index": 4,
+            "explanation_vi": "Dòng 2 nêu căng thẳng, ngại người lạ và sợ làm phiền."
+          },
+          "after": {
+            "question_zh": "为什么说话人以前不敢开口？",
+            "question_vi": "Vì sao trước đây người kể không dám mở lời?",
+            "options_zh": [
+              "怕说错，又怕被笑话",
+              "怕老师不同意他的想法",
+              "怕别人觉得他说得太慢",
+              "怕自己听不懂同学的话",
+              "怕生，又怕打扰别人"
+            ],
+            "options_vi": [
+              "Sợ nói sai, lại sợ bị cười",
+              "Sợ thầy không đồng ý ý kiến của mình",
+              "Sợ người khác thấy mình nói quá chậm",
+              "Sợ mình nghe không hiểu lời bạn học",
+              "Ngại người lạ, sợ làm phiền người khác"
+            ],
+            "answer_index": 4,
+            "explanation_vi": "Dòng 2 nêu căng thẳng, ngại người lạ và sợ làm phiền."
+          },
+          "reason_vi": "Nhiễu cùng câu hỏi và tình huống, sai chi tiết; giữ khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": true
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[1]",
+          "before": {
+            "question_zh": "说话人现在有什么进步？",
+            "question_vi": "Hiện người kể tiến bộ gì?",
+            "options_zh": [
+              "只会讲笑话",
+              "只敢说一个词",
+              "已经不去上课",
+              "能讲两分钟了",
+              "完全不需要练习"
+            ],
+            "options_vi": [
+              "Chỉ biết kể chuyện cười",
+              "Chỉ dám nói một từ",
+              "Không còn đến lớp",
+              "Đã nói được hai phút",
+              "Hoàn toàn không cần luyện"
+            ],
+            "answer_index": 3,
+            "explanation_vi": "Dòng 4 so sánh trước đây với hiện tại."
+          },
+          "after": {
+            "question_zh": "说话人现在有什么进步？",
+            "question_vi": "Hiện người kể tiến bộ gì?",
+            "options_zh": [
+              "能讲半分钟了",
+              "能讲十分钟了",
+              "能写一段话了",
+              "能讲两分钟了",
+              "能听懂笑话了"
+            ],
+            "options_vi": [
+              "Đã nói được nửa phút",
+              "Đã nói được mười phút",
+              "Đã viết được một đoạn",
+              "Đã nói được hai phút",
+              "Đã nghe hiểu chuyện cười"
+            ],
+            "answer_index": 3,
+            "explanation_vi": "Dòng 4 so sánh trước đây với hiện tại."
+          },
+          "reason_vi": "Nhiễu cùng câu hỏi và tình huống, sai chi tiết; giữ khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": false
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "items[4].vi",
+          "before": "Thầy động viên, nói biểu hiện của tôi thật tuyệt, tôi nghe rất vui.",
+          "after": "Thầy động viên tôi, nói tôi thể hiện rất tốt; nghe vậy tôi rất vui.",
+          "reason_vi": "表现 trong ngữ cảnh là thể hiện/phần trình bày, tránh “biểu hiện” kiểu dịch máy.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_language_club_011_l05"
+            ],
+            "zh_original": "老师鼓励我，说我的表现真棒，我听了很高兴。"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 54,
+      "pack_id": "ctx_x_school_award_011",
+      "topic": "Trường học: nhận giải và phản ứng khi thất bại",
+      "grammar_id": "g_hsk4_2025_p394_18",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 130,
+        "dialogue_lines": 6,
+        "hsk4_ids": 20,
+        "passage": "l05 骄傲 có thể là tự hào hoặc kiêu ngạo, trong câu đi với 不值得 và 不得意 thiên về không tự mãn; không dạy mọi 骄傲 đều tiêu cực. l06 互相加油 hiểu là động viên nhau.",
+        "reading_questions": 2,
+        "reading": "Q1 khóa dài vượt trội, Q2 khóa duy nhất thể hiện khiêm tốn; thay nhiễu gần tình huống, giữ đúng lựa chọn nguồn.",
+        "listening": "Nhiễu cùng tình huống, sai dữ kiện nguồn.",
+        "cloze": "Gợi nghĩa khôi phục từ nguồn; ví dụ khác không phải khóa.",
+        "reorder": "5 cụm → 6 cụm; giữ mẫu.",
+        "writing": "3–5 câu theo ngữ pháp riêng từng bài, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_school_award_011_l03",
+            "zh": "结果同学获奖了，得了第一名，我却没有得到奖。",
+            "vi": "Kết quả bạn đoạt giải nhất, còn tôi không được giải."
+          },
+          "after": {
+            "line_id": "ctx_x_school_award_011_l03",
+            "options_vi": [
+              "Kết quả bạn đoạt giải nhất, còn tôi không được giải.",
+              "Kết quả tôi được giải nhất, còn bạn học không được giải.",
+              "Kết quả bạn học được giải nhì, còn tôi không được giải."
+            ],
+            "correct_index": 0,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "Khớp câu nguồn.",
+              "1": "同学得了第一名，我却没有得到奖; bị đảo người.",
+              "2": "第一名 là giải nhất, không phải giải nhì."
+            }
+          },
+          "reason_vi": "Nhiễu dựa theo dữ kiện nguồn, không thay audio.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_school_award_011_l03"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_school_award_011_l01",
+            "target_id": "v_hsk25_1412",
+            "zh": "学校举行了汉语比赛，每个班派两个学生参加。",
+            "answer": "举行",
+            "cloze_zh": "学校 ___ 了汉语比赛，每个班派两个学生参加。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: tổ chức, tiến hành (cuộc thi)). Từ khác có thể hợp ngữ pháp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1412",
+            "answer": "举行",
+            "possible_other_fill_example": "举办",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Gợi nghĩa và phân biệt nhớ từ mẫu với diễn đạt khác.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_school_award_011_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p394_18",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc X是X，就是/不过……. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "不过我确实",
+              "了不少",
+              "可惜是可惜",
+              "从中学到",
+              "东西"
+            ],
+            "answer_zh": "可惜是可惜，不过我确实从中学到了不少东西。",
+            "answer_vi": "Tiếc thì tiếc thật, nhưng tôi quả thực đã học được nhiều điều từ đó."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p394_18",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc X是X，就是/不过……. Có thể thêm dấu câu. Giữ 可惜是可惜 liền cụm để luyện nhượng bộ; dùng 不过 nối với điều đã học.",
+            "chunks_zh": [
+              "不过",
+              "从中",
+              "不少东西",
+              "可惜是可惜",
+              "我确实",
+              "学到了"
+            ],
+            "answer_zh": "可惜是可惜，不过我确实从中学到了不少东西。",
+            "answer_vi": "Tiếc thì tiếc thật, nhưng tôi quả thực đã học được nhiều điều từ đó."
+          },
+          "reason_vi": "Tách theo ngữ đoạn, giữ mẫu; không tự chấm mọi câu tiếng Trung khác sai.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_18",
+            "answer_order_indices": [
+              3,
+              0,
+              4,
+              1,
+              5,
+              2
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Trường học: nhận giải và phản ứng khi thất bại",
+            "example_vocab_ids": [
+              "v_hsk25_1412",
+              "v_hsk25_1391",
+              "v_hsk25_1404",
+              "v_hsk25_1052"
+            ],
+            "grammar_id": "g_hsk4_2025_p394_18",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu kể một lần thi hoặc phỏng vấn không đạt mong đợi: sự việc, cảm xúc, điều học được và kế hoạch tiếp. Dùng X是X，不过…; ít nhất hai từ gợi ý.",
+            "grammar_id": "g_hsk4_2025_p394_18",
+            "suggested_vocab_ids": [
+              "v_hsk25_1412",
+              "v_hsk25_1391",
+              "v_hsk25_1404",
+              "v_hsk25_1052"
+            ],
+            "self_check_vi": [
+              "3–5 câu liên kết đúng tình huống",
+              "Ít nhất hai từ mới đúng nghĩa",
+              "Ngữ pháp đúng chức năng và sắc thái",
+              "Tự đối chiếu chữ, dấu câu và ý; không chấm điểm tự động"
+            ]
+          },
+          "reason_vi": "Đầu ra theo tình huống và cấu trúc, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_18"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[0]",
+          "before": {
+            "question_zh": "说话人比赛时发生了什么？",
+            "question_vi": "Người kể gặp chuyện gì trong cuộc thi?",
+            "options_zh": [
+              "帮老师发奖",
+              "迟到没参加",
+              "没有准备任何内容",
+              "获得了第一名",
+              "太紧张，忘了一部分内容"
+            ],
+            "options_vi": [
+              "Giúp trao giải",
+              "Đến muộn không thi",
+              "Không chuẩn bị gì",
+              "Được giải nhất",
+              "Quá căng thẳng, quên một phần"
+            ],
+            "answer_index": 4,
+            "explanation_vi": "Dòng 2 mô tả sự việc lúc thi."
+          },
+          "after": {
+            "question_zh": "说话人比赛时发生了什么？",
+            "question_vi": "Người kể gặp chuyện gì trong cuộc thi?",
+            "options_zh": [
+              "太紧张，忘了比赛时间",
+              "迟到了，没能参加比赛",
+              "准备时就忘了比赛内容",
+              "很顺利，最后获得了第一名",
+              "太紧张，忘了一部分内容"
+            ],
+            "options_vi": [
+              "Quá căng thẳng, quên giờ thi",
+              "Đến muộn, không thể dự thi",
+              "Quên nội dung thi ngay trong lúc chuẩn bị",
+              "Rất suôn sẻ, cuối cùng được giải nhất",
+              "Quá căng thẳng, quên một phần"
+            ],
+            "answer_index": 4,
+            "explanation_vi": "Dòng 2 mô tả sự việc lúc thi."
+          },
+          "reason_vi": "Nhiễu cùng câu hỏi và tình huống, sai chi tiết; giữ khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": true
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[1]",
+          "before": {
+            "question_zh": "同学获奖以后是什么态度？",
+            "question_vi": "Bạn học có thái độ gì sau khi đoạt giải?",
+            "options_zh": [
+              "觉得自己不用再学习",
+              "认为自己永远第一",
+              "没有得意，认为还应努力",
+              "拒绝和同学说话",
+              "反对说话人参加"
+            ],
+            "options_vi": [
+              "Thấy không cần học",
+              "Cho rằng mãi đứng nhất",
+              "Không đắc ý, cho rằng vẫn nên cố gắng",
+              "Từ chối trò chuyện",
+              "Phản đối người kể dự thi"
+            ],
+            "answer_index": 2,
+            "explanation_vi": "Dòng 5 nói bạn không đắc ý và muốn tiếp tục nỗ lực."
+          },
+          "after": {
+            "question_zh": "同学获奖以后是什么态度？",
+            "question_vi": "Bạn học có thái độ gì sau khi đoạt giải?",
+            "options_zh": [
+              "十分得意，觉得不用再努力",
+              "觉得不满意，想换一种比赛",
+              "没有得意，认为还应努力",
+              "很高兴，但认为成绩不重要",
+              "不想领奖，觉得准备还不够"
+            ],
+            "options_vi": [
+              "Rất đắc ý, nghĩ không cần cố gắng nữa",
+              "Cảm thấy không hài lòng, muốn đổi loại cuộc thi",
+              "Không đắc ý, cho rằng vẫn nên cố gắng",
+              "Rất vui, nhưng nghĩ thành tích không quan trọng",
+              "Không muốn nhận giải, thấy chuẩn bị chưa đủ"
+            ],
+            "answer_index": 2,
+            "explanation_vi": "Dòng 5 nói bạn không đắc ý và muốn tiếp tục nỗ lực."
+          },
+          "reason_vi": "Nhiễu cùng câu hỏi và tình huống, sai chi tiết; giữ khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": false
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 55,
+      "pack_id": "ctx_x_football_fans_011",
+      "topic": "Thể thao: theo dõi trận bóng và giữ bình tĩnh",
+      "grammar_id": "g_hsk4_2025_p394_10",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 123,
+        "dialogue_lines": 6,
+        "hsk4_ids": 18,
+        "passage": "l01 球迷 trong ngữ cảnh trận bóng đá là người hâm mộ bóng đá, 收听 là nghe qua thiết bị/truyền thanh chứ không phải 看. l06 看比赛 là xem trận đấu, không phải mọi hoạt động thể thao.",
+        "reading_questions": 2,
+        "reading": "Q1 khóa dài nhất, nên đưa các diễn biến cuối trận cạnh tranh; Q2 khóa mục đích 4 chữ, nhiễu dài 8–11 chữ, cân lại.",
+        "listening": "Nhiễu cùng tình huống, sai dữ kiện nguồn.",
+        "cloze": "Gợi nghĩa khôi phục từ nguồn; ví dụ khác không phải khóa.",
+        "reorder": "4 cụm → 6 cụm; giữ mẫu.",
+        "writing": "3–5 câu theo ngữ pháp riêng từng bài, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_football_fans_011_l04",
+            "zh": "比赛最后十秒，对方甚至又进了一个球。",
+            "vi": "Mười giây cuối trận, đối phương thậm chí ghi thêm một bàn."
+          },
+          "after": {
+            "line_id": "ctx_x_football_fans_011_l04",
+            "options_vi": [
+              "Mười giây đầu trận, đối phương ghi thêm một bàn.",
+              "Mười giây cuối trận, đối phương thậm chí ghi thêm một bàn.",
+              "Mười giây cuối trận, đội nhà ghi thêm một bàn."
+            ],
+            "correct_index": 1,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "最后十秒 là mười giây cuối, không phải đầu.",
+              "1": "Khớp câu nguồn.",
+              "2": "对方 là đội đối phương, không phải đội nhà."
+            }
+          },
+          "reason_vi": "Nhiễu dựa theo dữ kiện nguồn, không thay audio.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_football_fans_011_l04"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_football_fans_011_l01",
+            "target_id": "v_hsk25_1592",
+            "zh": "我们一家都是球迷，上周末一起收听了一场足球比赛。",
+            "answer": "球迷",
+            "cloze_zh": "我们一家都是 ___ ，上周末一起收听了一场足球比赛。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: người hâm mộ bóng đá (hoặc môn bóng)). Từ khác có thể hợp ngữ pháp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1592",
+            "answer": "球迷",
+            "possible_other_fill_example": "足球迷",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Gợi nghĩa và phân biệt nhớ từ mẫu với diễn đạt khác.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_football_fans_011_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p394_10",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc ……，甚至……. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "秒对方甚至",
+              "一个球",
+              "比赛最后十",
+              "又进了"
+            ],
+            "answer_zh": "比赛最后十秒，对方甚至又进了一个球。",
+            "answer_vi": "Mười giây cuối trận, đối phương thậm chí ghi thêm một bàn."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p394_10",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc ……，甚至……. Có thể thêm dấu câu. 最后十秒 đi với thời điểm; 甚至 bổ sung sự việc vượt kỳ vọng.",
+            "chunks_zh": [
+              "最后十秒",
+              "甚至",
+              "进了一个球",
+              "比赛",
+              "对方",
+              "又"
+            ],
+            "answer_zh": "比赛最后十秒，对方甚至又进了一个球。",
+            "answer_vi": "Mười giây cuối trận, đối phương thậm chí ghi thêm một bàn."
+          },
+          "reason_vi": "Tách theo ngữ đoạn, giữ mẫu; không tự chấm mọi câu tiếng Trung khác sai.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_10",
+            "answer_order_indices": [
+              3,
+              0,
+              4,
+              1,
+              5,
+              2
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Thể thao: theo dõi trận bóng và giữ bình tĩnh",
+            "example_vocab_ids": [
+              "v_hsk25_1592",
+              "v_hsk25_1680",
+              "v_hsk25_1073",
+              "v_hsk25_1939"
+            ],
+            "grammar_id": "g_hsk4_2025_p394_10",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu kể một trận đấu hư cấu đã nghe/xem: diễn biến đầu, bất ngờ, cảm xúc và quan điểm về thắng thua. Dùng 甚至, ít nhất hai từ gợi ý.",
+            "grammar_id": "g_hsk4_2025_p394_10",
+            "suggested_vocab_ids": [
+              "v_hsk25_1592",
+              "v_hsk25_1680",
+              "v_hsk25_1073",
+              "v_hsk25_1939"
+            ],
+            "self_check_vi": [
+              "3–5 câu liên kết đúng tình huống",
+              "Ít nhất hai từ mới đúng nghĩa",
+              "Ngữ pháp đúng chức năng và sắc thái",
+              "Tự đối chiếu chữ, dấu câu và ý; không chấm điểm tự động"
+            ]
+          },
+          "reason_vi": "Đầu ra theo tình huống và cấu trúc, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_10"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[0]",
+          "before": {
+            "question_zh": "比赛最后十秒发生了什么？",
+            "question_vi": "Mười giây cuối đã xảy ra chuyện gì?",
+            "options_zh": [
+              "队员不再比赛",
+              "父亲关闭了广播",
+              "说话人的队赢了",
+              "比赛推迟了",
+              "对方又进了一个球"
+            ],
+            "options_vi": [
+              "Cầu thủ ngừng thi đấu",
+              "Bố tắt đài",
+              "Đội người kể thắng",
+              "Trận bị hoãn",
+              "Đối phương ghi thêm một bàn"
+            ],
+            "answer_index": 4,
+            "explanation_vi": "Dòng 4 nói đối phương lại ghi bàn."
+          },
+          "after": {
+            "question_zh": "比赛最后十秒发生了什么？",
+            "question_vi": "Mười giây cuối đã xảy ra chuyện gì?",
+            "options_zh": [
+              "双方都没有进球",
+              "对方差点儿进球",
+              "说话人的队进球了",
+              "比赛又延长了时间",
+              "对方又进了一个球"
+            ],
+            "options_vi": [
+              "Hai bên đều không ghi bàn",
+              "Đối phương suýt ghi bàn",
+              "Đội người kể ghi bàn",
+              "Trận đấu lại kéo dài thời gian",
+              "Đối phương ghi thêm một bàn"
+            ],
+            "answer_index": 4,
+            "explanation_vi": "Dòng 4 nói đối phương lại ghi bàn."
+          },
+          "reason_vi": "Nhiễu cùng câu hỏi và tình huống, sai chi tiết; giữ khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": true
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[1]",
+          "before": {
+            "question_zh": "说话人认为看比赛的目的是什么？",
+            "question_vi": "Người kể cho rằng mục đích xem thể thao là gì?",
+            "options_zh": [
+              "为了放松",
+              "为了比较两支球队的表现",
+              "为了学习球员的踢球方法",
+              "为了了解比赛结果",
+              "为了支持自己喜欢的球队"
+            ],
+            "options_vi": [
+              "Để thư giãn",
+              "Để so sánh phong độ hai đội",
+              "Để học cách chơi bóng của cầu thủ",
+              "Để biết kết quả trận đấu",
+              "Để cổ vũ đội bóng mình yêu thích"
+            ],
+            "answer_index": 0,
+            "explanation_vi": "Dòng cuối dùng 为了放松, không nên để thắng thua ảnh hưởng tình cảm."
+          },
+          "after": {
+            "question_zh": "说话人认为看比赛的目的是什么？",
+            "question_vi": "Người kể cho rằng mục đích xem thể thao là gì?",
+            "options_zh": [
+              "为了放松",
+              "为了比输赢",
+              "为了学踢球",
+              "为了看比分",
+              "为了给队员加油"
+            ],
+            "options_vi": [
+              "Để thư giãn",
+              "Để so thắng thua",
+              "Để học đá bóng",
+              "Để xem tỉ số",
+              "Để cổ vũ cầu thủ"
+            ],
+            "answer_index": 0,
+            "explanation_vi": "Dòng cuối dùng 为了放松, không nên để thắng thua ảnh hưởng tình cảm."
+          },
+          "reason_vi": "Nhiễu cùng câu hỏi và tình huống, sai chi tiết; giữ khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": false
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "items[0].vi",
+          "before": "Cả nhà tôi là người hâm mộ, cuối tuần trước cùng nghe một trận bóng đá.",
+          "after": "Cả nhà tôi đều là người hâm mộ bóng đá; cuối tuần trước cùng nghe một trận bóng đá.",
+          "reason_vi": "球迷 gắn với 足球比赛 nên nêu môn bóng đá.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_football_fans_011_l01"
+            ],
+            "zh_original": "我们一家都是球迷，上周末一起收听了一场足球比赛。"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "items[5].vi",
+          "before": "Xem thể thao vốn để thư giãn, thắng thua không nên ảnh hưởng tình cảm của chúng tôi.",
+          "after": "Xem trận đấu vốn là để thư giãn; thắng thua không nên ảnh hưởng tình cảm của chúng tôi.",
+          "reason_vi": "看比赛 là xem trận đấu, không khái quát thành xem thể thao.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_football_fans_011_l06"
+            ],
+            "zh_original": "看比赛本来是为了放松，输赢不应该影响我们的感情。"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 56,
+      "pack_id": "ctx_x_table_tennis_011",
+      "topic": "Thể thao: tập bóng bàn với đồng nghiệp",
+      "grammar_id": "g_hsk4_2025_p392_09",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 116,
+        "dialogue_lines": 6,
+        "hsk4_ids": 15,
+        "passage": "l03 累得不行 rất mệt, không tất yếu là kiệt sức. l05 打得竟然很厉害 có trạng từ 竟然 sau 得; cân nhắc trật tự tự nhiên hơn nếu vẫn giữ nghĩa/ID.",
+        "reading_questions": 2,
+        "reading": "Q1 môn thể thao khác nhưng gần, giữ. Q2 khóa dài gấp đôi một số nhiễu, đổi thành cùng diễn biến trận.",
+        "listening": "Nhiễu cùng tình huống, sai dữ kiện nguồn.",
+        "cloze": "Gợi nghĩa khôi phục từ nguồn; ví dụ khác không phải khóa.",
+        "reorder": "4 cụm → 7 cụm; giữ mẫu.",
+        "writing": "3–5 câu theo ngữ pháp riêng từng bài, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_table_tennis_011_l05",
+            "zh": "那天他打得竟然很厉害，连我都输给了他。",
+            "vi": "Hôm đó anh đánh giỏi bất ngờ, ngay cả tôi cũng thua anh."
+          },
+          "after": {
+            "line_id": "ctx_x_table_tennis_011_l05",
+            "options_vi": [
+              "Hôm đó anh đánh giỏi bất ngờ nhưng cuối cùng vẫn thua tôi.",
+              "Hôm đó anh chơi không tốt, ngay cả tôi cũng không ngờ lại thắng anh.",
+              "Hôm đó anh đánh giỏi bất ngờ, ngay cả tôi cũng thua anh."
+            ],
+            "correct_index": 2,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "连我都输给了他 là tôi thua anh, không phải anh thua.",
+              "1": "竟然很厉害 là giỏi bất ngờ, không phải chơi không tốt.",
+              "2": "Khớp câu nguồn."
+            }
+          },
+          "reason_vi": "Nhiễu dựa theo dữ kiện nguồn, không thay audio.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_table_tennis_011_l05"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_table_tennis_011_l01",
+            "target_id": "v_hsk25_1458",
+            "zh": "同事老是坐在办公室里，下班以后也不怎么运动。",
+            "answer": "老是",
+            "cloze_zh": "同事 ___ 坐在办公室里，下班以后也不怎么运动。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: cứ, suốt ngày (thường mang sắc thái than phiền)). Từ khác có thể hợp ngữ pháp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1458",
+            "answer": "老是",
+            "possible_other_fill_example": "总是",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Gợi nghĩa và phân biệt nhớ từ mẫu với diễn đạt khác.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_table_tennis_011_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p392_09",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 重新、往往、偶尔、再次、老. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "也会去",
+              "人陪他",
+              "实际上他偶尔",
+              "运动只是没有"
+            ],
+            "answer_zh": "实际上，他偶尔也会去运动，只是没有人陪他。",
+            "answer_vi": "Thực ra anh thỉnh thoảng cũng đi tập, chỉ là không có người tập cùng."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p392_09",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 重新、往往、偶尔、再次、老. Có thể thêm dấu câu. Đặt 偶尔 trước hành động, 只是 giới thiệu trở ngại.",
+            "chunks_zh": [
+              "他",
+              "也会去运动",
+              "没有人",
+              "实际上",
+              "偶尔",
+              "只是",
+              "陪他"
+            ],
+            "answer_zh": "实际上，他偶尔也会去运动，只是没有人陪他。",
+            "answer_vi": "Thực ra anh thỉnh thoảng cũng đi tập, chỉ là không có người tập cùng."
+          },
+          "reason_vi": "Tách theo ngữ đoạn, giữ mẫu; không tự chấm mọi câu tiếng Trung khác sai.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_09",
+            "answer_order_indices": [
+              3,
+              0,
+              4,
+              1,
+              5,
+              2,
+              6
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Thể thao: tập bóng bàn với đồng nghiệp",
+            "example_vocab_ids": [
+              "v_hsk25_1458",
+              "v_hsk25_1439",
+              "v_hsk25_1906",
+              "v_hsk25_1556"
+            ],
+            "grammar_id": "g_hsk4_2025_p392_09",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu kể thói quen vận động của hai đồng nghiệp: tần suất, trở ngại, một kết quả bất ngờ và lời hẹn. Dùng 偶尔 và 老是, ít nhất hai từ gợi ý.",
+            "grammar_id": "g_hsk4_2025_p392_09",
+            "suggested_vocab_ids": [
+              "v_hsk25_1458",
+              "v_hsk25_1439",
+              "v_hsk25_1906",
+              "v_hsk25_1556"
+            ],
+            "self_check_vi": [
+              "3–5 câu liên kết đúng tình huống",
+              "Ít nhất hai từ mới đúng nghĩa",
+              "Ngữ pháp đúng chức năng và sắc thái",
+              "Tự đối chiếu chữ, dấu câu và ý; không chấm điểm tự động"
+            ]
+          },
+          "reason_vi": "Đầu ra theo tình huống và cấu trúc, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_09"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[1]",
+          "before": {
+            "question_zh": "为什么说话人感到意外？",
+            "question_vi": "Vì sao người kể ngạc nhiên?",
+            "options_zh": [
+              "同事比约定早到很久",
+              "同事很快就累了",
+              "同事改变了运动计划",
+              "同事带来了其他球友",
+              "同事打球很厉害，他自己输了"
+            ],
+            "options_vi": [
+              "Đồng nghiệp đến sớm hơn hẹn rất lâu",
+              "Đồng nghiệp nhanh chóng mệt",
+              "Đồng nghiệp đổi kế hoạch vận động",
+              "Đồng nghiệp đưa thêm bạn chơi",
+              "Đồng nghiệp chơi giỏi và mình thua"
+            ],
+            "answer_index": 4,
+            "explanation_vi": "Dòng 5 mô tả đồng nghiệp chơi giỏi bất ngờ."
+          },
+          "after": {
+            "question_zh": "为什么说话人感到意外？",
+            "question_vi": "Vì sao người kể ngạc nhiên?",
+            "options_zh": [
+              "同事来得很早，他自己迟到了",
+              "同事很快就累了，提前结束了",
+              "同事改了运动计划，没去打球",
+              "同事带了球友，他没机会打球",
+              "同事打球很厉害，他自己输了"
+            ],
+            "options_vi": [
+              "Đồng nghiệp đến rất sớm, mình lại đến muộn",
+              "Đồng nghiệp nhanh mệt và kết thúc sớm",
+              "Đồng nghiệp đổi kế hoạch, không đi đánh bóng",
+              "Đồng nghiệp dẫn bạn chơi, mình không có cơ hội đánh bóng",
+              "Đồng nghiệp chơi giỏi và mình thua"
+            ],
+            "answer_index": 4,
+            "explanation_vi": "Dòng 5 mô tả đồng nghiệp chơi giỏi bất ngờ."
+          },
+          "reason_vi": "Nhiễu cùng câu hỏi và tình huống, sai chi tiết; giữ khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": false
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "items[4].zh",
+          "before": "那天他打得竟然很厉害，连我都输给了他。",
+          "after": "那天他竟然打得很厉害，连我都输给了他。",
+          "reason_vi": "Đặt 竟然 trước 打得 thể hiện bất ngờ với cả vị ngữ; cần duyệt bản ngữ và giữ token/audio.",
+          "severity": "P1",
+          "integration": "hold_native_and_audio",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_table_tennis_011_l05"
+            ]
+          },
+          "requires_regen_audio": true,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 57,
+      "pack_id": "ctx_x_zoo_family_011",
+      "topic": "Đi chơi: một ngày ở sở thú",
+      "grammar_id": "g_hsk4_2025_p392_06",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 114,
+        "dialogue_lines": 6,
+        "hsk4_ids": 17,
+        "passage": "l05 拍图片 có thể hiểu chụp ảnh, 拍照/拍照片 thường tự nhiên hơn. Cần giữ từ đích 图片 nếu sửa. l06 俩 là hai người; 父子俩 là hai bố con.",
+        "reading_questions": 2,
+        "reading": "Q1 khóa hai dữ kiện, nhiễu nên cùng phản ứng và nhận xét. Q2 'không làm phiền động vật' là suy luận hợp lý nhưng l05 chỉ ghi lời bảo yên lặng, nên ghi rõ đây là suy luận; không tự đổi khóa.",
+        "listening": "Nhiễu cùng tình huống, sai dữ kiện nguồn.",
+        "cloze": "Gợi nghĩa khôi phục từ nguồn; ví dụ khác không phải khóa.",
+        "reorder": "2 cụm → 4 cụm; giữ mẫu.",
+        "writing": "3–5 câu theo ngữ pháp riêng từng bài, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_zoo_family_011_l06",
+            "zh": "回家以后，父子俩都还记得今天看到的动物，我们对它们印象很深。",
+            "vi": "Sau khi về nhà, hai bố con vẫn nhớ những động vật đã thấy hôm nay, chúng tôi có ấn tượng sâu đậm về chúng."
+          },
+          "after": {
+            "line_id": "ctx_x_zoo_family_011_l06",
+            "options_vi": [
+              "Sau khi về nhà, hai bố con vẫn nhớ những động vật đã thấy hôm nay, chúng tôi có ấn tượng sâu đậm về chúng.",
+              "Sau khi về nhà, hai bố con đã quên gần hết những con vật nhìn thấy hôm nay.",
+              "Sau khi về nhà, hai bố con nhớ những con vật đã thấy hôm qua và có ấn tượng sâu đậm về chúng."
+            ],
+            "correct_index": 0,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "Khớp câu nguồn.",
+              "1": "都还记得、印象很深 là vẫn nhớ rõ, không phải quên.",
+              "2": "今天看到的动物 là thấy hôm nay, không phải hôm qua."
+            }
+          },
+          "reason_vi": "Nhiễu dựa theo dữ kiện nguồn, không thay audio.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_zoo_family_011_l06"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_zoo_family_011_l01",
+            "target_id": "v_hsk25_1383",
+            "zh": "节假日，我带儿子到城里的动物园玩，那里有老虎和熊。",
+            "answer": "节假日",
+            "cloze_zh": " ___ ，我带儿子到城里的动物园玩，那里有老虎和熊。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: dịp nghỉ lễ và ngày nghỉ). Từ khác có thể hợp ngữ pháp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1383",
+            "answer": "节假日",
+            "possible_other_fill_example": "假日",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Gợi nghĩa và phân biệt nhớ từ mẫu với diễn đạt khác.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_zoo_family_011_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p392_06",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 十分、更加、稍、稍微、尤其、多么. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "多么有趣",
+              "这些动物"
+            ],
+            "answer_zh": "这些动物多么有趣！",
+            "answer_vi": "Những con vật này thật thú vị biết bao!"
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p392_06",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 十分、更加、稍、稍微、尤其、多么. Có thể thêm dấu câu. 多么 đứng trước tính từ; câu cảm thán ngắn, không thêm chữ ngoài nguồn.",
+            "chunks_zh": [
+              "动物",
+              "有趣",
+              "这些",
+              "多么"
+            ],
+            "answer_zh": "这些动物多么有趣！",
+            "answer_vi": "Những con vật này thật thú vị biết bao!"
+          },
+          "reason_vi": "Tách theo ngữ đoạn, giữ mẫu; không tự chấm mọi câu tiếng Trung khác sai.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_06",
+            "answer_order_indices": [
+              2,
+              0,
+              3,
+              1
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Đi chơi: một ngày ở sở thú",
+            "example_vocab_ids": [
+              "v_hsk25_1383",
+              "v_hsk25_1077",
+              "v_hsk25_1455",
+              "v_hsk25_1833"
+            ],
+            "grammar_id": "g_hsk4_2025_p392_06",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu kể một chuyến tham quan hư cấu: đã thấy gì, phản ứng/cảm nhận và ấn tượng. Dùng 多么 + tính từ, ít nhất hai từ gợi ý.",
+            "grammar_id": "g_hsk4_2025_p392_06",
+            "suggested_vocab_ids": [
+              "v_hsk25_1383",
+              "v_hsk25_1077",
+              "v_hsk25_1455",
+              "v_hsk25_1833"
+            ],
+            "self_check_vi": [
+              "3–5 câu liên kết đúng tình huống",
+              "Ít nhất hai từ mới đúng nghĩa",
+              "Ngữ pháp đúng chức năng và sắc thái",
+              "Tự đối chiếu chữ, dấu câu và ý; không chấm điểm tự động"
+            ]
+          },
+          "reason_vi": "Đầu ra theo tình huống và cấu trúc, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_06"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[0]",
+          "before": {
+            "question_zh": "儿子看到老虎时有什么反应？",
+            "question_vi": "Con trai phản ứng thế nào khi thấy hổ?",
+            "options_zh": [
+              "很吃惊，觉得它很大",
+              "马上想回家",
+              "把图片送给别人",
+              "表示不喜欢老虎",
+              "觉得老虎很小"
+            ],
+            "options_vi": [
+              "Ngạc nhiên vì nó rất to",
+              "Muốn về ngay",
+              "Tặng ảnh người khác",
+              "Thể hiện không thích",
+              "Thấy hổ nhỏ"
+            ],
+            "answer_index": 0,
+            "explanation_vi": "Dòng 2 ghi lại lời thốt lên của cậu."
+          },
+          "after": {
+            "question_zh": "儿子看到老虎时有什么反应？",
+            "question_vi": "Con trai phản ứng thế nào khi thấy hổ?",
+            "options_zh": [
+              "很吃惊，觉得它很大",
+              "很害怕，想马上回家",
+              "很高兴，觉得它很小",
+              "很平静，觉得它很普通",
+              "很惊讶，觉得它很安静"
+            ],
+            "options_vi": [
+              "Ngạc nhiên vì nó rất to",
+              "Rất sợ, muốn về nhà ngay",
+              "Rất vui, thấy nó rất nhỏ",
+              "Rất bình tĩnh, thấy nó rất bình thường",
+              "Rất ngạc nhiên, thấy nó rất yên tĩnh"
+            ],
+            "answer_index": 0,
+            "explanation_vi": "Dòng 2 ghi lại lời thốt lên của cậu."
+          },
+          "reason_vi": "Nhiễu cùng câu hỏi và tình huống, sai chi tiết; giữ khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": true
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "items[4].zh",
+          "before": "儿子想给动物拍图片，我让他安静，不要吹口哨或大声喊。",
+          "after": "儿子想给动物拍照片，我让他安静，不要吹口哨或大声喊。",
+          "reason_vi": "拍照片 tự nhiên hơn 拍图片; có thể làm mất từ đích 图片 nên không gộp nếu chưa có câu giữ ID.",
+          "severity": "P1",
+          "integration": "hold_native_and_audio",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_zoo_family_011_l05"
+            ]
+          },
+          "requires_regen_audio": true,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 58,
+      "pack_id": "ctx_x_dating_evening_011",
+      "topic": "Đời sống: lời hẹn và món quà",
+      "grammar_id": "g_hsk4_2025_p394_05",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 123,
+        "dialogue_lines": 6,
+        "hsk4_ids": 13,
+        "passage": "l02 售货的人 có thể nói 售货员 nếu phù hợp mục tiêu. l06 两个人分开时 trong ngữ cảnh kết thúc buổi hẹn là tạm biệt/ra về, không phải chấm dứt tình cảm.",
+        "reading_questions": 2,
+        "reading": "Q1 khóa hai chữ vượt trội, điều chỉnh lựa chọn tên món quà. Q2 khóa 7 chữ vs 10–12, cân các quan điểm cạnh tranh.",
+        "listening": "Nhiễu cùng tình huống, sai dữ kiện nguồn.",
+        "cloze": "Gợi nghĩa khôi phục từ nguồn; ví dụ khác không phải khóa.",
+        "reorder": "4 cụm → 7 cụm; giữ mẫu.",
+        "writing": "3–5 câu theo ngữ pháp riêng từng bài, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_dating_evening_011_l05",
+            "zh": "朋友说爱情不只是送礼物，也要互相理解和关心。",
+            "vi": "Bạn nói tình yêu không chỉ là tặng quà mà còn bao gồm thấu hiểu và quan tâm lẫn nhau."
+          },
+          "after": {
+            "line_id": "ctx_x_dating_evening_011_l05",
+            "options_vi": [
+              "Bạn cho rằng tình yêu chỉ cần tặng quà, không cần hiểu hay quan tâm nhau.",
+              "Bạn nói tình yêu không chỉ là tặng quà mà còn bao gồm thấu hiểu và quan tâm lẫn nhau.",
+              "Bạn cho rằng tình yêu ngoài tặng quà còn đòi hỏi hai người luôn có ý kiến giống nhau."
+            ],
+            "correct_index": 1,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "不只是…也要… là không chỉ quà, còn thấu hiểu và quan tâm.",
+              "1": "Khớp câu nguồn.",
+              "2": "互相理解 là thấu hiểu lẫn nhau; câu nguồn không yêu cầu luôn có quan điểm giống nhau."
+            }
+          },
+          "reason_vi": "Nhiễu dựa theo dữ kiện nguồn, không thay audio.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_dating_evening_011_l05"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_dating_evening_011_l01",
+            "target_id": "v_hsk25_1907",
+            "zh": "我的朋友说他今晚有个约会，想请女朋友去看夜晚的风景。",
+            "answer": "约会",
+            "cloze_zh": "我的朋友说他今晚有个 ___ ，想请女朋友去看夜晚的风景。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: cuộc hẹn (hẹn hò trong tình huống này)). Từ khác có thể hợp ngữ pháp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1907",
+            "answer": "约会",
+            "possible_other_fill_example": "聚会",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Gợi nghĩa và phân biệt nhớ từ mẫu với diễn đạt khác.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_dating_evening_011_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p394_05",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 既……，又/也……. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "边散步夜晚",
+              "美又浪漫",
+              "他们在河",
+              "的风景既"
+            ],
+            "answer_zh": "他们在河边散步，夜晚的风景既美又浪漫。",
+            "answer_vi": "Họ đi dạo ven sông, cảnh đêm vừa đẹp vừa lãng mạn."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p394_05",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 既……，又/也……. Có thể thêm dấu câu. Giữ mẫu 美 rồi 浪漫; đảo hai tính từ có thể vẫn đúng tiếng Trung, yêu cầu ở đây là thứ tự câu nguồn.",
+            "chunks_zh": [
+              "在河边散步",
+              "既",
+              "又",
+              "他们",
+              "夜晚的风景",
+              "美",
+              "浪漫"
+            ],
+            "answer_zh": "他们在河边散步，夜晚的风景既美又浪漫。",
+            "answer_vi": "Họ đi dạo ven sông, cảnh đêm vừa đẹp vừa lãng mạn."
+          },
+          "reason_vi": "Tách theo ngữ đoạn, giữ mẫu; không tự chấm mọi câu tiếng Trung khác sai.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_05",
+            "answer_order_indices": [
+              3,
+              0,
+              4,
+              1,
+              5,
+              2,
+              6
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Đời sống: lời hẹn và món quà",
+            "example_vocab_ids": [
+              "v_hsk25_1907",
+              "v_hsk25_1863",
+              "v_hsk25_1205",
+              "v_hsk25_1142"
+            ],
+            "grammar_id": "g_hsk4_2025_p394_05",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu kể một cuộc hẹn hoặc gặp gỡ hư cấu: chuẩn bị, nơi gặp, hai đặc điểm của địa điểm và điều quan trọng khi gặp nhau. Dùng 既…又…, ít nhất hai từ gợi ý.",
+            "grammar_id": "g_hsk4_2025_p394_05",
+            "suggested_vocab_ids": [
+              "v_hsk25_1907",
+              "v_hsk25_1863",
+              "v_hsk25_1205",
+              "v_hsk25_1142"
+            ],
+            "self_check_vi": [
+              "3–5 câu liên kết đúng tình huống",
+              "Ít nhất hai từ mới đúng nghĩa",
+              "Ngữ pháp đúng chức năng và sắc thái",
+              "Tự đối chiếu chữ, dấu câu và ý; không chấm điểm tự động"
+            ]
+          },
+          "reason_vi": "Đầu ra theo tình huống và cấu trúc, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_05"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[0]",
+          "before": {
+            "question_zh": "朋友为约会买了什么？",
+            "question_vi": "Người bạn chuẩn bị gì cho cuộc hẹn?",
+            "options_zh": [
+              "鲜花",
+              "一盒巧克力",
+              "一张夜景图片",
+              "一本给女朋友的书",
+              "两张电影票"
+            ],
+            "options_vi": [
+              "Hoa",
+              "Một hộp sô-cô-la",
+              "Một tấm ảnh cảnh đêm",
+              "Một cuốn sách cho bạn gái",
+              "Hai vé xem phim"
+            ],
+            "answer_index": 0,
+            "explanation_vi": "Dòng 2 nói anh mua và gói hoa."
+          },
+          "after": {
+            "question_zh": "朋友为约会买了什么？",
+            "question_vi": "Người bạn chuẩn bị gì cho cuộc hẹn?",
+            "options_zh": [
+              "鲜花",
+              "巧克力",
+              "照片",
+              "书本",
+              "电影票"
+            ],
+            "options_vi": [
+              "Hoa",
+              "Sô-cô-la",
+              "Ảnh",
+              "Sách",
+              "Vé xem phim"
+            ],
+            "answer_index": 0,
+            "explanation_vi": "Dòng 2 nói anh mua và gói hoa."
+          },
+          "reason_vi": "Nhiễu cùng câu hỏi và tình huống, sai chi tiết; giữ khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": true
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[1]",
+          "before": {
+            "question_zh": "朋友认为爱情还包括什么？",
+            "question_vi": "Bạn cho rằng tình yêu còn bao gồm gì?",
+            "options_zh": [
+              "两个人总有同样的想法",
+              "每次约会都给对方惊喜",
+              "互相理解和关心",
+              "每天一起出去看风景",
+              "经常为对方买贵重礼物"
+            ],
+            "options_vi": [
+              "Hai người luôn có cùng suy nghĩ",
+              "Mỗi lần hẹn đều làm nhau bất ngờ",
+              "Hiểu và quan tâm lẫn nhau",
+              "Mỗi ngày cùng đi ngắm cảnh",
+              "Thường mua quà đắt cho nhau"
+            ],
+            "answer_index": 2,
+            "explanation_vi": "Dòng 5 nêu rõ không chỉ tặng quà mà còn hiểu và quan tâm."
+          },
+          "after": {
+            "question_zh": "朋友认为爱情还包括什么？",
+            "question_vi": "Bạn cho rằng tình yêu còn bao gồm gì?",
+            "options_zh": [
+              "总有同样的想法",
+              "每次给对方惊喜",
+              "互相理解和关心",
+              "一起欣赏风景",
+              "互相赠送贵重礼物"
+            ],
+            "options_vi": [
+              "Luôn có cùng suy nghĩ",
+              "Mỗi lần tạo bất ngờ cho nhau",
+              "Hiểu và quan tâm lẫn nhau",
+              "Cùng ngắm phong cảnh",
+              "Tặng nhau quà đắt tiền"
+            ],
+            "answer_index": 2,
+            "explanation_vi": "Dòng 5 nêu rõ không chỉ tặng quà mà còn hiểu và quan tâm."
+          },
+          "reason_vi": "Nhiễu cùng câu hỏi và tình huống, sai chi tiết; giữ khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": false
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "items[5].vi",
+          "before": "Khi sắp chia tay, anh nói chúc ngủ ngon với bạn gái, trong lòng rất vui.",
+          "after": "Lúc hai người tạm biệt nhau, anh chúc bạn gái ngủ ngon, trong lòng rất vui.",
+          "reason_vi": "分开时 ở cuối buổi hẹn chỉ lúc hai người ra về, không phải chia tay tình cảm.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_dating_evening_011_l06"
+            ],
+            "zh_original": "两个人分开时，他对女朋友说了一声晚安，心里非常高兴。"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "items[1].zh",
+          "before": "他到商店买了花，又请售货的人用纸把花包起来。",
+          "after": "他到商店买了花，又请售货员用纸把花包起来。",
+          "reason_vi": "售货员 gọn và thường gặp hơn 售货的人; kiểm từ đích và độ khó trước khi thay.",
+          "severity": "P1",
+          "integration": "hold_native_and_audio",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_dating_evening_011_l02"
+            ]
+          },
+          "requires_regen_audio": true,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 59,
+      "pack_id": "ctx_x_family_homecoming_011",
+      "topic": "Gia đình: về quê và gặp người thân",
+      "grammar_id": "g_hsk4_2025_p394_23",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 144,
+        "dialogue_lines": 6,
+        "hsk4_ids": 21,
+        "passage": "l01 一个小城 là một thành phố nhỏ, VI thiếu 'phố'; 兄弟 ở đây là anh em trai. l03 小吃 trong ngữ cảnh tiền tiêu vặt là đồ ăn vặt/ món ăn nhẹ.",
+        "reading_questions": 2,
+        "reading": "Q1 khóa ngắn, nhiễu hằng ngày vô lý với về quê xa; đổi các dịp đi lại có thể có. Q2 khóa ngắn, sửa nhiễu cùng động cơ về quê.",
+        "listening": "Nhiễu cùng tình huống, sai dữ kiện nguồn.",
+        "cloze": "Gợi nghĩa khôi phục từ nguồn; ví dụ khác không phải khóa.",
+        "reorder": "5 cụm → 7 cụm; giữ mẫu.",
+        "writing": "3–5 câu theo ngữ pháp riêng từng bài, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_family_homecoming_011_l04",
+            "zh": "无论工作有多忙，我都会找时间回家见家人。",
+            "vi": "Dù công việc bận đến đâu, tôi cũng sẽ dành thời gian về nhà gặp người thân."
+          },
+          "after": {
+            "line_id": "ctx_x_family_homecoming_011_l04",
+            "options_vi": [
+              "Dù công việc bận đến đâu, tôi cũng sẽ dành thời gian ở lại làm việc.",
+              "Chỉ khi công việc không bận, tôi mới dành thời gian về nhà gặp người thân.",
+              "Dù công việc bận đến đâu, tôi cũng sẽ dành thời gian về nhà gặp người thân."
+            ],
+            "correct_index": 2,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "回家见家人 là về nhà gặp người thân, không phải ở lại làm.",
+              "1": "无论…都… không phụ thuộc bận hay rảnh, không phải 只有…才….",
+              "2": "Khớp câu nguồn."
+            }
+          },
+          "reason_vi": "Nhiễu dựa theo dữ kiện nguồn, không thay audio.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_family_homecoming_011_l04"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_family_homecoming_011_l01",
+            "target_id": "v_hsk25_1341",
+            "zh": "我的家乡是中国西部的一个小城，小时候我和兄弟经常在河边玩。",
+            "answer": "家乡",
+            "cloze_zh": "我的 ___ 是中国西部的一个小城，小时候我和兄弟经常在河边玩。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: quê hương). Từ khác có thể hợp ngữ pháp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1341",
+            "answer": "家乡",
+            "possible_other_fill_example": "老家",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Gợi nghĩa và phân biệt nhớ từ mẫu với diễn đạt khác.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_family_homecoming_011_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p394_23",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 无论……，都/也……. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "多忙我",
+              "时间回家",
+              "无论工作有",
+              "都会找",
+              "见家人"
+            ],
+            "answer_zh": "无论工作有多忙，我都会找时间回家见家人。",
+            "answer_vi": "Dù công việc bận đến đâu, tôi cũng sẽ dành thời gian về nhà gặp người thân."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p394_23",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 无论……，都/也……. Có thể thêm dấu câu. 无论 + mức độ, 都 + quyết định không thay đổi; khôi phục mẫu.",
+            "chunks_zh": [
+              "工作",
+              "我",
+              "找时间",
+              "无论",
+              "有多忙",
+              "都会",
+              "回家见家人"
+            ],
+            "answer_zh": "无论工作有多忙，我都会找时间回家见家人。",
+            "answer_vi": "Dù công việc bận đến đâu, tôi cũng sẽ dành thời gian về nhà gặp người thân."
+          },
+          "reason_vi": "Tách theo ngữ đoạn, giữ mẫu; không tự chấm mọi câu tiếng Trung khác sai.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_23",
+            "answer_order_indices": [
+              3,
+              0,
+              4,
+              1,
+              5,
+              2,
+              6
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Gia đình: về quê và gặp người thân",
+            "example_vocab_ids": [
+              "v_hsk25_1341",
+              "v_hsk25_1788",
+              "v_hsk25_1077",
+              "v_hsk25_1832"
+            ],
+            "grammar_id": "g_hsk4_2025_p394_23",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu kể một lần về quê hoặc gặp gia đình: dịp nào, ai làm gì, cảm nhận và quyết tâm dù bận. Dùng 无论/不论…都…, ít nhất hai từ gợi ý.",
+            "grammar_id": "g_hsk4_2025_p394_23",
+            "suggested_vocab_ids": [
+              "v_hsk25_1341",
+              "v_hsk25_1788",
+              "v_hsk25_1077",
+              "v_hsk25_1832"
+            ],
+            "self_check_vi": [
+              "3–5 câu liên kết đúng tình huống",
+              "Ít nhất hai từ mới đúng nghĩa",
+              "Ngữ pháp đúng chức năng và sắc thái",
+              "Tự đối chiếu chữ, dấu câu và ý; không chấm điểm tự động"
+            ]
+          },
+          "reason_vi": "Đầu ra theo tình huống và cấu trúc, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_23"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[0]",
+          "before": {
+            "question_zh": "说话人通常什么时候回家乡？",
+            "question_vi": "Người kể thường về quê khi nào?",
+            "options_zh": [
+              "节假日",
+              "只在暑假",
+              "每次下班后",
+              "考试之前",
+              "每天早上"
+            ],
+            "options_vi": [
+              "Ngày nghỉ lễ",
+              "Chỉ nghỉ hè",
+              "Mỗi lần tan làm",
+              "Trước kỳ thi",
+              "Mỗi sáng"
+            ],
+            "answer_index": 0,
+            "explanation_vi": "Dòng 2 nói mỗi dịp nghỉ lễ vẫn về thăm họ hàng."
+          },
+          "after": {
+            "question_zh": "说话人通常什么时候回家乡？",
+            "question_vi": "Người kể thường về quê khi nào?",
+            "options_zh": [
+              "节假日",
+              "只在暑假",
+              "每年生日",
+              "每次出差前",
+              "每年春天"
+            ],
+            "options_vi": [
+              "Ngày nghỉ lễ",
+              "Chỉ vào nghỉ hè",
+              "Vào sinh nhật mỗi năm",
+              "Trước mỗi lần công tác",
+              "Mỗi mùa xuân"
+            ],
+            "answer_index": 0,
+            "explanation_vi": "Dòng 2 nói mỗi dịp nghỉ lễ vẫn về thăm họ hàng."
+          },
+          "reason_vi": "Nhiễu cùng câu hỏi và tình huống, sai chi tiết; giữ khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": true
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[1]",
+          "before": {
+            "question_zh": "说话人为什么愿意抽时间回去？",
+            "question_vi": "Vì sao người kể sẵn lòng dành thời gian về quê?",
+            "options_zh": [
+              "想看看家乡新开的商店",
+              "见亲人，感到放松",
+              "准备在家乡找一份新工作",
+              "要帮孩子买节日礼物",
+              "想回去参加一次体育活动"
+            ],
+            "options_vi": [
+              "Muốn xem cửa hàng mới mở ở quê",
+              "Gặp người thân, thấy thư thái",
+              "Định tìm việc mới ở quê",
+              "Cần giúp trẻ mua quà ngày lễ",
+              "Muốn về tham gia hoạt động thể thao"
+            ],
+            "answer_index": 1,
+            "explanation_vi": "Dòng 4 và 6 cho biết lý do gặp người thân và cảm giác bình yên."
+          },
+          "after": {
+            "question_zh": "说话人为什么愿意抽时间回去？",
+            "question_vi": "Vì sao người kể sẵn lòng dành thời gian về quê?",
+            "options_zh": [
+              "看看新商店",
+              "见亲人，感到放松",
+              "回乡找工作",
+              "给孩子买礼物",
+              "参加体育活动"
+            ],
+            "options_vi": [
+              "Xem cửa hàng mới",
+              "Gặp người thân, thấy thư thái",
+              "Về quê tìm việc",
+              "Mua quà cho trẻ",
+              "Tham gia hoạt động thể thao"
+            ],
+            "answer_index": 1,
+            "explanation_vi": "Dòng 4 và 6 cho biết lý do gặp người thân và cảm giác bình yên."
+          },
+          "reason_vi": "Nhiễu cùng câu hỏi và tình huống, sai chi tiết; giữ khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": false
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "items[0].vi",
+          "before": "Quê tôi là một thành nhỏ miền tây Trung Quốc; hồi nhỏ tôi và anh em thường chơi ven sông.",
+          "after": "Quê tôi là một thành phố nhỏ ở miền tây Trung Quốc; hồi nhỏ tôi và anh em trai thường chơi ven sông.",
+          "reason_vi": "小城 là thành phố nhỏ; 兄弟 là anh em trai.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_family_homecoming_011_l01"
+            ],
+            "zh_original": "我的家乡是中国西部的一个小城，小时候我和兄弟经常在河边玩。"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "items[2].vi",
+          "before": "Năm nay lúc tôi về nhà, nhà rất náo nhiệt, bọn trẻ cầm tiền tiêu vặt đi mua đồ ăn.",
+          "after": "Năm nay lúc tôi về nhà, nhà rất náo nhiệt; bọn trẻ cầm tiền tiêu vặt đi mua đồ ăn vặt.",
+          "reason_vi": "小吃 gắn với tiền tiêu vặt, dịch rõ món ăn nhẹ/ăn vặt.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_family_homecoming_011_l03"
+            ],
+            "zh_original": "今年我到家时，家里十分热闹，孩子们拿着零花钱去买小吃。"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    }
+  ]
+}

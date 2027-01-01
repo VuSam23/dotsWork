@@ -1,0 +1,72 @@
+@dating_evening|Đời sống: lời hẹn và món quà|p394_05|爱情=>tình yêu~约会=>hẹn hò~浪漫=>lãng mạn
+L|我 的 朋友 说 他 今晚 有 个 约会 ， 想 请 女朋友 去 看 夜晚 的 风景 。|Bạn tôi nói tối nay có cuộc hẹn, muốn mời bạn gái đi ngắm cảnh đêm.
+L|他 到 商店 买 了 花#0358 ， 又 请 售货 的 人 用 纸 把 花#0358 包 起来 。|Anh đến cửa hàng mua hoa, rồi nhờ nhân viên dùng giấy gói lại.
+L|女朋友 到来 时 ， 他 送 给 她 花#0358 ， 她 高兴 地 抱 了 抱 他 。|Khi bạn gái đến, anh tặng hoa cho cô, cô vui vẻ ôm anh.
+L*|他们 在 河边 散步 ， 夜晚 的 风景 既 美 又 浪漫 。|Họ đi dạo ven sông, cảnh đêm vừa đẹp vừa lãng mạn.
+L|朋友 说 爱情 不 只是 送 礼物 ， 也 要 互相 理解 和 关心 。|Bạn nói tình yêu không chỉ là tặng quà mà còn bao gồm thấu hiểu và quan tâm lẫn nhau.
+L|两 个 人 分开 时 ， 他 对 女朋友 说 了 一声 晚安 ， 心里 非常 高兴 。|Khi sắp chia tay, anh nói chúc ngủ ngon với bạn gái, trong lòng rất vui.
+Q|朋友为约会买了什么？|Người bạn chuẩn bị gì cho cuộc hẹn?|鲜花~一盒巧克力~两张电影票~一本给女朋友的书~一张夜景图片|Hoa~Một hộp sô-cô-la~Hai vé xem phim~Một cuốn sách cho bạn gái~Một tấm ảnh cảnh đêm|Dòng 2 nói anh mua và gói hoa.
+Q|朋友认为爱情还包括什么？|Bạn cho rằng tình yêu còn bao gồm gì?|互相理解和关心~经常为对方买贵重礼物~每次约会都给对方惊喜~两个人总有同样的想法~每天一起出去看风景|Hiểu và quan tâm lẫn nhau~Thường mua quà đắt cho nhau~Mỗi lần hẹn đều làm nhau bất ngờ~Hai người luôn có cùng suy nghĩ~Mỗi ngày cùng đi ngắm cảnh|Dòng 5 nêu rõ không chỉ tặng quà mà còn hiểu và quan tâm.
+@family_homecoming|Gia đình: về quê và gặp người thân|p394_23|家乡=>quê hương~热闹=>náo nhiệt~父子=>cha con
+L|我 的 家乡 是 中国 西部 的 一个 小 城 ， 小 时候 我 和 兄弟 经常 在 河边 玩 。|Quê tôi là một thành nhỏ miền tây Trung Quốc; hồi nhỏ tôi và anh em thường chơi ven sông.
+L|每年 的 节假日 我 仍 会 回去 看 家里 的 老年 人 ， 大家 很 少 有 机会 聚 在 一起 。|Mỗi dịp nghỉ lễ hàng năm tôi vẫn về thăm người thân lớn tuổi, mọi người hiếm khi được tụ họp.
+L|今年 我 到 家 时 ， 家里 十分 热闹 ， 孩子 们 拿 着 零花钱 去 买 小吃 。|Năm nay lúc tôi về nhà, nhà rất náo nhiệt, bọn trẻ cầm tiền tiêu vặt đi mua đồ ăn.
+L*|无论 工作 有 多 忙 ， 我 都 会 找 时间 回 家 见 家人 。|Dù công việc bận đến đâu, tôi cũng sẽ dành thời gian về nhà gặp người thân.
+L|父子 在 厨房 一起 做饭 ， 姐妹 在 客厅 谈 这几年 的 变化 。|Cha con cùng nấu ăn trong bếp, chị em trò chuyện về thay đổi vài năm qua ở phòng khách.
+L|不论 在 哪儿 ， 我 觉得 这种 平常 的 生活 最 让 人 放松 ， 心 也 平静 了 。|Dù ở đâu tôi thấy cuộc sống bình dị như vậy khiến người ta thư thái nhất, lòng cũng lắng lại.
+Q|说话人通常什么时候回家乡？|Người kể thường về quê khi nào?|节假日~每天早上~每次下班后~考试之前~只在暑假|Ngày nghỉ lễ~Mỗi sáng~Mỗi lần tan làm~Trước kỳ thi~Chỉ nghỉ hè|Dòng 2 nói mỗi dịp nghỉ lễ vẫn về thăm họ hàng.
+Q|说话人为什么愿意抽时间回去？|Vì sao người kể sẵn lòng dành thời gian về quê?|见亲人，感到放松~想看看家乡新开的商店~准备在家乡找一份新工作~要帮孩子买节日礼物~想回去参加一次体育活动|Gặp người thân, thấy thư thái~Muốn xem cửa hàng mới mở ở quê~Định tìm việc mới ở quê~Cần giúp trẻ mua quà ngày lễ~Muốn về tham gia hoạt động thể thao|Dòng 4 và 6 cho biết lý do gặp người thân và cảm giác bình yên.
+@film_radio|Giải trí: phim truyền hình và chương trình phát thanh|p394_04|电视剧=>phim bộ~听众=>thính giả~感人=>cảm động
+L|昨天 晚上 我 看 了 一 部 电视剧 ， 内容 是 一个 普通 家庭 的 生活 。|Tối qua tôi xem một bộ phim truyền hình, nội dung là cuộc sống một gia đình bình thường.
+L|我 本来 以为 会 很 无聊 ， 没有 想到 其中 有 很多 感人 的 故事 。|Tôi vốn nghĩ sẽ rất tẻ nhạt, không ngờ trong đó có nhiều câu chuyện cảm động.
+L|第二 天 我 收听 了 一个 节目 ， 听众 都 在 谈 这 部 电视剧 的 人 。|Hôm sau tôi nghe một chương trình, thính giả đều bàn về nhân vật bộ phim.
+L*|我 喜欢 的 不是 那些 男 演员 有 多 帅 ， 而是 他们 对 家人 的 感情 。|Điều tôi thích không phải các nhân vật chính đẹp trai thế nào, mà là tình cảm của họ với gia đình.
+L|节目 中 有 人 提到 了 一个 故事 ， 说 它 改变 了 自己 对 人生 的 看法 。|Có người trong chương trình nhắc tới một câu chuyện, nói nó thay đổi quan điểm về cuộc đời của mình.
+L|我 决定 把 这个 节目 的 网址 转发 给 朋友 ， 希望 他 也 能 收听 。|Tôi quyết định chuyển địa chỉ web chương trình cho bạn, mong anh cũng có thể nghe.
+Q|说话人原来对电视剧有什么看法？|Ban đầu người kể nghĩ gì về phim?|可能很无聊~一定特别感人~不适合任何人~只适合孩子~演员都不认真|Có thể rất tẻ nhạt~Chắc chắn cảm động~Không hợp bất kỳ ai~Chỉ hợp trẻ con~Diễn viên đều không nghiêm túc|Dòng 2 nói vốn tưởng vô聊.
+Q|说话人最喜欢电视剧的哪一点？|Người kể thích điều gì nhất ở phim?|人物对家人的感情~演员长得帅~每天播放的时间~节目的网址~电视剧的广告|Tình cảm nhân vật dành cho gia đình~Diễn viên đẹp trai~Giờ chiếu~Địa chỉ web~Quảng cáo phim|Dòng 4 dùng 不是…而是… phân biệt đúng điều người kể thích.
+@haircut|Dịch vụ: cắt tóc và góp ý lịch sự|p392_13|理发=>cắt tóc~缺点=>khuyết điểm~细心=>tỉ mỉ
+L|我 想 理发 ， 就 进 了 一家 新 开 的 店 ， 店里 有 男性 和 女性 顾客 。|Tôi muốn cắt tóc nên vào một tiệm mới mở; trong tiệm có khách nam và nữ.
+L|店员 问 我 喜欢 什么 样子 的 头发 ， 我 给 她 看 了 一 张 图片 。|Nhân viên hỏi tôi thích kiểu tóc nào, tôi cho cô xem một tấm ảnh.
+L|我 说 头发 不用 太 短 ， 只 想 改 一点儿 样子 ， 方便 日常 工作 。|Tôi nói tóc không cần quá ngắn, chỉ muốn đổi kiểu một chút cho tiện đi làm.
+L*|理发 以后 我 正好 要 去 见 客户 ， 所以 请 她 细心 一点儿 。|Sau cắt tóc tôi vừa hay phải gặp khách nên nhờ cô tỉ mỉ một chút.
+L|她 问 我 这个 样子 有 什么 缺点 ， 我 指 了 指 耳朵 旁边 的 头发 。|Cô hỏi kiểu này có khuyết điểm gì, tôi chỉ vào phần tóc cạnh tai.
+L|她 又 帮 我 改 了 一下 ， 效果 很 好 ， 我 对 她 的 服务 很 满意 。|Cô sửa cho tôi một chút nữa, hiệu quả rất tốt; tôi rất hài lòng với dịch vụ.
+Q|为什么说话人请店员细心一些？|Vì sao người kể nhờ nhân viên tỉ mỉ hơn?|理发后要见客户~马上要拍一张正式照片~以前理发时受过伤~希望换成很短的新发型~想让店员学会新的发型|Sau cắt tóc cần gặp khách~Sắp chụp ảnh chính thức~Trước đây từng bị thương khi cắt tóc~Muốn đổi sang kiểu tóc rất ngắn~Muốn nhân viên học kiểu tóc mới|Dòng 4 nêu lý do phải gặp khách.
+Q|店员最后是怎么做的？|Cuối cùng nhân viên đã làm gì?|根据意见再次修改头发~拒绝继续理发~换了一张图片~让顾客自行理发~马上离开商店|Sửa lại tóc theo ý kiến~Từ chối cắt tiếp~Đổi ảnh~Bảo khách tự cắt~Rời tiệm ngay|Dòng 5–6 cho biết người kể chỉ vị trí, cô sửa thêm và khách hài lòng.
+@legal_advice|Công việc: trao đổi hợp đồng và pháp luật|p392_17|法律=>pháp luật~律师=>luật sư~拒绝=>từ chối
+L|朋友 做 生意 时 遇到 了 一个 麻烦 ， 对方 拒绝 按 合同 付 钱 。|Bạn tôi làm ăn gặp rắc rối, đối phương từ chối trả tiền theo hợp đồng.
+L|他 很 烦 ， 不知道 到底 应该 怎么办 ， 所以 找 了 一 位 律师 。|Anh rất phiền lòng, không biết rốt cuộc nên làm thế nào, nên tìm một luật sư.
+L|律师 说 解决 这种 事 需要 了解 法律 ， 不能 乱 说 或 随便 签名 。|Luật sư nói xử lý việc này cần hiểu pháp luật, không được nói bừa hoặc tùy tiện ký tên.
+L*|对于 这份 合同 ， 律师 与 朋友 一起 认真 地 看 了 每 一 条 内容 。|Đối với hợp đồng này, luật sư và bạn cùng đọc kỹ từng điều.
+L|朋友 提 了 几 个 问题 ， 律师 说明 哪些 要求 符合 法律 ， 哪些 说法 不 一定 正确 。|Bạn đặt vài câu hỏi, luật sư giải thích yêu cầu nào hợp pháp và cách nói nào chưa chắc đúng.
+L|最后 朋友 决定 先 与 对方 交流 ， 不 再 为#0875 这件 事 烦恼 。|Cuối cùng bạn quyết định trước hết trao đổi với đối phương, không còn phiền não vì chuyện này.
+Q|朋友为什么找律师？|Vì sao người bạn tìm luật sư?|对方拒绝按合同付款~想了解办公室的租金规定~想知道如何开一家新公司~对方不肯在合同上签名~需要修改合同的付款日期|Đối phương không trả theo hợp đồng~Muốn hiểu quy định giá thuê văn phòng~Muốn biết cách mở công ty~Đối phương không chịu ký hợp đồng~Cần sửa ngày thanh toán trong hợp đồng|Dòng đầu cho biết tranh chấp thanh toán.
+Q|律师建议他先做什么？|Luật sư khuyên trước hết làm gì?|了解法律并认真看合同~先和对方重新签一份合同~先计算自己付过多少钱~先向对方说明新的要求~先取消原来的合同|Hiểu pháp luật và đọc kỹ hợp đồng~Ký lại hợp đồng với đối phương trước~Tính số tiền mình đã trả trước~Trước hết nêu yêu cầu mới với đối phương~Hủy hợp đồng cũ trước|Dòng 3–4 nêu việc tìm hiểu luật và đọc hợp đồng cẩn thận.
+@lost_wallet|Đường phố: mất ví và tìm hỗ trợ|p392_13|警察=>cảnh sát~掉=>rơi/mất~究竟=>rốt cuộc
+L|我 上午 在 街上 走 着 ， 忽然 发现 钱包 不见 了 ， 不知道 究竟 掉 在 哪里 。|Buổi sáng đang đi trên phố, tôi bỗng phát hiện ví mất, không biết rốt cuộc rơi ở đâu.
+L|我 先 回到 刚才 去 过#0351 的 店 ， 问 那里 的 人 有没有 人 发现 钱包 。|Tôi quay lại cửa hàng vừa đến, hỏi nhân viên có ai nhặt được ví không.
+L|他 说 有 一 位 顾客 找到 了 一 个 钱包 ， 已经 交 给 了 警察 。|Anh nói một khách đã nộp ví nhặt được cho cảnh sát.
+L*|我 很 吃惊 ， 难道 正好 是 我 的 钱包 吗 ？|Tôi giật mình, chẳng lẽ vừa hay là ví của tôi?
+L|我 去 找 警察 ， 准确 说出 里面 的 东西 ， 有 身份证 和 一 张 银行 卡 。|Tôi đi gặp cảnh sát, nói chính xác đồ bên trong, gồm căn cước và một thẻ ngân hàng.
+L|警察 检查 后 把 它 还#0678 给 我 ， 我 向 他 表示 感谢 ， 觉得 这 件 事 真 巧 。|Sau khi kiểm tra cảnh sát trả ví cho tôi, tôi cảm ơn anh ấy, thấy mình thật may.
+Q|店员告诉了说话人什么？|Nhân viên nói với người kể điều gì?|有人捡到钱包交给警察~钱包在店门底下~他没有见过任何顾客~顾客拿走后不愿意还~银行已经找到了钱包|Có người nhặt ví nộp cảnh sát~Ví ở dưới cửa hàng~Không thấy khách nào~Khách lấy và không chịu trả~Ngân hàng đã tìm được ví|Dòng 3 ghi rõ khách đã giao ví cho cảnh sát.
+Q|警察怎样确认钱包是他的？|Cảnh sát xác minh ví là của người kể thế nào?|让他说出钱包里的东西并检查~请他写出丢钱包的地点~请他联系银行确认余额~请店员过来认人~让他找出以前拍过的钱包照片|Yêu cầu nói đồ trong ví rồi kiểm tra~Bảo viết nơi mất ví~Bảo liên hệ ngân hàng xác nhận số dư~Nhờ nhân viên đến nhận diện~Bảo tìm ảnh từng chụp ví|Dòng 5–6 mô tả cách xác nhận thông qua đồ bên trong.
+@park_weather|Thiên nhiên: đi rừng và thời tiết|p394_15|气候=>khí hậu~森林=>rừng~植物=>thực vật
+L|家乡 夏天 的 气候 比较 热 ， 最近 几年 雨 也 多 了 ， 山上 的 植物 长#0968 得 很 好 。|Khí hậu mùa hè ở quê khá nóng, những năm gần đây mưa nhiều hơn, cây cối trên núi phát triển tốt.
+L|我们 顺着 一 条 小 路 走 进 森林 ， 吸 一口 新鲜 的 空气 ， 感觉 很 舒服 。|Chúng tôi đi theo con đường nhỏ vào rừng, hít một hơi không khí trong lành, cảm thấy dễ chịu.
+L|下 过#0351 雨 以后 ， 树 上 的 叶子 很 漂亮 ， 地上 的 土 还 湿 ， 鞋 很 快 就 脏 了 。|Sau mưa, lá cây rất đẹp, đất còn ẩm, giày nhanh chóng bị bẩn.
+L*|尽管 路 不 好 走 ， 但是 眼前 的 自然 风景 让 人 忘记 了 烦恼 。|Dù đường khó đi nhưng cảnh thiên nhiên trước mắt khiến người ta quên phiền não.
+L|抬头 看 ， 天上 有 几 片 云 ， 还能 听见 鸟 的 声音 。|Ngẩng đầu nhìn, trên trời có vài đám mây, còn nghe tiếng chim.
+L|我们 提醒 孩子 不要 留下 垃圾 ， 因为 垃圾 会 污染 环境 。|Chúng tôi nhắc trẻ không để lại rác vì rác sẽ làm ô nhiễm môi trường.
+Q|鞋子为什么很快就脏了？|Vì sao giày nhanh chóng bẩn?|地上的土有点儿湿~走路时经过了一条小河~孩子把喝的水倒在鞋上~森林里到处是垃圾~树上的叶子全掉在鞋上|Đất trên mặt đất hơi ẩm~Đi qua một con suối nhỏ~Trẻ đổ nước uống lên giày~Trong rừng đầy rác~Lá cây rơi hết lên giày|Dòng 3 mô tả đất ẩm.
+Q|他们怎样保护环境？|Họ bảo vệ môi trường thế nào?|提醒孩子不要留下垃圾~不让孩子靠近树木~把掉下来的叶子全部收走~走完后不再进入森林~只允许沿河边走路|Nhắc trẻ không để lại rác~Không cho trẻ đến gần cây~Thu hết lá rụng~Đi xong không vào rừng nữa~Chỉ cho phép đi ven sông|Dòng cuối nói rõ không để rác lại.
+@night_camping|Ngoài trời: đêm cắm trại|p392_16|星星=>sao~夜=>đêm~躺=>nằm
+L|我们 在 山下 玩 了 一 天 ， 晚上 准备 留 在 那里 过 一 夜 。|Chúng tôi chơi dưới núi cả ngày, buổi tối định ở đó qua đêm.
+L|吃完 晚饭 后 ， 大家 躺 在 草地 上 看 星星 ， 感觉 非常 安静 。|Ăn tối xong, mọi người nằm trên bãi cỏ ngắm sao, cảm thấy rất yên tĩnh.
+L|一阵 风 吹 过来 ， 我 的 帽子 掉 到 桌子 底下 了 ， 同伴 帮 我 找到 了 。|Một cơn gió thổi qua, mũ của tôi rơi xuống dưới bàn, bạn đi cùng giúp tôi tìm lại.
+L*|由于 夜里 温度 会 降 ， 我们 没有 脱 掉 外套 。|Vì nhiệt độ đêm sẽ hạ xuống nên chúng tôi không cởi áo khoác.
+L|我 拿出 本子 写 日记 ， 记 下 今天 的 经历 ， 然后 说 晚安 。|Tôi lấy sổ ra viết nhật ký, ghi lại trải nghiệm hôm nay rồi chúc ngủ ngon.
+L|晚上 我 做梦 了 ， 梦 里 又 看见 了 满 天 的 星星 。|Đêm ấy tôi mơ, trong mơ lại thấy bầu trời đầy sao.
+Q|帽子掉到了哪里？|Mũ rơi xuống đâu?|桌子底下~河里~山顶~树上~车里|Dưới bàn~Dưới sông~Đỉnh núi~Trên cây~Trong xe|Dòng 3 nói 帽子掉到桌子底下.
+Q|他们为什么没脱外套？|Vì sao họ không cởi áo khoác?|夜里温度会降~晚上风太大，帽子已经掉了~要到山上继续走路~怕外套放在桌子上被吹走~晚上可能要下大雨|Nhiệt độ đêm sẽ giảm~Gió tối quá mạnh làm mũ rơi~Cần lên núi đi tiếp~Sợ đặt áo trên bàn bị gió thổi~Tối có thể mưa lớn|Dòng 4 nêu nguyên nhân nhiệt độ hạ.

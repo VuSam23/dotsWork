@@ -1,0 +1,2 @@
+queue_id	ref_id	grammar_id	source_pattern	field	before	after	reference_zh	rationale_vi	native_reviewer	native_reviewed
+Q-001	D06-JIANYU-01	g_hsk4_2025_p393_28	表扬/批评 + 人 + V + O	wrong_gloss_vi	Trật tự sai trong mẫu kiêm ngữ; thiếu 的 nếu muốn làm định ngữ.	Trật tự sai trong mẫu kiêm ngữ; cần thêm trợ từ kết cấu nếu dùng cụm mô tả làm định ngữ.	的	Chỉ diễn đạt lại nhận xét bằng tiếng Việt; trợ từ kết cấu 的 vẫn có trong phần giải thích ngữ pháp gốc. Câu sai, câu sửa, cách tương đương và ý nghĩa giữ nguyên.		false

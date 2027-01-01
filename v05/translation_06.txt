@@ -1,0 +1,100 @@
+1501 Mỗi người đều có ước mơ tốt đẹp.
+1502 Trên núi có rất nhiều cảnh đẹp.
+1503 Đây là một thành phố xinh đẹp.
+1504 Quán ăn này có nhiều món ngon.
+1505 Tối qua tôi đã nằm mơ.
+1506 Ước mơ của anh ấy là trở thành giáo viên.
+1507 Hãy nhập mật khẩu thẻ ngân hàng.
+1508 Có thể tham quan công viên này miễn phí.
+1509 Chúng ta phải dũng cảm đối mặt với khó khăn.
+1510 Ngày mai anh ấy đến công ty phỏng vấn.
+1511 Anh ấy đã trả lời câu hỏi trong vòng mười giây.
+1512 Trung Quốc có năm mươi sáu dân tộc.
+1513 Đây là cuối tuần cuối cùng của tháng này.
+1514 Hai mẹ con (con gái) trông rất giống nhau.
+1515 Mẹ tôi là giáo viên tiểu học.
+1516 Hai mẹ con (con trai) thường cùng nhau đi dạo.
+1517 Mục tiêu của tôi là học được tiếng Trung.
+1518 Mục đích chuyến du lịch của chúng tôi là tìm hiểu văn hóa.
+1519 Tàu hỏa sắp đến nơi rồi.
+1520 Hiện nay anh ấy đang học ở Trung Quốc.
+1521 Thầy cô rất kiên nhẫn với học sinh.
+1522 Phía nam thành phố có một công viên.
+1523 Lẽ nào bạn không biết chuyện này sao?
+1524 Người đàn ông này làm nghề gì?
+1525 Hôm nay anh ấy hơi khó chịu.
+1526 Đây là một ngày khó quên.
+1527 Nam giới cũng có thể tham gia môn thể thao này.
+1528 Bên trong thư viện rất yên tĩnh.
+1529 Nội dung quyển sách này rất thú vị.
+1530 Trong lòng anh ấy rất bình yên.
+1531 Bạn có thể giúp tôi cầm hành lý một chút được không?
+1532 Anh ấy có thể tự mình hoàn thành bài tập.
+1533 Khả năng tiếng Trung của anh ấy được cải thiện rất nhanh.
+1534 Ừm, được rồi, tôi biết rồi.
+1535 Cuối năm mọi người đều rất bận.
+1536 Anh ấy hơn em gái năm tuổi.
+1537 Anh ấy lớn lên ở nông thôn từ nhỏ.
+1538 Hãy sửa chiếc máy tính bị hỏng này cho tốt.
+1539 Nữ giới cũng có thể làm công việc này.
+1540 Thời tiết mùa xuân rất ấm áp.
+1541 Thỉnh thoảng anh ấy đến rạp chiếu phim.
+1542 Trẻ em đang đập bóng trên sân bóng.
+1543 Hãy xếp hàng ngay ngắn theo thứ tự.
+1544 Đây là một thương hiệu có tiếng.
+1545 Khi mua đồ cần xếp hàng.
+1546 Cuối tuần họ đi chơi bóng chuyền.
+1547 Tôi thích giày của thương hiệu này.
+1548 Bạn hãy phán đoán xem đáp án này có đúng không.
+1549 Tôi đi cùng mẹ đến bệnh viện.
+1550 Thầy cô đã phê bình học sinh đến muộn.
+1551 Làn da của cô ấy rất sạch. || Câu gốc dùng 皮肤很干净; không tự đổi sang trắng hoặc đẹp.
+1552 Anh ấy rất hiền tính.
+1553 Khi đi làm cần mang giày da.
+1554 Anh ấy đã viết một bài văn.
+1555 Trong đĩa có hai lát bánh mì.
+1556 Tôi thích chơi bóng bàn.
+1557 Bình thường anh ấy dậy lúc sáu giờ.
+1558 Bộ quần áo này rách rồi.
+1559 Tôi thích ăn nho nhất.
+1560 Rượu vang của vùng này rất nổi tiếng.
+1561 Hiện nay việc sử dụng điện thoại rất phổ biến.
+1562 Đây là một thành phố bình thường.
+1563 Trong giờ học chúng tôi đều nói tiếng phổ thông Trung Quốc.
+1564 Đây là số thứ ba của tạp chí này.
+1565 Kỳ thi cuối kỳ sắp đến rồi.
+1566 Kỳ thi giữa kỳ không khó.
+1567 Trước hết cần chú ý an toàn, tiếp đó phải tiết kiệm thời gian.
+1568 Có rất nhiều học sinh, trong đó mười người là người nước ngoài.
+1569 Tập thể dục có tác dụng tăng cường sức khỏe. || Câu gốc kết hợp 起到了健康的作用 hơi gượng; hiểu theo ý có ích cho sức khỏe.
+1570 Anh ấy giận rồi, không nói chuyện.
+1571 Khí hậu của thành phố này rất tốt.
+1572 Trẻ em thích uống nước ngọt có ga.
+1573 Nhiệt độ không khí hôm nay rất thấp.
+1574 Tôi đã mua hai ki-lô-gam táo.
+1575 Nhất định phải nhớ số điện thoại của tôi.
+1576 Trước khi ra nước ngoài anh ấy cần làm thị thực.
+1577 Giao lộ phía trước có đèn giao thông.
+1578 Trước và sau kỳ thi anh ấy đều rất căng thẳng.
+1579 Anh ấy rất khỏe, mạnh hơn trước nhiều.
+1580 Có người đang gõ cửa nhẹ nhàng.
+1581 Trên sông có một cây cầu.
+1582 Thật trùng hợp, chúng ta lại gặp nhau rồi.
+1583 Trẻ em thích ăn sô cô la.
+1584 Dịp Tết, họ hàng đều đến nhà.
+1585 Em gái đang học chơi đàn.
+1586 Chiếc túi này rất nhẹ, có ít đồ.
+1587 Người trẻ cần học hỏi nhiều.
+1588 Nghe nhạc xong, anh ấy cảm thấy thư thái hơn.
+1589 Tình trạng sức khỏe của anh ấy rất tốt.
+1590 Mọi người chúc mừng kỳ thi thành công.
+1591 Đội bóng này đã thắng hôm qua.
+1592 Anh ấy là người hâm mộ đội bóng này.
+1593 Khu vực này có rất nhiều trường học.
+1594 Hai từ này khác nhau về nghĩa.
+1595 Tôi đến ngân hàng rút tiền.
+1596 Anh ấy đã đạt kết quả tốt trong cuộc thi.
+1597 Cuộc họp bị hủy vì trời mưa.
+1598 Cả nhà đã đến công viên.
+1599 Anh ấy đã làm xong toàn bộ bài tập.
+1600 Các bạn học đều đã đến.

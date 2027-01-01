@@ -1,0 +1,72 @@
+@doctor_visit|Phòng khám: kể triệu chứng và lời dặn|p394_20|大夫=>bác sĩ~打针=>tiêm~咳=>ho
+L|昨天 夜里 我 醒 了 好 几 次 ， 因为 我 的 鼻子 不舒服 ， 还 不断 地 咳 。|Đêm qua tôi tỉnh dậy mấy lần vì mũi khó chịu, còn ho liên tục.
+L|早上 弟弟 陪 我 到 医院 ， 护士 问 我 肚子 疼 不 疼 。|Sáng em trai đưa tôi tới bệnh viện, y tá hỏi tôi có đau bụng không.
+L|我 说 肚子 不 疼 ， 只是 嗓子 疼 ， 身体 稍微 有些 发热 。|Tôi nói không đau bụng, chỉ đau họng, người hơi nóng.
+L|大夫 检查 以后 说 我 可能 着#1924 凉 了 ， 不 需要 打针 。|Sau khi khám, bác sĩ nói có thể tôi bị nhiễm lạnh, không cần tiêm.
+L*|要是 明天 还 不舒服 ， 就 再 来 医院 检查 。|Nếu ngày mai vẫn khó chịu thì lại đến bệnh viện khám.
+L|大夫 还 提醒 我 多 喝 水 、 好好 休息 ， 别 太 辛苦 。|Bác sĩ còn nhắc tôi uống nhiều nước, nghỉ ngơi cho tốt, đừng quá vất vả.
+Q|说话人去医院主要是因为什么？|Người kể đi khám chủ yếu vì sao?|鼻子不舒服，还咳~肚子疼，不能吃饭~背部疼，睡不着觉~发高烧，已经好几天~手受伤，需要打针|Mũi khó chịu, còn ho~Đau bụng không ăn được~Đau lưng không ngủ được~Sốt cao đã vài ngày~Tay bị thương cần tiêm|Dòng đầu nêu rõ mũi khó chịu và ho liên tục.
+Q|大夫认为现在需要做什么？|Bác sĩ cho rằng hiện cần làm gì?|多喝水，好好休息~马上打针~停止喝水~继续加班~不用再注意身体|Uống nước, nghỉ ngơi tốt~Tiêm ngay~Ngừng uống nước~Tiếp tục tăng ca~Không cần chú ý sức khỏe|Dòng cuối nêu lời dặn nghỉ ngơi, không cần tiêm theo dòng 4.
+@clinic_help|Phòng khám: sơ cứu và sự giúp đỡ|g_ba_result_01|血=>máu~爱心=>lòng nhân ái~生命=>sinh mạng
+L|一个 少年 在 路上 摔倒 了 ， 手 上 有 血 ， 他 的 母亲 非常 担心 。|Một thiếu niên ngã trên đường, tay có máu, mẹ cậu rất lo lắng.
+L|一 位 路过 的 男士 停 下来 ， 叫 来 了 医生 。|Một người đàn ông đi ngang qua dừng lại, gọi bác sĩ tới.
+L*|医生 把 少年 的 手 包 好 了 ， 并 建议 母子 俩 去 医院 。|Bác sĩ đã băng tay cho thiếu niên, đồng thời khuyên hai mẹ con đến bệnh viện.
+L|后来 医院 的 院长 听说 了 这件 事 ， 对 男士 的 做法 表示 感谢 。|Sau đó viện trưởng nghe nói về việc này và bày tỏ lòng biết ơn với cách làm của người đàn ông.
+L|这件 事 让 母亲 很 感动 ， 她 说 有 爱心 的 人 值得 我们 学习 。|Việc này khiến người mẹ rất cảm động, bà nói người có lòng nhân ái đáng để chúng ta học hỏi.
+L|大家 也 应该 学 一点儿 有关 安全 的 知识 ， 保护 自己 和 他人 的 生命 。|Mọi người cũng nên học một ít kiến thức về an toàn, bảo vệ tính mạng mình và người khác.
+Q|男士在路上做了什么？|Người đàn ông đã làm gì trên đường?|停下来找医生帮忙~把少年直接送回家~让母亲自己去找医院~给少年买了药~停下来陪母亲等车|Dừng lại tìm bác sĩ hỗ trợ~Đưa thiếu niên thẳng về nhà~Bảo mẹ tự tìm bệnh viện~Mua thuốc cho thiếu niên~Dừng lại cùng người mẹ đợi xe|Dòng 2 nói người đàn ông dừng để gọi bác sĩ.
+Q|母亲对男士有什么感受？|Người mẹ có cảm nhận gì về người đàn ông?|很感动，认为他的爱心值得学习~感谢他，但担心费用太高~认为他来得太迟了~觉得他应该先送孩子回家~感谢他，但不想去医院|Cảm động, thấy tấm lòng đáng học~Cảm ơn nhưng lo phí quá cao~Cho rằng anh đến muộn~Thấy anh nên đưa trẻ về nhà trước~Cảm ơn nhưng không muốn tới bệnh viện|Dòng 5 ghi rõ người mẹ cảm động và thấy đáng học hỏi.
+@healthy_habits|Sức khỏe: thói quen ăn uống và vệ sinh|p394_11|好处=>lợi ích~坏处=>tác hại~卫生=>vệ sinh
+L|我 原来 有 个 坏 习惯 ， 早餐 常常 不 吃 ， 午餐 和 晚餐 也 都 是 快餐 。|Trước đây tôi có thói quen xấu, thường không ăn sáng, bữa trưa và tối đều là đồ ăn nhanh.
+L|有 时候 我 还 爱 吃 零食 ， 喝 白酒 ， 对 身体 有 不少 坏处 。|Đôi khi tôi còn thích ăn vặt, uống rượu trắng, có nhiều tác hại cho sức khỏe.
+L|医生 说 食物 应该 丰富 多样 ， 肉 不能 吃 生#1647 的 ， 也 要 注意 饮食 卫生 。|Bác sĩ nói thức ăn nên phong phú đa dạng, thịt không được ăn sống, cũng phải chú ý vệ sinh ăn uống.
+L*|坚持 吃 早餐 不光 对 身体 有 好处 ， 还 能 让 我 上班 时 更 有 精神 。|Duy trì ăn sáng không chỉ có lợi cho sức khỏe mà còn giúp tôi tỉnh táo hơn khi làm việc.
+L|我 买 了 新 的 牙膏 ， 每天 早晚 刷牙 ， 饭 后 用 纸巾 擦 嘴 。|Tôi mua kem đánh răng mới, chải răng sáng tối mỗi ngày, sau ăn dùng khăn giấy lau miệng.
+L|我 觉得 改变 日常 的 小 习惯 并 不难 ， 现在 身体 比 以前 好 多 了 。|Tôi thấy thay đổi những thói quen nhỏ hàng ngày không khó, bây giờ khỏe hơn trước nhiều.
+Q|医生不建议怎样吃肉？|Bác sĩ không khuyến khích ăn thịt thế nào?|吃生的肉~吃熟的肉~和其他食物一起吃~注意卫生地吃~选择不同食物时吃|Ăn thịt sống~Ăn thịt chín~Ăn cùng thực phẩm khác~Ăn đảm bảo vệ sinh~Ăn khi chọn thức ăn đa dạng|Dòng 3 yêu cầu không ăn thịt sống.
+Q|说话人最近有什么改变？|Người kể gần đây có thay đổi gì?|更注意吃早餐和口腔卫生~开始每天喝白酒~决定只吃快餐~不再吃午餐~开始不刷牙|Chú ý ăn sáng và vệ sinh răng miệng hơn~Uống rượu mỗi ngày~Quyết định chỉ ăn nhanh~Bỏ bữa trưa~Bắt đầu không chải răng|Dòng 4–5 nói duy trì ăn sáng và đánh răng đều.
+@rented_flat|Thuê nhà: trao đổi với chủ nhà|p394_15|租=>thuê~房东=>chủ nhà~收费=>thu phí
+L|我 想 在 公司 周围 租 一 间 房子 ， 这样 上下班 会 方便 一些 。|Tôi muốn thuê một căn phòng quanh công ty để đi làm thuận tiện hơn.
+L|第一 间 房子 有 一 扇 大 窗 ， 光 很 好 ， 但是 厕所 在 楼 下 。|Căn đầu tiên có cửa sổ lớn, ánh sáng tốt, nhưng nhà vệ sinh ở tầng dưới.
+L|房东 说 房子 里 的 电 和 水 另 收费 ， 每 个 月 还 要 交 一笔 费 。|Chủ nhà nói điện và nước tính phí riêng, mỗi tháng còn phải nộp thêm một khoản phí.
+L*|尽管 这 间 房子 很 亮 ， 但是 生活 有些 不便 ， 我 还是 想 看 另一 间 。|Dù căn này rất sáng nhưng sinh hoạt hơi bất tiện, tôi vẫn muốn xem căn khác.
+L|第二 间 房子 不大 ， 厕所 却 在 房子 里面 ， 而且 房东 答应 上门 修理 坏 的 东西 。|Căn thứ hai không lớn nhưng nhà vệ sinh ở bên trong, và chủ nhà đồng ý đến tận nhà sửa đồ hỏng.
+L|我 估计 第二 间 更 适合 我 ， 准备 过 两#1473 天 再 来 签 合同 。|Tôi ước tính căn thứ hai hợp hơn, định vài ngày nữa đến ký hợp đồng.
+Q|第一间房子有什么不方便的地方？|Căn đầu tiên bất tiện ở điểm nào?|厕所在楼下~没有窗~距离公司特别远~房东不允许租~没有光|Nhà vệ sinh ở tầng dưới~Không có cửa sổ~Rất xa công ty~Chủ không cho thuê~Không có ánh sáng|Dòng 2 nêu rõ nhà vệ sinh dưới tầng.
+Q|说话人准备接下来做什么？|Người kể dự định làm gì tiếp theo?|过几天来签租房合同~马上搬进第一间~把两间都租下来~再去买一台电视~请房东减工资|Vài ngày nữa đến ký hợp đồng~Dọn ngay vào căn đầu~Thuê cả hai~Mua thêm tivi~Nhờ chủ giảm lương|Dòng cuối chọn căn thứ hai và dự định ký hợp đồng sau vài ngày.
+@kitchen_cooking|Nấu ăn: chuẩn bị bữa cơm|g_xian_zai_01|厨师=>đầu bếp~倒=>rót~千克=>kilôgam
+L|哥哥 当 了 厨师 ， 今天 他 教 我 做 中餐 。|Anh trai làm đầu bếp, hôm nay anh dạy tôi nấu món Trung.
+L|我们 买 了 一 千克 肉 、 两 个 西红柿 和 五百 克 青菜 。|Chúng tôi mua một ki-lô-gam thịt, hai quả cà chua và năm trăm gam rau xanh.
+L*|哥哥 让我 先 把 菜 洗 干净 ， 再 把 油 倒 进 锅 里 。|Anh bảo tôi trước tiên rửa sạch rau, sau đó rót dầu vào chảo.
+L|他说 火 不能 太 大 ， 菜 熟 了 就 好 ， 否则 会 有 苦 味 。|Anh nói lửa không được quá lớn, rau chín là được, nếu không sẽ có vị đắng.
+L|我 偶尔 忘记 了 顺序 ， 他 不 会 生气 ， 只是 笑 我 真 笨 。|Thỉnh thoảng tôi quên thứ tự, anh không giận, chỉ cười tôi thật ngốc.
+L|最后 我们 做 好 了 午餐 ， 我 觉得 自己 的 功夫 还 要 多 练 。|Cuối cùng chúng tôi làm xong bữa trưa, tôi thấy tay nghề của mình còn phải luyện nhiều.
+Q|哥哥教说话人先做什么？|Anh trai dạy người kể làm gì trước?|把菜洗干净~把油倒进锅~把肉切好~先把火开大~先准备做好的饭菜|Rửa sạch rau~Rót dầu vào chảo~Cắt thịt~Bật lửa to trước~Chuẩn bị đồ ăn nấu sẵn trước|Dòng 3 nêu thứ tự rửa rau rồi mới rót dầu.
+Q|为什么火不能太大？|Vì sao không được để lửa quá lớn?|菜可能有苦味~肉会变得太硬~锅里的油会不够用~会让菜煮得太慢~会影响肉的颜色|Rau có thể bị đắng~Thịt sẽ trở nên quá cứng~Dầu trong chảo không đủ~Rau sẽ chín quá chậm~Ảnh hưởng màu thịt|Dòng 4 cho biết nếu lửa quá lớn có thể có vị đắng.
+@market_trip|Chợ cuối tuần: mua đồ và mặc cả|p392_06|逛=>dạo~小吃=>đồ ăn vặt~稍=>hơi
+L|周末 我 跟 妈妈 去 逛 街 ， 街道 两 边 有 卖 各种 小吃 的 店 。|Cuối tuần tôi đi dạo phố cùng mẹ, hai bên đường có các cửa hàng bán đủ loại đồ ăn vặt.
+L|妈妈 想 买 茶叶 ， 我 想 买 一点儿 月饼 给 家里 的 老人 。|Mẹ muốn mua trà, còn tôi muốn mua một ít bánh trung thu cho người lớn tuổi trong nhà.
+L|一家 店 门口 挂 着 广告 ， 写 着 买 三 包 就 送 一 包 。|Một cửa hàng treo quảng cáo trước cửa, ghi mua ba gói tặng một gói.
+L*|不过 这家 店 的 价格 稍 高 ， 我们 先 去 别的 店 看 看 。|Tuy nhiên giá của cửa hàng này hơi cao, chúng tôi đi nơi khác xem trước.
+L|后来 我们 在 另 一家 店 买 到 了 相同 的 东西 ， 价格 比较 便宜 。|Sau đó chúng tôi mua được đồ giống hệt ở một cửa hàng khác với giá rẻ hơn.
+L|妈妈 觉得 这种 做法 可以 省 一些 钱 ， 我 也 非常 满意 。|Mẹ thấy cách này tiết kiệm được chút tiền, tôi cũng rất hài lòng.
+Q|第一家店为什么没买？|Vì sao không mua ở cửa hàng đầu tiên?|价格稍高~没有茶叶~店里不让进~月饼已经卖完~妈妈不想逛街|Giá hơi cao~Không có trà~Không cho vào~Bánh đã hết~Mẹ không muốn dạo phố|Dòng 4 nói rõ giá hơi cao nên xem chỗ khác.
+Q|最后他们在哪里买东西？|Cuối cùng họ mua ở đâu?|价格更便宜的另一家店~最先看到广告的店~学校食堂~家附近的医院~网上商店|Cửa hàng khác rẻ hơn~Cửa hàng có quảng cáo ban đầu~Căng tin trường~Bệnh viện gần nhà~Cửa hàng trực tuyến|Dòng 5 xác nhận mua ở cửa hàng khác, giá thấp hơn.
+@online_shop|Mua hàng qua mạng: kiểm chứng quảng cáo|p393_21|网购=>mua online~网址=>địa chỉ web~假=>giả
+L|现在 网购 非常 普遍 ， 我 的 一 位 网友 给 我 转发 了 一个 网址 。|Hiện nay mua hàng online rất phổ biến, một người bạn trên mạng chuyển tiếp cho tôi địa chỉ web.
+L|上面 的 广告 说 商品 全都 是 真 的 ， 价格 却 只有 平时 的 一半 。|Quảng cáo trên đó nói hàng đều là hàng thật, giá lại chỉ bằng một nửa bình thường.
+L|我 看 了 买家 拍 的 图片 ， 发现 商店 用 的 图片 和 别家 完全 相同 。|Tôi xem ảnh người mua chụp, phát hiện ảnh cửa hàng dùng giống hệt cửa hàng khác.
+L*|难道 价格 低 就 一定 表示 商品 是 真 的 吗 ？|Chẳng lẽ giá thấp thì nhất định có nghĩa hàng thật sao?
+L|朋友 叫 我 别 着急 付款 ， 先 看 看 这个 网站 的 信息 是否 可靠 ， 小心 买 到 假 的 商品 。|Bạn bảo tôi đừng vội trả tiền, kiểm tra thông tin trang web có đáng tin không, cẩn thận mua phải hàng giả.
+L|我 最终 没有 买 ， 也 提醒 网友 不要 随便 转发 这样 的 广告 。|Cuối cùng tôi không mua, cũng nhắc bạn mạng đừng tùy tiện chuyển tiếp quảng cáo như vậy.
+Q|什么事情让说话人怀疑商店？|Điều gì khiến người kể nghi ngờ cửa hàng?|图片跟别家完全相同~网址打不开~网友拒绝聊天~商品没有任何介绍~运费比商品价格更高|Ảnh giống hệt cửa hàng khác~Không mở được web~Bạn mạng từ chối nói chuyện~Không có giới thiệu hàng~Phí vận chuyển cao hơn giá hàng|Dòng 3 nói người kể phát hiện ảnh giống hệt.
+Q|说话人最后的决定是什么？|Quyết định cuối cùng của người kể là gì?|不买，也提醒网友不要随便转发~先买一件再看看质量~让网友替自己付款~去另一家买同样的商品~等店家推出更低的价格|Không mua và nhắc đừng chia sẻ bừa~Mua thử một món xem chất lượng~Nhờ bạn mạng trả tiền thay~Mua hàng giống vậy ở cửa hàng khác~Đợi cửa hàng đưa giá thấp hơn|Dòng cuối nói rõ hai hành động.
+@commute_bus|Đi làm: suýt lỡ chuyến xe|p392_13|差点儿=>suýt~错过=>bỏ lỡ~赶快=>mau chóng
+L|今天 早上 我 起 得 太 迟 ， 差点儿 错过 去 公司 的 公共汽车 。|Sáng nay tôi dậy quá muộn, suýt lỡ xe buýt tới công ty.
+L|我 背 着 包 跑 到 车站 ， 看到 车 已经 快 要 到 了 。|Tôi đeo túi sau lưng chạy tới trạm, thấy xe sắp đến.
+L|售票员 看见 我 在 跑 ， 举 起 手 提醒 我 不要 着急 。|Nhân viên bán vé thấy tôi chạy, giơ tay nhắc tôi đừng vội.
+L*|车 到 了 以后 ， 我 正好 还能 赶上 这 辆 车 。|Khi xe đến, tôi vừa hay vẫn kịp chuyến xe này.
+L|我 上 车 后 找 了 一 个 空#1436 位子 坐下 ， 拿出 手机 给 同事 发 信息 。|Sau khi lên xe tôi tìm chỗ trống ngồi xuống, lấy điện thoại nhắn đồng nghiệp.
+L|我 决定 明天 早 一点儿 起床 ， 不然 又 要 赶快 出门 了 。|Tôi quyết định ngày mai dậy sớm hơn một chút, không thì lại phải vội ra cửa.
+Q|说话人今天为什么跑到车站？|Vì sao hôm nay người kể chạy tới trạm?|起晚了，怕错过车~怕公共汽车提前开走~要去车站拿忘掉的包~上错车以后想换车~公司临时改变了上班时间|Dậy muộn, sợ lỡ xe~Sợ xe buýt khởi hành sớm~Đến trạm lấy túi bỏ quên~Lên sai xe muốn đổi~Công ty đột ngột đổi giờ làm|Dòng 1 giải thích dậy muộn và suýt lỡ xe.
+Q|他最后坐上车了吗？|Cuối cùng người kể có lên được xe không?|坐上了，还有空位子~没有，决定走路~没有，改坐出租车~坐错了车~回家拿手机了|Có, còn chỗ trống~Không, quyết định đi bộ~Không, đổi taxi~Lên nhầm xe~Về lấy điện thoại|Dòng 4–5 xác nhận lên được xe và tìm được chỗ.

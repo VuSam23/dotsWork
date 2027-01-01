@@ -1,0 +1,5061 @@
+{
+  "v_hsk25_1001": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1002": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1003": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1004": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_anpai_01": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1006": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_anshi_01": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_anzhao_01": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1009": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1010": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1011": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1012": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1013": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1014": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1015": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1016": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1017": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1018": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1019": {
+    "status": "needs_review",
+    "ai_reviewed": true,
+    "native_verified": false,
+    "severity": "minor",
+    "notes": "您 là ngôi thứ hai kính trọng, thường chỉ một người; “quý vị” dễ hiểu nhiều người như 各位.",
+    "vi_suggestion": "Thành thật xin lỗi vì đã để quý khách đợi lâu."
+  },
+  "v_hsk25_1020": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1021": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1022": {
+    "status": "needs_review",
+    "ai_reviewed": true,
+    "native_verified": false,
+    "severity": "minor",
+    "notes": "北部 là khu vực phía bắc thuộc thành phố; Bắc thành phố có thể hiểu ngoài thành phố (北面).",
+    "vi_suggestion": "Ở khu vực phía bắc của thành phố có một ngọn núi."
+  },
+  "v_hsk25_1023": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1024": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1025": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1026": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1027": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1028": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1029": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1030": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1031": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_biaozhun_01": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1033": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1034": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1035": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1036": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1037": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1038": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1039": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1040": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1041": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1042": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1043": {
+    "status": "needs_review",
+    "ai_reviewed": true,
+    "native_verified": false,
+    "severity": "minor",
+    "notes": "我很好 thường là “tôi vẫn ổn”, không chỉ nói sức khỏe như 身体很好.",
+    "vi_suggestion": "Bạn không cần lo lắng, tôi vẫn ổn."
+  },
+  "v_hsk25_1044": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1045": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1046": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1047": {
+    "status": "needs_review",
+    "ai_reviewed": true,
+    "native_verified": false,
+    "severity": "minor",
+    "notes": "件衣服 là một món quần áo, không chắc cả bộ như 套衣服.",
+    "vi_suggestion": "Món đồ này rất tốt, chỉ có điều quá đắt."
+  },
+  "v_hsk25_1048": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1049": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1050": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1051": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1052": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1053": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1054": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1055": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1056": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1057": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1058": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1059": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1060": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1061": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1062": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1063": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1064": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1065": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1066": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1067": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1068": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1069": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1070": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1071": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1072": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1073": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1074": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1075": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1076": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1077": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1078": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1079": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1080": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1081": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1082": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1083": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1084": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1085": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1086": {
+    "status": "needs_review",
+    "ai_reviewed": true,
+    "native_verified": false,
+    "severity": "minor",
+    "notes": "重写 là viết lại, hẹp hơn 重做 (làm lại).",
+    "vi_suggestion": "Anh ấy đến muộn, phải viết lại bài tập."
+  },
+  "v_hsk25_1087": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1088": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1089": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1090": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1091": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1092": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1093": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1094": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1095": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1096": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1097": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1098": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1099": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1100": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1101": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1102": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1103": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1104": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1105": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1106": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1107": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1108": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1109": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1110": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1111": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1112": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1113": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1114": {
+    "status": "needs_review",
+    "ai_reviewed": true,
+    "native_verified": false,
+    "severity": "minor",
+    "notes": "成绩 chỉ thành tích/điểm số; 结果 có nghĩa chung hơn.",
+    "vi_suggestion": "Thành tích đã đạt tiêu chuẩn của thầy cô."
+  },
+  "v_hsk25_1115": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1116": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1117": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1118": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1119": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1120": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1121": {
+    "status": "needs_review",
+    "ai_reviewed": true,
+    "native_verified": false,
+    "severity": "minor",
+    "notes": "件衣服 không chắc là bộ quần áo như 套衣服; 打折了 là đã giảm giá.",
+    "vi_suggestion": "Món đồ này đã được giảm giá."
+  },
+  "v_hsk25_1122": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1123": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1124": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1125": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1126": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1127": {
+    "status": "needs_review",
+    "ai_reviewed": true,
+    "native_verified": false,
+    "severity": "minor",
+    "notes": "大赛 là cuộc thi quy mô lớn/chính thức, dịch chung 比赛 mất sắc thái.",
+    "vi_suggestion": "Anh ấy đã tham gia một cuộc thi tiếng Trung lớn."
+  },
+  "v_hsk25_1128": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1129": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1130": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1131": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1132": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1133": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1134": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1135": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1136": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1137": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1138": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1139": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1140": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1141": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1142": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1143": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1144": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1145": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1146": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1147": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1148": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1149": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1150": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1151": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1152": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1153": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1154": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1155": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1156": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1157": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1158": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1159": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1160": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1161": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1162": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1163": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1164": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1165": {
+    "status": "needs_review",
+    "ai_reviewed": true,
+    "native_verified": false,
+    "severity": "minor",
+    "notes": "东部 là khu vực phía đông thuộc thành phố, không nhất thiết ngoài thành phố (东边).",
+    "vi_suggestion": "Ở khu vực phía đông của thành phố có một công viên."
+  },
+  "v_hsk25_1166": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1167": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1168": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1169": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1170": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1171": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1172": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1173": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1174": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1175": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1176": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1177": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1178": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1179": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1180": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1181": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1182": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1183": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1184": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1185": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1186": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1187": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1188": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1189": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1190": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1191": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1192": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1193": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1194": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1195": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1196": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1197": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1198": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1199": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1200": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1201": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1202": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1203": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1204": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1205": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1206": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1207": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1208": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1209": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1210": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1211": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1212": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1213": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1214": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_fuze_01": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1216": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1217": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1218": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1219": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1220": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1221": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1222": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1223": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1224": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1225": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1226": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1227": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1228": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1229": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1230": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1231": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1232": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1233": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1234": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1235": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1236": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1237": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1238": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1239": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1240": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1241": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1242": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1243": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1244": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1245": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1246": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1247": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1248": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1249": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1250": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1251": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1252": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1253": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1254": {
+    "status": "needs_review",
+    "ai_reviewed": true,
+    "native_verified": false,
+    "severity": "minor",
+    "notes": "车站 là bến/ga, không xác định bến ô tô (汽车站).",
+    "vi_suggestion": "Nơi này cách bến/ga năm ki-lô-mét."
+  },
+  "v_hsk25_1255": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1256": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1257": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1258": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_gongtong_01": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1260": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1261": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1262": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1263": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1264": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1265": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1266": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1267": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1268": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1269": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1270": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1271": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1272": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1273": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1274": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1275": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1276": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1277": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_guiding_01": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1279": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1280": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1281": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1282": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1283": {
+    "status": "needs_review",
+    "ai_reviewed": true,
+    "native_verified": false,
+    "severity": "minor",
+    "notes": "很多动物 là nhiều động vật, không khẳng định nhiều loài (很多种动物).",
+    "vi_suggestion": "Trong đại dương có rất nhiều động vật."
+  },
+  "v_hsk25_1284": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1285": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1286": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1287": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1288": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1289": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1290": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1291": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1292": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hege_01": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1294": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1295": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1296": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1297": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1298": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1299": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1300": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1301": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1302": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1303": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1304": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1305": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1306": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1307": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1308": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1309": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1310": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1311": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1312": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1313": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1314": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1315": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1316": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1317": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1318": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1319": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1320": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1321": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1322": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1323": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1324": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_jishi_01": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1326": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1327": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1328": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_jihua_01": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1330": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1331": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_jixu_01": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1333": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1334": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1335": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1336": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1337": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1338": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1339": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1340": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1341": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1342": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1343": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1344": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1345": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1346": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1347": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1348": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1349": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1350": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1351": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1352": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1353": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1354": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1355": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1356": {
+    "status": "needs_review",
+    "ai_reviewed": true,
+    "native_verified": false,
+    "severity": "minor",
+    "notes": "来 và 去 khác góc nhìn; “đến Trung Quốc” trung tính và vẫn có thể chấp nhận.",
+    "vi_suggestion": "Anh ấy sắp đến Trung Quốc du học."
+  },
+  "v_hsk25_1357": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1358": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1359": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1360": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1361": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1362": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1363": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1364": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1365": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1366": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1367": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1368": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1369": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_jiaoliu_01": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1371": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1372": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1373": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1374": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1375": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1376": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1377": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1378": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1379": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1380": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1381": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1382": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1383": {
+    "status": "needs_review",
+    "ai_reviewed": true,
+    "native_verified": false,
+    "severity": "medium",
+    "notes": "节假日 gồm ngày lễ và ngày nghỉ; 出游 là đi chơi/du lịch, không nhất thiết xa.",
+    "vi_suggestion": "Vào những ngày lễ và ngày nghỉ, mọi người thích đi chơi."
+  },
+  "v_hsk25_1384": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1385": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1386": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1387": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1388": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1389": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1390": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1391": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1392": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1393": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1394": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1395": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1396": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1397": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1398": {
+    "status": "needs_review",
+    "ai_reviewed": true,
+    "native_verified": false,
+    "severity": "minor",
+    "notes": "工作经历 là trải nghiệm/công việc từng trải qua, chưa chắc là nhiều loại công việc khác nhau.",
+    "vi_suggestion": "Anh ấy có nhiều trải nghiệm trong công việc."
+  },
+  "v_hsk25_1399": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1400": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1401": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1402": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1403": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1404": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1405": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1406": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1407": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1408": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1409": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1410": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1411": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1412": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1413": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1414": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1415": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1416": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1417": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1418": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1419": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1420": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1421": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1422": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1423": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1424": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1425": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1426": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1427": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1428": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1429": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1430": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1431": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1432": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1433": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1434": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1435": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1436": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1437": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1438": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1439": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1440": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1441": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1442": {
+    "status": "needs_review",
+    "ai_reviewed": true,
+    "native_verified": false,
+    "severity": "minor",
+    "notes": "吃了 đánh dấu hành động đã diễn ra; bản dịch không có “đã”, dễ dịch ngược thành thói quen.",
+    "vi_suggestion": "Buổi trưa anh ấy đã ăn đồ ăn nhanh."
+  },
+  "v_hsk25_1443": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1444": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1445": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1446": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1447": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1448": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1449": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1450": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1451": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1452": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1453": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1454": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1455": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1456": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1457": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1458": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1459": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1460": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1461": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1462": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1463": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1464": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1465": {
+    "status": "needs_review",
+    "ai_reviewed": true,
+    "native_verified": false,
+    "severity": "medium",
+    "notes": "力气很大 chỉ có sức lực mạnh; “rất khỏe” có thể bị hiểu thành sức khỏe/ thể trạng tốt.",
+    "vi_suggestion": "Anh ấy có sức lực rất mạnh."
+  },
+  "v_hsk25_1466": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1467": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1468": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1469": {
+    "status": "needs_review",
+    "ai_reviewed": true,
+    "native_verified": false,
+    "severity": "minor",
+    "notes": "不吃 có thể biểu thị không ăn như một thói quen/tình trạng; bản Việt không phân biệt rõ với 没吃 (đã không ăn).",
+    "vi_suggestion": "Anh ấy bận đến mức cơm cũng không ăn."
+  },
+  "v_hsk25_1470": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1471": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1472": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1473": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1474": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1475": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1476": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1477": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1478": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1479": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1480": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1481": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1482": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1483": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1484": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1485": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1486": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1487": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1488": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1489": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1490": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1491": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1492": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1493": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1494": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1495": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1496": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1497": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1498": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1499": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1500": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1501": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1502": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1503": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1504": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1505": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1506": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1507": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1508": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1509": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1510": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1511": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1512": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1513": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1514": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1515": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1516": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1517": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1518": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1519": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1520": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1521": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1522": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1523": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1524": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1525": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1526": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1527": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1528": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1529": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1530": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1531": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1532": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1533": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1534": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1535": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1536": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1537": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1538": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1539": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1540": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1541": {
+    "status": "needs_review",
+    "ai_reviewed": true,
+    "native_verified": false,
+    "notes": "Câu nguồn 他偶尔去电影院看电影 nói rõ mục đích đi xem phim. Bản Việt chỉ nói đến rạp chiếu phim; bản dịch ngược cũng thiếu 看电影. Đề xuất: Thỉnh thoảng anh ấy đến rạp xem phim."
+  },
+  "v_hsk25_1542": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1543": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1544": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1545": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1546": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1547": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1548": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1549": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1550": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1551": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1552": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1553": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1554": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1555": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1556": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1557": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1558": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1559": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1560": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1561": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1562": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1563": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1564": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1565": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1566": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1567": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1568": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1569": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1570": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1571": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1572": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1573": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1574": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1575": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1576": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1577": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1578": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1579": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1580": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1581": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1582": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1583": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1584": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1585": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1586": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1587": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1588": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_qingkuang_01": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1590": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1591": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1592": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1593": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1594": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1595": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1596": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1597": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1598": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1599": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1600": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1601": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1602": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1603": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1604": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1605": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1606": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1607": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1608": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1609": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1610": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1611": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1612": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1613": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_renwu_01": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1615": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1616": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1617": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1618": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1619": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1620": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1621": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1622": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1623": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1624": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1625": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1626": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1627": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1628": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1629": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1630": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1631": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1632": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1633": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1634": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1635": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1636": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1637": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1638": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1639": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1640": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1641": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1642": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1643": {
+    "status": "needs_review",
+    "ai_reviewed": true,
+    "native_verified": false,
+    "notes": "身份证 chỉ thẻ/giấy chứng minh danh tính cụ thể, không phải mọi giấy tờ tùy thân. Bản Việt làm rộng nghĩa; bản dịch ngược dùng 身份证件. Đề xuất: Đi tàu hỏa cần mang theo thẻ căn cước."
+  },
+  "v_hsk25_1644": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1645": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1646": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1647": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1648": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1649": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1650": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1651": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1652": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1653": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1654": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1655": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1656": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1657": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1658": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1659": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1660": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1661": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1662": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1663": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1664": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1665": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1666": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1667": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1668": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1669": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1670": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1671": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1672": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1673": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1674": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1675": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1676": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1677": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1678": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1679": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1680": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1681": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1682": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1683": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1684": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1685": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1686": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1687": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1688": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1689": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1690": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1691": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1692": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1693": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1694": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1695": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1696": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1697": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1698": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1699": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1700": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1701": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1702": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1703": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1704": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1705": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1706": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1707": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1708": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1709": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1710": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1711": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1712": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1713": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1714": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1715": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1716": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1717": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1718": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1719": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1720": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1721": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1722": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1723": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1724": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1725": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1726": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1727": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1728": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1729": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1730": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1731": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1732": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1733": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1734": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1735": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1736": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1737": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1738": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1739": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1740": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1741": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1742": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1743": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1744": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1745": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1746": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1747": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1748": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1749": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1750": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1751": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1752": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1753": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1754": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1755": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1756": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1757": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1758": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1759": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1760": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1761": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1762": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1763": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1764": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1765": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1766": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1767": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1768": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1769": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1770": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1771": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1772": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1773": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1774": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1775": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1776": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1777": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1778": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1779": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1780": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1781": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1782": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1783": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1784": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1785": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1786": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1787": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1788": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1789": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1790": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1791": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1792": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1793": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1794": {
+    "status": "needs_review",
+    "ai_reviewed": true,
+    "native_verified": false,
+    "notes": "鲜 trong câu canh cá diễn tả vị tươi ngon, vị umami tự nhiên, không nhất thiết ngọt. Bản Việt 'ngọt thanh' có thể khiến hiểu nhầm là vị ngọt; dịch ngược dùng 鲜甜. Đề xuất: Món canh cá này rất tươi ngon, có vị ngọt tự nhiên của cá."
+  },
+  "v_hsk25_1795": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1796": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1797": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1798": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1799": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1800": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1801": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1802": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1803": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1804": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1805": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1806": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1807": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1808": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1809": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1810": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1811": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1812": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1813": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1814": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1815": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1816": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1817": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1818": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1819": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1820": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1821": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1822": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1823": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1824": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1825": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1826": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1827": {
+    "status": "needs_review",
+    "ai_reviewed": true,
+    "native_verified": false,
+    "notes": "就 trong 他早上六点就醒了 mang sắc thái đã tỉnh sớm từ sáu giờ. Bản Việt và dịch ngược chỉ nói giờ tỉnh giấc, làm mất sắc thái sớm. Đề xuất: Mới sáu giờ sáng anh ấy đã tỉnh giấc."
+  },
+  "v_hsk25_1828": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1829": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1830": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1831": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1832": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1833": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1834": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1835": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1836": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1837": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1838": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1839": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1840": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1841": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1842": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1843": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1844": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1845": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1846": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1847": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1848": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1849": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1850": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1851": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1852": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1853": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1854": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1855": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1856": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1857": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1858": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1859": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1860": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1861": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1862": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1863": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1864": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1865": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1866": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1867": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1868": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1869": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1870": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1871": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1872": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1873": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1874": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1875": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1876": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1877": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1878": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1879": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1880": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1881": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1882": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1883": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1884": {
+    "status": "needs_review",
+    "ai_reviewed": true,
+    "native_verified": false,
+    "notes": "经理 thường là người quản lý/quản lý bộ phận; 'giám đốc' có thể chỉ chức vụ cao hơn tùy cơ quan. Bản dịch ngược vẫn chọn 经理 nhưng đối chiếu từ cần làm rõ. Đề xuất: Vấn đề này do người quản lý quyết định."
+  },
+  "v_hsk25_1885": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1886": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1887": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1888": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1889": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1890": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1891": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1892": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1893": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1894": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1895": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1896": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1897": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1898": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1899": {
+    "status": "needs_review",
+    "ai_reviewed": true,
+    "native_verified": false,
+    "notes": "预习课文 có nghĩa đọc hoặc học bài khóa trước khi lên lớp, không chỉ chuẩn bị chung. Bản Việt có thể hiểu là chuẩn bị tài liệu, mặc dù bản dịch ngược suy ra đúng 预习. Đề xuất: Trước giờ học, hãy đọc/học trước bài khóa."
+  },
+  "v_hsk25_1900": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1901": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1902": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1903": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1904": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1905": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1906": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1907": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1908": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1909": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1910": {
+    "status": "needs_review",
+    "ai_reviewed": true,
+    "native_verified": false,
+    "notes": "最好 là tốt nhất, thuận lợi nhất nói chung; đẹp nhất thu hẹp sang vẻ đẹp. Bản dịch ngược thành 最美. Đề xuất: Đây là tháng tốt nhất trong năm."
+  },
+  "v_hsk25_1911": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1912": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1913": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1914": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1915": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1916": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1917": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1918": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1919": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1920": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1921": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1922": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1923": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1924": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1925": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1926": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1927": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1928": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1929": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_zhengli_01": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1931": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1932": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1933": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1934": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1935": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1936": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1937": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1938": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1939": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1940": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1941": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1942": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1943": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1944": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1945": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1946": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1947": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1948": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1949": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1950": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1951": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1952": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1953": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1954": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_zhiliang_01": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1956": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1957": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1958": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1959": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1960": {
+    "status": "needs_review",
+    "ai_reviewed": true,
+    "native_verified": false,
+    "notes": "箱子 là hòm/thùng/hộp lớn hoặc va-li tùy ngữ cảnh, trong khi hộp thông thường khiến bản dịch ngược thành 盒子. Đề xuất: Chiếc thùng này nặng quá."
+  },
+  "v_hsk25_1961": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1962": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1963": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1964": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1965": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1966": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1967": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1968": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1969": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1970": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1971": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1972": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1973": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1974": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1975": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1976": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1977": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1978": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1979": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1980": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1981": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1982": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1983": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1984": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1985": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1986": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1987": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1988": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1989": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1990": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1991": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1992": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1993": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1994": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1995": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1996": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1997": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1998": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_1999": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  },
+  "v_hsk25_2000": {
+    "status": "semantic_match",
+    "ai_reviewed": true,
+    "native_verified": false
+  }
+}

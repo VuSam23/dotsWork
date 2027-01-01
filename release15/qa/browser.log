@@ -1,0 +1,5 @@
+PASS all routes 77 lessons, 641 linked D02, all 153 D05 and 52 D06 items
+PASS 390x844 light: D05 selection/read/self-draft, D06 correction/rewrite, hit targets, all 4 tabs, D02 blind/audio/hidden HOLD, legacy draft backup & no FSRS writes; 0 overflow/errors
+PASS 390x844 dark: D05 selection/read/self-draft, D06 correction/rewrite, hit targets, all 4 tabs, D02 blind/audio/hidden HOLD, legacy draft backup & no FSRS writes; 0 overflow/errors
+PASS 1280x800 light: D05 selection/read/self-draft, D06 correction/rewrite, hit targets, all 4 tabs, D02 blind/audio/hidden HOLD, legacy draft backup & no FSRS writes; 0 overflow/errors
+PASS 1280x800 dark: D05 selection/read/self-draft, D06 correction/rewrite, hit targets, all 4 tabs, D02 blind/audio/hidden HOLD, legacy draft backup & no FSRS writes; 0 overflow/errors

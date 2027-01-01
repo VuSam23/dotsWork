@@ -1,0 +1,6 @@
+browser 0
+course 0
+historical 1
+backup 1
+overnight 1
+ui 0

@@ -1,0 +1,800 @@
+{
+  "schema_version": "0.9.0",
+  "contract": "hanzi-lab-listening4-draft-v1",
+  "compatibility": "unverified_target_importer",
+  "pack_id": "ctx_shipment_008",
+  "topic": "Kho hàng: tiến độ giao hàng",
+  "level": "hsk30_4",
+  "steps": [
+    "blind_listening",
+    "show_hanzi",
+    "split_tokens",
+    "shadowing"
+  ],
+  "audio": {
+    "kind": "tts",
+    "source": "device zh-CN speech Synthesis",
+    "native_audio": false,
+    "audio_ref": null,
+    "timestamps": null
+  },
+  "items": [
+    {
+      "line_id": "ctx_shipment_008_l01",
+      "speaker": "A",
+      "zh": "今天的任务很多。首先检查商品的质量，其次检查数量。",
+      "vi": "Hôm nay nhiều nhiệm vụ. Trước hết kiểm tra chất lượng hàng hóa, tiếp đó xác nhận số lượng.",
+      "tokens": [
+        {
+          "t": "今天",
+          "p": "jīntiān",
+          "v_id": "v_hsk25_0094"
+        },
+        {
+          "t": "的",
+          "p": "de",
+          "v_id": "v_hsk25_0030"
+        },
+        {
+          "t": "任务",
+          "p": "rènwu",
+          "v_id": "v_renwu_01"
+        },
+        {
+          "t": "很",
+          "p": "hěn",
+          "v_id": "v_hsk25_0079"
+        },
+        {
+          "t": "多",
+          "p": "duō",
+          "v_id": "v_hsk25_0046"
+        },
+        {
+          "t": "。",
+          "p": "",
+          "v_id": null
+        },
+        {
+          "t": "首先",
+          "p": "shǒuxiān",
+          "v_id": "v_hsk25_1683"
+        },
+        {
+          "t": "检查",
+          "p": "jiǎnchá",
+          "v_id": "v_jiancha_01"
+        },
+        {
+          "t": "商品",
+          "p": "shāngpǐn",
+          "v_id": "v_hsk25_1630"
+        },
+        {
+          "t": "的",
+          "p": "de",
+          "v_id": "v_hsk25_0030"
+        },
+        {
+          "t": "质量",
+          "p": "zhìliàng",
+          "v_id": "v_zhiliang_01"
+        },
+        {
+          "t": "，",
+          "p": "",
+          "v_id": null
+        },
+        {
+          "t": "其次",
+          "p": "qícì",
+          "v_id": "v_hsk25_1567"
+        },
+        {
+          "t": "检查",
+          "p": "jiǎnchá",
+          "v_id": "v_jiancha_01"
+        },
+        {
+          "t": "数量",
+          "p": "shùliàng",
+          "v_id": "v_hsk25_1692"
+        },
+        {
+          "t": "。",
+          "p": "",
+          "v_id": null
+        }
+      ],
+      "phonetic_notes": "Đọc tự nhiên theo cụm ý; trợ từ nhẹ như 的、了、吗、吧 không nhấn giọng. Pinyin ghi đơn vị từ; chỗ có biến điệu thực tế theo ngữ cảnh.",
+      "vocab_ids": [
+        "v_hsk25_0094",
+        "v_hsk25_0030",
+        "v_renwu_01",
+        "v_hsk25_0079",
+        "v_hsk25_0046",
+        "v_hsk25_1683",
+        "v_jiancha_01",
+        "v_hsk25_1630",
+        "v_zhiliang_01",
+        "v_hsk25_1567",
+        "v_hsk25_1692"
+      ],
+      "grammar_ids": [
+        "g_hsk4_2025_p394_07"
+      ],
+      "timestamps": null,
+      "audio_ref": null
+    },
+    {
+      "line_id": "ctx_shipment_008_l02",
+      "speaker": "B",
+      "zh": "我们已经按照标准检查了，还有两件商品不合格。",
+      "vi": "Chúng tôi đã kiểm tra theo tiêu chuẩn, còn hai mặt hàng không đạt yêu cầu.",
+      "tokens": [
+        {
+          "t": "我们",
+          "p": "wǒmen",
+          "v_id": "v_hsk25_0222"
+        },
+        {
+          "t": "已经",
+          "p": "yǐjīng",
+          "v_id": "v_hsk25_0472"
+        },
+        {
+          "t": "按照",
+          "p": "ànzhào",
+          "v_id": "v_anzhao_01"
+        },
+        {
+          "t": "标准",
+          "p": "biāozhǔn",
+          "v_id": "v_biaozhun_01"
+        },
+        {
+          "t": "检查",
+          "p": "jiǎnchá",
+          "v_id": "v_jiancha_01"
+        },
+        {
+          "t": "了",
+          "p": "le",
+          "v_id": "v_hsk25_0108"
+        },
+        {
+          "t": "，",
+          "p": "",
+          "v_id": null
+        },
+        {
+          "t": "还",
+          "p": "hái",
+          "v_id": "v_hsk25_0067"
+        },
+        {
+          "t": "有",
+          "p": "yǒu",
+          "v_id": "v_hsk25_0263"
+        },
+        {
+          "t": "两",
+          "p": "liǎng",
+          "v_id": "v_hsk25_0111"
+        },
+        {
+          "t": "件",
+          "p": "jiàn",
+          "v_id": "v_hsk25_0089"
+        },
+        {
+          "t": "商品",
+          "p": "shāngpǐn",
+          "v_id": "v_hsk25_1630"
+        },
+        {
+          "t": "不",
+          "p": "bù",
+          "v_id": "v_hsk25_0013"
+        },
+        {
+          "t": "合格",
+          "p": "hégé",
+          "v_id": "v_hege_01"
+        },
+        {
+          "t": "。",
+          "p": "",
+          "v_id": null
+        }
+      ],
+      "phonetic_notes": "不 ghi thanh từ điển bù; khi đứng trước thanh 4 thường đọc bú. Đọc tự nhiên theo cụm ý; trợ từ nhẹ như 的、了、吗、吧 không nhấn giọng. Pinyin ghi đơn vị từ; chỗ có biến điệu thực tế theo ngữ cảnh.",
+      "vocab_ids": [
+        "v_hsk25_0222",
+        "v_hsk25_0472",
+        "v_anzhao_01",
+        "v_biaozhun_01",
+        "v_jiancha_01",
+        "v_hsk25_0108",
+        "v_hsk25_0067",
+        "v_hsk25_0263",
+        "v_hsk25_0111",
+        "v_hsk25_0089",
+        "v_hsk25_1630",
+        "v_hsk25_0013",
+        "v_hege_01"
+      ],
+      "grammar_ids": [
+        "g_hsk4_2025_p392_18"
+      ],
+      "timestamps": null,
+      "audio_ref": null
+    },
+    {
+      "line_id": "ctx_shipment_008_l03",
+      "speaker": "A",
+      "zh": "请联系负责人，及时说明情况，别让顾客等太久。",
+      "vi": "Hãy liên hệ người phụ trách, báo tình hình kịp thời, đừng để khách đợi lâu.",
+      "tokens": [
+        {
+          "t": "请",
+          "p": "qǐng",
+          "v_id": "v_hsk25_0165"
+        },
+        {
+          "t": "联系",
+          "p": "liánxì",
+          "v_id": "v_hsk25_1470"
+        },
+        {
+          "t": "负责人",
+          "p": "fùzérén",
+          "v_id": "v_hsk25_1216"
+        },
+        {
+          "t": "，",
+          "p": "",
+          "v_id": null
+        },
+        {
+          "t": "及时",
+          "p": "jíshí",
+          "v_id": "v_jishi_01"
+        },
+        {
+          "t": "说明",
+          "p": "shuōmíng",
+          "v_id": "v_hsk25_1700"
+        },
+        {
+          "t": "情况",
+          "p": "qíngkuàng",
+          "v_id": "v_qingkuang_01"
+        },
+        {
+          "t": "，",
+          "p": "",
+          "v_id": null
+        },
+        {
+          "t": "别",
+          "p": "bié",
+          "v_id": "v_hsk25_0311"
+        },
+        {
+          "t": "让",
+          "p": "ràng",
+          "v_id": "v_hsk25_0422"
+        },
+        {
+          "t": "顾客",
+          "p": "gùkè",
+          "v_id": "v_hsk25_1266"
+        },
+        {
+          "t": "等",
+          "p": "děng",
+          "v_id": "v_hsk25_0334"
+        },
+        {
+          "t": "太",
+          "p": "tài",
+          "v_id": "v_hsk25_0206"
+        },
+        {
+          "t": "久",
+          "p": "jiǔ",
+          "v_id": "v_hsk25_0719"
+        },
+        {
+          "t": "。",
+          "p": "",
+          "v_id": null
+        }
+      ],
+      "phonetic_notes": "Khi hai âm thanh 3 liền nhau, âm đầu thường chuyển thành thanh 2. Đọc tự nhiên theo cụm ý; trợ từ nhẹ như 的、了、吗、吧 không nhấn giọng. Pinyin ghi đơn vị từ; chỗ có biến điệu thực tế theo ngữ cảnh.",
+      "vocab_ids": [
+        "v_hsk25_0165",
+        "v_hsk25_1470",
+        "v_hsk25_1216",
+        "v_jishi_01",
+        "v_hsk25_1700",
+        "v_qingkuang_01",
+        "v_hsk25_0311",
+        "v_hsk25_0422",
+        "v_hsk25_1266",
+        "v_hsk25_0334",
+        "v_hsk25_0206",
+        "v_hsk25_0719"
+      ],
+      "grammar_ids": [],
+      "timestamps": null,
+      "audio_ref": null
+    },
+    {
+      "line_id": "ctx_shipment_008_l04",
+      "speaker": "B",
+      "zh": "我现在就打电话，并且把检查的结果发给他。",
+      "vi": "Tôi sẽ gọi điện ngay, đồng thời gửi kết quả kiểm tra cho anh ấy.",
+      "tokens": [
+        {
+          "t": "我",
+          "p": "wǒ",
+          "v_id": "v_hsk25_0221"
+        },
+        {
+          "t": "现在",
+          "p": "xiànzài",
+          "v_id": "v_hsk25_0232"
+        },
+        {
+          "t": "就",
+          "p": "jiù",
+          "v_id": "v_hsk25_0376"
+        },
+        {
+          "t": "打电话",
+          "p": "dǎdiànhuà",
+          "v_id": "v_hsk25_0024"
+        },
+        {
+          "t": "，",
+          "p": "",
+          "v_id": null
+        },
+        {
+          "t": "并且",
+          "p": "bìngqiě",
+          "v_id": "v_hsk25_1040"
+        },
+        {
+          "t": "把",
+          "p": "bǎ",
+          "v_id": "v_hsk25_0506"
+        },
+        {
+          "t": "检查",
+          "p": "jiǎnchá",
+          "v_id": "v_jiancha_01"
+        },
+        {
+          "t": "的",
+          "p": "de",
+          "v_id": "v_hsk25_0030"
+        },
+        {
+          "t": "结果",
+          "p": "jiéguǒ",
+          "v_id": "v_hsk25_1382"
+        },
+        {
+          "t": "发",
+          "p": "fā",
+          "v_id": "v_hsk25_0614"
+        },
+        {
+          "t": "给",
+          "p": "gěi",
+          "v_id": "v_hsk25_0061"
+        },
+        {
+          "t": "他",
+          "p": "tā",
+          "v_id": "v_hsk25_0200"
+        },
+        {
+          "t": "。",
+          "p": "",
+          "v_id": null
+        }
+      ],
+      "phonetic_notes": "Khi hai âm thanh 3 liền nhau, âm đầu thường chuyển thành thanh 2. Đọc tự nhiên theo cụm ý; trợ từ nhẹ như 的、了、吗、吧 không nhấn giọng. Pinyin ghi đơn vị từ; chỗ có biến điệu thực tế theo ngữ cảnh.",
+      "vocab_ids": [
+        "v_hsk25_0221",
+        "v_hsk25_0232",
+        "v_hsk25_0376",
+        "v_hsk25_0024",
+        "v_hsk25_1040",
+        "v_hsk25_0506",
+        "v_jiancha_01",
+        "v_hsk25_0030",
+        "v_hsk25_1382",
+        "v_hsk25_0614",
+        "v_hsk25_0061",
+        "v_hsk25_0200"
+      ],
+      "grammar_ids": [
+        "g_hsk4_2025_p394_12"
+      ],
+      "timestamps": null,
+      "audio_ref": null
+    },
+    {
+      "line_id": "ctx_shipment_008_l05",
+      "speaker": "A",
+      "zh": "另外，下午三点以前要完成准备，否则赶不上今天的车。",
+      "vi": "Ngoài ra, phải chuẩn bị xong trước ba giờ chiều, nếu không sẽ lỡ chuyến xe hôm nay.",
+      "tokens": [
+        {
+          "t": "另外",
+          "p": "lìngwài",
+          "v_id": "v_hsk25_1481"
+        },
+        {
+          "t": "，",
+          "p": "",
+          "v_id": null
+        },
+        {
+          "t": "下午",
+          "p": "xiàwǔ",
+          "v_id": "v_hsk25_0230"
+        },
+        {
+          "t": "三",
+          "p": "sān",
+          "v_id": "v_hsk25_0173"
+        },
+        {
+          "t": "点",
+          "p": "diǎn",
+          "v_id": "v_hsk25_0033"
+        },
+        {
+          "t": "以前",
+          "p": "yǐqián",
+          "v_id": "v_hsk25_0927"
+        },
+        {
+          "t": "要",
+          "p": "yào",
+          "v_id": "v_hsk25_0252"
+        },
+        {
+          "t": "完成",
+          "p": "wánchéng",
+          "v_id": "v_hsk25_0868"
+        },
+        {
+          "t": "准备",
+          "p": "zhǔnbèi",
+          "v_id": "v_hsk25_0493"
+        },
+        {
+          "t": "，",
+          "p": "",
+          "v_id": null
+        },
+        {
+          "t": "否则",
+          "p": "fǒuzé",
+          "v_id": "v_hsk25_1206"
+        },
+        {
+          "t": "赶不上",
+          "p": "gǎnbushàng",
+          "v_id": null
+        },
+        {
+          "t": "今天",
+          "p": "jīntiān",
+          "v_id": "v_hsk25_0094"
+        },
+        {
+          "t": "的",
+          "p": "de",
+          "v_id": "v_hsk25_0030"
+        },
+        {
+          "t": "车",
+          "p": "chē",
+          "v_id": "v_hsk25_0020"
+        },
+        {
+          "t": "。",
+          "p": "",
+          "v_id": null
+        }
+      ],
+      "phonetic_notes": "Khi hai âm thanh 3 liền nhau, âm đầu thường chuyển thành thanh 2. Đọc tự nhiên theo cụm ý; trợ từ nhẹ như 的、了、吗、吧 không nhấn giọng. Pinyin ghi đơn vị từ; chỗ có biến điệu thực tế theo ngữ cảnh.",
+      "vocab_ids": [
+        "v_hsk25_1481",
+        "v_hsk25_0230",
+        "v_hsk25_0173",
+        "v_hsk25_0033",
+        "v_hsk25_0927",
+        "v_hsk25_0252",
+        "v_hsk25_0868",
+        "v_hsk25_0493",
+        "v_hsk25_1206",
+        "v_hsk25_0094",
+        "v_hsk25_0030",
+        "v_hsk25_0020"
+      ],
+      "grammar_ids": [
+        "g_hsk4_2025_p394_19"
+      ],
+      "timestamps": null,
+      "audio_ref": null
+    },
+    {
+      "line_id": "ctx_shipment_008_l06",
+      "speaker": "B",
+      "zh": "没有问题。我会提前准备好需要的材料。",
+      "vi": "Không có vấn đề gì. Tôi sẽ chuẩn bị trước nguyên liệu cần dùng.",
+      "tokens": [
+        {
+          "t": "没有",
+          "p": "méiyǒu",
+          "v_id": "v_hsk25_0122"
+        },
+        {
+          "t": "问题",
+          "p": "wèntí",
+          "v_id": "v_hsk25_0220"
+        },
+        {
+          "t": "。",
+          "p": "",
+          "v_id": null
+        },
+        {
+          "t": "我",
+          "p": "wǒ",
+          "v_id": "v_hsk25_0221"
+        },
+        {
+          "t": "会",
+          "p": "huì",
+          "v_id": "v_hsk25_0082"
+        },
+        {
+          "t": "提前",
+          "p": "tíqián",
+          "v_id": "v_hsk25_1730"
+        },
+        {
+          "t": "准备",
+          "p": "zhǔnbèi",
+          "v_id": "v_hsk25_0493"
+        },
+        {
+          "t": "好",
+          "p": "hǎo",
+          "v_id": "v_hsk25_0071"
+        },
+        {
+          "t": "需要",
+          "p": "xūyào",
+          "v_id": "v_hsk25_0912"
+        },
+        {
+          "t": "的",
+          "p": "de",
+          "v_id": "v_hsk25_0030"
+        },
+        {
+          "t": "材料",
+          "p": "cáiliào",
+          "v_id": "v_hsk25_1061"
+        },
+        {
+          "t": "。",
+          "p": "",
+          "v_id": null
+        }
+      ],
+      "phonetic_notes": "Khi hai âm thanh 3 liền nhau, âm đầu thường chuyển thành thanh 2. Đọc tự nhiên theo cụm ý; trợ từ nhẹ như 的、了、吗、吧 không nhấn giọng. Pinyin ghi đơn vị từ; chỗ có biến điệu thực tế theo ngữ cảnh.",
+      "vocab_ids": [
+        "v_hsk25_0122",
+        "v_hsk25_0220",
+        "v_hsk25_0221",
+        "v_hsk25_0082",
+        "v_hsk25_1730",
+        "v_hsk25_0493",
+        "v_hsk25_0071",
+        "v_hsk25_0912",
+        "v_hsk25_0030",
+        "v_hsk25_1061"
+      ],
+      "grammar_ids": [],
+      "timestamps": null,
+      "audio_ref": null
+    },
+    {
+      "line_id": "ctx_shipment_008_l07",
+      "speaker": "A",
+      "zh": "大家互相帮助，遇到问题要及时交流。",
+      "vi": "Mọi người giúp đỡ lẫn nhau; gặp vấn đề thì trao đổi kịp thời.",
+      "tokens": [
+        {
+          "t": "大家",
+          "p": "dàjiā",
+          "v_id": "v_hsk25_0026"
+        },
+        {
+          "t": "互相",
+          "p": "hùxiāng",
+          "v_id": "v_hsk25_1301"
+        },
+        {
+          "t": "帮助",
+          "p": "bāngzhù",
+          "v_id": "v_hsk25_0514"
+        },
+        {
+          "t": "，",
+          "p": "",
+          "v_id": null
+        },
+        {
+          "t": "遇到",
+          "p": "yùdào",
+          "v_id": "v_hsk25_0953"
+        },
+        {
+          "t": "问题",
+          "p": "wèntí",
+          "v_id": "v_hsk25_0220"
+        },
+        {
+          "t": "要",
+          "p": "yào",
+          "v_id": "v_hsk25_0252"
+        },
+        {
+          "t": "及时",
+          "p": "jíshí",
+          "v_id": "v_jishi_01"
+        },
+        {
+          "t": "交流",
+          "p": "jiāoliú",
+          "v_id": "v_jiaoliu_01"
+        },
+        {
+          "t": "。",
+          "p": "",
+          "v_id": null
+        }
+      ],
+      "phonetic_notes": "Đọc tự nhiên theo cụm ý; trợ từ nhẹ như 的、了、吗、吧 không nhấn giọng. Pinyin ghi đơn vị từ; chỗ có biến điệu thực tế theo ngữ cảnh.",
+      "vocab_ids": [
+        "v_hsk25_0026",
+        "v_hsk25_1301",
+        "v_hsk25_0514",
+        "v_hsk25_0953",
+        "v_hsk25_0220",
+        "v_hsk25_0252",
+        "v_jishi_01",
+        "v_jiaoliu_01"
+      ],
+      "grammar_ids": [
+        "g_hsk4_2025_p392_10"
+      ],
+      "timestamps": null,
+      "audio_ref": null
+    },
+    {
+      "line_id": "ctx_shipment_008_l08",
+      "speaker": "B",
+      "zh": "好的，我们保证按时完成任务。",
+      "vi": "Được, chúng tôi bảo đảm hoàn thành nhiệm vụ đúng hạn.",
+      "tokens": [
+        {
+          "t": "好",
+          "p": "hǎo",
+          "v_id": "v_hsk25_0071"
+        },
+        {
+          "t": "的",
+          "p": "de",
+          "v_id": "v_hsk25_0030"
+        },
+        {
+          "t": "，",
+          "p": "",
+          "v_id": null
+        },
+        {
+          "t": "我们",
+          "p": "wǒmen",
+          "v_id": "v_hsk25_0222"
+        },
+        {
+          "t": "保证",
+          "p": "bǎozhèng",
+          "v_id": "v_hsk25_1015"
+        },
+        {
+          "t": "按时",
+          "p": "ànshí",
+          "v_id": "v_anshi_01"
+        },
+        {
+          "t": "完成",
+          "p": "wánchéng",
+          "v_id": "v_hsk25_0868"
+        },
+        {
+          "t": "任务",
+          "p": "rènwu",
+          "v_id": "v_renwu_01"
+        },
+        {
+          "t": "。",
+          "p": "",
+          "v_id": null
+        }
+      ],
+      "phonetic_notes": "Đọc tự nhiên theo cụm ý; trợ từ nhẹ như 的、了、吗、吧 không nhấn giọng. Pinyin ghi đơn vị từ; chỗ có biến điệu thực tế theo ngữ cảnh.",
+      "vocab_ids": [
+        "v_hsk25_0071",
+        "v_hsk25_0030",
+        "v_hsk25_0222",
+        "v_hsk25_1015",
+        "v_anshi_01",
+        "v_hsk25_0868",
+        "v_renwu_01"
+      ],
+      "grammar_ids": [
+        "g_hsk4_2025_p392_08"
+      ],
+      "timestamps": null,
+      "audio_ref": null
+    }
+  ],
+  "speaking": {
+    "prompt_vi": "Bạn là nhân viên kho. Hãy báo cáo thứ tự công việc, tình trạng hàng không đạt chuẩn, phương án và thời hạn giao hàng.",
+    "required_phrases": [
+      {
+        "zh": "首先……其次……",
+        "vi": "Trước hết… tiếp đó…"
+      },
+      {
+        "zh": "质量",
+        "vi": "Chất lượng"
+      },
+      {
+        "zh": "不合格",
+        "vi": "Không đạt chuẩn"
+      },
+      {
+        "zh": "及时联系",
+        "vi": "Liên hệ kịp thời"
+      },
+      {
+        "zh": "按时完成",
+        "vi": "Hoàn thành đúng hạn"
+      }
+    ],
+    "model_zh": "今天的任务比较多。首先，我们要按照标准检查商品的质量，其次要检查数量。目前有两件商品不合格，我会及时联系负责人，说明实际情况。下午还要准备好其他商品，大家互相帮助。我会按照计划完成自己的工作，保证今天按时交货。",
+    "model_vi": "Hôm nay nhiệm vụ khá nhiều. Trước hết chúng tôi kiểm tra chất lượng hàng theo tiêu chuẩn, sau đó kiểm tra số lượng. Hiện có hai mặt hàng không đạt yêu cầu; tôi sẽ kịp thời liên hệ người phụ trách và báo tình hình thực tế. Chiều còn chuẩn bị các mặt hàng khác, mọi người hỗ trợ nhau. Tôi sẽ hoàn thành công việc theo kế hoạch, bảo đảm giao hàng đúng giờ hôm nay.",
+    "duration_seconds": [
+      45,
+      60
+    ],
+    "assessment": "Tự nói: đủ ý chính, dùng đúng cụm từ và ngữ pháp mục tiêu, nói rõ ràng; câu mẫu là tài liệu tham khảo do AI biên soạn, không yêu cầu học thuộc."
+  },
+  "native_reviewed": false
+}

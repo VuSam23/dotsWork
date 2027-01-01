@@ -1,0 +1,22 @@
+{
+  "schema": "hanzi-lab-D06-qa-overlay-v1",
+  "source_commit": "d5cd71cc911fd1cfbdbba7094244552336400679",
+  "source_json_sha256": "9f02b68095ab6453868a41750b130c401c17c15395c59695b3176c0539ac8ab8",
+  "source_tsv_sha256": "119cc9466a4aa8eb71242d4e404deb5c9caa263bd793b5f37547aa9b79dfe1cc",
+  "status": "AI_draft_only_not_applied",
+  "patches": [
+    {
+      "queue_id": "Q-002",
+      "ref_id": "D06-BURU-03",
+      "grammar_id": "g_hsk4_2025_p394_01",
+      "source_pattern": "A不如B（+形容词）",
+      "field": "wrong_gloss_vi",
+      "before": "Cách phối hợp 很 trong mẫu so sánh này không tự nhiên.",
+      "after": "Cách dùng phó từ chỉ mức độ tuyệt đối ngay trước tính từ trong mẫu so sánh này không tự nhiên.",
+      "reference_zh": "很",
+      "rationale_vi": "Chỉ diễn đạt bằng tiếng Việt: phó từ 很 chỉ mức độ tuyệt đối trong ngữ cảnh này; không khẳng định mọi phó từ mức độ đều bị cấm trong các mẫu so sánh. Giữ nguyên câu và phần giải thích gốc.",
+      "native_reviewer": "",
+      "native_reviewed": false
+    }
+  ]
+}

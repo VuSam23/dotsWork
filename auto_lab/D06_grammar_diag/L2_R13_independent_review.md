@@ -1,0 +1,110 @@
+# Rà độc lập & nhập kho tư liệu Luồng 2 — snapshot R13 (01/01/2027)
+
+## Phạm vi
+- Snapshot bất biến R13 5283163772008c7a15f2aefe2051f9d85996c661, ZIP v13 SHA-256 2e61de1e11d2afc2294739259989790d7c10da38e5ec0f721884988641a6d48a; đối chiếu mốc aeb0f9b đã nhập main 56aeb9d, main thực c7fa6e347d734b9cdacbf6e6a1535175bfe32e60 (Site22 v1.4.7). Không đọc hoặc sửa worktree auto-depth đang tiến vòng tiếp.
+- Mẫu ngẫu nhiên Python seed 202701011742, mỗi nhóm D05 lấy 1/3 câu từ 52 nhóm, mỗi 1 chẩn đoán từ 5 nhóm D06 gốc. 57 mẫu/208 mục câu luyện+chẩn đoán+viết lại = 27,4%. Bao phủ mọi nhóm D05 và 5 nhóm D06 gốc, 3 chủ đề. Đọc AI 100% 32 mục mới ở 8 thẻ G001–G008 + hai patch Q001/Q002. Q001 đã nằm trong mẫu nên tổng 90 ID phân biệt. Không tuyên bố đã native review.
+- D05 52 nhóm/112 HSK4 IDs/156 câu/52 đề tự đặt giữ nguồn; D06 39 chẩn đoán,13 đề viết lại; 18 thẻ liên quan (17/53 chưa có trọng tâm trực tiếp +1 có focus); runtime 53 gap giữ nguyên. Chọn lọc 24 chẩn đoán, 8 rewrite mới; 2 patch D06 pure VI, 4 patch D05 lưu riêng. 84 PASS, 6 FIXED, 0 HOLD/REJECT trong phạm vi kiểm; các mục còn lại chỉ là dữ liệu AI đã lưu từ đợt trước, không tự chấm PASS toàn bộ.
+- D05 full overlap so lại 657 D02 ID: 36/52 nhóm có overlap, 49 ID từ chung, 27 nhóm cần mở rộng cờ. 0 câu trùng chính xác với 1.312 câu D02 hiện public; overlap chỉ là từ chung, không phải lỗi trùng câu. Mapping mới tách riêng, không sửa nguồn cũ.
+- D05 ba câu có thể có phương án khác hợp lý hoặc thiếu bối cảnh: B01-015-C02 (降低次数), B02-015-C02 (任务), B02-023-C01 (收费); biên soạn lại câu để bối cảnh xác định nghĩa và cách dùng; B01-017-C01 tên ngữ cảnh lệch thời điểm tàu đã rời, sửa tên. Các bản sửa được ghi before/after/rationale trong JSON/TSV tách rời. Câu mới nghe chờ edge-tts, không MP3 giả.
+- Câu ngữ pháp sai do lệch ý định (phạm vi phủ định, đảo vai, quan hệ hai chiều) không được diễn giải là sai ngữ pháp mọi ngữ cảnh. Rubric tự đối chiếu, chấp nhận câu tương đương; không chấm cứng.
+- Giữ nguyên source gốc D05/D06 và nhãn native_reviewed:false, không log học thật, không UI, không dist, không sửa FSRS/localStorage/MP3/D02/baseline. Các patch chỉ là kho tư liệu; chưa tích hợp runtime.
+
+## Mẫu đã rà (old source; FIXED qua lớp đề xuất)
+- D05-B01-001-C03 | PASS AI
+- D05-B01-002-C03 | PASS AI
+- D05-B01-003-C02 | PASS AI
+- D05-B01-004-C02 | PASS AI
+- D05-B01-005-C03 | PASS AI
+- D05-B01-006-C03 | PASS AI
+- D05-B01-007-C01 | PASS AI
+- D05-B01-008-C01 | PASS AI
+- D05-B01-009-C01 | PASS AI
+- D05-B01-010-C02 | PASS AI
+- D05-B01-011-C02 | PASS AI
+- D05-B01-012-C01 | PASS AI
+- D05-B01-013-C01 | PASS AI
+- D05-B01-014-C01 | PASS AI
+- D05-B01-015-C02 | FIXED
+- D05-B01-016-C01 | PASS AI
+- D05-B01-017-C01 | FIXED
+- D05-B01-018-C03 | PASS AI
+- D05-B01-019-C03 | PASS AI
+- D05-B01-020-C01 | PASS AI
+- D05-B01-021-C03 | PASS AI
+- D05-B01-022-C02 | PASS AI
+- D05-B01-023-C03 | PASS AI
+- D05-B01-024-C01 | PASS AI
+- D05-B01-025-C02 | PASS AI
+- D05-B01-026-C01 | PASS AI
+- D05-B02-001-C03 | PASS AI
+- D05-B02-002-C03 | PASS AI
+- D05-B02-003-C01 | PASS AI
+- D05-B02-004-C03 | PASS AI
+- D05-B02-005-C02 | PASS AI
+- D05-B02-006-C03 | PASS AI
+- D05-B02-007-C01 | PASS AI
+- D05-B02-008-C03 | PASS AI
+- D05-B02-009-C01 | PASS AI
+- D05-B02-010-C02 | PASS AI
+- D05-B02-011-C01 | PASS AI
+- D05-B02-012-C03 | PASS AI
+- D05-B02-013-C01 | PASS AI
+- D05-B02-014-C02 | PASS AI
+- D05-B02-015-C02 | FIXED
+- D05-B02-016-C02 | PASS AI
+- D05-B02-017-C01 | PASS AI
+- D05-B02-018-C01 | PASS AI
+- D05-B02-019-C03 | PASS AI
+- D05-B02-020-C01 | PASS AI
+- D05-B02-021-C01 | PASS AI
+- D05-B02-022-C01 | PASS AI
+- D05-B02-023-C01 | FIXED
+- D05-B02-024-C01 | PASS AI
+- D05-B02-025-C02 | PASS AI
+- D05-B02-026-C02 | PASS AI
+- D06-BA-01 | PASS AI
+- D06-BEI-03 | PASS AI
+- D06-JIANYU-01 | FIXED Q001 (pure VI)
+- D06-BURU-02 | PASS AI
+- D06-DOUBLE_NEG-03 | PASS AI
+- D06-BURU-03 | FIXED Q002 (pure VI)
+
+## 32 mục mới đã rà 100%
+- D06-G001-D01 | PASS AI | 小李敢在会上提出不同的意见。 | Xiǎo Lǐ gǎn zài huì shàng tíchū bùtóng de yìjiàn. | Tiểu Lý dám nêu ý kiến khác trong cuộc họp.
+- D06-G001-D02 | PASS AI | 她怕说错，所以不敢回答问题。 | Tā pà shuō cuò, suǒyǐ bù gǎn huídá wèntí. | Cô ấy sợ nói sai nên không dám trả lời câu hỏi.
+- D06-G001-D03 | PASS AI | 我现在敢给客户打电话了。 | Wǒ xiànzài gǎn gěi kèhù dǎ diànhuà le. | Bây giờ tôi đã dám gọi điện cho khách hàng rồi.
+- D06-G001-R01 | PASS AI | 我还不敢在大家面前用汉语发言，但想试试。 | Wǒ hái bù gǎn zài dàjiā miànqián yòng Hànyǔ fāyán, dàn xiǎng shìshi. | Tôi vẫn chưa dám phát biểu bằng tiếng Trung trước mọi người, nhưng muốn thử một chút.
+- D06-G002-D01 | PASS AI | 请给我两打铅笔，一共二十四支。 | Qǐng gěi wǒ liǎng dá qiānbǐ, yígòng èrshísì zhī. | Cho tôi hai tá bút chì, tổng cộng hai mươi bốn chiếc.
+- D06-G002-D02 | PASS AI | 厂门口种了两棵树，车间新装了一台机器。 | Chǎng ménkǒu zhòng le liǎng kē shù, chējiān xīn zhuāng le yì tái jīqì. | Ở cổng nhà máy đã trồng hai cây, trong xưởng vừa lắp một máy.
+- D06-G002-D03 | PASS AI | 客厅墙上挂着两幅风景画。 | Kètīng qiáng shàng guàzhe liǎng fú fēngjǐnghuà. | Trên tường phòng khách treo hai bức tranh phong cảnh.
+- D06-G002-R01 | PASS AI | 我想买两袋米，每袋五公斤。 | Wǒ xiǎng mǎi liǎng dài mǐ, měi dài wǔ gōngjīn. | Tôi muốn mua hai túi gạo, mỗi túi năm ki-lô-gam.
+- D06-G003-D01 | PASS AI | 他从公交车站一路跑过来，跑得一脸汗。 | Tā cóng gōngjiāochē zhàn yílù pǎo guòlái, pǎo de yì liǎn hàn. | Anh ấy chạy một mạch từ trạm xe buýt đến đây, mặt đầy mồ hôi.
+- D06-G003-D02 | PASS AI | 修完机器，他弄得一手油。 | Xiū wán jīqì, tā nòng de yì shǒu yóu. | Sửa máy xong, tay anh ấy dính đầy dầu.
+- D06-G003-D03 | PASS AI | 过年那天，家里一屋子人，桌上摆着一桌子菜。 | Guònián nà tiān, jiālǐ yì wūzi rén, zhuō shàng bǎizhe yì zhuōzi cài. | Ngày Tết, trong nhà đông kín người, trên bàn bày đầy món ăn.
+- D06-G003-R01 | PASS AI | 我带来了一盒饼干，大家分着吃吧。 | Wǒ dàilái le yì hé bǐnggān, dàjiā fēnzhe chī ba. | Tôi mang một hộp bánh quy đến, mọi người chia nhau ăn nhé.
+- D06-G004-D01 | PASS AI | 我们昨晚在体育馆看了一场篮球比赛。 | Wǒmen zuówǎn zài tǐyùguǎn kàn le yì chǎng lánqiú bǐsài. | Tối qua chúng tôi xem một trận bóng rổ ở nhà thi đấu.
+- D06-G004-D02 | PASS AI | 昨天他请我们吃了一顿饭，庆祝任务完成。 | Zuótiān tā qǐng wǒmen chī le yí dùn fàn, qìngzhù rènwu wánchéng. | Hôm qua anh ấy mời chúng tôi ăn một bữa để ăn mừng đã hoàn thành công việc.
+- D06-G004-D03 | PASS AI | 为了盖章，我上午跑了两趟银行。 | Wèile gàizhāng, wǒ shàngwǔ pǎo le liǎng tàng yínháng. | Để đóng dấu, sáng nay tôi đã đi ngân hàng hai chuyến.
+- D06-G004-R01 | PASS AI | 昨天我忘了核对数量，被主管骂了一顿。 | Zuótiān wǒ wàng le héduì shùliàng, bèi zhǔguǎn mà le yí dùn. | Hôm qua tôi quên đối chiếu số lượng, nên bị quản lý mắng một trận.
+- D06-G005-D01 | PASS AI | 我从来没迟到过，每天都按时到公司。 | Wǒ cónglái méi chídào guo, měitiān dōu ànshí dào gōngsī. | Tôi chưa từng đi muộn, ngày nào cũng đến công ty đúng giờ.
+- D06-G005-D02 | PASS AI | 报告已提交，请查收。 | Bàogào yǐ tíjiāo, qǐng cháshōu. | Báo cáo đã được nộp, xin vui lòng kiểm tra.
+- D06-G005-D03 | PASS AI | 会议本来十点开始，我忽然发现改成了九点，就赶紧去了会议室。 | Huìyì běnlái shí diǎn kāishǐ, wǒ hūrán fāxiàn gǎi chéng le jiǔ diǎn, jiù gǎnjǐn qù le huìyìshì. | Cuộc họp vốn bắt đầu lúc mười giờ, tôi chợt phát hiện đã đổi sang chín giờ nên vội đến phòng họp.
+- D06-G005-R01 | PASS AI | 新设备将于下周一开始试运行，请按时到车间。 | Xīn shèbèi jiāng yú xià zhōuyī kāishǐ shìyùnxíng, qǐng ànshí dào chējiān. | Máy mới sẽ bắt đầu chạy thử vào thứ hai tuần sau. Vui lòng đến xưởng đúng giờ.
+- D06-G006-D01 | PASS AI | 对不起，我不是故意把你的杯子碰倒的。 | Duìbuqǐ, wǒ bú shì gùyì bǎ nǐ de bēizi pèngdǎo de. | Xin lỗi, tôi không cố ý làm đổ cốc của bạn.
+- D06-G006-D02 | PASS AI | 小王和小张互相提醒，别漏掉最后一个步骤。 | Xiǎo Wáng hé Xiǎo Zhāng hùxiāng tíxǐng, bié lòudiào zuìhòu yí ge bùzhòu. | Tiểu Vương và Tiểu Trương nhắc nhở nhau đừng bỏ sót bước cuối cùng.
+- D06-G006-D03 | PASS AI | 昨天沟通时，我们和客户相互误解了对方的意思。 | Zuótiān gōutōng shí, wǒmen hé kèhù xiānghù wùjiě le duìfāng de yìsi. | Hôm qua khi trao đổi, chúng tôi và khách hàng đã hiểu lầm nhau.
+- D06-G006-R01 | PASS AI | 遇到问题时，两个班的员工应该互相帮助，不要故意隐瞒问题。 | Yùdào wèntí shí, liǎng ge bān de yuángōng yīnggāi hùxiāng bāngzhù, bú yào gùyì yǐnmán wèntí. | Khi gặp vấn đề, nhân viên hai ca nên giúp đỡ nhau, đừng cố tình che giấu vấn đề.
+- D06-G007-D01 | PASS AI | 我以为今天会下雨，天气却很好。 | Wǒ yǐwéi jīntiān huì xiàyǔ, tiānqì què hěn hǎo. | Tôi tưởng hôm nay trời sẽ mưa, vậy mà thời tiết lại rất đẹp.
+- D06-G007-D02 | PASS AI | 这台机器很旧，却运行得很稳定。 | Zhè tái jīqì hěn jiù, què yùnxíng de hěn wěndìng. | Chiếc máy này rất cũ, vậy mà hoạt động rất ổn định.
+- D06-G007-D03 | PASS AI | 我原以为这批货过不了检查，结果却通过了检查。 | Wǒ yuán yǐwéi zhè pī huò guò bu liǎo jiǎnchá, jiéguǒ què tōngguò le jiǎnchá. | Tôi vốn tưởng lô hàng này không qua được kiểm tra, vậy mà kết quả lại qua được.
+- D06-G007-R01 | PASS AI | 他明天要上早班，到现在却还没睡。 | Tā míngtiān yào shàng zǎobān, dào xiànzài què hái méi shuì. | Ngày mai anh ấy phải vào ca sớm, vậy mà đến giờ này vẫn chưa ngủ.
+- D06-G008-D01 | PASS AI | 请先检查零件，并把结果记录下来。 | Qǐng xiān jiǎnchá língjiàn, bìng bǎ jiéguǒ jìlù xiàlái. | Hãy kiểm tra linh kiện trước rồi ghi lại kết quả.
+- D06-G008-D02 | PASS AI | 这份说明简短而清楚。 | Zhè fèn shuōmíng jiǎnduǎn ér qīngchu. | Bản hướng dẫn này ngắn gọn và rõ ràng.
+- D06-G008-D03 | PASS AI | 我们要同时考虑质量与安全。 | Wǒmen yào tóngshí kǎolǜ zhìliàng yǔ ānquán. | Chúng ta cần đồng thời cân nhắc chất lượng và an toàn.
+- D06-G008-R01 | PASS AI | 请确认质量与安全方面的要求，并记录检查结果。 | Qǐng quèrèn zhìliàng yǔ ānquán fāngmiàn de yāoqiú, bìng jìlù jiǎnchá jiéguǒ. | Hãy xác nhận các yêu cầu về chất lượng và an toàn, đồng thời ghi lại kết quả kiểm tra.
+
+## Kiểm thử
+- Cả 5 validator gốc: D05 batch01/batch02, D06 base/queue/QA đều PASS trước và sau trên clone riêng pinned đúng source. 7+7+13+12+11 fixture âm bị chặn; không đổi validator đã tồn tại. Validator mới trên main kiểm nguồn và ID hiện tại, xác minh JSON/TSV, patch chính xác, không trùng D02, 4 fixture âm; PASS.
+- Hồi quy trước/sau: 46/47 mỗi lượt, duy nhất v14/preserve.py báo P1 MP3 bài 60 đã được chủ duyệt. Đối chiếu độc lập 512 fingerprint, chỉ file dist/audio/ctx_x_film_radio_011_l03.mp3 khác đúng SHA c3300cec72d7f0154d34cef94c6a6a6850e3bcae75e9e7e27d8c2d911ab7734d (baseline 2e3ee617e405a524d2beedd6c2feb5d07463782039602df1e7a086b733156768). Raw logs trong L2_R13_qa. Không sửa baseline/test cũ.
+- Main dist và tất cả dữ liệu runtime, FSRS, MP3 giữ byte-identical; không cần publish hoặc test browser thay đổi runtime vì không có thay đổi runtime.
+- Kết luận: chỉ nhập 32 mục mới +6 patch tách riêng và bảng đối chiếu 52 nhóm overlap (27 mở rộng) vào kho tư liệu main để tiếp tục người bản ngữ rà. Không có mục yêu cầu chủ dự án quyết định ngay. D05/D06 đều chưa có audio, chưa tích hợp giao diện.

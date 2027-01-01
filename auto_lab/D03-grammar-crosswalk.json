@@ -1,0 +1,2322 @@
+{
+  "schema": "hanzi-lab-D03-grammar-crosswalk-v1",
+  "round": 26,
+  "sources": {
+    "official_pdf": {
+      "url": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf",
+      "sha256": "d8b6646599bc9a0c9616a4cb06d4b37461f8792f70a3171016d00fcd8eda09ad",
+      "published": "2025-11",
+      "implementation": "2026-07",
+      "printed_pages": [
+        392,
+        393,
+        394
+      ],
+      "pdf_pages_1based": [
+        395,
+        396,
+        397
+      ]
+    },
+    "lookup": {
+      "repo": "https://github.com/ofou/hsk",
+      "commit": "14d4612ed99766f1385bd49730aabf8a96dc145f",
+      "path": "语法.csv",
+      "url": "https://raw.githubusercontent.com/ofou/hsk/14d4612ed99766f1385bd49730aabf8a96dc145f/%E8%AF%AD%E6%B3%95.csv",
+      "sha256": "8b30726950dae39114e3d59b0e7e28dfeb80e000fa06faf4aabab8e37dc6e6b1",
+      "level": "四级",
+      "rows": 95,
+      "ids": [
+        245,
+        339
+      ]
+    },
+    "app": {
+      "catalog": "dist/catalog.js",
+      "source_crosswalk": "v05/grammar_crosswalk.json",
+      "catalog_sha256": "6be051f6f6de2b9a84c6a77bffea7955f04ee276c9ed1ac64ad28aa2d663f58b"
+    }
+  },
+  "native_reviewed": false,
+  "status": "data_only_reference_not_applied",
+  "stats": {
+    "app_cards": 94,
+    "lookup_rows": 95,
+    "official_rows_text_verified": 95,
+    "relation_counts": {
+      "match_normalized_title": 70,
+      "renamed_or_abbreviated": 23,
+      "merged_two_lookup_rows": 1
+    },
+    "missing_lookup_ids": [],
+    "duplicate_lookup_ids": [],
+    "duplicate_app_titles": [],
+    "hsk4_cards_targeted_in_contexts": 41,
+    "hsk4_cards_not_targeted_in_contexts": 53,
+    "context_packs": 77
+  },
+  "rows": [
+    {
+      "app_id": "g_hsk4_2025_p392_01",
+      "app_pattern": "敢",
+      "app_name_vi": "Dám làm",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        245
+      ],
+      "lookup_categories": [
+        {
+          "category": "词类",
+          "subcategory": "动词",
+          "detail": "能愿动词"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_02",
+      "app_pattern": "各、各位、各种、任何、此",
+      "app_name_vi": "Chỉ định từng đối tượng",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        246
+      ],
+      "lookup_categories": [
+        {
+          "category": "词类",
+          "subcategory": "代词",
+          "detail": "指示代词"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 3,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_03",
+      "app_pattern": "打、袋、棵、台、幅",
+      "app_name_vi": "Lượng từ chuyên dụng",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        247
+      ],
+      "lookup_categories": [
+        {
+          "category": "词类",
+          "subcategory": "量词",
+          "detail": "名量词"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "renamed_or_abbreviated",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Tên bỏ tiền tố phân loại lượng từ chuyên dụng; danh sách từ vẫn đủ.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_04",
+      "app_pattern": "脸、手、盒、屋子、桌子",
+      "app_name_vi": "Danh từ làm lượng từ",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        248
+      ],
+      "lookup_categories": [
+        {
+          "category": "词类",
+          "subcategory": "量词",
+          "detail": "名量词"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "renamed_or_abbreviated",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Tên bỏ tiền tố danh từ mượn làm lượng từ; danh sách từ vẫn đủ.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_05",
+      "app_pattern": "场、顿、趟",
+      "app_name_vi": "Lượng từ động tác",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        249
+      ],
+      "lookup_categories": [
+        {
+          "category": "词类",
+          "subcategory": "量词",
+          "detail": "动量词"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_06",
+      "app_pattern": "十分、更加、稍、稍微、尤其、多么",
+      "app_name_vi": "Phó từ mức độ",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        250
+      ],
+      "lookup_categories": [
+        {
+          "category": "词类",
+          "subcategory": "副词",
+          "detail": "程度副词"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 3,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_07",
+      "app_pattern": "共、全、光、仅、仅仅、至少",
+      "app_name_vi": "Phó từ phạm vi",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        251
+      ],
+      "lookup_categories": [
+        {
+          "category": "词类",
+          "subcategory": "副词",
+          "detail": "范围副词"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 3,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_08",
+      "app_pattern": "按时、从来、赶紧、赶快、已、忽然、将、将要、从、本来",
+      "app_name_vi": "Phó từ thời gian",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        252
+      ],
+      "lookup_categories": [
+        {
+          "category": "词类",
+          "subcategory": "副词",
+          "detail": "时间副词"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_09",
+      "app_pattern": "重新、往往、偶尔、再次、老",
+      "app_name_vi": "Phó từ tần suất",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        253
+      ],
+      "lookup_categories": [
+        {
+          "category": "词类",
+          "subcategory": "副词",
+          "detail": "频率副词"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 1,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_10",
+      "app_pattern": "故意、互相、相互",
+      "app_name_vi": "Phó từ cách thức",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        254
+      ],
+      "lookup_categories": [
+        {
+          "category": "词类",
+          "subcategory": "副词",
+          "detail": "方式副词"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_11",
+      "app_pattern": "却",
+      "app_name_vi": "Trái với kỳ vọng",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        255
+      ],
+      "lookup_categories": [
+        {
+          "category": "词类",
+          "subcategory": "副词",
+          "detail": "关联副词"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_12",
+      "app_pattern": "也许、恐怕",
+      "app_name_vi": "Phỏng đoán",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        256
+      ],
+      "lookup_categories": [
+        {
+          "category": "词类",
+          "subcategory": "副词",
+          "detail": "情态副词"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 1,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_13",
+      "app_pattern": "才、就、并、还、竟然、究竟、正好、到底、难道、千万、确实、只好、差（一）点儿",
+      "app_name_vi": "Sắc thái và thái độ người nói",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        257
+      ],
+      "lookup_categories": [
+        {
+          "category": "词类",
+          "subcategory": "副词",
+          "detail": "语气副词"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "renamed_or_abbreviated",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 5,
+      "note_vi": "Tên bỏ chỉ số nghĩa 才4/就5/并1/还4. Không coi các nghĩa khác của cùng chữ là tương đương. Rà từng tiểu nghĩa khi biên soạn luyện tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_14",
+      "app_pattern": "自、当、由、随着、等",
+      "app_name_vi": "Giới từ dẫn thời gian hoặc nơi chốn",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        258
+      ],
+      "lookup_categories": [
+        {
+          "category": "词类",
+          "subcategory": "介词",
+          "detail": "引出时间、处所"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "renamed_or_abbreviated",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 1,
+      "note_vi": "Tên bỏ chỉ số nghĩa 由1 và 等1; cần phân biệt với 由2/等2 ở các thẻ khác.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_15",
+      "app_pattern": "将、由、叫、让",
+      "app_name_vi": "Giới từ dẫn đối tượng, tác nhân",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        259
+      ],
+      "lookup_categories": [
+        {
+          "category": "词类",
+          "subcategory": "介词",
+          "detail": "引出施事、受事"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "renamed_or_abbreviated",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 1,
+      "note_vi": "Tên bỏ chỉ số 由2 (tác nhân), khác 由1 ở thẻ thời gian/địa điểm.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_16",
+      "app_pattern": "由于",
+      "app_name_vi": "Giới từ chỉ nguyên nhân",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        260
+      ],
+      "lookup_categories": [
+        {
+          "category": "词类",
+          "subcategory": "介词",
+          "detail": "引出原因"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "renamed_or_abbreviated",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 1,
+      "note_vi": "Tên bỏ chỉ số 由于1 (giới từ); phân biệt 由于2 trong liên từ.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_17",
+      "app_pattern": "对于、与",
+      "app_name_vi": "Giới từ dẫn đối tượng",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        261
+      ],
+      "lookup_categories": [
+        {
+          "category": "词类",
+          "subcategory": "介词",
+          "detail": "引出对象"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "renamed_or_abbreviated",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 2,
+      "note_vi": "Tên bỏ chỉ số 与1 (giới từ), khác 与2 liên từ.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_18",
+      "app_pattern": "作为、按、按照",
+      "app_name_vi": "Giới từ vai trò và căn cứ",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        262
+      ],
+      "lookup_categories": [
+        {
+          "category": "词类",
+          "subcategory": "介词",
+          "detail": "引出凭借、依据"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 1,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_19",
+      "app_pattern": "并、而、与",
+      "app_name_vi": "Liên từ nối từ/cụm",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        263
+      ],
+      "lookup_categories": [
+        {
+          "category": "词类",
+          "subcategory": "连词",
+          "detail": "连接词或词组"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "renamed_or_abbreviated",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Tên bỏ chỉ số 并2/而1/与2; chức năng nối từ/cụm từ khác 264 và phó từ 并1.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_20",
+      "app_pattern": "此外、而、既然、甚至、不过、并且、不光、不仅、另外、要是、因此、由于、加上",
+      "app_name_vi": "Liên từ nối mệnh đề hoặc câu",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        264,
+        265
+      ],
+      "lookup_categories": [
+        {
+          "category": "词类",
+          "subcategory": "连词",
+          "detail": "连接分句或句子"
+        },
+        {
+          "category": "词类",
+          "subcategory": "连词",
+          "detail": "连接分句或句子"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "merged_two_lookup_rows",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 1,
+      "note_vi": "Hai hàng 264 và 265 chung một thẻ có 13 liên từ; không thiếu hàng. Chưa khẳng định từng từ đã được luyện đủ. Nếu chia sau, giữ ID cũ và tiến độ; chỉ đề xuất dữ liệu, không sửa runtime.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_21",
+      "app_pattern": "等、者、之、就是",
+      "app_name_vi": "Trợ từ khác",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        266
+      ],
+      "lookup_categories": [
+        {
+          "category": "词类",
+          "subcategory": "助词",
+          "detail": "其他助词"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "renamed_or_abbreviated",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 2,
+      "note_vi": "Tên bỏ chỉ số 等2; khác 等1 ở giới từ.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_22",
+      "app_pattern": "啊、嗯",
+      "app_name_vi": "Thán từ",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        267
+      ],
+      "lookup_categories": [
+        {
+          "category": "词类",
+          "subcategory": "叹词",
+          "detail": ""
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 1,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_23",
+      "app_pattern": "数词 + 形容词 + 量词",
+      "app_name_vi": "Số + tính từ + lượng từ",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        268
+      ],
+      "lookup_categories": [
+        {
+          "category": "短语",
+          "subcategory": "结构类型",
+          "detail": ""
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_24",
+      "app_pattern": "一A一B",
+      "app_name_vi": "Thành ngữ song song 一A一B",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        269
+      ],
+      "lookup_categories": [
+        {
+          "category": "短语",
+          "subcategory": "固定短语",
+          "detail": "四字格"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_25",
+      "app_pattern": "无A无B",
+      "app_name_vi": "Thành ngữ song song 无A无B",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        270
+      ],
+      "lookup_categories": [
+        {
+          "category": "短语",
+          "subcategory": "固定短语",
+          "detail": "四字格"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_26",
+      "app_pattern": "有A有B",
+      "app_name_vi": "Thành ngữ song song 有A有B",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        271
+      ],
+      "lookup_categories": [
+        {
+          "category": "短语",
+          "subcategory": "固定短语",
+          "detail": "四字格"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_27",
+      "app_pattern": "来得及/来不及",
+      "app_name_vi": "Kịp/không kịp",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        272
+      ],
+      "lookup_categories": [
+        {
+          "category": "短语",
+          "subcategory": "固定短语",
+          "detail": "其他"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 1,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_28",
+      "app_pattern": "有的是",
+      "app_name_vi": "Có rất nhiều",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        273
+      ],
+      "lookup_categories": [
+        {
+          "category": "短语",
+          "subcategory": "固定短语",
+          "detail": "其他"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_29",
+      "app_pattern": "说不定",
+      "app_name_vi": "Biết đâu",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        274
+      ],
+      "lookup_categories": [
+        {
+          "category": "短语",
+          "subcategory": "固定短语",
+          "detail": "其他"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_30",
+      "app_pattern": "不怎么",
+      "app_name_vi": "Không...lắm",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        275
+      ],
+      "lookup_categories": [
+        {
+          "category": "短语",
+          "subcategory": "固定短语",
+          "detail": "其他"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p392_31",
+      "app_pattern": "就是说/这就是说",
+      "app_name_vi": "Nói cách khác",
+      "official_printed_page": 392,
+      "official_pdf_page": 395,
+      "lookup_ids": [
+        276
+      ],
+      "lookup_categories": [
+        {
+          "category": "短语",
+          "subcategory": "固定短语",
+          "detail": "其他"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_01",
+      "app_pattern": "一 + 量词 + 比 + 一 + 量词",
+      "app_name_vi": "Mỗi lúc một hơn",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        277
+      ],
+      "lookup_categories": [
+        {
+          "category": "固定格式",
+          "subcategory": "",
+          "detail": ""
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_02",
+      "app_pattern": "在……方面",
+      "app_name_vi": "Về phương diện",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        278
+      ],
+      "lookup_categories": [
+        {
+          "category": "固定格式",
+          "subcategory": "",
+          "detail": ""
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 1,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_03",
+      "app_pattern": "够……的",
+      "app_name_vi": "Khá là, thật là",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        279
+      ],
+      "lookup_categories": [
+        {
+          "category": "固定格式",
+          "subcategory": "",
+          "detail": ""
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_04",
+      "app_pattern": "拿……来说",
+      "app_name_vi": "Lấy...mà nói",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        280
+      ],
+      "lookup_categories": [
+        {
+          "category": "固定格式",
+          "subcategory": "",
+          "detail": ""
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_05",
+      "app_pattern": "再也不/没……",
+      "app_name_vi": "Không còn bao giờ",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        281
+      ],
+      "lookup_categories": [
+        {
+          "category": "固定格式",
+          "subcategory": "",
+          "detail": ""
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_06",
+      "app_pattern": "怎么都/也 + 不/没……",
+      "app_name_vi": "Thế nào cũng không",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        282
+      ],
+      "lookup_categories": [
+        {
+          "category": "固定格式",
+          "subcategory": "",
+          "detail": ""
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_07",
+      "app_pattern": "为了……而……",
+      "app_name_vi": "Vì mục đích mà",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        283
+      ],
+      "lookup_categories": [
+        {
+          "category": "固定格式",
+          "subcategory": "",
+          "detail": ""
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_08",
+      "app_pattern": "动词 + 一X是一X",
+      "app_name_vi": "Làm đến đâu tính đến đó",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        284
+      ],
+      "lookup_categories": [
+        {
+          "category": "固定格式",
+          "subcategory": "",
+          "detail": ""
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_09",
+      "app_pattern": "（没）有什么（好）X的",
+      "app_name_vi": "Có gì đáng... đâu",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        285
+      ],
+      "lookup_categories": [
+        {
+          "category": "固定格式",
+          "subcategory": "",
+          "detail": ""
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_10",
+      "app_pattern": "X是X，Y是Y",
+      "app_name_vi": "Việc nào ra việc ấy",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        286
+      ],
+      "lookup_categories": [
+        {
+          "category": "固定格式",
+          "subcategory": "",
+          "detail": ""
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_11",
+      "app_pattern": "X也得X，不X也得X",
+      "app_name_vi": "Dù muốn hay không vẫn phải",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        287
+      ],
+      "lookup_categories": [
+        {
+          "category": "固定格式",
+          "subcategory": "",
+          "detail": ""
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_12",
+      "app_pattern": "X就是了",
+      "app_name_vi": "Cứ...là được",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        288
+      ],
+      "lookup_categories": [
+        {
+          "category": "固定格式",
+          "subcategory": "",
+          "detail": ""
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_13",
+      "app_pattern": "还X呢",
+      "app_name_vi": "Vậy mà còn...",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        289
+      ],
+      "lookup_categories": [
+        {
+          "category": "固定格式",
+          "subcategory": "",
+          "detail": ""
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_14",
+      "app_pattern": "你X你的吧",
+      "app_name_vi": "Bạn cứ việc...",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        290
+      ],
+      "lookup_categories": [
+        {
+          "category": "固定格式",
+          "subcategory": "",
+          "detail": ""
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_15",
+      "app_pattern": "让/叫你X你就X",
+      "app_name_vi": "Bảo làm gì thì làm vậy",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        291
+      ],
+      "lookup_categories": [
+        {
+          "category": "固定格式",
+          "subcategory": "",
+          "detail": ""
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_16",
+      "app_pattern": "说什么/怎么（着）也得X",
+      "app_name_vi": "Dù thế nào cũng phải",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        292
+      ],
+      "lookup_categories": [
+        {
+          "category": "固定格式",
+          "subcategory": "",
+          "detail": ""
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_17",
+      "app_pattern": "X就X（点儿）吧",
+      "app_name_vi": "...thì cứ...một chút vậy",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        293
+      ],
+      "lookup_categories": [
+        {
+          "category": "固定格式",
+          "subcategory": "",
+          "detail": ""
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_18",
+      "app_pattern": "X是X",
+      "app_name_vi": "Đúng là...",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        294
+      ],
+      "lookup_categories": [
+        {
+          "category": "固定格式",
+          "subcategory": "",
+          "detail": ""
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_19",
+      "app_pattern": "形容词/心理动词 + 死了/厉害",
+      "app_name_vi": "Bổ ngữ mức độ mạnh",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        295
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子成分",
+          "subcategory": "",
+          "detail": "程度补语2"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 1,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_20",
+      "app_pattern": "动词 + 得/不 + 了",
+      "app_name_vi": "Có thể/không thể làm được",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        296
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子成分",
+          "subcategory": "",
+          "detail": "可能补语2"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 1,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_21",
+      "app_pattern": "难道……吗？",
+      "app_name_vi": "Chẳng lẽ...sao?",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        297
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "句类",
+          "detail": "反问句2"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 1,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_22",
+      "app_pattern": "由疑问代词构成的反问句",
+      "app_name_vi": "Phản vấn bằng đại từ nghi vấn",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        298
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "句类",
+          "detail": "反问句2"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_23",
+      "app_pattern": "把 + O + V（+一/了）+ V",
+      "app_name_vi": "Câu 把 với động từ lặp",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        299
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "特殊句型",
+          "detail": "“把”字句2"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "renamed_or_abbreviated",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Tên viết tắt O/V, bỏ S; công thức thẻ có chủ ngữ.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_24",
+      "app_pattern": "把 + O + V + 了",
+      "app_name_vi": "Câu 把 kết thúc bằng 了",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        300
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "特殊句型",
+          "detail": "“把”字句2"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "renamed_or_abbreviated",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Tên viết tắt O/V, bỏ S; công thức thẻ có chủ ngữ.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_25",
+      "app_pattern": "把 + O + V + 动量/时量补语",
+      "app_name_vi": "Câu 把 với bổ ngữ số lần/thời lượng",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        301
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "特殊句型",
+          "detail": "“把”字句2"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "renamed_or_abbreviated",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Tên viết tắt O/V, gộp chữ 补语; kiểm hai loại bổ ngữ khi ra bài.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_26",
+      "app_pattern": "把 + O + 状语 + V",
+      "app_name_vi": "Câu 把 có trạng ngữ",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        302
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "特殊句型",
+          "detail": "“把”字句2"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "renamed_or_abbreviated",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Tên viết tắt O/V, bỏ S; công thức thẻ có chủ ngữ.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_27",
+      "app_pattern": "叫/让 + 宾语 + V",
+      "app_name_vi": "Câu bị động với 叫/让",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        303
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "特殊句型",
+          "detail": "被动句2"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "renamed_or_abbreviated",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Tên rút gọn, công thức có S và thành phần bổ sung. Đây là bị động 叫/让 (không phải mọi câu sai khiến).",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_28",
+      "app_pattern": "表扬/批评 + 人 + V + O",
+      "app_name_vi": "Kiêm ngữ chỉ khen, chê",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        304
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "特殊句型",
+          "detail": "兼语句2"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "renamed_or_abbreviated",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Tên rút gọn quan hệ tân ngữ/VP; cần giáo viên xác nhận cách giảng kiêm ngữ và tân ngữ nội dung; tránh khóa cứng phân tích.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_29",
+      "app_pattern": "收/选 + 人 + 做/当/为 + 身份",
+      "app_name_vi": "Kiêm ngữ chỉ nhận hoặc bầu chọn",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        305
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "特殊句型",
+          "detail": "兼语句2"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "renamed_or_abbreviated",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Tên rút gọn dùng người/vai trò thay ký hiệu hai tân ngữ; chức năng nhận/chọn vai trò tương ứng.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p393_30",
+      "app_pattern": "使/让 + 人称代词 + VP",
+      "app_name_vi": "Kiêm ngữ gây khiến",
+      "official_printed_page": 393,
+      "official_pdf_page": 396,
+      "lookup_ids": [
+        306
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "特殊句型",
+          "detail": "兼语句2"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "renamed_or_abbreviated",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Tên rút gọn VP và bỏ S; công thức thể hiện quan hệ sai khiến.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_01",
+      "app_pattern": "A不如B（+形容词）",
+      "app_name_vi": "A không bằng B",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        307
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "特殊句型",
+          "detail": "比较句3"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 1,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_02",
+      "app_pattern": "跟……相比",
+      "app_name_vi": "So với...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        308
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "特殊句型",
+          "detail": "比较句3"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 2,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_03",
+      "app_pattern": "双重否定",
+      "app_name_vi": "Phủ định kép nhấn mạnh",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        309
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "特殊句型",
+          "detail": "双重否定句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "renamed_or_abbreviated",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Tên rút gọn bỏ mục đích nhấn mạnh; công thức có phủ định kép, không đồng nhất mọi hai chữ 不.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_04",
+      "app_pattern": "不是……，而是……",
+      "app_name_vi": "Không phải...mà là...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        310
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "并列复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 2,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_05",
+      "app_pattern": "既……，又/也……",
+      "app_name_vi": "Vừa...vừa...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        311
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "并列复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 3,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_06",
+      "app_pattern": "一方面……，另一方面……",
+      "app_name_vi": "Một mặt...mặt khác...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        312
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "并列复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 2,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_07",
+      "app_pattern": "首先……，其次……",
+      "app_name_vi": "Thứ nhất...thứ hai...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        313
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "承接复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 2,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_08",
+      "app_pattern": "首先……，然后……",
+      "app_name_vi": "Trước hết...sau đó...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        314
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "承接复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 1,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_09",
+      "app_pattern": "……，于是……",
+      "app_name_vi": "Thế là...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        315
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "承接复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 2,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_10",
+      "app_pattern": "……，甚至……",
+      "app_name_vi": "Thậm chí...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        316
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "递进复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 1,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_11",
+      "app_pattern": "不仅/不光……，还/而且……",
+      "app_name_vi": "Không chỉ...mà còn...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        317
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "递进复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 4,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_12",
+      "app_pattern": "……，并且……",
+      "app_name_vi": "Và hơn nữa...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        318
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "递进复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_13",
+      "app_pattern": "连……也/都……，……更……",
+      "app_name_vi": "Ngay cả...thì càng...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        319
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "递进复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 2,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_14",
+      "app_pattern": "不是……，就是……",
+      "app_name_vi": "Hoặc...hoặc...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        320
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "选择复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_15",
+      "app_pattern": "尽管……，但是/可是……",
+      "app_name_vi": "Mặc dù...nhưng...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        321
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "转折复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 4,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_16",
+      "app_pattern": "……，然而……",
+      "app_name_vi": "Tuy nhiên...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        322
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "转折复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 2,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_17",
+      "app_pattern": "……，不过……",
+      "app_name_vi": "Nhưng, có điều...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        323
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "转折复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_18",
+      "app_pattern": "X是X，就是/不过……",
+      "app_name_vi": "Đúng là...chỉ có điều...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        324
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "转折复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "renamed_or_abbreviated",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 2,
+      "note_vi": "Tên bỏ dấu lược đầu; cấu trúc vẫn cùng mẫu nhượng bộ/chuyển ý.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_19",
+      "app_pattern": "……，否则……",
+      "app_name_vi": "Nếu không thì...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        325
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "假设复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 2,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_20",
+      "app_pattern": "要是……，就……",
+      "app_name_vi": "Nếu...thì...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        326
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "假设复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 3,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_21",
+      "app_pattern": "要是……，（就）……，否则……",
+      "app_name_vi": "Nếu...thì..., nếu không...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        327
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "假设复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_22",
+      "app_pattern": "不管……，都/也……",
+      "app_name_vi": "Bất kể...vẫn...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        328
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "条件复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_23",
+      "app_pattern": "无论……，都/也……",
+      "app_name_vi": "Dù...đều...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        329
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "条件复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 2,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_24",
+      "app_pattern": "既然……，就……",
+      "app_name_vi": "Đã...thì...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        330
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "因果复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 2,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_25",
+      "app_pattern": "（由于）……，因此……",
+      "app_name_vi": "Do...cho nên...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        331
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "因果复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 1,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_26",
+      "app_pattern": "……，好……",
+      "app_name_vi": "...để tiện...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        332
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "目的复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_27",
+      "app_pattern": "就是……，也……",
+      "app_name_vi": "Dù có...cũng...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        334
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "让步复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_28",
+      "app_pattern": "无标记紧缩复句",
+      "app_name_vi": "Câu ghép rút gọn không liên từ",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        335
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "紧缩复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "renamed_or_abbreviated",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Tên thêm loại câu ghép rút gọn; không thiếu mẫu không dấu hiệu.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_29",
+      "app_pattern": "不……也……",
+      "app_name_vi": "Không...cũng...",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        336
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "紧缩复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_30",
+      "app_pattern": "数词 + 来 + 量词",
+      "app_name_vi": "Số lượng xấp xỉ với 来",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        337
+      ],
+      "lookup_categories": [
+        {
+          "category": "特殊表达法",
+          "subcategory": "数的表示法",
+          "detail": ""
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "renamed_or_abbreviated",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 0,
+      "note_vi": "Tên rút gọn bỏ tiền tố phân loại số xấp xỉ; công thức giữ đúng số + 来 + lượng từ.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_31",
+      "app_pattern": "大约、左右、前后",
+      "app_name_vi": "Diễn đạt xấp xỉ",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        338
+      ],
+      "lookup_categories": [
+        {
+          "category": "特殊表达法",
+          "subcategory": "数的表示法",
+          "detail": ""
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "renamed_or_abbreviated",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 1,
+      "note_vi": "Tên chỉ nêu ba biểu thức, công thức phân biệt vị trí và thời điểm xấp xỉ.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_hsk4_2025_p394_32",
+      "app_pattern": "小数、分数、百分数、倍数",
+      "app_name_vi": "Thập phân, phân số, phần trăm, bội số",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        339
+      ],
+      "lookup_categories": [
+        {
+          "category": "特殊表达法",
+          "subcategory": "数的表示法",
+          "detail": ""
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "renamed_or_abbreviated",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 1,
+      "note_vi": "Tên rút gọn bỏ hậu tố “cách biểu thị”; công thức chứa bốn loại số.",
+      "native_reviewed": false
+    },
+    {
+      "app_id": "g_jishi_ye_01",
+      "app_pattern": "即使……也……",
+      "app_name_vi": "cho dù… vẫn…",
+      "official_printed_page": 394,
+      "official_pdf_page": 397,
+      "lookup_ids": [
+        333
+      ],
+      "lookup_categories": [
+        {
+          "category": "句子的类型",
+          "subcategory": "复句",
+          "detail": "让步复句"
+        }
+      ],
+      "official_lookup_text_verified": true,
+      "relation": "match_normalized_title",
+      "missing": false,
+      "duplicate": false,
+      "context_target_count": 1,
+      "note_vi": "ID cũ được giữ; dấu phẩy trong tên nguồn không đổi cấu trúc.",
+      "native_reviewed": false
+    }
+  ]
+}

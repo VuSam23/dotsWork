@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Chinese Learning OS v0.2 · grammar_master",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "pattern",
+      "name_vi",
+      "hsk30_level",
+      "tier2",
+      "audit"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^g_[a-z0-9_]+$"
+      },
+      "pattern": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "name_vi": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "hsk30_level": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 9
+      },
+      "tier2": {
+        "type": "object",
+        "required": [
+          "formula",
+          "when_to_use",
+          "vn_trap",
+          "contrast_pair"
+        ],
+        "properties": {
+          "formula": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "when_to_use": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "vn_trap": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "contrast_pair": {
+            "type": "object",
+            "required": [
+              "wrong_zh",
+              "right_zh",
+              "why_vi"
+            ],
+            "properties": {
+              "wrong_zh": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "right_zh": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "why_vi": {
+                "type": "string",
+                "pattern": "\\S"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "audit": {
+        "type": "object",
+        "required": [
+          "source",
+          "verified",
+          "review_note"
+        ],
+        "properties": {
+          "source": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "verified": {
+            "type": "boolean"
+          },
+          "review_note": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "additionalProperties": false
+  },
+  "minItems": 1,
+  "uniqueItems": false
+}

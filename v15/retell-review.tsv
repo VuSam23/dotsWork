@@ -1,0 +1,44 @@
+factory_orders	revise	Lặp 先, gửi trước phần khách cần và đạt kiểm tra.	我会先问客户最需要哪种产品，然后把已经检查合格的那部分发过去。	Tôi sẽ hỏi khách cần loại sản phẩm nào nhất, sau đó gửi phần hàng đã qua kiểm tra đạt yêu cầu.
+inspection_table	keep	Cùng dụng cụ và vị trí đo, câu phù hợp.
+heat_break	keep	Nêu lý do ngừng và thông tin bàn giao rõ.
+machine_layout	keep	Dán ảnh rồi kiểm tra thực hành, rõ và tự nhiên.
+fire_notice	keep	Hỏi người phụ trách giới thiệu lối thoát hiểm; phù hợp.
+salary_discussion	revise	Câu hỏi gốc dùng ca ngày làm chủ ngữ khoảng cách; mẫu diễn đạt rõ thời gian đi làm.	如果上白班只需要多坐十分钟的车，我还是会选白班，因为晚上可以陪孩子读书。	Nếu làm ca ngày chỉ phải đi xe thêm mười phút, tôi vẫn chọn ca ngày vì buổi tối có thể cùng con đọc sách.
+training_day	keep	Nói lại theo cách riêng và lấy ví dụ; đúng yêu cầu.
+shift_clock	keep	Lời bàn giao ngắn, rõ các mục chưa xong.
+doctor_visit	keep	Cách hỏi lại lịch sự, không thay nội dung chỉ dẫn.
+clinic_help	keep	Cảm ơn trực tiếp và nêu lý do rõ.
+healthy_habits	keep	Nêu thói quen khó nhất và lý do cụ thể.
+rented_flat	keep	Hỏi đổi ghế và cách tính nước, phù hợp.
+kitchen_cooking	revise	Cụm 一个西红柿炒鸡蛋 đếm món bằng 道 hoặc 盘 tự nhiên hơn.	我会再做一道西红柿炒鸡蛋，再煮一锅汤，这样就不用临时出去买菜了。	Tôi sẽ làm thêm một món trứng xào cà chua và nấu một nồi canh, như vậy không cần đột xuất đi chợ nữa.
+market_trip	keep	Chọn nơi gần và giải thích chi phí thời gian.
+online_shop	revise	Làm rõ đối chiếu tên cửa hàng, giảm cách nói bỏ lửng 的.	你先看看订单上的店名是不是和广告上的店名一样，再了解一下退货条件。	Cậu hãy xem tên cửa hàng trên đơn có giống tên trên quảng cáo không, rồi tìm hiểu điều kiện trả hàng.
+commute_bus	keep	Thông báo muộn, thời lượng và điểm đến rõ.
+business_trip	keep	Nêu phương án họp trực tuyến và hẹn trao đổi trực tiếp.
+school_exams	keep	Ôn câu đã sai và thử giải thích lại, sát câu hỏi.
+school_new_term	revise	Câu hỏi nói hoạt động, mẫu cũ chuyển thành cuộc thi không nêu căn cứ.	请大家注意，活动改到中午十二点半了。吃完饭以后，我们在食堂门口集合。	Mọi người chú ý, hoạt động chuyển sang mười hai giờ rưỡi trưa. Ăn xong chúng ta tập trung ở cửa căng tin.
+language_club	revise	先两个人练 có thể hiểu nhưng 先一起练习 / 咱们俩先练习 rõ hơn.	咱们俩先一起练习吧。你先问我一个简单的问题，等我回答以后，我们再交换角色。	Hai đứa mình tập cùng nhau trước nhé. Cậu hỏi tớ một câu đơn giản, sau khi tớ trả lời thì mình đổi vai.
+school_award	keep	An ủi bằng nhận xét cụ thể, phù hợp.
+football_fans	keep	Quy ước vui rõ ràng, không phải dữ kiện gốc.
+table_tennis	keep	Lịch thử hai buổi, hợp nhu cầu.
+zoo_family	keep	Hỏi trẻ muốn vẽ con gì, phương án phù hợp.
+dating_evening	keep	Ví dụ viết thư chân thành, trả lời trực tiếp.
+family_homecoming	revise	跟我视频 là khẩu ngữ rút gọn; câu rõ hơn cho người học.	我想跟爸爸视频通话，请他教我做他最拿手的菜。这样我们虽然不在一起，也能一起吃晚饭。	Tôi muốn gọi video cho bố, nhờ bố dạy tôi làm món sở trường của bố. Như vậy tuy không ở cùng chỗ, chúng tôi vẫn có thể cùng ăn tối.
+film_radio	revise	Bài gốc xem phim truyền hình, mẫu chỉ nghe trên xe thiếu phân biệt; đề cập xem lại khi rảnh thay vì nghe.	我想推荐给姐姐，因为她很喜欢感人的家庭故事，有空的时候可以看一看。	Tôi muốn giới thiệu cho chị gái vì chị rất thích những câu chuyện gia đình cảm động, lúc rảnh có thể xem thử.
+haircut	revise	Vừa rồi trong VI nhầm thời gian với vừa vặn; diễn đạt đối xứng tự nhiên.	后面的头发长度正好，不过两边好像不太一样长。麻烦您再帮我修一下。	Độ dài tóc phía sau vừa vặn, nhưng hai bên hình như dài không đều. Phiền anh/chị sửa lại giúp tôi.
+legal_advice	keep	Hỏi ví dụ và sự khác biệt điều khoản, rõ.
+lost_wallet	keep	Hai đặc điểm nhận dạng giả định, hợp câu hỏi.
+park_weather	keep	Chuyển sang xem triển lãm; rõ lựa chọn nếu mưa.
+night_camping	keep	Thay phiên kể chuyện, đúng tình huống.
+work_meeting	revise	Mẫu cũ hỏi mặc định tốn thêm thời gian; dùng so sánh trung lập để đánh giá hiệu quả.	我会比较这两周的错误次数，再问同事每天花的时间是多了还是少了。	Tôi sẽ so sánh số lỗi trong hai tuần, rồi hỏi đồng nghiệp thời gian làm mỗi ngày tăng hay giảm.
+water_clean	keep	Chia việc và dành thời gian kiểm tra rõ ràng.
+skin_health	keep	Mẫu phụ mô tả cảm nhận trực tiếp; l01 nguồn riêng cần duyệt TTS.
+online_course	keep	Hỏi sĩ số và thời gian nói, phù hợp.
+embassy_form	keep	Hỏi lịch lấy và gọi trước; không khẳng định thủ tục thực.
+museum_history	revise	Mẫu chọn bản đồ không phải hiện vật xác định trong bài; chọn tấm biển được nhắc.	我会选那块老招牌。它以前用来写商店的名字，通过它可以了解过去的生活。	Tôi sẽ chọn tấm biển hiệu cũ. Trước đây nó dùng để ghi tên cửa hàng; qua nó có thể hiểu thêm cuộc sống xưa.
+late_evening	keep	Giải thích giờ dậy sớm và đề nghị lịch sự.
+careful_choices	keep	Hỏi yêu cầu công việc rồi tìm máy cũ; hợp lý.
+radio_episode	keep	Tóm tắt và đổi vai, đáp ứng yêu cầu.
+factory_stock	keep	Báo tổ trưởng, số chênh và đề nghị kiểm lại rõ.
+town_tour	keep	Giới thiệu phố cổ rồi tới bến, ví dụ phù hợp.
+protect_team	revise	Đề hỏi thêm ca, mẫu cũ đổi ca.	我会先问那位同事能不能多上一班。如果他不方便，我们就重新安排，尽量不增加他的工作时间。	Tôi sẽ hỏi đồng nghiệp ấy trước xem có thể làm thêm một ca không. Nếu không thuận tiện, chúng tôi sẽ sắp xếp lại, cố gắng không tăng thời gian làm việc của anh ấy.

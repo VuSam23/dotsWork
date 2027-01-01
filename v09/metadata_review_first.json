@@ -1,0 +1,4435 @@
+{
+  "v_hsk25_1001": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1002": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1003": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1004": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "is_separable": false,
+    "separable_status": "ai_reviewed",
+    "separable_note": "安检 là dạng rút gọn 安全检查; không tự nhiên tách thành 安了检/安一次检.",
+    "needs_review": []
+  },
+  "v_anpai_01": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "needs_review": []
+  },
+  "v_hsk25_1006": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_anshi_01": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_anzhao_01": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "neutral",
+    "register_status": "ai_reviewed",
+    "register_note": "按照 phổ biến trong chỉ dẫn và hội thoại, không riêng nơi làm việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1009": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1010": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "is_separable": null,
+    "separable_status": "needs_review",
+    "separable_note": "办公 có cấu tạo động–tân nhưng những dạng tách kiểu 办了公 không đủ phổ biến để xác nhận; cần đối chiếu thêm.",
+    "needs_review": [
+      "is_separable"
+    ]
+  },
+  "v_hsk25_1011": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "workplace",
+    "register_status": "ai_reviewed",
+    "register_note": "办理 thường đi với giấy tờ, thủ tục hành chính.",
+    "needs_review": []
+  },
+  "v_hsk25_1012": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1013": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1014": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1015": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1016": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1017": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1018": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1019": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1020": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1021": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1022": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1023": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1024": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1025": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1026": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1027": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1028": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "is_separable": false,
+    "separable_status": "ai_reviewed",
+    "separable_note": "笔试 chỉ phương thức thi viết; 笔 là yếu tố chỉ phương thức, không chèn thể/lượng giữa 笔 và 试.",
+    "needs_review": []
+  },
+  "v_hsk25_1029": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1030": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1031": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "便于 là lối diễn đạt trang trọng, thường gặp trong văn bản/hướng dẫn.",
+    "needs_review": []
+  },
+  "v_biaozhun_01": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "neutral",
+    "register_status": "ai_reviewed",
+    "register_note": "标准 dùng rộng trong học tập, sinh hoạt và công việc; ví dụ nói về tiếng Trung chuẩn.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1033": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1034": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1035": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1036": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1037": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1038": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1039": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1040": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "并且 thiên cách liên kết mệnh đề trong lối trình bày trang trọng.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1041": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1042": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1043": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "不必 trang trọng hơn 不用, thường gặp trong văn bản.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1044": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "不便 trang trọng/uyển chuyển hơn 不方便; thường gặp trong thông báo.",
+    "needs_review": []
+  },
+  "v_hsk25_1045": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1046": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1047": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1048": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "不论 thiên về lối trình bày trang trọng, đối chiếu với 不管 ở khẩu ngữ.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1049": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1050": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1051": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1052": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1053": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1054": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "spoken",
+    "register_status": "ai_reviewed",
+    "register_note": "不光 thường dùng khẩu ngữ với nghĩa “không chỉ”.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1055": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1056": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1057": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1058": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1059": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1060": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1061": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "neutral",
+    "register_status": "ai_reviewed",
+    "register_note": "材料 còn dùng cho nguyên liệu nấu ăn, vật liệu; không riêng công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1062": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1063": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "is_separable": true,
+    "separable_status": "ai_reviewed",
+    "separable_note": "参赛 có thể tách theo mẫu 参过赛 (từng dự thi), nhưng thường dùng liền.",
+    "needs_review": []
+  },
+  "v_hsk25_1064": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1065": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1066": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1067": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1068": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1069": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1070": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1071": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1072": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1073": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1074": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1075": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1076": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1077": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1078": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "乘 khi chỉ đi phương tiện thiên về lối trang trọng, biển báo/thông báo.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1079": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "is_separable": false,
+    "separable_status": "ai_reviewed",
+    "separable_note": "成功 trong nghĩa thành công thông dụng không tách thành 成了功; dùng 成功了.",
+    "needs_review": []
+  },
+  "v_hsk25_1080": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1081": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1082": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1083": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "乘坐 thường dùng trong hướng dẫn, thông báo vận tải; khẩu ngữ thường dùng 坐.",
+    "needs_review": []
+  },
+  "v_hsk25_1084": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1085": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1086": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1087": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1088": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "needs_review": []
+  },
+  "v_hsk25_1089": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "is_separable": null,
+    "separable_status": "needs_review",
+    "separable_note": "出口 nhiều nghĩa danh từ/động từ; chưa đủ căn cứ để khẳng định toàn mục có thể tách.",
+    "needs_review": [
+      "is_separable"
+    ]
+  },
+  "v_hsk25_1090": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1091": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "出行 thường gặp trong thông báo, văn bản giao thông.",
+    "needs_review": []
+  },
+  "v_hsk25_1092": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1093": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1094": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1095": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1096": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1097": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1098": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1099": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "此 là đại từ chỉ định thiên văn viết, không riêng trong công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1100": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "此次 thiên lối văn bản/thông báo; khẩu ngữ thường dùng 这次.",
+    "needs_review": []
+  },
+  "v_hsk25_1101": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "此外 là từ nối thiên văn viết, không phải thuật ngữ công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1102": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "从此 thường gặp trong văn kể/chuyển đoạn.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1103": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1104": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "从中 thường gặp trong diễn đạt trang trọng hoặc thuyết minh.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1105": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1106": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1107": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1108": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1109": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1110": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1111": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1112": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1113": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1114": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1115": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1116": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1117": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1118": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "needs_review": []
+  },
+  "v_hsk25_1119": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "needs_review": []
+  },
+  "v_hsk25_1120": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1121": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1122": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1123": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "spoken",
+    "register_status": "ai_reviewed",
+    "register_note": "大巴 là cách gọi thông dụng, rút gọn của 大型巴士.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1124": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "大大 + động từ thường gặp trong văn bản thuyết minh.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1125": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "spoken",
+    "register_status": "ai_reviewed",
+    "register_note": "大夫 cách gọi bác sĩ mang sắc thái nói thường ngày.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1126": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "大量 thường dùng trong văn bản thay cho 很多.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1127": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1128": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1129": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1130": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1131": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1132": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1133": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1134": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "workplace",
+    "register_status": "ai_reviewed",
+    "register_note": "单位 với nghĩa cơ quan/nơi làm việc thuộc bối cảnh tổ chức, công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1135": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1136": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1137": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1138": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "is_separable": null,
+    "separable_status": "needs_review",
+    "separable_note": "导游 chủ yếu là danh từ trong ví dụ; động từ dẫn khách đi tham quan ít dạng tách rõ, cần kiểm tra thêm.",
+    "needs_review": [
+      "is_separable"
+    ]
+  },
+  "v_hsk25_1139": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1140": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1141": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "spoken",
+    "register_status": "ai_reviewed",
+    "register_note": "到底 trong câu hỏi truy vấn thường gặp ở khẩu ngữ.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1142": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "到来 thiên lối văn kể/Thông báo trang trọng hơn 来.",
+    "needs_review": []
+  },
+  "v_hsk25_1143": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1144": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1145": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1146": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "is_separable": true,
+    "separable_status": "ai_reviewed",
+    "separable_note": "登机 có thể tách như 登了机, 登不了机; hình thức tách ít gặp hơn dùng nguyên từ.",
+    "needs_review": []
+  },
+  "v_hsk25_1147": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1148": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1149": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1150": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1151": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1152": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "低于 là cách mô tả so sánh chính thức/trong số liệu.",
+    "needs_review": []
+  },
+  "v_hsk25_1153": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1154": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1155": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1156": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1157": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1158": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1159": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1160": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1161": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1162": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "needs_review": []
+  },
+  "v_hsk25_1163": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1164": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1165": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1166": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1167": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1168": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1169": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "is_separable": true,
+    "separable_status": "ai_reviewed",
+    "separable_note": "堵车 có thể tách trong ngữ cảnh 堵了半天车, 堵了一路车.",
+    "needs_review": []
+  },
+  "v_hsk25_1170": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1171": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1172": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1173": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1174": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1175": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1176": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "对于 thường dùng trong trình bày quan điểm trang trọng; không riêng công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1177": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1178": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1179": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1180": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "neutral",
+    "register_status": "ai_reviewed",
+    "register_note": "多么 dùng cả cảm thán và văn kể; không có căn cứ ưu tiên một ngữ vực.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1181": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1182": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1183": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "而 là liên từ trang trọng hơn 可是/但是 trong nhiều cấu trúc; cấu trúc 而是 vẫn dùng trong nói.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1184": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "儿童 thường gặp trong văn bản/phân loại chính thức, khẩu ngữ thường dùng 孩子.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1185": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1186": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1187": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1188": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1189": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1190": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1191": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1192": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1193": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "neutral",
+    "register_status": "ai_reviewed",
+    "register_note": "方面 dùng rộng cho học tập, đời sống và công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1194": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1195": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1196": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1197": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1198": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1199": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1200": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1201": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1202": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "分为 thiên lối phân loại trong văn bản/thuyết minh, khẩu ngữ thường dùng 分成.",
+    "needs_review": []
+  },
+  "v_hsk25_1203": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1204": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1205": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1206": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "否则 thiên lối trình bày trang trọng, khẩu ngữ thường dùng 要不然.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1207": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1208": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1209": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1210": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1211": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1212": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "父亲 trang trọng hơn cách gọi 爸爸.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1213": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "needs_review": []
+  },
+  "v_hsk25_1214": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_fuze_01": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "needs_review": []
+  },
+  "v_hsk25_1216": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "workplace",
+    "register_status": "ai_reviewed",
+    "register_note": "负责人 thường chỉ người phụ trách ở tổ chức/công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1217": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1218": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1219": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1220": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1221": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "is_separable": true,
+    "separable_status": "ai_reviewed",
+    "separable_note": "干杯 có dạng 干一杯/干了这杯 khi nâng cốc; động–tân có thể tách.",
+    "needs_review": []
+  },
+  "v_hsk25_1222": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1223": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1224": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1225": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1226": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1227": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1228": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1229": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1230": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1231": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1232": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1233": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1234": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "needs_review": []
+  },
+  "v_hsk25_1235": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1236": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1237": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1238": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1239": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1240": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "高于 thiên lối báo cáo/so sánh số liệu.",
+    "needs_review": []
+  },
+  "v_hsk25_1241": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1242": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1243": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1244": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1245": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1246": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1247": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1248": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1249": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1250": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1251": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1252": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1253": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1254": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1255": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1256": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1257": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1258": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "共 dùng với tổng số theo lối trình bày gọn, trang trọng; khẩu ngữ hay dùng 一共.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_gongtong_01": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1260": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1261": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "购买 trang trọng hơn 买; thường thấy trong văn bản thương mại/hướng dẫn.",
+    "needs_review": []
+  },
+  "v_hsk25_1262": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "is_separable": null,
+    "separable_status": "needs_review",
+    "separable_note": "购物 là cấu tạo động–tân nhưng cách tách 购过物/购个物 không đồng đều về độ tự nhiên; chưa đủ căn cứ.",
+    "needs_review": [
+      "is_separable"
+    ]
+  },
+  "v_hsk25_1263": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1264": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1265": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1266": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1267": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1268": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1269": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1270": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "观看 trang trọng hơn 看, hay dùng để giới thiệu hoạt động, sự kiện.",
+    "needs_review": []
+  },
+  "v_hsk25_1271": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1272": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "neutral",
+    "register_status": "ai_reviewed",
+    "register_note": "管 có nhiều nghĩa thường ngày, gồm quản lý; không nên gán riêng công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1273": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "needs_review": []
+  },
+  "v_hsk25_1274": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1275": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1276": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1277": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_guiding_01": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "needs_review": []
+  },
+  "v_hsk25_1279": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1280": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1281": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1282": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1283": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1284": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "is_separable": null,
+    "separable_status": "needs_review",
+    "separable_note": "害羞 là tính từ theo HSK nhưng có kiểu khẩu ngữ 害什么羞; chưa xác nhận năng suất của các kiểu tách khác hoặc phạm vi mục từ.",
+    "needs_review": [
+      "is_separable"
+    ]
+  },
+  "v_hsk25_1285": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1286": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "寒冷 thiên lối văn viết và mô tả khí hậu; khẩu ngữ thường dùng 冷.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1287": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1288": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1289": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1290": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1291": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "spoken",
+    "register_status": "ai_reviewed",
+    "register_note": "好好 thường dùng trong nhắc nhở, lời khuyên trực tiếp.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1292": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hege_01": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1294": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1295": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1296": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1297": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1298": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1299": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1300": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1301": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1302": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1303": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1304": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1305": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1306": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "换乘 thường gặp trong thông báo/chỉ dẫn giao thông, không riêng công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1307": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1308": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "is_separable": true,
+    "separable_status": "ai_reviewed",
+    "separable_note": "回信 ở nghĩa động từ tách được như 回了信/回了一封信; nghĩa danh từ “thư hồi âm” không tách.",
+    "needs_review": []
+  },
+  "v_hsk25_1309": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1310": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1311": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1312": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1313": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1314": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1315": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1316": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "获得 thiên cách diễn đạt trang trọng, báo cáo thành tích; khẩu ngữ thường dùng 得到.",
+    "needs_review": []
+  },
+  "v_hsk25_1317": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "is_separable": true,
+    "separable_status": "ai_reviewed",
+    "separable_note": "获奖 ở nghĩa đoạt giải tách được như 获过奖/获了奖.",
+    "needs_review": []
+  },
+  "v_hsk25_1318": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "获取 thường gặp trong mô tả chính thức, nhất là thu thập thông tin.",
+    "needs_review": []
+  },
+  "v_hsk25_1319": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1320": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1321": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1322": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1323": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1324": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_jishi_01": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1326": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1327": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1328": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_jihua_01": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "neutral",
+    "register_status": "ai_reviewed",
+    "register_note": "计划 được dùng cả cho việc thường ngày như du lịch; không chuyên ngữ vực công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1330": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "neutral",
+    "register_status": "ai_reviewed",
+    "register_note": "既然 là liên từ thường dùng trong hội thoại cũng như văn viết.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1331": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_jixu_01": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1333": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1334": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "needs_review": []
+  },
+  "v_hsk25_1335": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1336": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1337": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1338": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1339": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1340": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1341": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1342": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "spoken",
+    "register_status": "ai_reviewed",
+    "register_note": "加油 với nghĩa cổ vũ là khẩu ngữ; nghĩa đổ xăng là trung tính.",
+    "is_separable": true,
+    "separable_status": "ai_reviewed",
+    "separable_note": "加油 nghĩa đổ xăng: 加了油; nghĩa cổ vũ: 加把油.",
+    "needs_review": []
+  },
+  "v_hsk25_1343": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1344": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1345": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1346": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1347": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "spoken",
+    "register_status": "ai_reviewed",
+    "register_note": "价钱 thường dùng trong hỏi giá hằng ngày, đối chiếu 价格 trang trọng hơn.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1348": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1349": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1350": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1351": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1352": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "is_separable": null,
+    "separable_status": "needs_review",
+    "separable_note": "健身 có cách nói khẩu ngữ 健个身, nhưng chưa xác nhận khả năng tách ổn định của từ.",
+    "needs_review": [
+      "is_separable"
+    ]
+  },
+  "v_hsk25_1353": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1354": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1355": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1356": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "将 khi là phó từ chỉ tương lai thiên văn viết/trang trọng, không riêng công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1357": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1358": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "将要 thiên thông báo/trình bày trang trọng, khẩu ngữ hay dùng 快要/要.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1359": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1360": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1361": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1362": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1363": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1364": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "is_separable": true,
+    "separable_status": "ai_reviewed",
+    "separable_note": "降价 có thể tách như 降过价/降了一次价.",
+    "needs_review": []
+  },
+  "v_hsk25_1365": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1366": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "is_separable": true,
+    "separable_status": "ai_reviewed",
+    "separable_note": "降温 có thể tách như 降一下温/降不了温.",
+    "needs_review": []
+  },
+  "v_hsk25_1367": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1368": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1369": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_jiaoliu_01": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1371": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1372": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1373": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1374": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "教师 là cách gọi nghề trang trọng hơn 老师.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1375": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1376": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1377": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1378": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1379": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1380": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1381": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1382": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1383": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "节假日 là cách gộp ngày lễ và ngày nghỉ thường thấy trong văn bản/thông báo.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1384": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1385": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "spoken",
+    "register_status": "ai_reviewed",
+    "register_note": "Trong nghĩa thanh toán tại quán, 结账 thường dùng khi nói; nghĩa quyết toán vẫn thuộc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1386": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1387": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "今后 thiên cách trình bày trang trọng hơn 以后.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1388": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "仅 là phó từ thiên văn viết, không riêng công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1389": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1390": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "仅仅 thiên cách diễn đạt trang trọng hơn 只是/就.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1391": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1392": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "进入 thường gặp trong chỉ dẫn/thông báo; khẩu ngữ thường dùng 进.",
+    "needs_review": []
+  },
+  "v_hsk25_1393": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "进行 thường dùng trong văn thuyết minh, báo cáo hoạt động.",
+    "needs_review": []
+  },
+  "v_hsk25_1394": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "禁止 thường gặp trên biển báo/văn bản quy định, không riêng công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1395": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1396": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1397": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1398": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1399": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1400": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1401": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1402": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1403": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1404": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1405": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1406": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1407": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "究竟 trong văn trình bày thiên trang trọng hơn 到底; nói vẫn dùng.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1408": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1409": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1410": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "举办 thiên thông báo tổ chức hoạt động/sự kiện.",
+    "needs_review": []
+  },
+  "v_hsk25_1411": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1412": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "举行 thiên thông báo và văn bản sự kiện chính thức.",
+    "needs_review": []
+  },
+  "v_hsk25_1413": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1414": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "is_separable": true,
+    "separable_status": "ai_reviewed",
+    "separable_note": "聚餐 có thể tách như 聚了个餐/聚过餐.",
+    "needs_review": []
+  },
+  "v_hsk25_1415": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "is_separable": true,
+    "separable_status": "ai_reviewed",
+    "separable_note": "聚会 động từ có dạng 聚个会; danh từ “buổi gặp mặt” không tách.",
+    "needs_review": []
+  },
+  "v_hsk25_1416": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1417": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1418": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1419": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "spoken",
+    "register_status": "ai_reviewed",
+    "register_note": "开玩笑 thường dùng trong giao tiếp thường ngày.",
+    "needs_review": []
+  },
+  "v_hsk25_1420": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1421": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1422": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1423": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1424": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1425": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1426": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1427": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1428": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1429": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1430": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1431": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1432": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1433": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1434": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1435": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1436": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1437": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1438": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "neutral",
+    "register_status": "ai_reviewed",
+    "register_note": "恐怕 cũng thường dùng trong văn viết trang trọng, không ưu tiên riêng khẩu ngữ.",
+    "needs_review": []
+  },
+  "v_hsk25_1439": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1440": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1441": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1442": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1443": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1444": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "快速 thường gặp trong mô tả kỹ thuật/kết quả, khẩu ngữ hay dùng 很快.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1445": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1446": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1447": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1448": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1449": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1450": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1451": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1452": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1453": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1454": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1455": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1456": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "spoken",
+    "register_status": "ai_reviewed",
+    "register_note": "老家 thiên cách nói đời thường về quê quán, so với 故乡.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1457": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1458": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "spoken",
+    "register_status": "ai_reviewed",
+    "register_note": "老是 là phó từ chỉ tần suất mang sắc thái nói thường ngày.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1459": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1460": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1461": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1462": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1463": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1464": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "spoken",
+    "register_status": "ai_reviewed",
+    "register_note": "厉害 dùng khen khả năng/thán phục thường gặp trong lời nói; nghĩa nghiêm trọng trung tính.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1465": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1466": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "例如 là cách dẫn ví dụ thiên văn viết, khẩu ngữ hay dùng 比如.",
+    "needs_review": []
+  },
+  "v_hsk25_1467": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1468": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "spoken",
+    "register_status": "ai_reviewed",
+    "register_note": "俩 là dạng khẩu ngữ của 两个.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1469": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1470": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1471": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1472": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1473": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1474": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1475": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1476": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1477": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1478": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1479": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1480": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "written",
+    "register_status": "ai_reviewed",
+    "register_note": "另 chỉ sự lựa chọn khác theo lối gọn, trang trọng hơn 另外.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1481": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1482": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1483": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1484": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1485": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1486": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1487": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1488": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1489": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1490": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "needs_review": []
+  },
+  "v_hsk25_1491": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1492": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1493": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1494": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register": "spoken",
+    "register_status": "ai_reviewed",
+    "register_note": "麻烦 trong cách nhờ vả trực tiếp là khẩu ngữ, các nghĩa khác vẫn trung tính.",
+    "needs_review": []
+  },
+  "v_hsk25_1495": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1496": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1497": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1498": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1499": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  },
+  "v_hsk25_1500": {
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "external_dictionary_verified": false,
+    "register_status": "ai_reviewed",
+    "register_note": "AI đã đối chiếu mục từ và ví dụ; giữ nhãn trung tính vì chưa thấy căn cứ đủ rõ để ưu tiên khẩu ngữ, văn viết hoặc công việc.",
+    "separable_status": "ai_reviewed",
+    "needs_review": []
+  }
+}

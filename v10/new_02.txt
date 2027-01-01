@@ -1,0 +1,99 @@
+@vacation|Chuyến nghỉ: ngắm cảnh miền nam|story|g_hsk4_2025_p394_09
+L||假日 我们 跟 着 导游 乘坐 大巴 去 南部 的 一 个 景区 度假 。|Dịp nghỉ chúng tôi theo hướng dẫn viên đi xe khách đến khu du lịch miền nam nghỉ dưỡng.
+L||这个 景区 离 城市 大约 四 十 公里 ， 有 美丽 的 江 和 一 座 有名 的 桥 。|Điểm du lịch cách thành phố khoảng bốn mươi ki-lô-mét, có con sông đẹp và một cây cầu nổi tiếng.
+L||我们 在 桥 上 欣赏 美景 ， 看 着 江 里 的 水 流 向 海洋 。|Chúng tôi ngắm cảnh trên cầu, nhìn nước sông chảy về đại dương.
+L||第 二 天 大家 去 参观 附近 的 著名 景点 ， 导游 介绍 了 那里 的 景色 和 文化 。|Ngày thứ hai mọi người tham quan điểm nổi tiếng gần đó, hướng dẫn viên giới thiệu phong cảnh và văn hóa địa phương.
+L|*|晚上 下 起 雨 来 了 ， 于是 我们 提前 入住 旅馆 ， 不 再 外出 游玩 。|Tối trời bắt đầu mưa, thế là chúng tôi nhận phòng nghỉ sớm, không ra ngoài chơi nữa.
+L||这 次 旅行 让 我 感受 到 大自然 的 美好 ， 也 让 我 想 更加 保护 地球 。|Chuyến đi giúp tôi cảm nhận vẻ đẹp thiên nhiên và muốn bảo vệ Trái Đất hơn nữa.
+Q|景区距离城市大约多远？|Khu du lịch cách thành phố khoảng bao xa?|四十公里~四公里~一百公里|40 km~4 km~100 km|0|Câu hai nói cách khoảng bốn mươi ki-lô-mét.
+Q|他们为什么晚上提前入住旅馆？|Tại sao họ nhận phòng sớm buổi tối?|导游生病了~开始下雨了~第二天没有景点可看|Hướng dẫn viên bị bệnh~Trời bắt đầu mưa~Ngày sau không còn điểm tham quan|1|Trời mưa nên mọi người quyết định không tiếp tục ra ngoài.
+R|于是 我们 提早 入住 旅馆~晚上 下 起 雨 来 了|晚上下起雨来了，于是我们提早入住旅馆。|Tối trời bắt đầu mưa, thế là chúng tôi nhận phòng sớm.
+S|Kể lại chuyến đi nghỉ, phương tiện, khoảng cách, phong cảnh và quyết định lúc thời tiết xấu.|景区=>khu du lịch~导游=>hướng dẫn viên~大自然=>thiên nhiên~入住旅馆=>nhận phòng|上个假日我和朋友乘坐大巴去南部旅行。景区离城市大约四十公里，附近有一条美丽的江和一座桥。导游带我们去参观著名景点，还介绍了当地的文化。晚上忽然下起雨来了，于是我们提前入住旅馆。虽然没能继续游玩，但是这次旅行让我认识了不同的风景，也更加喜欢大自然。|Kỳ nghỉ trước tôi và bạn đi xe khách du lịch miền nam. Khu du lịch cách thành phố khoảng 40 km, gần đó có một con sông đẹp và cây cầu. Hướng dẫn viên đưa chúng tôi thăm địa điểm nổi tiếng, giới thiệu văn hóa. Tối mưa bất chợt nên chúng tôi nhận phòng sớm; tuy không chơi tiếp nhưng chuyến đi giúp tôi biết cảnh sắc mới và càng yêu thiên nhiên.
+@friend|Tin nhắn sau hiểu lầm: xin lỗi bạn|message|g_hsk4_2025_p394_18
+L||昨天 的 误会 让 我 很 伤心 ， 我们 的 友谊 对 我 十分 重要 。|Hiểu lầm hôm qua làm tôi rất buồn, tình bạn của chúng ta rất quan trọng với tôi.
+L||你 批评 我 的 时候 ， 我 因为 脾气 不 好 说 了 一些 让 你 失望 的 话 。|Khi bạn phê bình tôi, vì tính nóng nảy tôi đã nói những lời làm bạn thất vọng.
+L||我 现在 冷静 下来 了 ， 也 很 后悔 ， 希望 诚实 地 和 你 交流 。|Bây giờ tôi đã bình tĩnh và rất hối hận, hy vọng trao đổi chân thành với bạn.
+L|*|你 的 意见 对 是 对 ， 就是 我 当时 没有 听 进去 。|Ý kiến của bạn đúng, chỉ là lúc ấy tôi chưa chịu lắng nghe.
+L||我 不 是 故意 让 你 难过 的 ， 我 为 自己 的 态度 道歉 ， 请 你 原谅 我 。|Tôi không cố ý khiến bạn buồn; tôi xin lỗi vì thái độ của mình, xin bạn tha thứ.
+L||真正 的 朋友 应该 相互 尊重 ， 这 份 友情 我 永远 会 记得 。|Bạn bè thật sự nên tôn trọng lẫn nhau, tôi sẽ mãi ghi nhớ tình bạn này.
+Q|作者为什么给朋友发这条消息？|Vì sao tác giả gửi tin nhắn này?|想解释误会、向朋友道歉~要求朋友停止批评别人~希望结束两人的友谊|Muốn giải thích hiểu lầm và xin lỗi~Yêu cầu bạn ngừng phê bình người khác~Muốn kết thúc tình bạn|0|Người viết hối hận và xin bạn tha thứ.
+Q|作者对朋友的意见有什么看法？|Tác giả nghĩ sao về ý kiến của bạn?|认为朋友的意见完全错误~认为意见是对的，只是当时没听进去~一直不清楚朋友的意见|Nghĩ ý kiến hoàn toàn sai~Nghĩ đúng, chỉ là lúc ấy chưa lắng nghe~Vẫn chưa biết ý kiến bạn|1|Câu bốn nói rõ ý kiến đúng nhưng chưa nghe vào.
+R|你 的 意见 对 是 对~就是~我 当时 没有 听 进去|你的意见对是对，就是我当时没有听进去。|Ý kiến bạn đúng, chỉ là lúc ấy tôi chưa chịu lắng nghe.
+S|Đóng vai người gây hiểu lầm. Nói rõ tình huống, cảm xúc, lý do xin lỗi và cách giữ tình bạn.|误会=>hiểu lầm~冷静=>bình tĩnh~道歉=>xin lỗi~相互尊重=>tôn trọng lẫn nhau|昨天我和一个好朋友产生了误会。他给我提出意见，我因为脾气不好让他失望了。回家以后我冷静下来，发现自己的做法不合适。朋友的意见对是对，就是我当时没有听进去。我想向他道歉，希望他原谅我。我认为真正的朋友应该相互尊重，也要诚实地交流。|Hôm qua tôi và bạn thân hiểu lầm. Bạn góp ý, nhưng vì tôi nóng tính nên làm bạn thất vọng. Về nhà bình tĩnh lại, tôi nhận ra cách làm mình chưa phù hợp. Ý kiến bạn đúng, chỉ là lúc đó tôi chưa chịu nghe. Tôi muốn xin lỗi và mong được tha thứ. Bạn bè thật sự cần tôn trọng nhau, trao đổi chân thành.
+@family|Chuyện gia đình: hai thế hệ cùng làm việc|story|g_hsk4_2025_p394_05
+L||今天 我 和 父亲 去 看望 一 对 母女 ， 她们 是 我们 的 亲戚 。|Hôm nay tôi cùng cha thăm một cặp mẹ con gái, họ là họ hàng của gia đình.
+L||那 位 母亲 已经 到 了 中年 ， 性格 既 活泼 又 友好 。|Người mẹ đã trung niên, tính cách vừa hoạt bát vừa thân thiện.
+L||她 的 女儿 是 一 个 害羞 的 小 姑娘 ， 平常 不 太 敢 和 别人 打招呼 。|Con gái cô ấy là cô bé nhút nhát, thường không dám chào hỏi người khác.
+L|*|后来 父女 两 个 人 一起 教 她 弹 琴 ， 她 既 兴奋 又 高兴 。|Sau đó hai cha con tôi cùng dạy cô bé chơi đàn, cô bé vừa hào hứng vừa vui.
+L||我 的 父亲 说 ， 不同 年龄 的 人 都 有 自己 的 优点 ， 儿童 和 青年 应该 多 交流 。|Cha tôi nói người ở mọi độ tuổi đều có ưu điểm riêng; trẻ em và người trẻ nên giao tiếp nhiều hơn.
+L||要 走 的 时候 ， 小 姑娘 笑 了 ， 还 勇敢 地 邀请 我们 下 次 再 来 。|Lúc chia tay cô bé mỉm cười, còn mạnh dạn mời chúng tôi lần sau lại đến.
+Q|这位母亲的性格怎样？|Tính cách người mẹ thế nào?|比较冷静、很少说话~活泼而且友好~容易伤心、不喜欢客人|Khá trầm tĩnh, ít nói~Hoạt bát và thân thiện~Dễ buồn, không thích khách|1|Câu hai dùng 既…又 mô tả hoạt bát, thân thiện.
+Q|小姑娘最后有什么改变？|Cuối cùng cô bé thay đổi gì?|不愿意再见他们~开始担心弹琴太难~笑着邀请他们以后再来|Không muốn gặp lại họ~Lo chơi đàn quá khó~Cười mời họ lần sau đến nữa|2|Câu cuối cho thấy cô bé chủ động mời họ.
+R|又 高兴~她~既 兴奋|她既兴奋又高兴。|Cô ấy vừa hào hứng vừa vui.
+S|Giới thiệu tính cách một người thân, sự khác nhau của hai thế hệ và một việc cùng làm.|性格=>tính cách~害羞=>ngại ngùng~优点=>ưu điểm~既……又……=>vừa… vừa…|我有一个亲戚的女儿，她性格很害羞，平常不太敢跟别人打招呼。她的母亲却既活泼又友好。有一次我和父亲到她家看望她们，我们一起教这个小姑娘弹琴。她开始有点紧张，后来因为弹得越来越好而高兴起来。我们离开时，她还主动邀请我们下次再来。|Tôi có một cô bé họ hàng khá nhút nhát, thường không dám chào hỏi. Mẹ bé lại vừa hoạt bát vừa thân thiện. Một lần tôi và bố đến thăm, chúng tôi cùng dạy bé chơi đàn. Ban đầu bé căng thẳng, sau chơi tốt dần nên vui hẳn. Khi chúng tôi đi, em còn chủ động mời lần sau đến.
+@fitness|Tập thể dục: ghi lại tiến độ lành mạnh|story|g_hsk4_2025_p393_02
+L||这个 月 我 开始 去 健身房 ， 希望 通过 健身 改变 自己 的 体重 和 身体 情况 。|Tháng này tôi bắt đầu đến phòng tập, hy vọng rèn luyện để thay đổi cân nặng và thể trạng.
+L||第 一 次 锻炼 时 ， 我 的 力气 不够 ， 练 完 之后 全身 都 是 汗 。|Lần luyện tập đầu tiên, sức tôi chưa đủ; tập xong người đầy mồ hôi.
+L||教练 让 我 注意 动作 ， 不要 抬 太 重 的 东西 ， 否则 容易 受伤 。|Huấn luyện viên bảo chú ý động tác, không nâng vật quá nặng, nếu không dễ chấn thương.
+L||有 一 天 我 的 胳膊 很 痛 ， 于是 我 选择 休息 ， 没有 继续 锻炼 。|Có hôm cánh tay tôi đau, nên tôi chọn nghỉ, không tập tiếp.
+L|*|在 健身 方面 ， 我 开始 有 了 自己 的 计划 ， 不 再 想 一下子 减 很 多 体重 。|Về thể dục, tôi dần có kế hoạch riêng, không còn theo đuổi việc giảm nhiều cân ngay.
+L||现在 我 的 体重 减 了 一点儿 ， 走路 也 觉得 更 轻松 了 。|Nay cân nặng giảm chút ít, đi bộ cũng thấy nhẹ nhàng hơn.
+Q|教练提醒作者注意什么？|Huấn luyện viên nhắc tác giả chú ý gì?|动作，别抬太重的东西~一天必须练很多小时~只要体重下降就可以|Động tác, không nâng quá nặng~Phải tập nhiều giờ mỗi ngày~Chỉ cần cân nặng giảm|0|Câu ba nhắc an toàn tránh chấn thương.
+Q|作者发现胳膊痛时怎样做？|Khi thấy tay đau, tác giả đã làm gì?|增加训练~选择休息，没有继续训练~还是训练到深夜|Tăng luyện tập~Chọn nghỉ, không tập tiếp~Vẫn tập đến đêm khuya|1|Cánh tay đau nên tác giả quyết định nghỉ.
+R|我 有 了 自己 的 计划~在 健身 方面|在健身方面，我有了自己的计划。|Về thể dục, tôi đã có kế hoạch của mình.
+S|Nói về một kế hoạch vận động vừa sức, các bước học động tác, thời gian nghỉ và tiến bộ.|健身房=>phòng tập~身体情况=>thể trạng~注意动作=>chú ý động tác~在……方面=>về phương diện|最近我开始去健身房，希望改善身体情况。我以前不太运动，第一次训练觉得力气不够，出了很多汗。教练告诉我，要先学会正确的动作，不要一下子抬太重的东西。如果身体不舒服，我就休息。在健身方面，我希望慢慢积累经验，按照自己的计划坚持运动。|Gần đây tôi bắt đầu đến phòng tập, mong cải thiện thể trạng. Trước đây ít vận động nên buổi đầu tôi thấy thiếu sức, ra nhiều mồ hôi. Huấn luyện viên dặn học động tác đúng trước, không nâng quá nặng ngay. Nếu khó chịu thì tôi nghỉ. Về thể dục, tôi muốn tích lũy kinh nghiệm dần và duy trì theo kế hoạch.
+@sale|Thông báo cửa hàng: đợt giảm giá cuối năm|announcement|g_hsk4_2025_p392_07
+L||为了 庆祝 年底 ， 本 商店 的 会员 可以 享受 特别 的 低价 。|Mừng dịp cuối năm, hội viên cửa hàng có thể hưởng mức giá ưu đãi thấp.
+L||许多 牌子 的 皮鞋 和 外套 都 在 打折 ， 原来 高价 的 商品 也 降价 了 。|Nhiều nhãn giày da và áo khoác đang giảm giá, hàng vốn giá cao cũng đã hạ giá.
+L|*|部分 商品 仅 需要 付 原来 价钱 的 一半 ， 请 认真 查看 价格 表 。|Một phần hàng chỉ cần trả nửa giá cũ; hãy xem kỹ bảng giá.
+L||顾客 购买 时 可以 查看 盒子 上 的 说明 ， 如果 商品 破 了 请 告诉 工作 人员 。|Khi mua, khách có thể xem hướng dẫn trên hộp; nếu hàng bị hỏng xin báo nhân viên.
+L||免费 的 塑料 袋子 只 提供 给 有 需要 的 顾客 ， 我们 建议 自己 带 袋子 。|Túi nhựa miễn phí chỉ cung cấp cho khách có nhu cầu, chúng tôi đề xuất tự mang túi.
+L||付款 可以 用 现金 ， 如果 没有 零钱 ， 也 可以 扫码 支付 。|Có thể trả bằng tiền mặt; nếu không có tiền lẻ, cũng có thể quét mã thanh toán.
+Q|关于打折活动，哪一项正确？|Điều nào đúng về đợt giảm giá?|所有外套和皮鞋都按原价的一半出售~部分商品只需付原价一半~只有原来低价的商品打折|Mọi áo khoác và giày đều bán nửa giá cũ~Một số hàng chỉ trả nửa giá cũ~Chỉ hàng vốn giá thấp giảm giá|1|Câu ba nêu chỉ một phần hàng có giá bằng nửa.
+Q|没有零钱时顾客怎么办？|Không có tiền lẻ thì khách làm gì?|必须等工作人员找钱~不能购买商品~可以扫码支付|Bắt buộc đợi nhân viên đổi tiền~Không thể mua~Có thể quét mã trả tiền|2|Câu cuối nêu thanh toán quét mã là lựa chọn.
+R|仅 需要 付 原来 价钱 的 一半~部分 商品|部分商品仅需要付原来价钱的一半。|Một số mặt hàng chỉ cần trả một nửa giá ban đầu.
+S|Giới thiệu đợt giảm giá, nhóm hàng, điều kiện giá, kiểm tra hàng và phương thức thanh toán.|会员=>hội viên~打折=>giảm giá~降价=>hạ giá~扫码支付=>quét mã thanh toán|这家商店年底有打折活动，会员可以买到很多低价商品。皮鞋和外套有一些比较著名的牌子，部分商品仅需要付原来价钱的一半。购买的时候应该认真查看价格和质量。如果发现商品有问题，可以联系工作人员。付款可以用现金，没有零钱也可以扫码支付。|Cửa hàng cuối năm giảm giá; hội viên có nhiều hàng giá thấp. Giày da và áo khoác có nhãn nổi tiếng, một số chỉ trả nửa giá cũ. Khi mua xem kỹ giá và chất lượng. Nếu hàng có vấn đề, liên hệ nhân viên. Trả tiền mặt hoặc quét mã nếu không có tiền lẻ.
+@bank|Thư nhắc: làm thủ tục ngân hàng|email|g_hsk4_2025_p392_15
+L||您 好 ， 关于 您 昨天 提出 的 申请 ， 我们 已 收到 您 发送 的 资料 。|Chào quý vị, về đơn quý vị gửi hôm qua, chúng tôi đã nhận được.
+L||如果 要 正式 办理 银行 的 手续 ， 请 先 提供 身份证 、 国籍 和 工作 单位 等 信息 。|Nếu muốn chính thức làm thủ tục ngân hàng, hãy cung cấp căn cước, quốc tịch và đơn vị công tác cùng thông tin khác.
+L|*|这 次 申请 由 我们 的 工作 人员 负责 ， 您 不必 再 到 其他 部门 办事 。|Đơn này do nhân viên chúng tôi phụ trách, quý vị không cần sang bộ phận khác.
+L||接着 请 说明 是否 需要 办理 存 钱 或 取 钱 。|Tiếp theo xin cho biết có cần gửi hoặc rút tiền không.
+L||如果 能够 在 星期 五 以前 准备 好 资料 ， 我们 就 可以 及时 开始 办理 。|Nếu có thể chuẩn bị xong hồ sơ trước thứ sáu, chúng tôi sẽ bắt đầu làm thủ tục kịp thời.
+L||如果 对 费用 有 什么 问题 ， 请 直接 给 我们 回信 。|Nếu có câu hỏi về chi phí, hãy hồi âm trực tiếp cho chúng tôi.
+Q|办理手续前需要提供什么？|Trước thủ tục cần cung cấp gì?|身份、国籍和工作单位等信息~最近三个月的消费记录~本人和家人的住址|Danh tính, quốc tịch, đơn vị công tác~Lịch sử chi tiêu ba tháng gần đây~Địa chỉ bản thân và gia đình|0|Lá thư nêu các thông tin nhận dạng và công tác.
+Q|如果有费用问题，应该做什么？|Nếu có thắc mắc chi phí, nên làm gì?|去其他部门重新办理~直接回信联系~先到银行大厅现场咨询|Sang bộ phận khác làm lại~Hồi âm trực tiếp~Đến sảnh ngân hàng hỏi trước|1|Dòng cuối hướng dẫn gửi thư trả lời.
+R|工作 人员 负责~由 我们 的~这 次 申请|这次申请由我们的工作人员负责。|Đơn này do nhân viên chúng tôi phụ trách.
+S|Chuẩn bị trao đổi khi làm thủ tục ngân hàng: giấy tờ, mục đích gửi/rút tiền và hỏi phí.|办理手续=>làm thủ tục~工作单位=>đơn vị công tác~存钱取钱=>gửi/rút tiền~回信=>hồi âm|我最近需要办理银行手续，昨天已经发送了部分资料。工作人员回信说，我还需要提供身份、国籍和工作单位等信息。这次申请由他们的工作人员负责，我不用再到其他部门。接下来我想确认怎样办理存钱和取钱的业务，如果对费用有问题，我会直接回信询问。|Gần đây tôi cần làm thủ tục ngân hàng, hôm qua đã gửi một phần hồ sơ. Nhân viên hồi âm rằng còn cần thông tin danh tính, quốc tịch và đơn vị công tác. Đơn do nhân viên họ phụ trách nên tôi không phải đi bộ phận khác. Tiếp đó tôi sẽ xác nhận cách gửi, rút tiền và gửi thư hỏi nếu có thắc mắc phí.
+@goals|Nhật ký: quyết tâm nghề nghiệp|story|g_hsk4_2025_p394_23
+L||小时候 我 的 理想 是 成为 一 名 作家 ， 后来 我 发现 自己 更 喜欢 教育 工作 。|Lúc nhỏ lý tưởng của tôi là trở thành nhà văn, sau đó tôi nhận ra mình thích giáo dục hơn.
+L||将来 我 希望 能够 报考 教育 专业 ， 实现 自己 的 梦想 。|Tương lai tôi muốn dự tuyển chuyên ngành giáo dục, thực hiện ước mơ.
+L||我 认为 ， 这 不仅 是 一 个 职业 目标 ， 也 是 一生 中 重要 的 选择 。|Với tôi, đó không chỉ là mục tiêu nghề nghiệp, mà còn là lựa chọn quan trọng cả đời.
+L||我 知道 学习 的 过程 可能 有 失败 ， 有时 也 想 放弃 。|Tôi biết quá trình học có thể có thất bại, đôi lúc muốn bỏ cuộc.
+L|*|无论 面对 什么 困难 ， 我 都 要 勇敢 地 继续 努力 ， 不 失去 信心 。|Dù đối mặt khó khăn gì, tôi đều phải dũng cảm tiếp tục, không mất niềm tin.
+L||我 相信 成功 不 只 靠 自信 ， 还 需要 耐心 和 每 天 的 实际 行动 。|Tôi tin thành công không chỉ nhờ tự tin mà còn cần kiên nhẫn và hành động thực tế mỗi ngày.
+Q|作者将来最希望做什么？|Tương lai tác giả mong làm gì nhất?|成为一名教师~继续研究写作，成为作家~从事翻译工作|Trở thành giáo viên~Tiếp tục nghiên cứu viết lách để làm nhà văn~Làm công việc phiên dịch|0|Tác giả đã thay đổi sở thích từ nhà văn sang giáo dục, muốn dự tuyển chuyên ngành giáo dục.
+Q|作者认为成功还需要什么？|Tác giả nghĩ thành công còn cần gì?|只要有信心，不需要行动~耐心和实际行动~如果失败就放弃|Chỉ cần tin, không cần làm~Kiên nhẫn và hành động thực tế~Thất bại thì bỏ cuộc|1|Lời kết kết hợp tự tin, kiên nhẫn và hành động.
+R|我 都 要 勇敢 地 继续 努力~无论 面对 什么 困难|无论面对什么困难，我都要勇敢地继续努力。|Dù đối mặt khó khăn gì tôi đều dũng cảm tiếp tục cố gắng.
+S|Nói về lý tưởng nghề nghiệp, lý do, khó khăn và cách hành động hằng ngày để thực hiện.|理想=>lý tưởng~梦想=>ước mơ~失败=>thất bại~无论……都……=>dù… đều…|小时候我的理想是当一名作家，现在我更加喜欢教育工作。我希望将来能够成为一名优秀的教师，所以正在努力学习。我的目标不是马上获得成功，而是每天提高自己的能力。无论面对什么困难，我都不会轻易放弃。我相信只要有信心、耐心和实际行动，就有机会实现自己的梦想。|Khi nhỏ tôi muốn làm nhà văn, nay tôi thích giáo dục hơn. Tôi mong trở thành giáo viên giỏi nên đang học chăm chỉ. Mục tiêu không phải thành công ngay mà là nâng năng lực mỗi ngày. Dù khó khăn gì tôi cũng không dễ bỏ cuộc. Tôi tin có tự tin, kiên nhẫn và hành động thực tế sẽ có cơ hội đạt ước mơ.
+@market|Bản tin: công nghệ và cạnh tranh thị trường|news|g_hsk4_2025_p394_16
+L||随着 科学 技术 的 发展 ， 互联网 已经 成为 全球 经济 的 重要 部分 。|Cùng phát triển khoa học kỹ thuật, Internet đã trở thành phần quan trọng của kinh tế toàn cầu.
+L||最近 一 位 记者 参观 了 工厂 ， 向 工人 了解 新 科技 怎样 影响 工作 。|Gần đây một phóng viên tham quan nhà máy, tìm hiểu công nghệ mới ảnh hưởng công việc thế nào.
+L||过去 公司 主要 通过 低价 竞争 ， 现在 更 重视 商品 质量 和 管理 。|Trước đây công ty chủ yếu dựa vào giá thấp để cạnh tranh, nay chú trọng hơn chất lượng và quản lý.
+L|*|市场 上 的 需求 增长 很 快 ， 然而 一些 企业 的 收入 却 下降 了 。|Nhu cầu thị trường tăng rất nhanh, tuy nhiên thu nhập một số doanh nghiệp lại giảm.
+L||负责人 提出 ， 怎么 加强 技术 学习 是 解决 问题 的 关键 。|Người phụ trách nêu rằng tăng cường học kỹ thuật thế nào là mấu chốt giải quyết vấn đề.
+L||记者 认为 科技 会 对 社会 产生 很 大 的 作用 ， 但 应该 认真 考虑 新 问题 。|Phóng viên cho rằng công nghệ có tác dụng lớn với xã hội, nhưng cần nghiêm túc cân nhắc vấn đề mới.
+Q|公司现在更加重视什么？|Hiện công ty coi trọng gì hơn?|商品质量和管理~仅仅降低商品价格~减少一切技术学习|Chất lượng hàng và quản lý~Chỉ giảm giá hàng~Giảm toàn bộ học kỹ thuật|0|Câu ba so sánh cách cạnh tranh cũ và điều công ty chú trọng hiện nay.
+Q|负责人认为解决问题的关键是什么？|Người phụ trách coi điều gì là mấu chốt?|停止所有工作~加强技术学习~不再了解市场需求|Dừng mọi việc~Tăng cường học kỹ thuật~Không tìm hiểu nhu cầu thị trường|1|Câu năm chỉ rõ tăng cường học kỹ thuật.
+R|然而 一些 企业 的 收入 却 下降 了~市场 上 的 需求 增长 很 快|市场上的需求增长很快，然而一些企业的收入却下降了。|Nhu cầu thị trường tăng nhanh, tuy nhiên thu nhập một số doanh nghiệp lại giảm.
+S|Nói về công nghệ ảnh hưởng công việc, cạnh tranh thị trường và cách người lao động thích nghi.|科技=>công nghệ~经济=>kinh tế~竞争=>cạnh tranh~加强技术学习=>tăng học kỹ thuật|随着科技的发展，很多工厂的工作方式都改变了。一些公司以前主要通过低价竞争，现在越来越重视质量和管理。市场上的需求增长很快，然而企业也可能遇到新的问题。我认为加强技术学习是一个关键的办法。工人需要了解新的工作方式，提高自己的能力，才能更好地适应实际情况。|Cùng phát triển công nghệ, phương thức làm việc của nhiều nhà máy đã đổi. Một số công ty trước chủ yếu cạnh tranh giá thấp, nay coi trọng chất lượng và quản lý. Nhu cầu thị trường tăng nhanh nhưng doanh nghiệp có thể gặp vấn đề mới. Tôi cho rằng tăng học kỹ thuật là cách then chốt. Công nhân cần hiểu phương thức mới, nâng năng lực để thích nghi tốt hơn.
+@birthday|Tin nhắn mời sinh nhật và họp mặt|message|g_hsk4_2025_p394_24
+L||这个 星期 六 是 小李 的 生日 ， 我们 准备 邀请 几 位 朋友 来 家 里 聚会 。|Thứ bảy này là sinh nhật Tiểu Lý, chúng tôi định mời vài bạn đến nhà họp mặt.
+L||大家 可以 先 在 客厅 听 音乐 ， 一起 唱 几 首 歌 ， 也 可以 弹 钢琴 。|Mọi người có thể nghe nhạc ở phòng khách, cùng hát vài bài, cũng có thể chơi piano.
+L|*|晚餐 我们 在 附近 的 餐厅 聚餐 。 既然 有 朋友 喜欢 葡萄酒 ， 我们 就 为 他们 准备 一点儿 吧 。|Bữa tối chúng ta ăn cùng nhau ở nhà hàng gần đây. Đã có bạn thích rượu vang, chúng ta chuẩn bị một ít cho họ nhé.
+L||其他 朋友 可以 选择 汽水 ， 为 小李 的 生日 一起 干杯 。|Các bạn khác có thể chọn nước ngọt có ga, cùng nâng ly vì sinh nhật Tiểu Lý.
+L||我 已经 买 好 鲜花 、 巧克力 和 饼干 ， 放 在 盒子 里 。|Tôi đã mua hoa tươi, sô-cô-la và bánh quy, để trong hộp.
+L||大家 一起 祝贺 小李 ， 希望 她 今后 的 生活 更加 幸福 。|Mọi người cùng chúc mừng Tiểu Lý, hy vọng cuộc sống của cô ấy ngày một hạnh phúc.
+Q|这次聚会为什么举行？|Buổi gặp mặt tổ chức vì sao?|庆祝小李的生日~祝贺朋友大学毕业~庆祝学校的比赛|Mừng sinh nhật Tiểu Lý~Chúc mừng bạn tốt nghiệp~Mừng cuộc thi ở trường|0|Ngay câu đầu nói rõ sinh nhật.
+Q|作者准备了什么礼物？|Người gửi chuẩn bị quà gì?|葡萄和酸奶~鲜花、巧克力和饼干~一本书和一张门票|Nho và sữa chua~Hoa tươi, sô-cô-la và bánh quy~Sách và vé|1|Dòng năm nêu các món trong hộp.
+R|我们 就 为 他们 准备 一点儿 吧~既然 有 朋友 喜欢 葡萄酒|既然有朋友喜欢葡萄酒，我们就为他们准备一点儿吧。|Đã có bạn thích rượu vang, chúng ta chuẩn bị một ít cho họ nhé.
+S|Mời bạn đến buổi sinh nhật, nói thời gian, cách gặp mặt, món ăn, quà và lời chúc.|聚会=>họp mặt~邀请=>mời~聚餐=>ăn cùng nhau~祝贺=>chúc mừng|这个星期六我准备为朋友庆祝生日，想邀请大家来家里聚会。我们下午可以一起唱歌、听音乐，喜欢音乐的朋友还可以弹钢琴。晚上再到附近的餐厅聚餐。我已经准备好鲜花、巧克力和饼干。我希望大家一起祝贺她，祝她生日快乐，今后的生活越来越幸福。|Thứ bảy này tôi muốn mừng sinh nhật bạn và mời mọi người đến nhà. Buổi chiều có thể cùng hát, nghe nhạc, ai thích có thể chơi piano. Buổi tối ăn ở nhà hàng gần đây. Tôi chuẩn bị hoa, sô-cô-la và bánh quy. Mong mọi người cùng chúc cô ấy sinh nhật vui vẻ, cuộc sống ngày càng hạnh phúc.

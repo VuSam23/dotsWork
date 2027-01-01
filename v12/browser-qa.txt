@@ -1,0 +1,6 @@
+V1.2 managed preview (isolated local origin; không dùng hồ sơ production thật).
+PASS session click: start -> next -> next (phase 3, stage 0): #output-practice count=0; 1. Đọc hiểu count=0.
+PASS select gói Xưởng: xử lý đơn hàng tăng đột biến: blind count=0; Xem chữ opens reading, 5 choices visible in new order, back to Nghe mù hides panel again.
+PASS from phase 3 stage 0 -> phase 4: textarea visible; punctuation only "。" => feedback empty; valid input reveals; edit "我要修改。" => feedback immediately empty, focused element contextRewriteDraft, textarea value intact.
+PASS Drill v11_probe_01: 班长安排我检查这批货。 => Khớp đáp án; edit 完全不懂。 => feedback empty before clicking again, focus=drillDraft, caret=5. After new reveal, label Cần đối chiếu thêm (not stale correct). Only "。" => feedback empty, no key.
+No FSRS rating was clicked in preview. Framework runtime tests separately exercised isolated mock grades. No acoustic/real learner outcome claim.

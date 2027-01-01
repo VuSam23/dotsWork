@@ -1,0 +1,3541 @@
+{
+  "schema": "hanzi-lab-D04-task-alignment-v1",
+  "round": 27,
+  "native_reviewed": false,
+  "status": "data_only_reference_not_applied",
+  "source": {
+    "official_pdf": {
+      "url": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf",
+      "sha256": "d8b6646599bc9a0c9616a4cb06d4b37461f8792f70a3171016d00fcd8eda09ad",
+      "published": "2025-11",
+      "implementation": "2026-07",
+      "printed_pages": [
+        18,
+        28
+      ],
+      "pdf_pages_1based": [
+        21,
+        31
+      ]
+    },
+    "lookup": {
+      "url": "https://raw.githubusercontent.com/ofou/hsk/14d4612ed99766f1385bd49730aabf8a96dc145f/%E4%BB%BB%E5%8A%A1.csv",
+      "commit": "14d4612ed99766f1385bd49730aabf8a96dc145f",
+      "sha256": "c3f13e01e8ca9df2644faf398835f99d00de2679e233e66d7845406495080555",
+      "rows_level4": 139,
+      "task_headings": 30
+    },
+    "app": {
+      "catalog": "dist/catalog.js",
+      "sha256": "6be051f6f6de2b9a84c6a77bffea7955f04ee276c9ed1ac64ad28aa2d663f58b"
+    }
+  },
+  "method": "Primary is core context topic, secondary meaningful direct subtopic, adjacent_only is related vocabulary or weak content, not coverage; AI mapping is not official equivalence or evidence of mastery.",
+  "stats": {
+    "lessons": 77,
+    "tasks": 30,
+    "counts": {
+      "primary_present": 20,
+      "adjacent_only": 7,
+      "secondary_only": 2,
+      "no_evidence": 1
+    },
+    "tasks_without_direct_topic_coverage": [
+      "T14",
+      "T19",
+      "T20",
+      "T25",
+      "T26",
+      "T27",
+      "T29",
+      "T30"
+    ],
+    "edge_counts": {
+      "primary": 77,
+      "adjacent_only": 38,
+      "secondary": 47
+    }
+  },
+  "tasks": [
+    {
+      "task_id": "T01",
+      "official_title_zh": "谈论某个人物",
+      "label_vi": "Nói về một người",
+      "printed_heading_page": 18,
+      "pdf_heading_page": 21,
+      "lookup_row_ids": [
+        245,
+        246,
+        247,
+        248,
+        249
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [
+        25
+      ],
+      "secondary_lessons": [],
+      "adjacent_only_lessons": [],
+      "coverage": "primary_present"
+    },
+    {
+      "task_id": "T02",
+      "official_title_zh": "交流、处理日常事务",
+      "label_vi": "Xử lý việc thường ngày, yêu cầu hỗ trợ",
+      "printed_heading_page": 18,
+      "pdf_heading_page": 21,
+      "lookup_row_ids": [
+        250,
+        251,
+        252,
+        253,
+        254
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [
+        28,
+        32,
+        61,
+        62,
+        63,
+        70
+      ],
+      "secondary_lessons": [
+        2,
+        5,
+        33
+      ],
+      "adjacent_only_lessons": [
+        13,
+        38
+      ],
+      "coverage": "primary_present"
+    },
+    {
+      "task_id": "T03",
+      "official_title_zh": "日常言语交往",
+      "label_vi": "Giao tiếp xã giao",
+      "printed_heading_page": 18,
+      "pdf_heading_page": 21,
+      "lookup_row_ids": [
+        255,
+        256,
+        257,
+        258
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [
+        24
+      ],
+      "secondary_lessons": [
+        7,
+        12,
+        15,
+        31,
+        43,
+        53,
+        54,
+        61,
+        63,
+        72
+      ],
+      "adjacent_only_lessons": [],
+      "coverage": "primary_present"
+    },
+    {
+      "task_id": "T04",
+      "official_title_zh": "谈论情感话题",
+      "label_vi": "Trao đổi cảm xúc, tình cảm",
+      "printed_heading_page": 19,
+      "pdf_heading_page": 22,
+      "lookup_row_ids": [
+        259,
+        260,
+        261,
+        262,
+        263
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [
+        29,
+        58
+      ],
+      "secondary_lessons": [
+        24,
+        55,
+        60
+      ],
+      "adjacent_only_lessons": [],
+      "coverage": "primary_present"
+    },
+    {
+      "task_id": "T05",
+      "official_title_zh": "介绍饮食情况",
+      "label_vi": "Giới thiệu ăn uống",
+      "printed_heading_page": 19,
+      "pdf_heading_page": 22,
+      "lookup_row_ids": [
+        264,
+        265,
+        266,
+        267,
+        268
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [
+        8,
+        16,
+        46
+      ],
+      "secondary_lessons": [
+        31,
+        44
+      ],
+      "adjacent_only_lessons": [],
+      "coverage": "primary_present"
+    },
+    {
+      "task_id": "T06",
+      "official_title_zh": "谈论交通出行",
+      "label_vi": "Trao đổi giao thông, đi lại",
+      "printed_heading_page": 19,
+      "pdf_heading_page": 22,
+      "lookup_row_ids": [
+        269,
+        270,
+        271,
+        272,
+        273
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [
+        3,
+        13,
+        18,
+        49,
+        50,
+        76
+      ],
+      "secondary_lessons": [
+        32
+      ],
+      "adjacent_only_lessons": [
+        4
+      ],
+      "coverage": "primary_present"
+    },
+    {
+      "task_id": "T07",
+      "official_title_zh": "交流购物体验、商业活动内容",
+      "label_vi": "Trải nghiệm mua sắm và thương mại",
+      "printed_heading_page": 20,
+      "pdf_heading_page": 23,
+      "lookup_row_ids": [
+        274,
+        275,
+        276,
+        277,
+        278
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [
+        5,
+        27,
+        47,
+        48,
+        73
+      ],
+      "secondary_lessons": [
+        68
+      ],
+      "adjacent_only_lessons": [
+        1
+      ],
+      "coverage": "primary_present"
+    },
+    {
+      "task_id": "T08",
+      "official_title_zh": "谈论就医情况、健康生活",
+      "label_vi": "Khám bệnh, sống khỏe",
+      "printed_heading_page": 20,
+      "pdf_heading_page": 23,
+      "lookup_row_ids": [
+        279,
+        280,
+        281,
+        282,
+        283
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [
+        2,
+        26,
+        42,
+        43,
+        44,
+        68
+      ],
+      "secondary_lessons": [
+        21,
+        36
+      ],
+      "adjacent_only_lessons": [],
+      "coverage": "primary_present"
+    },
+    {
+      "task_id": "T09",
+      "official_title_zh": "交流业余爱好、休闲度假",
+      "label_vi": "Sở thích và nghỉ ngơi",
+      "printed_heading_page": 20,
+      "pdf_heading_page": 23,
+      "lookup_row_ids": [
+        284,
+        285,
+        286,
+        287,
+        288
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [
+        11,
+        23,
+        31,
+        65,
+        71
+      ],
+      "secondary_lessons": [
+        26,
+        56,
+        57,
+        64
+      ],
+      "adjacent_only_lessons": [],
+      "coverage": "primary_present"
+    },
+    {
+      "task_id": "T10",
+      "official_title_zh": "交流居住情况、社区情况",
+      "label_vi": "Nhà ở và cộng đồng",
+      "printed_heading_page": 21,
+      "pdf_heading_page": 24,
+      "lookup_row_ids": [
+        289,
+        290,
+        291,
+        292,
+        293
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [
+        4,
+        33,
+        45,
+        72
+      ],
+      "secondary_lessons": [
+        9
+      ],
+      "adjacent_only_lessons": [],
+      "coverage": "primary_present"
+    },
+    {
+      "task_id": "T11",
+      "official_title_zh": "交流家庭生活情况",
+      "label_vi": "Cuộc sống gia đình",
+      "printed_heading_page": 21,
+      "pdf_heading_page": 24,
+      "lookup_row_ids": [
+        294,
+        295,
+        296,
+        297,
+        298
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [
+        10,
+        19,
+        59
+      ],
+      "secondary_lessons": [
+        16,
+        25,
+        46
+      ],
+      "adjacent_only_lessons": [],
+      "coverage": "primary_present"
+    },
+    {
+      "task_id": "T12",
+      "official_title_zh": "谈论教学、学习情况",
+      "label_vi": "Dạy và học",
+      "printed_heading_page": 21,
+      "pdf_heading_page": 24,
+      "lookup_row_ids": [
+        299,
+        300,
+        301,
+        302,
+        303
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [
+        7,
+        14,
+        20,
+        51,
+        53,
+        69,
+        74
+      ],
+      "secondary_lessons": [
+        40
+      ],
+      "adjacent_only_lessons": [],
+      "coverage": "primary_present"
+    },
+    {
+      "task_id": "T13",
+      "official_title_zh": "交流校园生活",
+      "label_vi": "Sinh hoạt trường học",
+      "printed_heading_page": 22,
+      "pdf_heading_page": 25,
+      "lookup_row_ids": [
+        304,
+        305,
+        306,
+        307,
+        308
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [
+        52,
+        54
+      ],
+      "secondary_lessons": [
+        14,
+        15
+      ],
+      "adjacent_only_lessons": [],
+      "coverage": "primary_present"
+    },
+    {
+      "task_id": "T14",
+      "official_title_zh": "谈论教育现象、观念",
+      "label_vi": "Quan điểm, hiện tượng giáo dục",
+      "printed_heading_page": 22,
+      "pdf_heading_page": 25,
+      "lookup_row_ids": [
+        309,
+        310,
+        311,
+        312,
+        313
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [],
+      "secondary_lessons": [],
+      "adjacent_only_lessons": [
+        14,
+        29,
+        40,
+        51,
+        69
+      ],
+      "coverage": "adjacent_only"
+    },
+    {
+      "task_id": "T15",
+      "official_title_zh": "谈论工作情况与表现",
+      "label_vi": "Công việc và biểu hiện",
+      "printed_heading_page": 23,
+      "pdf_heading_page": 26,
+      "lookup_row_ids": [
+        314,
+        315,
+        316,
+        317,
+        318
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [
+        1,
+        12,
+        22,
+        34,
+        35,
+        36,
+        37,
+        38,
+        40,
+        41,
+        66,
+        67,
+        75,
+        77
+      ],
+      "secondary_lessons": [
+        6,
+        39,
+        50,
+        62
+      ],
+      "adjacent_only_lessons": [],
+      "coverage": "primary_present"
+    },
+    {
+      "task_id": "T16",
+      "official_title_zh": "介绍职业经历与单位情况",
+      "label_vi": "Kinh nghiệm nghề, đơn vị làm việc",
+      "printed_heading_page": 23,
+      "pdf_heading_page": 26,
+      "lookup_row_ids": [
+        319,
+        320,
+        321,
+        322,
+        323
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [
+        6,
+        39
+      ],
+      "secondary_lessons": [
+        77
+      ],
+      "adjacent_only_lessons": [
+        29
+      ],
+      "coverage": "primary_present"
+    },
+    {
+      "task_id": "T17",
+      "official_title_zh": "谈论自然情况",
+      "label_vi": "Thiên nhiên",
+      "printed_heading_page": 23,
+      "pdf_heading_page": 26,
+      "lookup_row_ids": [
+        324,
+        325,
+        326,
+        327,
+        328
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [
+        21,
+        57,
+        64
+      ],
+      "secondary_lessons": [
+        11,
+        23,
+        65
+      ],
+      "adjacent_only_lessons": [
+        36
+      ],
+      "coverage": "primary_present"
+    },
+    {
+      "task_id": "T18",
+      "official_title_zh": "谈论生活中的环保情况",
+      "label_vi": "Bảo vệ môi trường trong đời sống",
+      "printed_heading_page": 24,
+      "pdf_heading_page": 27,
+      "lookup_row_ids": [
+        329,
+        330,
+        331,
+        332,
+        333
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [
+        9
+      ],
+      "secondary_lessons": [
+        64
+      ],
+      "adjacent_only_lessons": [
+        23,
+        27,
+        67
+      ],
+      "coverage": "primary_present"
+    },
+    {
+      "task_id": "T19",
+      "official_title_zh": "介绍新技术应用及科技成果",
+      "label_vi": "Ứng dụng công nghệ mới",
+      "printed_heading_page": 24,
+      "pdf_heading_page": 27,
+      "lookup_row_ids": [
+        334,
+        335,
+        336,
+        337,
+        338
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [],
+      "secondary_lessons": [],
+      "adjacent_only_lessons": [
+        22,
+        27,
+        30,
+        69
+      ],
+      "coverage": "adjacent_only"
+    },
+    {
+      "task_id": "T20",
+      "official_title_zh": "介绍中国的主要省市、民族",
+      "label_vi": "Tỉnh/thành và dân tộc Trung Quốc",
+      "printed_heading_page": 24,
+      "pdf_heading_page": 27,
+      "lookup_row_ids": [
+        339,
+        340,
+        341
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [],
+      "secondary_lessons": [],
+      "adjacent_only_lessons": [
+        3,
+        59,
+        76
+      ],
+      "coverage": "adjacent_only"
+    },
+    {
+      "task_id": "T21",
+      "official_title_zh": "谈论经济现象",
+      "label_vi": "Hiện tượng kinh tế",
+      "printed_heading_page": 25,
+      "pdf_heading_page": 28,
+      "lookup_row_ids": [
+        342,
+        343,
+        344,
+        345,
+        346
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [
+        30
+      ],
+      "secondary_lessons": [],
+      "adjacent_only_lessons": [
+        10,
+        34,
+        48
+      ],
+      "coverage": "primary_present"
+    },
+    {
+      "task_id": "T22",
+      "official_title_zh": "谈论社会现象",
+      "label_vi": "Hiện tượng xã hội",
+      "printed_heading_page": 25,
+      "pdf_heading_page": 28,
+      "lookup_row_ids": [
+        347,
+        348,
+        349,
+        350,
+        351
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [],
+      "secondary_lessons": [
+        10,
+        48,
+        58,
+        73
+      ],
+      "adjacent_only_lessons": [
+        5,
+        30,
+        43,
+        68
+      ],
+      "coverage": "secondary_only"
+    },
+    {
+      "task_id": "T23",
+      "official_title_zh": "介绍文艺形式、活动、作品",
+      "label_vi": "Văn nghệ, hoạt động và tác phẩm",
+      "printed_heading_page": 26,
+      "pdf_heading_page": 29,
+      "lookup_row_ids": [
+        352,
+        353,
+        354,
+        355,
+        356
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [
+        17,
+        60
+      ],
+      "secondary_lessons": [],
+      "adjacent_only_lessons": [],
+      "coverage": "primary_present"
+    },
+    {
+      "task_id": "T24",
+      "official_title_zh": "谈论体育项目及比赛",
+      "label_vi": "Thể thao, thi đấu",
+      "printed_heading_page": 26,
+      "pdf_heading_page": 29,
+      "lookup_row_ids": [
+        357,
+        358,
+        359,
+        360,
+        361
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [
+        15,
+        55,
+        56
+      ],
+      "secondary_lessons": [],
+      "adjacent_only_lessons": [],
+      "coverage": "primary_present"
+    },
+    {
+      "task_id": "T25",
+      "official_title_zh": "讲述中外友好故事",
+      "label_vi": "Câu chuyện hữu nghị Trung-ngoại",
+      "printed_heading_page": 26,
+      "pdf_heading_page": 29,
+      "lookup_row_ids": [
+        362,
+        363,
+        364,
+        365
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [],
+      "secondary_lessons": [],
+      "adjacent_only_lessons": [
+        54
+      ],
+      "coverage": "adjacent_only"
+    },
+    {
+      "task_id": "T26",
+      "official_title_zh": "介绍常见俗语、名言",
+      "label_vi": "Tục ngữ, danh ngôn thường gặp",
+      "printed_heading_page": 27,
+      "pdf_heading_page": 30,
+      "lookup_row_ids": [
+        366,
+        367,
+        368
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [],
+      "secondary_lessons": [],
+      "adjacent_only_lessons": [],
+      "coverage": "no_evidence"
+    },
+    {
+      "task_id": "T27",
+      "official_title_zh": "介绍传统饮食文化",
+      "label_vi": "Văn hóa ẩm thực truyền thống",
+      "printed_heading_page": 27,
+      "pdf_heading_page": 30,
+      "lookup_row_ids": [
+        369,
+        370,
+        371,
+        372
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [],
+      "secondary_lessons": [],
+      "adjacent_only_lessons": [
+        16,
+        46,
+        47
+      ],
+      "coverage": "adjacent_only"
+    },
+    {
+      "task_id": "T28",
+      "official_title_zh": "介绍风俗传统",
+      "label_vi": "Phong tục, truyền thống",
+      "printed_heading_page": 27,
+      "pdf_heading_page": 30,
+      "lookup_row_ids": [
+        373,
+        374,
+        375,
+        376
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [],
+      "secondary_lessons": [
+        19
+      ],
+      "adjacent_only_lessons": [
+        17,
+        59
+      ],
+      "coverage": "secondary_only"
+    },
+    {
+      "task_id": "T29",
+      "official_title_zh": "介绍名胜古迹",
+      "label_vi": "Danh thắng, di tích",
+      "printed_heading_page": 27,
+      "pdf_heading_page": 30,
+      "lookup_row_ids": [
+        377,
+        378,
+        379,
+        380
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [],
+      "secondary_lessons": [],
+      "adjacent_only_lessons": [
+        23,
+        71,
+        76
+      ],
+      "coverage": "adjacent_only"
+    },
+    {
+      "task_id": "T30",
+      "official_title_zh": "介绍历史人物、历史事件",
+      "label_vi": "Nhân vật và sự kiện lịch sử",
+      "printed_heading_page": 28,
+      "pdf_heading_page": 31,
+      "lookup_row_ids": [
+        381,
+        382,
+        383
+      ],
+      "native_reviewed": false,
+      "primary_lessons": [],
+      "secondary_lessons": [],
+      "adjacent_only_lessons": [
+        71
+      ],
+      "coverage": "adjacent_only"
+    }
+  ],
+  "lessons": [
+    {
+      "lesson": 1,
+      "pack_id": "ctx_shipment_008",
+      "topic": "Kho hàng: tiến độ giao hàng",
+      "grammar_id": "g_hsk4_2025_p394_07",
+      "edges": [
+        {
+          "task_id": "T15",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_shipment_008_l01",
+            "ctx_shipment_008_l02",
+            "ctx_shipment_008_l03",
+            "ctx_shipment_008_l04",
+            "ctx_shipment_008_l08"
+          ],
+          "reason_vi": "Phối hợp kiểm hàng, báo cáo và giao đúng hạn.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T07",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_shipment_008_l01",
+            "ctx_shipment_008_l02",
+            "ctx_shipment_008_l05"
+          ],
+          "reason_vi": "Chỉ có xử lý hàng, chưa trao đổi trải nghiệm mua bán.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 2,
+      "pack_id": "ctx_clinic_008",
+      "topic": "Đi khám: thay đổi lịch khám và chăm sóc sức khỏe",
+      "grammar_id": "g_hsk4_2025_p394_19",
+      "edges": [
+        {
+          "task_id": "T08",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_clinic_008_l01",
+            "ctx_clinic_008_l03",
+            "ctx_clinic_008_l04",
+            "ctx_clinic_008_l05",
+            "ctx_clinic_008_l07"
+          ],
+          "reason_vi": "Trình bày triệu chứng, đổi lịch khám, sức khỏe.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T02",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_clinic_008_l02",
+            "ctx_clinic_008_l05",
+            "ctx_clinic_008_l08"
+          ],
+          "reason_vi": "Điền giấy và xử lý thay đổi lịch.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 3,
+      "pack_id": "ctx_train_008",
+      "topic": "Đi tàu: mua vé và nối chuyến",
+      "grammar_id": "g_hsk4_2025_p394_24",
+      "edges": [
+        {
+          "task_id": "T06",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_train_008_l01",
+            "ctx_train_008_l02",
+            "ctx_train_008_l03",
+            "ctx_train_008_l04",
+            "ctx_train_008_l05",
+            "ctx_train_008_l06",
+            "ctx_train_008_l07"
+          ],
+          "reason_vi": "Đặt vé tàu, đổi tuyến, thời gian nối chuyến.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T20",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_train_008_l01",
+            "ctx_train_008_l04"
+          ],
+          "reason_vi": "Chỉ nêu tên thành phố trên tuyến, không giới thiệu địa phương.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 4,
+      "pack_id": "ctx_rental_008",
+      "topic": "Thuê nhà: xem phòng và cân nhắc chi phí",
+      "grammar_id": "g_hsk4_2025_p394_06",
+      "edges": [
+        {
+          "task_id": "T10",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_rental_008_l01",
+            "ctx_rental_008_l02",
+            "ctx_rental_008_l03",
+            "ctx_rental_008_l05",
+            "ctx_rental_008_l06",
+            "ctx_rental_008_l07"
+          ],
+          "reason_vi": "So sánh phòng thuê, giao thông và chi phí.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T06",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_rental_008_l03",
+            "ctx_rental_008_l04"
+          ],
+          "reason_vi": "Nhắc giao thông khu thuê, không kể chuyến đi.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 5,
+      "pack_id": "ctx_online_008",
+      "topic": "Mua sắm trực tuyến: kiểm tra đơn và đổi hàng",
+      "grammar_id": "g_hsk4_2025_p394_04",
+      "edges": [
+        {
+          "task_id": "T07",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_online_008_l01",
+            "ctx_online_008_l02",
+            "ctx_online_008_l03",
+            "ctx_online_008_l04",
+            "ctx_online_008_l05",
+            "ctx_online_008_l07",
+            "ctx_online_008_l08"
+          ],
+          "reason_vi": "Phàn nàn đơn hàng và đổi giày.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T02",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_online_008_l01",
+            "ctx_online_008_l03",
+            "ctx_online_008_l07",
+            "ctx_online_008_l08"
+          ],
+          "reason_vi": "Xử lý việc đổi hàng qua dịch vụ.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T22",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_online_008_l01",
+            "ctx_online_008_l03",
+            "ctx_online_008_l05"
+          ],
+          "reason_vi": "Trải nghiệm cá nhân, chưa bàn ảnh hưởng của mua sắm online.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 6,
+      "pack_id": "ctx_interview_008",
+      "topic": "Phỏng vấn tuyển dụng: nói về năng lực",
+      "grammar_id": "g_hsk4_2025_p394_11",
+      "edges": [
+        {
+          "task_id": "T16",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_interview_008_l01",
+            "ctx_interview_008_l02",
+            "ctx_interview_008_l03",
+            "ctx_interview_008_l04",
+            "ctx_interview_008_l05",
+            "ctx_interview_008_l06",
+            "ctx_interview_008_l07"
+          ],
+          "reason_vi": "Phỏng vấn, bằng cấp, kinh nghiệm và thích nghi.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T15",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_interview_008_l03",
+            "ctx_interview_008_l04",
+            "ctx_interview_008_l05",
+            "ctx_interview_008_l06"
+          ],
+          "reason_vi": "Năng lực và điều kiện làm việc.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 7,
+      "pack_id": "ctx_exam_008",
+      "topic": "Ôn thi: sắp xếp kế hoạch học",
+      "grammar_id": "g_jishi_ye_01",
+      "edges": [
+        {
+          "task_id": "T12",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_exam_008_l01",
+            "ctx_exam_008_l02",
+            "ctx_exam_008_l03",
+            "ctx_exam_008_l04",
+            "ctx_exam_008_l05",
+            "ctx_exam_008_l06",
+            "ctx_exam_008_l08"
+          ],
+          "reason_vi": "Kế hoạch ôn thi, giải pháp học và tự đánh giá.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T03",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_exam_008_l07",
+            "ctx_exam_008_l08"
+          ],
+          "reason_vi": "Động viên và đáp lời cảm ơn.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 8,
+      "pack_id": "ctx_meal_008",
+      "topic": "Ăn ngoài: gọi món và thanh toán",
+      "grammar_id": "g_hsk4_2025_p394_05",
+      "edges": [
+        {
+          "task_id": "T05",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_meal_008_l01",
+            "ctx_meal_008_l02",
+            "ctx_meal_008_l03",
+            "ctx_meal_008_l04",
+            "ctx_meal_008_l05",
+            "ctx_meal_008_l06",
+            "ctx_meal_008_l07",
+            "ctx_meal_008_l08"
+          ],
+          "reason_vi": "Gọi món, khẩu vị và phương thức thanh toán.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 9,
+      "pack_id": "ctx_environment_008",
+      "topic": "Khu dân cư: hoạt động bảo vệ môi trường",
+      "grammar_id": "g_hsk4_2025_p394_25",
+      "edges": [
+        {
+          "task_id": "T18",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_environment_008_l01",
+            "ctx_environment_008_l02",
+            "ctx_environment_008_l03",
+            "ctx_environment_008_l04",
+            "ctx_environment_008_l05",
+            "ctx_environment_008_l06",
+            "ctx_environment_008_l07"
+          ],
+          "reason_vi": "Thảo luận bảo vệ môi trường trong khu dân cư.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T10",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_environment_008_l01",
+            "ctx_environment_008_l02",
+            "ctx_environment_008_l08"
+          ],
+          "reason_vi": "Hoạt động cộng đồng tại khu dân cư.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 10,
+      "pack_id": "ctx_budget_008",
+      "topic": "Gia đình: cân đối thu nhập và chi tiêu",
+      "grammar_id": "g_hsk4_2025_p394_02",
+      "edges": [
+        {
+          "task_id": "T11",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_budget_008_l01",
+            "ctx_budget_008_l02",
+            "ctx_budget_008_l03",
+            "ctx_budget_008_l04",
+            "ctx_budget_008_l05",
+            "ctx_budget_008_l06",
+            "ctx_budget_008_l07",
+            "ctx_budget_008_l08"
+          ],
+          "reason_vi": "Trao đổi ngân sách gia đình, điều chỉnh khoản chi.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T22",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_budget_008_l03",
+            "ctx_budget_008_l04",
+            "ctx_budget_008_l05",
+            "ctx_budget_008_l06"
+          ],
+          "reason_vi": "Quan điểm chi tiêu theo nhu cầu.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T21",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_budget_008_l01",
+            "ctx_budget_008_l02",
+            "ctx_budget_008_l03"
+          ],
+          "reason_vi": "Mới là tài chính hộ gia đình, chưa bàn hiện tượng kinh tế rộng.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 11,
+      "pack_id": "ctx_weekend_008",
+      "topic": "Cuối tuần: điều chỉnh kế hoạch du lịch vì thời tiết",
+      "grammar_id": "g_hsk4_2025_p394_20",
+      "edges": [
+        {
+          "task_id": "T09",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_weekend_008_l01",
+            "ctx_weekend_008_l02",
+            "ctx_weekend_008_l03",
+            "ctx_weekend_008_l04",
+            "ctx_weekend_008_l05",
+            "ctx_weekend_008_l07",
+            "ctx_weekend_008_l08"
+          ],
+          "reason_vi": "Thương lượng kế hoạch nghỉ cuối tuần.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T17",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_weekend_008_l03",
+            "ctx_weekend_008_l04"
+          ],
+          "reason_vi": "Thời tiết tác động kế hoạch.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 12,
+      "pack_id": "ctx_deadline_008",
+      "topic": "Công sở: trao đổi khi công việc chậm tiến độ",
+      "grammar_id": "g_hsk4_2025_p394_15",
+      "edges": [
+        {
+          "task_id": "T15",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_deadline_008_l01",
+            "ctx_deadline_008_l02",
+            "ctx_deadline_008_l03",
+            "ctx_deadline_008_l04",
+            "ctx_deadline_008_l05",
+            "ctx_deadline_008_l06",
+            "ctx_deadline_008_l07",
+            "ctx_deadline_008_l08"
+          ],
+          "reason_vi": "Báo cáo nguyên nhân chậm, giải quyết việc.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T03",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_deadline_008_l06",
+            "ctx_deadline_008_l07",
+            "ctx_deadline_008_l08"
+          ],
+          "reason_vi": "Xin lỗi, động viên và cảm ơn.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 13,
+      "pack_id": "ctx_airport_010",
+      "topic": "Sân bay: thông báo đổi giờ lên máy bay và nối chuyến",
+      "grammar_id": "g_hsk4_2025_p392_02",
+      "edges": [
+        {
+          "task_id": "T06",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_airport_010_l01",
+            "ctx_airport_010_l02",
+            "ctx_airport_010_l03",
+            "ctx_airport_010_l04",
+            "ctx_airport_010_l05",
+            "ctx_airport_010_l06"
+          ],
+          "reason_vi": "Thông báo chuyến bay và thủ tục nối chuyến.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T02",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_airport_010_l05"
+          ],
+          "reason_vi": "Chỉ đề cập tìm trợ giúp khi có vấn đề visa.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 14,
+      "pack_id": "ctx_scholarship_010",
+      "topic": "Thư khoa: học bổng và đăng ký cao học",
+      "grammar_id": "g_hsk4_2025_p394_19",
+      "edges": [
+        {
+          "task_id": "T12",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_scholarship_010_l01",
+            "ctx_scholarship_010_l02",
+            "ctx_scholarship_010_l03",
+            "ctx_scholarship_010_l04",
+            "ctx_scholarship_010_l05",
+            "ctx_scholarship_010_l06"
+          ],
+          "reason_vi": "Thông tin ngành học, đăng ký và học bổng.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T13",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_scholarship_010_l01",
+            "ctx_scholarship_010_l02",
+            "ctx_scholarship_010_l05",
+            "ctx_scholarship_010_l06"
+          ],
+          "reason_vi": "Hoạt động giới thiệu chuyên ngành của trường.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T14",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_scholarship_010_l01",
+            "ctx_scholarship_010_l03",
+            "ctx_scholarship_010_l06"
+          ],
+          "reason_vi": "Điều kiện và lựa chọn học tiếp, chưa phân tích giáo dục.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 15,
+      "pack_id": "ctx_sports_010",
+      "topic": "Nhật ký đội bóng: giải đấu của trường",
+      "grammar_id": "g_hsk4_2025_p394_15",
+      "edges": [
+        {
+          "task_id": "T24",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_sports_010_l01",
+            "ctx_sports_010_l02",
+            "ctx_sports_010_l03",
+            "ctx_sports_010_l04",
+            "ctx_sports_010_l05",
+            "ctx_sports_010_l06"
+          ],
+          "reason_vi": "Kể giải bóng chuyền, kết quả và đội viên.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T03",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_sports_010_l02",
+            "ctx_sports_010_l05"
+          ],
+          "reason_vi": "Động viên và khen ngợi.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T13",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_sports_010_l01",
+            "ctx_sports_010_l04",
+            "ctx_sports_010_l05"
+          ],
+          "reason_vi": "Giải đấu trường học.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 16,
+      "pack_id": "ctx_cooking_010",
+      "topic": "Bếp nhà: nấu bữa tối thanh đạm",
+      "grammar_id": "g_hsk4_2025_p394_08",
+      "edges": [
+        {
+          "task_id": "T05",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_cooking_010_l01",
+            "ctx_cooking_010_l02",
+            "ctx_cooking_010_l03",
+            "ctx_cooking_010_l04",
+            "ctx_cooking_010_l05",
+            "ctx_cooking_010_l06"
+          ],
+          "reason_vi": "Mô tả cách làm món ăn, vị và bữa ăn.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T11",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_cooking_010_l01",
+            "ctx_cooking_010_l06"
+          ],
+          "reason_vi": "Hoạt động nấu ăn cùng gia đình.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T27",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_cooking_010_l02",
+            "ctx_cooking_010_l03",
+            "ctx_cooking_010_l04",
+            "ctx_cooking_010_l06"
+          ],
+          "reason_vi": "Món và cách nấu, chưa giải thích truyền thống văn hóa.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 17,
+      "pack_id": "ctx_theater_010",
+      "topic": "Thông báo rạp hát: cuối tuần nghệ thuật",
+      "grammar_id": "g_hsk4_2025_p394_11",
+      "edges": [
+        {
+          "task_id": "T23",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_theater_010_l01",
+            "ctx_theater_010_l02",
+            "ctx_theater_010_l03",
+            "ctx_theater_010_l04",
+            "ctx_theater_010_l05",
+            "ctx_theater_010_l06"
+          ],
+          "reason_vi": "Giới thiệu biểu diễn nghệ thuật, tác phẩm và xem triển lãm.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T28",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_theater_010_l01",
+            "ctx_theater_010_l02"
+          ],
+          "reason_vi": "Có Kinh kịch nhưng không giải thích truyền thống.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 18,
+      "pack_id": "ctx_traffic_010",
+      "topic": "Thông báo giao thông: sửa đường",
+      "grammar_id": "g_hsk4_2025_p394_20",
+      "edges": [
+        {
+          "task_id": "T06",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_traffic_010_l01",
+            "ctx_traffic_010_l02",
+            "ctx_traffic_010_l03",
+            "ctx_traffic_010_l04",
+            "ctx_traffic_010_l05",
+            "ctx_traffic_010_l06"
+          ],
+          "reason_vi": "Đọc thông báo chuyển hướng giao thông và xe buýt.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 19,
+      "pack_id": "ctx_childhood_010",
+      "topic": "Nhớ về quê: một ngày Tết tuổi thơ",
+      "grammar_id": "g_hsk4_2025_p394_09",
+      "edges": [
+        {
+          "task_id": "T11",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_childhood_010_l01",
+            "ctx_childhood_010_l02",
+            "ctx_childhood_010_l03",
+            "ctx_childhood_010_l04",
+            "ctx_childhood_010_l05",
+            "ctx_childhood_010_l06"
+          ],
+          "reason_vi": "Tuổi thơ, người thân và về quê đoàn tụ.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T28",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_childhood_010_l04",
+            "ctx_childhood_010_l05",
+            "ctx_childhood_010_l06"
+          ],
+          "reason_vi": "Tục lì xì, họp mặt dịp Tết.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 20,
+      "pack_id": "ctx_library_010",
+      "topic": "Thư bạn học: thói quen đọc và tự học",
+      "grammar_id": "g_hsk4_2025_p394_07",
+      "edges": [
+        {
+          "task_id": "T12",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_library_010_l01",
+            "ctx_library_010_l02",
+            "ctx_library_010_l03",
+            "ctx_library_010_l04",
+            "ctx_library_010_l05",
+            "ctx_library_010_l06"
+          ],
+          "reason_vi": "Phương pháp tự học, đọc và mục tiêu khẩu ngữ.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 21,
+      "pack_id": "ctx_coldweather_010",
+      "topic": "Tin nhắn: chuẩn bị cho đợt rét",
+      "grammar_id": "g_hsk4_2025_p392_06",
+      "edges": [
+        {
+          "task_id": "T17",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_coldweather_010_l01",
+            "ctx_coldweather_010_l02",
+            "ctx_coldweather_010_l03",
+            "ctx_coldweather_010_l04",
+            "ctx_coldweather_010_l05",
+            "ctx_coldweather_010_l06"
+          ],
+          "reason_vi": "Dự báo rét, tác động thời tiết và chuẩn bị.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T08",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_coldweather_010_l03",
+            "ctx_coldweather_010_l04",
+            "ctx_coldweather_010_l05"
+          ],
+          "reason_vi": "Giữ sức khỏe trong đợt rét.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 22,
+      "pack_id": "ctx_officeit_010",
+      "topic": "Tin nhắn văn phòng: máy in và gửi tài liệu",
+      "grammar_id": "g_hsk4_2025_p394_16",
+      "edges": [
+        {
+          "task_id": "T15",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_officeit_010_l01",
+            "ctx_officeit_010_l02",
+            "ctx_officeit_010_l03",
+            "ctx_officeit_010_l04",
+            "ctx_officeit_010_l05",
+            "ctx_officeit_010_l06"
+          ],
+          "reason_vi": "Thông báo lỗi máy in và phương án gửi tài liệu.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T19",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_officeit_010_l03",
+            "ctx_officeit_010_l04",
+            "ctx_officeit_010_l05",
+            "ctx_officeit_010_l06"
+          ],
+          "reason_vi": "Ứng dụng công cụ online, chưa giới thiệu công nghệ mới/cơ chế cụ thể.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 23,
+      "pack_id": "ctx_vacation_010",
+      "topic": "Chuyến nghỉ: ngắm cảnh miền nam",
+      "grammar_id": "g_hsk4_2025_p394_09",
+      "edges": [
+        {
+          "task_id": "T09",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_vacation_010_l01",
+            "ctx_vacation_010_l02",
+            "ctx_vacation_010_l03",
+            "ctx_vacation_010_l04",
+            "ctx_vacation_010_l05",
+            "ctx_vacation_010_l06"
+          ],
+          "reason_vi": "Kể chuyến nghỉ và cảm nhận.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T17",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_vacation_010_l02",
+            "ctx_vacation_010_l03",
+            "ctx_vacation_010_l06"
+          ],
+          "reason_vi": "Miêu tả sông, cảnh tự nhiên.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T29",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_vacation_010_l02",
+            "ctx_vacation_010_l04"
+          ],
+          "reason_vi": "Điểm du lịch và cầu vô danh, chưa giới thiệu di tích xác định.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T18",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_vacation_010_l06"
+          ],
+          "reason_vi": "Ý muốn bảo vệ Trái Đất, chưa có cách làm cụ thể.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 24,
+      "pack_id": "ctx_friend_010",
+      "topic": "Tin nhắn sau hiểu lầm: xin lỗi bạn",
+      "grammar_id": "g_hsk4_2025_p394_18",
+      "edges": [
+        {
+          "task_id": "T03",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_friend_010_l01",
+            "ctx_friend_010_l02",
+            "ctx_friend_010_l03",
+            "ctx_friend_010_l04",
+            "ctx_friend_010_l05",
+            "ctx_friend_010_l06"
+          ],
+          "reason_vi": "Xin lỗi sau hiểu lầm, xin tha thứ.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T04",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_friend_010_l01",
+            "ctx_friend_010_l03",
+            "ctx_friend_010_l06"
+          ],
+          "reason_vi": "Cảm xúc và quan điểm tình bạn.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 25,
+      "pack_id": "ctx_family_010",
+      "topic": "Chuyện gia đình: hai thế hệ cùng làm việc",
+      "grammar_id": "g_hsk4_2025_p394_05",
+      "edges": [
+        {
+          "task_id": "T01",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_family_010_l01",
+            "ctx_family_010_l02",
+            "ctx_family_010_l03",
+            "ctx_family_010_l04",
+            "ctx_family_010_l05",
+            "ctx_family_010_l06"
+          ],
+          "reason_vi": "Miêu tả tính cách, độ tuổi và ứng xử của mẹ con.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T11",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_family_010_l01",
+            "ctx_family_010_l04",
+            "ctx_family_010_l05",
+            "ctx_family_010_l06"
+          ],
+          "reason_vi": "Trao đổi các thế hệ trong gia đình.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 26,
+      "pack_id": "ctx_fitness_010",
+      "topic": "Tập thể dục: ghi lại tiến độ lành mạnh",
+      "grammar_id": "g_hsk4_2025_p393_02",
+      "edges": [
+        {
+          "task_id": "T08",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_fitness_010_l01",
+            "ctx_fitness_010_l02",
+            "ctx_fitness_010_l03",
+            "ctx_fitness_010_l04",
+            "ctx_fitness_010_l05",
+            "ctx_fitness_010_l06"
+          ],
+          "reason_vi": "Kế hoạch luyện thể lực và thay đổi sức khỏe.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T09",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_fitness_010_l01",
+            "ctx_fitness_010_l02",
+            "ctx_fitness_010_l05",
+            "ctx_fitness_010_l06"
+          ],
+          "reason_vi": "Kinh nghiệm tập thể dục.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 27,
+      "pack_id": "ctx_sale_010",
+      "topic": "Thông báo cửa hàng: đợt giảm giá cuối năm",
+      "grammar_id": "g_hsk4_2025_p392_07",
+      "edges": [
+        {
+          "task_id": "T07",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_sale_010_l01",
+            "ctx_sale_010_l02",
+            "ctx_sale_010_l03",
+            "ctx_sale_010_l04",
+            "ctx_sale_010_l05",
+            "ctx_sale_010_l06"
+          ],
+          "reason_vi": "Quảng cáo giảm giá, giá hàng, thanh toán.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T19",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_sale_010_l06"
+          ],
+          "reason_vi": "Chỉ kể quét mã trả tiền, chưa giới thiệu ứng dụng công nghệ.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T18",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_sale_010_l05"
+          ],
+          "reason_vi": "Gợi mang túi, chưa bàn môi trường.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 28,
+      "pack_id": "ctx_bank_010",
+      "topic": "Thư nhắc: làm thủ tục ngân hàng",
+      "grammar_id": "g_hsk4_2025_p392_15",
+      "edges": [
+        {
+          "task_id": "T02",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_bank_010_l01",
+            "ctx_bank_010_l02",
+            "ctx_bank_010_l03",
+            "ctx_bank_010_l04",
+            "ctx_bank_010_l05",
+            "ctx_bank_010_l06"
+          ],
+          "reason_vi": "Thủ tục ngân hàng, giấy tờ, gửi tiền/rút tiền.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 29,
+      "pack_id": "ctx_goals_010",
+      "topic": "Nhật ký: quyết tâm nghề nghiệp",
+      "grammar_id": "g_hsk4_2025_p394_23",
+      "edges": [
+        {
+          "task_id": "T04",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_goals_010_l01",
+            "ctx_goals_010_l02",
+            "ctx_goals_010_l03",
+            "ctx_goals_010_l04",
+            "ctx_goals_010_l05",
+            "ctx_goals_010_l06"
+          ],
+          "reason_vi": "Lý tưởng cá nhân, cảm xúc trước thất bại và quyết tâm.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T14",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_goals_010_l01",
+            "ctx_goals_010_l02",
+            "ctx_goals_010_l03"
+          ],
+          "reason_vi": "Chọn ngành giáo dục nhưng chưa bàn quan niệm giáo dục.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T16",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_goals_010_l01",
+            "ctx_goals_010_l02",
+            "ctx_goals_010_l03"
+          ],
+          "reason_vi": "Mục tiêu nghề nghiệp, chưa có trải nghiệm nghề.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 30,
+      "pack_id": "ctx_market_010",
+      "topic": "Bản tin: công nghệ và cạnh tranh thị trường",
+      "grammar_id": "g_hsk4_2025_p394_16",
+      "edges": [
+        {
+          "task_id": "T21",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_market_010_l01",
+            "ctx_market_010_l02",
+            "ctx_market_010_l03",
+            "ctx_market_010_l04",
+            "ctx_market_010_l05",
+            "ctx_market_010_l06"
+          ],
+          "reason_vi": "Thảo luận nhu cầu thị trường, cạnh tranh, doanh thu.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T19",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_market_010_l01",
+            "ctx_market_010_l02",
+            "ctx_market_010_l05"
+          ],
+          "reason_vi": "Nêu ảnh hưởng công nghệ chung, chưa giới thiệu ứng dụng cụ thể.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T22",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_market_010_l06"
+          ],
+          "reason_vi": "Ảnh hưởng xã hội nói khái quát.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 31,
+      "pack_id": "ctx_birthday_010",
+      "topic": "Tin nhắn mời sinh nhật và họp mặt",
+      "grammar_id": "g_hsk4_2025_p394_24",
+      "edges": [
+        {
+          "task_id": "T09",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_birthday_010_l01",
+            "ctx_birthday_010_l02",
+            "ctx_birthday_010_l03",
+            "ctx_birthday_010_l04",
+            "ctx_birthday_010_l05",
+            "ctx_birthday_010_l06"
+          ],
+          "reason_vi": "Lên kế hoạch họp mặt sinh nhật, giải trí.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T03",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_birthday_010_l01",
+            "ctx_birthday_010_l04",
+            "ctx_birthday_010_l06"
+          ],
+          "reason_vi": "Mời, nâng cốc, chúc mừng.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T05",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_birthday_010_l03",
+            "ctx_birthday_010_l04"
+          ],
+          "reason_vi": "Chuẩn bị đồ uống và ăn ở nhà hàng.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 32,
+      "pack_id": "ctx_lostbag_010",
+      "topic": "Đối thoại ga tàu: tìm lại ba lô",
+      "grammar_id": "g_hsk4_2025_p392_12",
+      "edges": [
+        {
+          "task_id": "T02",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_lostbag_010_l01",
+            "ctx_lostbag_010_l02",
+            "ctx_lostbag_010_l03",
+            "ctx_lostbag_010_l04",
+            "ctx_lostbag_010_l05",
+            "ctx_lostbag_010_l06"
+          ],
+          "reason_vi": "Tìm đồ thất lạc, mô tả và yêu cầu hỗ trợ.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T06",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_lostbag_010_l01",
+            "ctx_lostbag_010_l02",
+            "ctx_lostbag_010_l03"
+          ],
+          "reason_vi": "Thông tin chuyến tàu, số ghế.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 33,
+      "pack_id": "ctx_repair_010",
+      "topic": "Đối thoại trong nhà: nhờ sửa cửa sổ",
+      "grammar_id": "g_hsk4_2025_p393_20",
+      "edges": [
+        {
+          "task_id": "T10",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_repair_010_l01",
+            "ctx_repair_010_l02",
+            "ctx_repair_010_l03",
+            "ctx_repair_010_l04",
+            "ctx_repair_010_l05",
+            "ctx_repair_010_l06"
+          ],
+          "reason_vi": "Sửa đồ trong nhà, thống nhất giá và điều kiện.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T02",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_repair_010_l01",
+            "ctx_repair_010_l03",
+            "ctx_repair_010_l04",
+            "ctx_repair_010_l05",
+            "ctx_repair_010_l06"
+          ],
+          "reason_vi": "Nhờ dịch vụ hỗ trợ và xác nhận chi phí.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 34,
+      "pack_id": "ctx_x_factory_orders_011",
+      "topic": "Xưởng: xử lý đơn hàng tăng đột biến",
+      "grammar_id": "g_hsk4_2025_p392_18",
+      "edges": [
+        {
+          "task_id": "T15",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_factory_orders_011_l01",
+            "ctx_x_factory_orders_011_l02",
+            "ctx_x_factory_orders_011_l03",
+            "ctx_x_factory_orders_011_l04",
+            "ctx_x_factory_orders_011_l05",
+            "ctx_x_factory_orders_011_l06"
+          ],
+          "reason_vi": "Sản lượng, phân công tăng ca và tiến độ.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T21",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_x_factory_orders_011_l01",
+            "ctx_x_factory_orders_011_l03"
+          ],
+          "reason_vi": "Thay đổi đơn hàng ở một xưởng, chưa thảo luận thị trường chung.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 35,
+      "pack_id": "ctx_x_inspection_table_011",
+      "topic": "Xưởng: kiểm tra kích thước và mẫu lỗi",
+      "grammar_id": "g_hsk4_2025_p394_13",
+      "edges": [
+        {
+          "task_id": "T15",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_inspection_table_011_l01",
+            "ctx_x_inspection_table_011_l02",
+            "ctx_x_inspection_table_011_l03",
+            "ctx_x_inspection_table_011_l04",
+            "ctx_x_inspection_table_011_l05",
+            "ctx_x_inspection_table_011_l06"
+          ],
+          "reason_vi": "Kiểm tra kích thước, báo cáo số liệu và chất lượng.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 36,
+      "pack_id": "ctx_x_heat_break_011",
+      "topic": "Xưởng: làm việc khi nhiệt độ cao",
+      "grammar_id": "g_hsk4_2025_p392_20",
+      "edges": [
+        {
+          "task_id": "T15",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_heat_break_011_l01",
+            "ctx_x_heat_break_011_l02",
+            "ctx_x_heat_break_011_l03",
+            "ctx_x_heat_break_011_l04",
+            "ctx_x_heat_break_011_l05",
+            "ctx_x_heat_break_011_l06"
+          ],
+          "reason_vi": "Tình huống nhiệt độ cao và phối hợp nghỉ việc.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T08",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_x_heat_break_011_l02",
+            "ctx_x_heat_break_011_l03",
+            "ctx_x_heat_break_011_l05"
+          ],
+          "reason_vi": "Triệu chứng và nghỉ trong bài ngôn ngữ.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T17",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_x_heat_break_011_l01",
+            "ctx_x_heat_break_011_l04"
+          ],
+          "reason_vi": "Thời tiết tác động xưởng, chưa mô tả tự nhiên chi tiết.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 37,
+      "pack_id": "ctx_x_machine_layout_011",
+      "topic": "Xưởng: sắp xếp dụng cụ và bảng hướng dẫn",
+      "grammar_id": "g_hsk4_2025_p392_07",
+      "edges": [
+        {
+          "task_id": "T15",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_machine_layout_011_l01",
+            "ctx_x_machine_layout_011_l02",
+            "ctx_x_machine_layout_011_l03",
+            "ctx_x_machine_layout_011_l04",
+            "ctx_x_machine_layout_011_l05",
+            "ctx_x_machine_layout_011_l06"
+          ],
+          "reason_vi": "Sắp xếp dụng cụ, quy trình làm việc.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 38,
+      "pack_id": "ctx_x_fire_notice_011",
+      "topic": "Xưởng: nhận biết nguy cơ hỏa hoạn",
+      "grammar_id": "g_hsk4_2025_p392_13",
+      "edges": [
+        {
+          "task_id": "T15",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_fire_notice_011_l01",
+            "ctx_x_fire_notice_011_l02",
+            "ctx_x_fire_notice_011_l03",
+            "ctx_x_fire_notice_011_l04",
+            "ctx_x_fire_notice_011_l05",
+            "ctx_x_fire_notice_011_l06"
+          ],
+          "reason_vi": "Kể tình huống khẩn nơi làm việc, báo tình hình.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T02",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_x_fire_notice_011_l04",
+            "ctx_x_fire_notice_011_l05"
+          ],
+          "reason_vi": "Tình huống hỗ trợ khẩn, không phải trao đổi thủ tục/cứu trợ cụ thể.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 39,
+      "pack_id": "ctx_x_salary_discussion_011",
+      "topic": "Công việc: tiền lương và lựa chọn ca làm",
+      "grammar_id": "g_hsk4_2025_p394_01",
+      "edges": [
+        {
+          "task_id": "T16",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_salary_discussion_011_l01",
+            "ctx_x_salary_discussion_011_l02",
+            "ctx_x_salary_discussion_011_l03",
+            "ctx_x_salary_discussion_011_l04",
+            "ctx_x_salary_discussion_011_l05",
+            "ctx_x_salary_discussion_011_l06"
+          ],
+          "reason_vi": "Kinh nghiệm đổi nơi làm, thu nhập và chế độ ca.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T15",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_x_salary_discussion_011_l03",
+            "ctx_x_salary_discussion_011_l04",
+            "ctx_x_salary_discussion_011_l05",
+            "ctx_x_salary_discussion_011_l06"
+          ],
+          "reason_vi": "Đánh giá lựa chọn giờ làm.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 40,
+      "pack_id": "ctx_x_training_day_011",
+      "topic": "Công việc: hướng dẫn nhân viên mới",
+      "grammar_id": "g_hsk4_2025_p394_11",
+      "edges": [
+        {
+          "task_id": "T15",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_training_day_011_l01",
+            "ctx_x_training_day_011_l02",
+            "ctx_x_training_day_011_l03",
+            "ctx_x_training_day_011_l04",
+            "ctx_x_training_day_011_l05",
+            "ctx_x_training_day_011_l06"
+          ],
+          "reason_vi": "Đào tạo nhân viên mới và hiệu quả học tại xưởng.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T12",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_x_training_day_011_l01",
+            "ctx_x_training_day_011_l02",
+            "ctx_x_training_day_011_l03",
+            "ctx_x_training_day_011_l04",
+            "ctx_x_training_day_011_l05",
+            "ctx_x_training_day_011_l06"
+          ],
+          "reason_vi": "Hoạt động dạy học và yêu cầu kiểm tra.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T14",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_x_training_day_011_l04",
+            "ctx_x_training_day_011_l06"
+          ],
+          "reason_vi": "Nhận xét phương pháp đào tạo nghề ở một lớp, chưa bàn hiện tượng.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 41,
+      "pack_id": "ctx_x_shift_clock_011",
+      "topic": "Công việc: bàn giao ca và thời gian biểu",
+      "grammar_id": "g_hsk4_2025_p392_27",
+      "edges": [
+        {
+          "task_id": "T15",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_shift_clock_011_l01",
+            "ctx_x_shift_clock_011_l02",
+            "ctx_x_shift_clock_011_l03",
+            "ctx_x_shift_clock_011_l04",
+            "ctx_x_shift_clock_011_l05",
+            "ctx_x_shift_clock_011_l06"
+          ],
+          "reason_vi": "Bàn giao ca, xác nhận thời gian hoàn thành.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 42,
+      "pack_id": "ctx_x_doctor_visit_011",
+      "topic": "Phòng khám: kể triệu chứng và lời dặn",
+      "grammar_id": "g_hsk4_2025_p394_20",
+      "edges": [
+        {
+          "task_id": "T08",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_doctor_visit_011_l01",
+            "ctx_x_doctor_visit_011_l02",
+            "ctx_x_doctor_visit_011_l03",
+            "ctx_x_doctor_visit_011_l04",
+            "ctx_x_doctor_visit_011_l05",
+            "ctx_x_doctor_visit_011_l06"
+          ],
+          "reason_vi": "Kể triệu chứng và trải nghiệm khám.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 43,
+      "pack_id": "ctx_x_clinic_help_011",
+      "topic": "Phòng khám: sơ cứu và sự giúp đỡ",
+      "grammar_id": "g_ba_result_01",
+      "edges": [
+        {
+          "task_id": "T08",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_clinic_help_011_l01",
+            "ctx_x_clinic_help_011_l02",
+            "ctx_x_clinic_help_011_l03",
+            "ctx_x_clinic_help_011_l04",
+            "ctx_x_clinic_help_011_l05",
+            "ctx_x_clinic_help_011_l06"
+          ],
+          "reason_vi": "Kể chấn thương, giúp đỡ và đến viện.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T03",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_x_clinic_help_011_l04",
+            "ctx_x_clinic_help_011_l05"
+          ],
+          "reason_vi": "Bày tỏ cảm ơn, cảm động.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T22",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_x_clinic_help_011_l05",
+            "ctx_x_clinic_help_011_l06"
+          ],
+          "reason_vi": "Nhận xét lòng tốt và an toàn, chưa thảo luận hiện tượng xã hội.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 44,
+      "pack_id": "ctx_x_healthy_habits_011",
+      "topic": "Sức khỏe: thói quen ăn uống và vệ sinh",
+      "grammar_id": "g_hsk4_2025_p394_11",
+      "edges": [
+        {
+          "task_id": "T08",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_healthy_habits_011_l01",
+            "ctx_x_healthy_habits_011_l02",
+            "ctx_x_healthy_habits_011_l03",
+            "ctx_x_healthy_habits_011_l04",
+            "ctx_x_healthy_habits_011_l05",
+            "ctx_x_healthy_habits_011_l06"
+          ],
+          "reason_vi": "Thói quen ăn uống, vệ sinh và sức khỏe.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T05",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_x_healthy_habits_011_l01",
+            "ctx_x_healthy_habits_011_l02",
+            "ctx_x_healthy_habits_011_l03",
+            "ctx_x_healthy_habits_011_l04"
+          ],
+          "reason_vi": "Thói quen và loại thực phẩm.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 45,
+      "pack_id": "ctx_x_rented_flat_011",
+      "topic": "Thuê nhà: trao đổi với chủ nhà",
+      "grammar_id": "g_hsk4_2025_p394_15",
+      "edges": [
+        {
+          "task_id": "T10",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_rented_flat_011_l01",
+            "ctx_x_rented_flat_011_l02",
+            "ctx_x_rented_flat_011_l03",
+            "ctx_x_rented_flat_011_l04",
+            "ctx_x_rented_flat_011_l05",
+            "ctx_x_rented_flat_011_l06"
+          ],
+          "reason_vi": "So sánh điều kiện thuê, tiện nghi và hợp đồng.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 46,
+      "pack_id": "ctx_x_kitchen_cooking_011",
+      "topic": "Nấu ăn: chuẩn bị bữa cơm",
+      "grammar_id": "g_xian_zai_01",
+      "edges": [
+        {
+          "task_id": "T05",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_kitchen_cooking_011_l01",
+            "ctx_x_kitchen_cooking_011_l02",
+            "ctx_x_kitchen_cooking_011_l03",
+            "ctx_x_kitchen_cooking_011_l04",
+            "ctx_x_kitchen_cooking_011_l05",
+            "ctx_x_kitchen_cooking_011_l06"
+          ],
+          "reason_vi": "Kể cách nấu ăn với anh trai, vị và nguyên liệu.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T11",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_x_kitchen_cooking_011_l01",
+            "ctx_x_kitchen_cooking_011_l05",
+            "ctx_x_kitchen_cooking_011_l06"
+          ],
+          "reason_vi": "Học nấu cùng người thân.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T27",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_x_kitchen_cooking_011_l01",
+            "ctx_x_kitchen_cooking_011_l02",
+            "ctx_x_kitchen_cooking_011_l03",
+            "ctx_x_kitchen_cooking_011_l04"
+          ],
+          "reason_vi": "Chỉ nấu món Trung, chưa nói ý nghĩa hay vùng miền.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 47,
+      "pack_id": "ctx_x_market_trip_011",
+      "topic": "Chợ cuối tuần: mua đồ và mặc cả",
+      "grammar_id": "g_hsk4_2025_p392_06",
+      "edges": [
+        {
+          "task_id": "T07",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_market_trip_011_l01",
+            "ctx_x_market_trip_011_l02",
+            "ctx_x_market_trip_011_l03",
+            "ctx_x_market_trip_011_l04",
+            "ctx_x_market_trip_011_l05",
+            "ctx_x_market_trip_011_l06"
+          ],
+          "reason_vi": "So sánh giá, ưu đãi và trải nghiệm mua.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T27",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_x_market_trip_011_l01",
+            "ctx_x_market_trip_011_l02"
+          ],
+          "reason_vi": "Nhắc trà và bánh trung thu, chưa giải thích văn hóa.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 48,
+      "pack_id": "ctx_x_online_shop_011",
+      "topic": "Mua hàng qua mạng: kiểm chứng quảng cáo",
+      "grammar_id": "g_hsk4_2025_p393_21",
+      "edges": [
+        {
+          "task_id": "T07",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_online_shop_011_l01",
+            "ctx_x_online_shop_011_l02",
+            "ctx_x_online_shop_011_l03",
+            "ctx_x_online_shop_011_l04",
+            "ctx_x_online_shop_011_l05",
+            "ctx_x_online_shop_011_l06"
+          ],
+          "reason_vi": "Đánh giá quảng cáo online, chọn không mua.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T22",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_x_online_shop_011_l01",
+            "ctx_x_online_shop_011_l03",
+            "ctx_x_online_shop_011_l04",
+            "ctx_x_online_shop_011_l05",
+            "ctx_x_online_shop_011_l06"
+          ],
+          "reason_vi": "Độ tin cậy thông tin và thói quen mua qua mạng.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T21",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_x_online_shop_011_l01",
+            "ctx_x_online_shop_011_l02"
+          ],
+          "reason_vi": "Nhắc mức phổ biến và giá online, chưa bàn mô hình kinh doanh.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 49,
+      "pack_id": "ctx_x_commute_bus_011",
+      "topic": "Đi làm: suýt lỡ chuyến xe",
+      "grammar_id": "g_hsk4_2025_p392_13",
+      "edges": [
+        {
+          "task_id": "T06",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_commute_bus_011_l01",
+            "ctx_x_commute_bus_011_l02",
+            "ctx_x_commute_bus_011_l03",
+            "ctx_x_commute_bus_011_l04",
+            "ctx_x_commute_bus_011_l05",
+            "ctx_x_commute_bus_011_l06"
+          ],
+          "reason_vi": "Kể chuyến xe buýt đi làm và việc suýt lỡ.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 50,
+      "pack_id": "ctx_x_business_trip_011",
+      "topic": "Công tác: đi đường xa và đổi lịch",
+      "grammar_id": "g_hsk4_2025_p394_31",
+      "edges": [
+        {
+          "task_id": "T06",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_business_trip_011_l01",
+            "ctx_x_business_trip_011_l02",
+            "ctx_x_business_trip_011_l03",
+            "ctx_x_business_trip_011_l04",
+            "ctx_x_business_trip_011_l05",
+            "ctx_x_business_trip_011_l06"
+          ],
+          "reason_vi": "Đổi phương tiện và lịch công tác.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T15",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_x_business_trip_011_l01",
+            "ctx_x_business_trip_011_l05",
+            "ctx_x_business_trip_011_l06"
+          ],
+          "reason_vi": "Sắp xếp lại cuộc họp vì giao thông.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 51,
+      "pack_id": "ctx_x_school_exams_011",
+      "topic": "Học tập: chuẩn bị kỳ thi và nhập học",
+      "grammar_id": "g_hsk4_2025_p392_13",
+      "edges": [
+        {
+          "task_id": "T12",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_school_exams_011_l01",
+            "ctx_x_school_exams_011_l02",
+            "ctx_x_school_exams_011_l03",
+            "ctx_x_school_exams_011_l04",
+            "ctx_x_school_exams_011_l05",
+            "ctx_x_school_exams_011_l06"
+          ],
+          "reason_vi": "Kỳ thi, cách ôn và điều kiện nhập học.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T14",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_x_school_exams_011_l01",
+            "ctx_x_school_exams_011_l03",
+            "ctx_x_school_exams_011_l06"
+          ],
+          "reason_vi": "Gia đình quan tâm và điều kiện nhập học, chưa nêu quan điểm giáo dục.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 52,
+      "pack_id": "ctx_x_school_new_term_011",
+      "topic": "Trường học: hoạt động và nếp sinh hoạt",
+      "grammar_id": "g_hsk4_2025_p392_02",
+      "edges": [
+        {
+          "task_id": "T13",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_school_new_term_011_l01",
+            "ctx_x_school_new_term_011_l02",
+            "ctx_x_school_new_term_011_l03",
+            "ctx_x_school_new_term_011_l04",
+            "ctx_x_school_new_term_011_l05",
+            "ctx_x_school_new_term_011_l06"
+          ],
+          "reason_vi": "Kể hoạt động trường và sinh hoạt căng tin.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 53,
+      "pack_id": "ctx_x_language_club_011",
+      "topic": "Lớp tiếng Trung: luyện nói vượt qua e ngại",
+      "grammar_id": "g_hsk4_2025_p394_13",
+      "edges": [
+        {
+          "task_id": "T12",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_language_club_011_l01",
+            "ctx_x_language_club_011_l02",
+            "ctx_x_language_club_011_l03",
+            "ctx_x_language_club_011_l04",
+            "ctx_x_language_club_011_l05",
+            "ctx_x_language_club_011_l06"
+          ],
+          "reason_vi": "Trải nghiệm luyện nói, tiến bộ và phản hồi giáo viên.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T03",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_x_language_club_011_l03",
+            "ctx_x_language_club_011_l05"
+          ],
+          "reason_vi": "Phép lịch sự và động viên.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 54,
+      "pack_id": "ctx_x_school_award_011",
+      "topic": "Trường học: nhận giải và phản ứng khi thất bại",
+      "grammar_id": "g_hsk4_2025_p394_18",
+      "edges": [
+        {
+          "task_id": "T13",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_school_award_011_l01",
+            "ctx_x_school_award_011_l02",
+            "ctx_x_school_award_011_l03",
+            "ctx_x_school_award_011_l04",
+            "ctx_x_school_award_011_l05",
+            "ctx_x_school_award_011_l06"
+          ],
+          "reason_vi": "Cuộc thi tiếng Trung trong trường và trải nghiệm.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T03",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_x_school_award_011_l04",
+            "ctx_x_school_award_011_l05",
+            "ctx_x_school_award_011_l06"
+          ],
+          "reason_vi": "Chúc mừng, động viên sau thất bại.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T25",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_x_school_award_011_l01",
+            "ctx_x_school_award_011_l02",
+            "ctx_x_school_award_011_l03"
+          ],
+          "reason_vi": "Thi tiếng Trung nhưng không có chứng cứ giao lưu Trung-ngoại.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 55,
+      "pack_id": "ctx_x_football_fans_011",
+      "topic": "Thể thao: theo dõi trận bóng và giữ bình tĩnh",
+      "grammar_id": "g_hsk4_2025_p394_10",
+      "edges": [
+        {
+          "task_id": "T24",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_football_fans_011_l01",
+            "ctx_x_football_fans_011_l02",
+            "ctx_x_football_fans_011_l03",
+            "ctx_x_football_fans_011_l04",
+            "ctx_x_football_fans_011_l05",
+            "ctx_x_football_fans_011_l06"
+          ],
+          "reason_vi": "Kể trận bóng, tỷ số và phản ứng khán giả.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T04",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_x_football_fans_011_l03",
+            "ctx_x_football_fans_011_l05",
+            "ctx_x_football_fans_011_l06"
+          ],
+          "reason_vi": "Cảm xúc và quan hệ gia đình.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 56,
+      "pack_id": "ctx_x_table_tennis_011",
+      "topic": "Thể thao: tập bóng bàn với đồng nghiệp",
+      "grammar_id": "g_hsk4_2025_p392_09",
+      "edges": [
+        {
+          "task_id": "T24",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_table_tennis_011_l01",
+            "ctx_x_table_tennis_011_l02",
+            "ctx_x_table_tennis_011_l03",
+            "ctx_x_table_tennis_011_l04",
+            "ctx_x_table_tennis_011_l05",
+            "ctx_x_table_tennis_011_l06"
+          ],
+          "reason_vi": "Kể chơi bóng bàn và năng lực người chơi.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T09",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_x_table_tennis_011_l02",
+            "ctx_x_table_tennis_011_l04",
+            "ctx_x_table_tennis_011_l06"
+          ],
+          "reason_vi": "Thói quen giải trí cuối tuần.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 57,
+      "pack_id": "ctx_x_zoo_family_011",
+      "topic": "Đi chơi: một ngày ở sở thú",
+      "grammar_id": "g_hsk4_2025_p392_06",
+      "edges": [
+        {
+          "task_id": "T17",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_zoo_family_011_l01",
+            "ctx_x_zoo_family_011_l02",
+            "ctx_x_zoo_family_011_l03",
+            "ctx_x_zoo_family_011_l04",
+            "ctx_x_zoo_family_011_l05",
+            "ctx_x_zoo_family_011_l06"
+          ],
+          "reason_vi": "Miêu tả động vật và hành vi khi đi sở thú.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T09",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_x_zoo_family_011_l01",
+            "ctx_x_zoo_family_011_l03",
+            "ctx_x_zoo_family_011_l06"
+          ],
+          "reason_vi": "Trải nghiệm đi chơi.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 58,
+      "pack_id": "ctx_x_dating_evening_011",
+      "topic": "Đời sống: lời hẹn và món quà",
+      "grammar_id": "g_hsk4_2025_p394_05",
+      "edges": [
+        {
+          "task_id": "T04",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_dating_evening_011_l01",
+            "ctx_x_dating_evening_011_l02",
+            "ctx_x_dating_evening_011_l03",
+            "ctx_x_dating_evening_011_l04",
+            "ctx_x_dating_evening_011_l05",
+            "ctx_x_dating_evening_011_l06"
+          ],
+          "reason_vi": "Kể buổi hẹn, bày tỏ quan niệm tình yêu.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T22",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_x_dating_evening_011_l05"
+          ],
+          "reason_vi": "Quan điểm yêu thương, hiểu nhau trong quan hệ.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 59,
+      "pack_id": "ctx_x_family_homecoming_011",
+      "topic": "Gia đình: về quê và gặp người thân",
+      "grammar_id": "g_hsk4_2025_p394_23",
+      "edges": [
+        {
+          "task_id": "T11",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_family_homecoming_011_l01",
+            "ctx_x_family_homecoming_011_l02",
+            "ctx_x_family_homecoming_011_l03",
+            "ctx_x_family_homecoming_011_l04",
+            "ctx_x_family_homecoming_011_l05",
+            "ctx_x_family_homecoming_011_l06"
+          ],
+          "reason_vi": "Về quê, sinh hoạt và quan hệ gia đình.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T20",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_x_family_homecoming_011_l01"
+          ],
+          "reason_vi": "Chỉ nhắc miền tây Trung Quốc, không giới thiệu tỉnh/thành.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T28",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_x_family_homecoming_011_l02",
+            "ctx_x_family_homecoming_011_l03",
+            "ctx_x_family_homecoming_011_l05"
+          ],
+          "reason_vi": "Đoàn tụ dịp lễ, không rõ phong tục riêng.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 60,
+      "pack_id": "ctx_x_film_radio_011",
+      "topic": "Giải trí: phim truyền hình và chương trình phát thanh",
+      "grammar_id": "g_hsk4_2025_p394_04",
+      "edges": [
+        {
+          "task_id": "T23",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_film_radio_011_l01",
+            "ctx_x_film_radio_011_l02",
+            "ctx_x_film_radio_011_l03",
+            "ctx_x_film_radio_011_l04",
+            "ctx_x_film_radio_011_l05",
+            "ctx_x_film_radio_011_l06"
+          ],
+          "reason_vi": "Giới thiệu nội dung phim, cảm nhận và chia sẻ chương trình.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T04",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_x_film_radio_011_l01",
+            "ctx_x_film_radio_011_l04",
+            "ctx_x_film_radio_011_l05"
+          ],
+          "reason_vi": "Tình cảm gia đình, cảm nhận cuộc sống.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 61,
+      "pack_id": "ctx_x_haircut_011",
+      "topic": "Dịch vụ: cắt tóc và góp ý lịch sự",
+      "grammar_id": "g_hsk4_2025_p392_13",
+      "edges": [
+        {
+          "task_id": "T02",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_haircut_011_l01",
+            "ctx_x_haircut_011_l02",
+            "ctx_x_haircut_011_l03",
+            "ctx_x_haircut_011_l04",
+            "ctx_x_haircut_011_l05",
+            "ctx_x_haircut_011_l06"
+          ],
+          "reason_vi": "Giao tiếp dịch vụ cắt tóc, phản hồi và yêu cầu sửa.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T03",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_x_haircut_011_l03",
+            "ctx_x_haircut_011_l04",
+            "ctx_x_haircut_011_l05",
+            "ctx_x_haircut_011_l06"
+          ],
+          "reason_vi": "Yêu cầu lịch sự và góp ý.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 62,
+      "pack_id": "ctx_x_legal_advice_011",
+      "topic": "Công việc: trao đổi hợp đồng và pháp luật",
+      "grammar_id": "g_hsk4_2025_p392_17",
+      "edges": [
+        {
+          "task_id": "T02",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_legal_advice_011_l01",
+            "ctx_x_legal_advice_011_l02",
+            "ctx_x_legal_advice_011_l03",
+            "ctx_x_legal_advice_011_l04",
+            "ctx_x_legal_advice_011_l05",
+            "ctx_x_legal_advice_011_l06"
+          ],
+          "reason_vi": "Trình bày tranh chấp, tìm tư vấn và xử lý.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T15",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_x_legal_advice_011_l01",
+            "ctx_x_legal_advice_011_l04",
+            "ctx_x_legal_advice_011_l05",
+            "ctx_x_legal_advice_011_l06"
+          ],
+          "reason_vi": "Trao đổi việc hợp đồng, thanh toán.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 63,
+      "pack_id": "ctx_x_lost_wallet_011",
+      "topic": "Đường phố: mất ví và tìm hỗ trợ",
+      "grammar_id": "g_hsk4_2025_p392_13",
+      "edges": [
+        {
+          "task_id": "T02",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_lost_wallet_011_l01",
+            "ctx_x_lost_wallet_011_l02",
+            "ctx_x_lost_wallet_011_l03",
+            "ctx_x_lost_wallet_011_l04",
+            "ctx_x_lost_wallet_011_l05",
+            "ctx_x_lost_wallet_011_l06"
+          ],
+          "reason_vi": "Kể mất ví, hỏi tìm và liên hệ cảnh sát.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T03",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_x_lost_wallet_011_l06"
+          ],
+          "reason_vi": "Biểu đạt cảm ơn.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 64,
+      "pack_id": "ctx_x_park_weather_011",
+      "topic": "Thiên nhiên: đi rừng và thời tiết",
+      "grammar_id": "g_hsk4_2025_p394_15",
+      "edges": [
+        {
+          "task_id": "T17",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_park_weather_011_l01",
+            "ctx_x_park_weather_011_l02",
+            "ctx_x_park_weather_011_l03",
+            "ctx_x_park_weather_011_l04",
+            "ctx_x_park_weather_011_l05",
+            "ctx_x_park_weather_011_l06"
+          ],
+          "reason_vi": "Miêu tả khí hậu, cây cối, rừng và thiên nhiên.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T18",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_x_park_weather_011_l06"
+          ],
+          "reason_vi": "Không để rác gây ô nhiễm.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T09",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_x_park_weather_011_l02",
+            "ctx_x_park_weather_011_l03",
+            "ctx_x_park_weather_011_l04",
+            "ctx_x_park_weather_011_l05"
+          ],
+          "reason_vi": "Đi chơi trong rừng.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 65,
+      "pack_id": "ctx_x_night_camping_011",
+      "topic": "Ngoài trời: đêm cắm trại",
+      "grammar_id": "g_hsk4_2025_p392_16",
+      "edges": [
+        {
+          "task_id": "T09",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_night_camping_011_l01",
+            "ctx_x_night_camping_011_l02",
+            "ctx_x_night_camping_011_l03",
+            "ctx_x_night_camping_011_l04",
+            "ctx_x_night_camping_011_l05",
+            "ctx_x_night_camping_011_l06"
+          ],
+          "reason_vi": "Kể trải nghiệm cắm trại, cảm nhận.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T17",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_x_night_camping_011_l02",
+            "ctx_x_night_camping_011_l03",
+            "ctx_x_night_camping_011_l04",
+            "ctx_x_night_camping_011_l06"
+          ],
+          "reason_vi": "Gió, sao, nhiệt độ đêm.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 66,
+      "pack_id": "ctx_x_work_meeting_011",
+      "topic": "Công việc: họp đề xuất cải tiến",
+      "grammar_id": "g_hsk4_2025_p392_17",
+      "edges": [
+        {
+          "task_id": "T15",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_work_meeting_011_l01",
+            "ctx_x_work_meeting_011_l02",
+            "ctx_x_work_meeting_011_l03",
+            "ctx_x_work_meeting_011_l04",
+            "ctx_x_work_meeting_011_l05",
+            "ctx_x_work_meeting_011_l06"
+          ],
+          "reason_vi": "Họp nêu đề xuất, phản biện và thống nhất thử nghiệm.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 67,
+      "pack_id": "ctx_x_water_clean_011",
+      "topic": "Xưởng: dọn dẹp cuối ca",
+      "grammar_id": "g_ba_result_01",
+      "edges": [
+        {
+          "task_id": "T15",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_water_clean_011_l01",
+            "ctx_x_water_clean_011_l02",
+            "ctx_x_water_clean_011_l03",
+            "ctx_x_water_clean_011_l04",
+            "ctx_x_water_clean_011_l05",
+            "ctx_x_water_clean_011_l06"
+          ],
+          "reason_vi": "Vệ sinh nơi làm việc trước khi kết thúc ca.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T18",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_x_water_clean_011_l01",
+            "ctx_x_water_clean_011_l03",
+            "ctx_x_water_clean_011_l05"
+          ],
+          "reason_vi": "Vệ sinh nội bộ, chưa nói hành vi bảo vệ môi trường chung.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 68,
+      "pack_id": "ctx_x_skin_health_011",
+      "topic": "Sức khỏe: phân biệt kích ứng da",
+      "grammar_id": "g_hsk4_2025_p394_02",
+      "edges": [
+        {
+          "task_id": "T08",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_skin_health_011_l01",
+            "ctx_x_skin_health_011_l02",
+            "ctx_x_skin_health_011_l03",
+            "ctx_x_skin_health_011_l04",
+            "ctx_x_skin_health_011_l05",
+            "ctx_x_skin_health_011_l06"
+          ],
+          "reason_vi": "Kể kích ứng trong bài và cuộc trao đổi với bác sĩ.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T07",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_x_skin_health_011_l01",
+            "ctx_x_skin_health_011_l03",
+            "ctx_x_skin_health_011_l04",
+            "ctx_x_skin_health_011_l06"
+          ],
+          "reason_vi": "So sánh sản phẩm và mức phù hợp.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T22",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_x_skin_health_011_l01",
+            "ctx_x_skin_health_011_l06"
+          ],
+          "reason_vi": "Nhắc xu hướng sản phẩm, quan điểm tiêu dùng cá nhân.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 69,
+      "pack_id": "ctx_x_online_course_011",
+      "topic": "Học tập: chọn lớp trực tuyến hay trực tiếp",
+      "grammar_id": "g_hsk4_2025_p394_06",
+      "edges": [
+        {
+          "task_id": "T12",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_online_course_011_l01",
+            "ctx_x_online_course_011_l02",
+            "ctx_x_online_course_011_l03",
+            "ctx_x_online_course_011_l04",
+            "ctx_x_online_course_011_l05",
+            "ctx_x_online_course_011_l06"
+          ],
+          "reason_vi": "So sánh lớp online/trực tiếp và mục tiêu học.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T14",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_x_online_course_011_l02",
+            "ctx_x_online_course_011_l03",
+            "ctx_x_online_course_011_l04",
+            "ctx_x_online_course_011_l05"
+          ],
+          "reason_vi": "Nhận xét phương thức học cá nhân, chưa bàn quan điểm giáo dục rộng.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T19",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_x_online_course_011_l02"
+          ],
+          "reason_vi": "Ứng dụng nghe lớp tại nhà, chưa giới thiệu kỹ thuật.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 70,
+      "pack_id": "ctx_x_embassy_form_011",
+      "topic": "Thủ tục: làm giấy tờ tại cơ quan lãnh sự",
+      "grammar_id": "g_hsk4_2025_p392_02",
+      "edges": [
+        {
+          "task_id": "T02",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_embassy_form_011_l01",
+            "ctx_x_embassy_form_011_l02",
+            "ctx_x_embassy_form_011_l03",
+            "ctx_x_embassy_form_011_l04",
+            "ctx_x_embassy_form_011_l05",
+            "ctx_x_embassy_form_011_l06"
+          ],
+          "reason_vi": "Thủ tục tại cơ quan lãnh sự, hỏi và ký giấy tờ.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 71,
+      "pack_id": "ctx_x_museum_history_011",
+      "topic": "Văn hóa: đi bảo tàng và nghe giới thiệu",
+      "grammar_id": "g_hsk4_2025_p392_21",
+      "edges": [
+        {
+          "task_id": "T09",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_museum_history_011_l01",
+            "ctx_x_museum_history_011_l02",
+            "ctx_x_museum_history_011_l03",
+            "ctx_x_museum_history_011_l04",
+            "ctx_x_museum_history_011_l05",
+            "ctx_x_museum_history_011_l06"
+          ],
+          "reason_vi": "Kể chuyến tham quan bảo tàng và cảm nhận.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T29",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_x_museum_history_011_l01",
+            "ctx_x_museum_history_011_l02",
+            "ctx_x_museum_history_011_l03"
+          ],
+          "reason_vi": "Hiện vật bảo tàng, không phải danh thắng xác định.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T30",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_x_museum_history_011_l02",
+            "ctx_x_museum_history_011_l03",
+            "ctx_x_museum_history_011_l05"
+          ],
+          "reason_vi": "Hiện vật lịch sử vô danh, không có nhân vật hay sự kiện lịch sử cụ thể.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 72,
+      "pack_id": "ctx_x_late_evening_011",
+      "topic": "Sinh hoạt: gọi cửa và chăm sóc giấc ngủ",
+      "grammar_id": "g_hsk4_2025_p393_19",
+      "edges": [
+        {
+          "task_id": "T10",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_late_evening_011_l01",
+            "ctx_x_late_evening_011_l02",
+            "ctx_x_late_evening_011_l03",
+            "ctx_x_late_evening_011_l04",
+            "ctx_x_late_evening_011_l05",
+            "ctx_x_late_evening_011_l06"
+          ],
+          "reason_vi": "Kể giao tiếp hàng xóm, thói quen và giới hạn giờ giấc.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T03",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_x_late_evening_011_l03",
+            "ctx_x_late_evening_011_l05",
+            "ctx_x_late_evening_011_l06"
+          ],
+          "reason_vi": "Nhờ vả, xin lỗi gián tiếp và đáp lại.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 73,
+      "pack_id": "ctx_x_careful_choices_011",
+      "topic": "Chi tiêu: giới hạn và so sánh giá trị",
+      "grammar_id": "g_hsk4_2025_p392_07",
+      "edges": [
+        {
+          "task_id": "T07",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_careful_choices_011_l01",
+            "ctx_x_careful_choices_011_l02",
+            "ctx_x_careful_choices_011_l03",
+            "ctx_x_careful_choices_011_l04",
+            "ctx_x_careful_choices_011_l05",
+            "ctx_x_careful_choices_011_l06"
+          ],
+          "reason_vi": "So sánh giá, công năng và quyết định mua máy.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T22",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_x_careful_choices_011_l01",
+            "ctx_x_careful_choices_011_l03",
+            "ctx_x_careful_choices_011_l04",
+            "ctx_x_careful_choices_011_l05"
+          ],
+          "reason_vi": "Quan niệm chi tiêu theo nhu cầu.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 74,
+      "pack_id": "ctx_x_radio_episode_011",
+      "topic": "Học qua đài: nghe và trao đổi lại",
+      "grammar_id": "g_hsk4_2025_p392_22",
+      "edges": [
+        {
+          "task_id": "T12",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_radio_episode_011_l01",
+            "ctx_x_radio_episode_011_l02",
+            "ctx_x_radio_episode_011_l03",
+            "ctx_x_radio_episode_011_l04",
+            "ctx_x_radio_episode_011_l05",
+            "ctx_x_radio_episode_011_l06"
+          ],
+          "reason_vi": "Phương pháp nghe-nhại theo trình độ và kiên trì.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 75,
+      "pack_id": "ctx_x_factory_stock_011",
+      "topic": "Xưởng: quản lý vật tư thiếu hụt",
+      "grammar_id": "g_hsk4_2025_p394_32",
+      "edges": [
+        {
+          "task_id": "T15",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_factory_stock_011_l01",
+            "ctx_x_factory_stock_011_l02",
+            "ctx_x_factory_stock_011_l03",
+            "ctx_x_factory_stock_011_l04",
+            "ctx_x_factory_stock_011_l05",
+            "ctx_x_factory_stock_011_l06"
+          ],
+          "reason_vi": "Kiểm vật tư, phát hiện lệch số liệu và điều chỉnh.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 76,
+      "pack_id": "ctx_x_town_tour_011",
+      "topic": "Đời sống: hướng dẫn đường và lịch sử quê",
+      "grammar_id": "g_hsk4_2025_p392_14",
+      "edges": [
+        {
+          "task_id": "T06",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_town_tour_011_l01",
+            "ctx_x_town_tour_011_l02",
+            "ctx_x_town_tour_011_l03",
+            "ctx_x_town_tour_011_l04",
+            "ctx_x_town_tour_011_l05",
+            "ctx_x_town_tour_011_l06"
+          ],
+          "reason_vi": "Chỉ đường, tuyến xe buýt và quy định vào công viên.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T20",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_x_town_tour_011_l01",
+            "ctx_x_town_tour_011_l02",
+            "ctx_x_town_tour_011_l06"
+          ],
+          "reason_vi": "Miêu tả thành phố nhỏ không tên, chưa có tỉnh/thành chính.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T29",
+          "kind": "adjacent_only",
+          "line_ids": [
+            "ctx_x_town_tour_011_l01",
+            "ctx_x_town_tour_011_l03",
+            "ctx_x_town_tour_011_l04"
+          ],
+          "reason_vi": "Địa điểm chung và lịch sử không cụ thể, chưa giới thiệu di tích.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    },
+    {
+      "lesson": 77,
+      "pack_id": "ctx_x_protect_team_011",
+      "topic": "Công việc: an toàn và tính khả thi của đề xuất",
+      "grammar_id": "g_hsk4_2025_p392_21",
+      "edges": [
+        {
+          "task_id": "T15",
+          "kind": "primary",
+          "line_ids": [
+            "ctx_x_protect_team_011_l01",
+            "ctx_x_protect_team_011_l02",
+            "ctx_x_protect_team_011_l03",
+            "ctx_x_protect_team_011_l04",
+            "ctx_x_protect_team_011_l05",
+            "ctx_x_protect_team_011_l06"
+          ],
+          "reason_vi": "Hỗ trợ đồng nghiệp đổi giờ làm và thông báo lịch.",
+          "native_reviewed": false
+        },
+        {
+          "task_id": "T16",
+          "kind": "secondary",
+          "line_ids": [
+            "ctx_x_protect_team_011_l01",
+            "ctx_x_protect_team_011_l03",
+            "ctx_x_protect_team_011_l04",
+            "ctx_x_protect_team_011_l05"
+          ],
+          "reason_vi": "Điều kiện làm việc và điều chỉnh giờ.",
+          "native_reviewed": false
+        }
+      ],
+      "native_reviewed": false
+    }
+  ]
+}

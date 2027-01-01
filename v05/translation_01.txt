@@ -1,0 +1,100 @@
+1001 À! Hóa ra là vậy.
+1002 Tình yêu và tình bạn đều rất quan trọng.
+1003 Anh ấy rất giàu lòng nhân ái, thường giúp đỡ người khác.
+1004 Trước khi lên máy bay phải qua kiểm tra an ninh.
+1005 Thầy cô sắp xếp cho chúng tôi làm bài tập.
+1006 Mọi người xếp hàng mua vé theo thứ tự.
+1007 Hãy đến lớp đúng giờ.
+1008 Hãy sử dụng theo hướng dẫn sử dụng.
+1009 Bố thích uống rượu trắng Trung Quốc.
+1010 Anh ấy làm việc tại nhà.
+1011 Tôi làm thủ tục mở thẻ tại ngân hàng.
+1012 Hôm nay anh ấy ra ngoài giải quyết công việc.
+1013 Tiếng Trung của bạn thật tuyệt!
+1014 Chúng ta cần bảo vệ môi trường.
+1015 Tôi bảo đảm ngày mai sẽ hoàn thành bài tập.
+1016 Mẹ đang bế con.
+1017 Anh ấy muốn đăng ký thi vào trường đại học này.
+1018 Sắp hết hạn đăng ký cuộc thi rồi.
+1019 Thành thật xin lỗi vì đã để quý vị đợi lâu.
+1020 Ông nội đang cõng cháu trai nhỏ.
+1021 Ba lô của tôi rất cũ.
+1022 Phía bắc thành phố có một ngọn núi.
+1023 Lương của anh ấy gấp đôi lương tôi.
+1024 Anh ấy đang học đại học hệ cử nhân.
+1025 Ban đầu anh ấy định đến, nhưng sau đó có việc.
+1026 Tôi hơi chậm hiểu, xin hãy giảng lại một lần nữa.
+1027 Mũi anh ấy rất to.
+1028 Thi viết trước, phỏng vấn sau.
+1029 Năm nay anh ấy tốt nghiệp đại học.
+1030 Nhiều sinh viên tốt nghiệp không tìm được việc.
+1031 Phương pháp này dễ sử dụng.
+1032 Tiếng Trung của anh ấy rất chuẩn.
+1033 Anh ấy tặng tôi một chiếc đồng hồ mới.
+1034 Hãy điền vào biểu mẫu này.
+1035 Anh ấy bày tỏ lời cảm ơn với tôi.
+1036 Hôm nay anh ấy thể hiện rất tốt.
+1037 Thầy cô thường khen ngợi học sinh.
+1038 Trẻ em thích ăn bánh quy.
+1039 Hai vấn đề này thực ra không khó.
+1040 Anh ấy biết nói tiếng Trung, hơn nữa còn nói rất tốt.
+1041 Ti vi đang phát bản tin.
+1042 Anh ấy là một tiến sĩ.
+1043 Bạn không cần lo lắng, tôi vẫn khỏe.
+1044 Hôm nay không tiện nói nhiều.
+1045 Anh ấy liên tục đặt câu hỏi.
+1046 Tiền tháng này không đủ dùng rồi.
+1047 Bộ quần áo này rất tốt, nhưng quá đắt.
+1048 Bất kể thời tiết thế nào, anh ấy cũng chạy bộ.
+1049 Hãy tiến về phía trước hai bước.
+1050 Tôi mua hai chiếc điện thoại.
+1051 Trời mưa rồi, chúng tôi đành phải về nhà.
+1052 Phần lớn mọi người đều biết nói tiếng Trung.
+1053 Dù bận đến đâu, anh ấy cũng phải tập thể dục.
+1054 Anh ấy không chỉ biết lái xe mà còn biết sửa xe.
+1055 Anh ấy không những học giỏi mà còn rất tốt bụng.
+1056 Anh ấy rất bất mãn với kết quả này.
+1057 Anh ấy làm việc ở bộ phận này của công ty.
+1058 Đi bộ không nhanh bằng đi xe đạp.
+1059 Hãy lau bàn cho sạch.
+1060 Bạn đoán hôm nay anh ấy có đến không?
+1061 Làm bánh kem cần nhiều nguyên liệu.
+1062 Chúng tôi đã tham quan nhà máy này.
+1063 Nhiều học sinh đăng ký tham gia cuộc thi.
+1064 Đồ ăn ở căng tin của trường rất ngon.
+1065 Học sinh đang chạy bộ trên sân trường.
+1066 Tòa nhà này có ba nhà vệ sinh.
+1067 Hãy kiểm tra thư điện tử của bạn.
+1068 Tôi muốn mua một ít trà Trung Quốc.
+1069 Tôi tìm kiếm tài liệu trên mạng.
+1070 Tôi suýt quên chuyện này.
+1071 Lời anh ấy nói đã gây ra nhiều hiểu lầm.
+1072 Nhà máy này có một nghìn công nhân.
+1073 Hôm nay có một trận bóng đá.
+1074 Giá không được vượt quá một trăm tệ.
+1075 Tốc độ xe chạy trong thành phố rất chậm.
+1076 Bãi đỗ xe hết chỗ rồi.
+1077 Thành phố này có lịch sử lâu đời.
+1078 Hãy đi xe buýt tuyến số hai.
+1079 Kế hoạch của anh ấy đã thành công.
+1080 Trên xe buýt có nhiều hành khách.
+1081 Cậu ấy là một đứa trẻ thật thà.
+1082 Anh ấy đã trở thành bác sĩ.
+1083 Hãy đi thang máy lên tầng ba.
+1084 Tin này khiến mọi người rất ngạc nhiên.
+1085 Hôm nay anh ấy đến rất muộn.
+1086 Anh ấy đến muộn, phải làm lại bài tập.
+1087 Làm sai không sao, cứ làm lại.
+1088 Tuần sau bố đi công tác ở Thượng Hải.
+1089 Lối ra của nhà hát ở đằng kia.
+1090 Trên đường đã xảy ra một vấn đề.
+1091 Đi lại vào mùa đông cần chú ý an toàn.
+1092 Anh ấy đã cho thuê nhà.
+1093 Mẹ đang nấu cơm trong bếp.
+1094 Đầu bếp của quán ăn này rất nổi tiếng.
+1095 Cửa sổ phòng học rất sạch.
+1096 Hãy mở cửa sổ ra.
+1097 Gió đã thổi lá rơi xuống.
+1098 Từ ngữ này có nghĩa là gì?
+1099 Vì vậy, mọi người đều rất vui.
+1100 Kỳ thi lần này rất khó.

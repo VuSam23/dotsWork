@@ -1,0 +1,227 @@
+{
+  "browser": "Chromium 133.0.6943.0",
+  "cases": [
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "theme": "light",
+      "route": "hoc",
+      "width": 390,
+      "height": 844,
+      "client": 390,
+      "scroll": 390
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "theme": "light",
+      "route": "ngu-canh",
+      "width": 390,
+      "height": 844,
+      "client": 390,
+      "scroll": 390
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "theme": "light",
+      "route": "noi-viet",
+      "width": 390,
+      "height": 844,
+      "client": 390,
+      "scroll": 390
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "theme": "light",
+      "route": "kho",
+      "width": 390,
+      "height": 844,
+      "client": 390,
+      "scroll": 390
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "theme": "dark",
+      "route": "hoc",
+      "width": 390,
+      "height": 844,
+      "client": 390,
+      "scroll": 390
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "theme": "dark",
+      "route": "ngu-canh",
+      "width": 390,
+      "height": 844,
+      "client": 390,
+      "scroll": 390
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "theme": "dark",
+      "route": "noi-viet",
+      "width": 390,
+      "height": 844,
+      "client": 390,
+      "scroll": 390
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "theme": "dark",
+      "route": "kho",
+      "width": 390,
+      "height": 844,
+      "client": 390,
+      "scroll": 390
+    },
+    {
+      "viewport": [
+        1280,
+        800
+      ],
+      "theme": "light",
+      "route": "hoc",
+      "width": 1280,
+      "height": 800,
+      "client": 1280,
+      "scroll": 1280
+    },
+    {
+      "viewport": [
+        1280,
+        800
+      ],
+      "theme": "light",
+      "route": "ngu-canh",
+      "width": 1280,
+      "height": 800,
+      "client": 1280,
+      "scroll": 1280
+    },
+    {
+      "viewport": [
+        1280,
+        800
+      ],
+      "theme": "light",
+      "route": "noi-viet",
+      "width": 1280,
+      "height": 800,
+      "client": 1280,
+      "scroll": 1280
+    },
+    {
+      "viewport": [
+        1280,
+        800
+      ],
+      "theme": "light",
+      "route": "kho",
+      "width": 1280,
+      "height": 800,
+      "client": 1280,
+      "scroll": 1280
+    },
+    {
+      "viewport": [
+        1280,
+        800
+      ],
+      "theme": "dark",
+      "route": "hoc",
+      "width": 1280,
+      "height": 800,
+      "client": 1280,
+      "scroll": 1280
+    },
+    {
+      "viewport": [
+        1280,
+        800
+      ],
+      "theme": "dark",
+      "route": "ngu-canh",
+      "width": 1280,
+      "height": 800,
+      "client": 1280,
+      "scroll": 1280
+    },
+    {
+      "viewport": [
+        1280,
+        800
+      ],
+      "theme": "dark",
+      "route": "noi-viet",
+      "width": 1280,
+      "height": 800,
+      "client": 1280,
+      "scroll": 1280
+    },
+    {
+      "viewport": [
+        1280,
+        800
+      ],
+      "theme": "dark",
+      "route": "kho",
+      "width": 1280,
+      "height": 800,
+      "client": 1280,
+      "scroll": 1280
+    }
+  ],
+  "blind_first_lines": 86,
+  "audio": [
+    {
+      "url": "http://127.0.0.1:35943/audio/ctx_shipment_008_l01.mp3?v=210b657ce899",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:35943/audio/ctx_shipment_008_l01.mp3?v=210b657ce899",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:35943/audio/ctx_shipment_008_l01.mp3?v=210b657ce899",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:35943/audio/ctx_shipment_008_l01.mp3?v=210b657ce899",
+      "status": 200
+    }
+  ],
+  "errors": [],
+  "version": "133.0.6943.0",
+  "pacing": "PASS mock-clock UI",
+  "offline": "PASS blocked/hanging map; simulated OS voice, no human listening",
+  "multi_tab_drafts": "PASS independent IDs and explicit clear",
+  "study_conflict": "PASS stale rating blocked; exact latest QA profile bytes preserved",
+  "progress": "PASS 1/1000 attempted and 0/94 grammar after one QA rating, no extra history",
+  "practice_backup": "PASS real local download/import; 2 conflicts retained; FSRS bytes unchanged",
+  "lookup": "PASS pinyin numeric tone and grammar query, focus retained",
+  "distractors": "PASS actual rendered selected overlay and original answer index",
+  "status": "PASS"
+}

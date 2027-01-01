@@ -1,0 +1,43 @@
+{
+  "count": 1000,
+  "separable": {
+    "False": 947,
+    "None": 26,
+    "True": 27
+  },
+  "register": {
+    "spoken": 24,
+    "neutral": 908,
+    "workplace": 28,
+    "written": 40
+  },
+  "needs_review": [
+    "v_hsk25_1004",
+    "v_hsk25_1010",
+    "v_hsk25_1028",
+    "v_hsk25_1063",
+    "v_hsk25_1079",
+    "v_hsk25_1089",
+    "v_hsk25_1138",
+    "v_hsk25_1146",
+    "v_hsk25_1169",
+    "v_hsk25_1221",
+    "v_hsk25_1262",
+    "v_hsk25_1317",
+    "v_hsk25_1342",
+    "v_hsk25_1352",
+    "v_hsk25_1364",
+    "v_hsk25_1366",
+    "v_hsk25_1414",
+    "v_hsk25_1415",
+    "v_hsk25_1576",
+    "v_hsk25_1624",
+    "v_hsk25_1627",
+    "v_hsk25_1632",
+    "v_hsk25_1677",
+    "v_hsk25_1732",
+    "v_hsk25_1907",
+    "v_hsk25_1998"
+  ],
+  "note": "Register neutral is default unmarked auto classification, not independent lexicographic verification. Explicit classifications are AI judgement."
+}

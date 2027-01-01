@@ -1,0 +1,762 @@
+== python3 v14/preserve.py ==
+Traceback (most recent call last):
+  File "/workspace/scratch/1047fdd5c438/v15-dot/.sites-checkout/v14/preserve.py", line 67, in <module>
+    assert digest(Path(path).read_bytes())==h,path
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: dist/audio/ctx_x_film_radio_011_l03.mp3
+FAILED python3 v14/preserve.py
+== node test.cjs ==
+PASS v1.0 regression: HSK4 cards, 94 grammar IDs, context packs, FSRS real review and export/import
+Passed 2000 entries + 1096 Hanzi + local review and restore
+PASS, all grammar and workplace items, 4 modes, 110 clips, 7 legacy checks, isolated progress
+OK node test.cjs
+== node v11/test-browser-boot.cjs ==
+PASS browser-style UMD + async classic boot, actual catalog+app initialization, old custom cap and due retained, record/save, simulated quota failure leaves prior persisted bytes intact with export warning
+OK node v11/test-browser-boot.cjs
+== node v11/test-vocab-runtime.cjs ==
+PASS: all 22 actual card audio routes, both 重 contexts, 32 distinct tone labels, 13 integrated example corrections, fee note, source/IDs preserved, no real records.
+OK node v11/test-vocab-runtime.cjs
+== node v11/test-grammar.cjs ==
+PASS grammar v1.1: 3 mother IDs; 15 micro units; 38 unique focused listening/production pairs; exact focus rotation both modes; correct 从 slots and 来得及 formula; old mother records preserved; self-grades independent and duplicate-protected; mother successful grade hook does not create extra FSRS logs; micro progress roundtrip
+OK node v11/test-grammar.cjs
+== node v09/test-fsrs-web.cjs /workspace/scratch/1047fdd5c438/v15-dot/.sites-checkout/dist ==
+PASS official UMD ts-fsrs 6.0.1/FSRS-7, retention=.90, 60 default, presets+custom, strict legacy+new backups, due preservation, actual compact logs, full imported revlog untouched, malformed rejected, both skills, cap+leech/release, exact due math
+OK node v09/test-fsrs-web.cjs /workspace/scratch/1047fdd5c438/v15-dot/.sites-checkout/dist
+== python3 v09/test_tone_data.py ==
+PASS 17 deterministic sandhi unit scenarios + 1000 IDs + erhua/readings/never-invent-verified-surface checks.
+OK python3 v09/test_tone_data.py
+== python3 v12/test_context.py ==
+PASS: v1.2 context output deterministic; 77 schemas, 88 independent shuffles, no period, original answer pairing, old 33 packs unchanged, exact contextual IDs and coverage, rewrites and source-model consistency.
+OK python3 v12/test_context.py
+== node v13/disclosure.cjs ==
+PASS clean flashcard fronts and blind listening for 1921 active items, all 44 launch mappings, 46 matching writing items and zero reviews
+PASS first item on fresh profile HSK 4
+OK node v13/disclosure.cjs
+== node v13/test.cjs ==
+PASS 46 originals, punctuation and unseen answers. Same calibration set after edits: {
+  equivalent_variant: 38,
+  invalid_incorrect: 11,
+  context_dependent_review: 4,
+  equivalent_review: 1
+}
+PASS 64 two-stage timers, source hidden during retell, no early samples, reset.
+Fresh rephrasings and counterexamples [["variant","variant","variant","variant","variant","variant","variant","variant","variant","variant","variant","variant"],["review","review","review","review","review"]]
+Frame checks [
+  'variant', 'variant',
+  'variant', 'variant',
+  'variant', 'variant',
+  'variant', 'variant',
+  'variant', 'variant',
+  'variant', 'variant'
+] [
+  'review', 'review',
+  'review', 'review',
+  'review', 'review',
+  'review', 'review',
+  'review', 'review',
+  'review', 'review'
+]
+PASS unavailable mic, simulated recording cleanup, two clip URLs revoked. No hardware audio test.
+OK node v13/test.cjs
+== node v13/holdout.cjs ==
+{
+  groups: 12,
+  negative: 36,
+  falsePositive: 0,
+  novel: 24,
+  falseNegative: 0,
+  recognized: 23,
+  review: 1
+}
+OK node v13/holdout.cjs
+== node v13/audio.cjs ==
+PASS indexed MP3 first, no unindexed requests, failed clip falls back, missing speech not fatal, replay at 3 rates
+OK node v13/audio.cjs
+== python3 -m py_compile tools/generate_audio_edge_tts.py ==
+OK python3 -m py_compile tools/generate_audio_edge_tts.py
+== git diff --check ==
+OK git diff --check
+== node v11/test-session-drills.cjs ==
+PASS 30 authenticated-by-test days: 60 distinct introduced, both skills, no logs before grade. 30 view-only days: 60 distinct seen, zero records/logs. Timer 27:10 including 2:10 overrun; 1m paused excluded. All 33 drafts persisted; 46 probes {"correct":27,"incorrect":9,"review":3,"variant":7}, exact feedback and alternatives.
+OK node v11/test-session-drills.cjs
+== node v12/test_runtime.cjs ==
+PASS 486 blind-line renders hidden; 1458 later-stage renders; 154 correct and 154 wrong reading answer routes; 77 drafts preserved and edit clears key without rendering; phase4 unlocks output.
+PASS drill stale feedback erased on edit and invalid/only-punctuation blocked; 46 original probes {"correct":27,"incorrect":9,"review":3,"variant":7}; unchanged learner schema, 0 FSRS logs; existing micro/seen/draft loaded; seven added mother groups rotate each mode; historical data and scheduler byte-identical.
+PASS new mother true simulated grade writes exactly one FSRS log and matching focus status; standalone new micro grade writes zero extra FSRS logs, duplicate protected, roundtrip retains old/new keys.
+OK node v12/test_runtime.cjs
+== node v14/writing-drafts.cjs ==
+PASS draft by writing ID, across question/iframe changes, clear, escaped text, quota memory fallback, no learner log
+OK node v14/writing-drafts.cjs
+== node v14/audio-route.cjs ==
+PASS mapped clip revision, one-tap stop, replay, no TTS fallback
+OK node v14/audio-route.cjs
+== node v14/session-navigation.cjs ==
+PASS timer pause away, restore session-specific context/answers, explicit resume, no new logs
+OK node v14/session-navigation.cjs
+== node v14/retell-facts.cjs ==
+PASS 44 retell tasks / 132 exact source facts, only after both stages, no HSKK leakage
+OK node v14/retell-facts.cjs
+== python3 v14/dark-contrast.py ==
+PASS dark word/controls contrast: word before 1.37, buttons before 1.21, both after 13.87:1
+OK python3 v14/dark-contrast.py
+== node v14/reading-focus.cjs ==
+PASS stable answer controls, aria pressed/live feedback, 44px brand target
+OK node v14/reading-focus.cjs
+== python3 v14/stamp-test.py ==
+PASS revision stamps both entry points, idempotence and asset change invalidation
+OK python3 v14/stamp-test.py
+== node v15/pacing.cjs ==
+PASS live total budget, near-phase warning, pause precedence after overrun, early carry-over, total deadline, zero fake reviews
+OK node v15/pacing.cjs
+== node v15/reading-retries.cjs ==
+PASS 154 permutations, seed stability, varying visit order, first attempt retained across retry/navigation, zero review log
+OK node v15/reading-retries.cjs
+== node v15/pinyin-feedback.cjs ==
+PASS 16 safe variants, 48 rejected false-positive candidates, 23 explicit wrong-tone/known mistakes, 25 review/malformed/missing, engine parity
+OK node v15/pinyin-feedback.cjs
+== env REQUIRE_CLOSED_NEW=1 node v15/translation-challenge.cjs ==
+{
+  "stats": {
+    "negative": 46,
+    "negativeAccepted": 0,
+    "negativeSpecific": 8,
+    "positive": 33,
+    "positiveAccepted": 31,
+    "positiveReview": 2
+  },
+  "novel": 79,
+  "detail": [
+    {
+      "id": "v11_probe_01",
+      "kind": "negative",
+      "text": "我安排班长检查这批货。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_02",
+      "kind": "negative",
+      "text": "毕业",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_03",
+      "kind": "negative",
+      "text": "他负责检查数量。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_04",
+      "kind": "negative",
+      "text": "昨天他跟我打了个招呼。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_05",
+      "kind": "negative",
+      "text": "末班车已经开走了，我只好坐出租车回家。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_06",
+      "kind": "negative",
+      "text": "chong3",
+      "status": "incorrect",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_07",
+      "kind": "negative",
+      "text": "zhong1",
+      "status": "incorrect",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_08",
+      "kind": "negative",
+      "text": "她不仅不会开车，还会修车。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_09",
+      "kind": "negative",
+      "text": "那门课我还没报名呢。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_10",
+      "kind": "negative",
+      "text": "她今年从大学毕业。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_11",
+      "kind": "negative",
+      "text": "我上班前经常健身。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_12",
+      "kind": "negative",
+      "text": "医生给孩子打了两针。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_13",
+      "kind": "negative",
+      "text": "习惯",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_14",
+      "kind": "negative",
+      "text": "出国后我得申请签证。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_15",
+      "kind": "negative",
+      "text": "shu3, chín",
+      "status": "incorrect",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_16",
+      "kind": "negative",
+      "text": "增加",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_17",
+      "kind": "negative",
+      "text": "今天的鱼一点儿也不新鲜。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_18",
+      "kind": "negative",
+      "text": "我能忍受机器整夜发出的噪音。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_19",
+      "kind": "negative",
+      "text": "总是",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_20",
+      "kind": "negative",
+      "text": "天气越冷，我们往往来得越晚。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_21",
+      "kind": "negative",
+      "text": "请查看今天下午的订单状态。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_22",
+      "kind": "negative",
+      "text": "这次会议由销售部安排。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_23",
+      "kind": "negative",
+      "text": "他很忙，所以没来帮我。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_24",
+      "kind": "negative",
+      "text": "欢迎",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_25",
+      "kind": "negative",
+      "text": "shu2",
+      "status": "incorrect",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_26",
+      "kind": "negative",
+      "text": "dan1",
+      "status": "incorrect",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_27",
+      "kind": "negative",
+      "text": "我们快迟到了，但来得及吃早饭。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_28",
+      "kind": "negative",
+      "text": "请先付款再扫码。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_29",
+      "kind": "negative",
+      "text": "商店开门了，我只好回家。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_30",
+      "kind": "negative",
+      "text": "喝",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_31",
+      "kind": "negative",
+      "text": "sheng2, đã chín",
+      "status": "incorrect",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_32",
+      "kind": "negative",
+      "text": "jia2",
+      "status": "incorrect",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_33",
+      "kind": "negative",
+      "text": "xing3, phản tỉnh",
+      "status": "incorrect",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_34",
+      "kind": "negative",
+      "text": "打印机从来不坏。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_35",
+      "kind": "negative",
+      "text": "噪音减少了许多投诉。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_36",
+      "kind": "negative",
+      "text": "我想增加看手机的时间。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_37",
+      "kind": "negative",
+      "text": "连新员工都不知道怎么做。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_38",
+      "kind": "negative",
+      "text": "太晚了，我们只能把会议改到今天。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_39",
+      "kind": "negative",
+      "text": "即使机器坏了，我们也不会按时交货。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_40",
+      "kind": "negative",
+      "text": "我开会经常迟到。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_41",
+      "kind": "negative",
+      "text": "请把温度稍微调低一点儿。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_42",
+      "kind": "negative",
+      "text": "检查错了，请别再核对数据。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_43",
+      "kind": "negative",
+      "text": "材料还不齐全，所以我已经发了。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_44",
+      "kind": "negative",
+      "text": "这么多箱货，一个人很容易搬完。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_45",
+      "kind": "negative",
+      "text": "我把那些旧标签都留下了。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_46",
+      "kind": "negative",
+      "text": "如果机器正常，我们就继续检查，否则开始生产。",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_01",
+      "kind": "positive",
+      "text": "这批货，班长安排我负责检查。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_02",
+      "kind": "positive",
+      "text": "尽快",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_03",
+      "kind": "positive",
+      "text": "检查数量是我的工作。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_04",
+      "kind": "positive",
+      "text": "我昨天跟他打了招呼。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_05",
+      "kind": "positive",
+      "text": "末班车走了，我只能走回家。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_09",
+      "kind": "positive",
+      "text": "那门课，我已经报了名。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_10",
+      "kind": "positive",
+      "text": "她是去年从大学毕业的。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_11",
+      "kind": "positive",
+      "text": "我往往在下班以后健身。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_12",
+      "kind": "positive",
+      "text": "医生给宝宝注射了一针。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_14",
+      "kind": "positive",
+      "text": "我必须在出国之前申请签证。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_17",
+      "kind": "positive",
+      "text": "今天的鱼特别新鲜。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_18",
+      "kind": "positive",
+      "text": "机器发出的噪音持续了一整夜，我实在受不了。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_20",
+      "kind": "positive",
+      "text": "天气越冷，我们通常来得越早。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_21",
+      "kind": "positive",
+      "text": "麻烦查一查今天上午的订单状态。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_22",
+      "kind": "positive",
+      "text": "人事部负责安排这次会议。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_23",
+      "kind": "positive",
+      "text": "他很忙，可是还是来帮我了。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_24",
+      "kind": "positive",
+      "text": "快要",
+      "status": "review",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_27",
+      "kind": "positive",
+      "text": "我们要迟到了，没时间吃早饭了。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_28",
+      "kind": "positive",
+      "text": "请扫完码再付款。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_29",
+      "kind": "positive",
+      "text": "由于商店已经关门，我只能回家。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_34",
+      "kind": "positive",
+      "text": "打印机一直出故障。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_35",
+      "kind": "positive",
+      "text": "很多人的抱怨是噪音引起的。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_36",
+      "kind": "positive",
+      "text": "我想少花点时间看手机。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_37",
+      "kind": "positive",
+      "text": "就连新来的同事也知道该怎么做。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_38",
+      "kind": "positive",
+      "text": "因为时间太晚，我们只好把会议改在明天举行。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_39",
+      "kind": "positive",
+      "text": "就算机器坏了，我们还是会按时交货。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_40",
+      "kind": "positive",
+      "text": "我从未在开会时迟到过。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_41",
+      "kind": "positive",
+      "text": "请稍微提高一下温度。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_42",
+      "kind": "positive",
+      "text": "因为刚才检查有误，请从头核对数据。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_43",
+      "kind": "positive",
+      "text": "由于材料还不完整，我还没有发出去。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_44",
+      "kind": "positive",
+      "text": "这么多箱货，一个人是搬不动的。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_45",
+      "kind": "positive",
+      "text": "那些旧标签我全都扔掉了。",
+      "status": "variant",
+      "exactPrior": false
+    },
+    {
+      "id": "v11_probe_46",
+      "kind": "positive",
+      "text": "如果机器正常运转，我们就开始生产；否则继续检查。",
+      "status": "variant",
+      "exactPrior": false
+    }
+  ]
+}
+OK env REQUIRE_CLOSED_NEW=1 node v15/translation-challenge.cjs
+== node v15/translation-holdout.cjs ==
+PASS independent post-patch contrast 31 negative with 0 false positive, 8 additional meaning-valid with 7 cautious review; no native-reviewed claim
+OK node v15/translation-holdout.cjs
+== node v15/audio-resilience.cjs ==
+PASS map/audio timeout, Mandarin voice selection, no fallback to explicit non-Chinese voice, stop cancels late notices, no stuck playing
+OK node v15/audio-resilience.cjs
+== node v15/multi-tab-drafts.cjs ==
+PASS multi-tab independent writing/rewrite IDs, deletion, quota pending merge, remote refresh, no real review log
+OK node v15/multi-tab-drafts.cjs
+== node v15/study-conflict.cjs ==
+PASS stale-tab optimistic guard, remote warning, blocked stale rating/import, quota retry, preserved latest profile bytes
+OK node v15/study-conflict.cjs
+== node v15/practice-backup.cjs ==
+PASS standalone backup snapshot; merge only missing draft IDs; preserve conflicts; strict schema, known IDs, dates; quota partial and retry; unchanged FSRS bytes
+OK node v15/practice-backup.cjs
+== node v15/progress-split.cjs ==
+PASS disjoint seen/attempted/both groups, leech excluded from consecutive correct, non-core ignored; no mastery claim
+OK node v15/progress-split.cjs
+== node v15/lookup-search.cjs ==
+PASS HSK4 Hanzi, pinyin joined/spaced/hyphen/numeric; wrong numeric tone excluded; 共同/适合/从来, 重 readings; grammar search 即使…也; no FSRS changes
+OK node v15/lookup-search.cjs
+== node v15/distractor-overlay.cjs ==
+PASS 10 source-checked AI distractor overlays, all original keys unchanged / 88 total. Longest-option tie heuristic 29.65909090909091% → 21.496212121212114% (not learner accuracy; random 20%).
+OK node v15/distractor-overlay.cjs
+== node v15/lookup-cache.cjs ==
+PASS 24 exact prior lookup outputs, cached review change + invalidation, unchanged profile log
+OK node v15/lookup-cache.cjs
+== env HANZI_AUDIO_AUDIT_DIR=/tmp/tmp.xG4XFzNGuA/audio-audit python3 v15/audio-integrity.py ==
+{"all": 616, "mapped": 506, "legacy": 110, "decode_failures": 0, "near_silent": 0, "rate_flags": 0, "min_seconds": 0.675, "max_seconds": 36.696, "median_seconds": 4.944, "min_rms_dbfs": -27.22, "max_rms_dbfs": -13.39, "rate_flag_details": [], "limits": "Decoded PCM and metadata only, not recognition, native proofreading, or human hearing. Speech rate flag is only an outlier heuristic."}
+OK env HANZI_AUDIO_AUDIT_DIR=/tmp/tmp.xG4XFzNGuA/audio-audit python3 v15/audio-integrity.py
+== python3 v15/catalog-coverage.py ==
+{
+  "words": 2000,
+  "grammar": 97,
+  "chars": 1096,
+  "packs": 77,
+  "context_mp3": 486,
+  "hskk_mp3": 20,
+  "legacy_mp3": 110,
+  "missing_vi_source": 272,
+  "missing_vi_hsk4": 96,
+  "native_and_ear_review": "not measured",
+  "word_audio": "not 2000 MP3; unmapped items use device TTS"
+}
+REJECT duplicate word ID
+REJECT blank required pinyin
+REJECT missing mapped MP3
+REJECT wrong MP3 path
+PASS T-02: structural coverage and four negative fixtures
+OK python3 v15/catalog-coverage.py
+== node v15/vocab-extra-examples.cjs ==
+PASS L-14: 60 highest-ranked HSK4 entries, 60 distinct supplemental examples, original card front and blind hidden; both study-back and lookup show optional AI draft, no review log.
+OK node v15/vocab-extra-examples.cjs
+== node v15/tone13.cjs ==
+PASS L-01: 22 exact source-pinyin minimal pairs, 44 unique characters; 100 balanced randomized rounds; no answer before audio, no retry score inflation, no FSRS log.
+OK node v15/tone13.cjs
+== node v15/tone24.cjs ==
+PASS L-02: 22 exact source-pinyin minimal pairs, 44 unique characters; 100 balanced randomized rounds; no answer before audio, no retry score inflation, no FSRS log.
+OK node v15/tone24.cjs
+== node v15/context-transfer.cjs ==
+PASS L-05: 44 source-linked HSK4 target IDs and novel prompts/models; all 77 packs blind safe; hint/reveal/retry; exact draft and FSRS bytes unchanged; no automatic grading.
+OK node v15/context-transfer.cjs
+== node v15/initial-pairs.cjs ==
+PASS L-03: 22 pairs / 44 source-matched characters; 100 balanced three-group rounds, no blind leak / pre-audio or invalid grading; isolated scores, no FSRS log.
+OK node v15/initial-pairs.cjs
+== node v15/retell-review.cjs ==
+PASS 44 reviewed / 12 text-only variants / original samples and prompts intact / stage gate / HSKK isolated
+OK node v15/retell-review.cjs
+== node v15/reflex-hsk3.cjs ==
+PASS 40 top-ranked HSK3 entries; 4 sets of 10; timed and expired manual reveal, stale timer guard, no grading or state changes
+OK node v15/reflex-hsk3.cjs
+== node v15/distractor-l09.cjs ==
+New 20 only: longest 77.5% → 18.916666666666668%; shortest 0% → 12.250000000000002%; average length span 3.25 → 0.9
+PASS 20 new / 30 total overlays, 88 original keys unchanged. Longest-option heuristic 21.50% → 8.18% (not learner accuracy).
+OK node v15/distractor-l09.cjs
+== node v15/listen-sequence.cjs ==
+PASS 20 packs, 60 source-exact mapped clips; sequenced on ended, no duplicate/stale advance, no fallback, missing/error/timeout, no premature completion
+OK node v15/listen-sequence.cjs

@@ -1,0 +1,1301 @@
+{
+  "schema": 1,
+  "audio_by_id": {
+    "v_hsk25_1001": {
+      "zh": "啊，原来如此",
+      "pinyin": "ā yuán lái rú cǐ",
+      "focus": "啊",
+      "reading": "ā",
+      "focus_index": 0,
+      "note_vi": "Thán từ nhận ra điều gì; ngữ điệu thực vẫn có thể thay đổi.",
+      "source": "v1.1 AI disambiguating context checked against HSK source and tier2",
+      "native_reviewed": false,
+      "verified_audio": false
+    },
+    "v_hsk25_1534": {
+      "zh": "嗯，可以",
+      "pinyin": "ǹg kě yǐ",
+      "focus": "嗯",
+      "reading": "ǹg",
+      "focus_index": 0,
+      "note_vi": "Tiếng đáp đồng ý; cách ghi âm và ngữ điệu có thể khác. Giọng thiết bị chưa được kiểm chứng.",
+      "source": "v1.1 AI disambiguating context checked against HSK source and tier2",
+      "native_reviewed": false,
+      "verified_audio": false
+    },
+    "v_hsk25_1020": {
+      "zh": "背书包",
+      "pinyin": "bēi shū bāo",
+      "focus": "背",
+      "reading": "bēi",
+      "focus_index": 0,
+      "note_vi": "Mang trên lưng; không phải bèi như 背课文.",
+      "source": "v1.1 AI disambiguating context checked against HSK source and tier2",
+      "native_reviewed": false,
+      "verified_audio": false
+    },
+    "v_hsk25_1073": {
+      "zh": "一场比赛",
+      "pinyin": "yì chǎng bǐ sài",
+      "focus": "场",
+      "reading": "chǎng",
+      "focus_index": 1,
+      "note_vi": "Lượng từ cho trận đấu; không phải cháng như 一场雨.",
+      "source": "v1.1 AI disambiguating context checked against HSK source and tier2",
+      "native_reviewed": false,
+      "verified_audio": false
+    },
+    "v_hsk25_1078": {
+      "zh": "乘飞机",
+      "pinyin": "chéng fēi jī",
+      "focus": "乘",
+      "reading": "chéng",
+      "focus_index": 0,
+      "note_vi": "Đi bằng máy bay; không phải shèng trong 大乘.",
+      "source": "v1.1 AI disambiguating context checked against HSK source and tier2",
+      "native_reviewed": false,
+      "verified_audio": false
+    },
+    "v_hsk25_1086": {
+      "zh": "重写作业",
+      "pinyin": "chóng xiě zuò yè",
+      "focus": "重",
+      "reading": "chóng",
+      "focus_index": 0,
+      "note_vi": "Làm lại/viết lại; khác 重 zhòng nặng.",
+      "source": "v1.1 AI disambiguating context checked against HSK source and tier2",
+      "native_reviewed": false,
+      "verified_audio": false
+    },
+    "v_hsk25_1960": {
+      "zh": "箱子很重",
+      "pinyin": "xiāng zi hěn zhòng",
+      "focus": "重",
+      "reading": "zhòng",
+      "focus_index": 3,
+      "note_vi": "Nặng; khác 重 chóng làm lại.",
+      "source": "v1.1 AI disambiguating context checked against HSK source and tier2",
+      "native_reviewed": false,
+      "verified_audio": false
+    },
+    "v_hsk25_1139": {
+      "zh": "倒水",
+      "pinyin": "dào shuǐ",
+      "focus": "倒",
+      "reading": "dào",
+      "focus_index": 0,
+      "note_vi": "Rót nước; không phải dǎo trong 树倒了.",
+      "source": "v1.1 AI disambiguating context checked against HSK source and tier2",
+      "native_reviewed": false,
+      "verified_audio": false
+    },
+    "v_hsk25_1112": {
+      "zh": "答对问题",
+      "pinyin": "dá duì wèn tí",
+      "focus": "答",
+      "reading": "dá",
+      "focus_index": 0,
+      "note_vi": "Trả lời; dā trong 答应 là nghĩa khác.",
+      "source": "v1.1 AI disambiguating context checked against HSK source and tier2",
+      "native_reviewed": false,
+      "verified_audio": false
+    },
+    "v_hsk25_1688": {
+      "zh": "煮熟的鸡蛋",
+      "pinyin": "zhǔ shú de jī dàn",
+      "focus": "熟",
+      "reading": "shú",
+      "focus_index": 1,
+      "note_vi": "Nghĩa chín. HSK có shú/shóu; cụm luyện ưu tiên shú, không phủ nhận biến thể shóu.",
+      "source": "v1.1 AI disambiguating context checked against HSK source and tier2",
+      "native_reviewed": false,
+      "verified_audio": false
+    },
+    "v_hsk25_1818": {
+      "zh": "一滴血",
+      "pinyin": "yì dī xiě",
+      "focus": "血",
+      "reading": "xiě",
+      "focus_index": 2,
+      "note_vi": "Một giọt máu (cách đọc nguồn HSK); 血液 xuèyè là cụm khác, xiě/xuè còn cần đối chiếu âm thực.",
+      "source": "v1.1 AI disambiguating context checked against HSK source and tier2",
+      "native_reviewed": false,
+      "verified_audio": false
+    },
+    "v_hsk25_1794": {
+      "zh": "鲜鱼",
+      "pinyin": "xiān yú",
+      "focus": "鲜",
+      "reading": "xiān",
+      "focus_index": 0,
+      "note_vi": "Cá tươi; không phải xiǎn trong 鲜为人知.",
+      "source": "v1.1 AI disambiguating context checked against HSK source and tier2",
+      "native_reviewed": false,
+      "verified_audio": false
+    },
+    "v_hsk25_1579": {
+      "zh": "能力很强",
+      "pinyin": "néng lì hěn qiáng",
+      "focus": "强",
+      "reading": "qiáng",
+      "focus_index": 3,
+      "note_vi": "Có năng lực mạnh; qiǎng trong 勉强, jiàng trong 倔强.",
+      "source": "v1.1 AI disambiguating context checked against HSK source and tier2",
+      "native_reviewed": false,
+      "verified_audio": false
+    },
+    "v_hsk25_1538": {
+      "zh": "弄明白",
+      "pinyin": "nòng míng bai",
+      "focus": "弄",
+      "reading": "nòng",
+      "focus_index": 0,
+      "note_vi": "Làm cho hiểu rõ; không phải lòng nghĩa ngõ trong 弄堂.",
+      "source": "v1.1 AI disambiguating context checked against HSK source and tier2",
+      "native_reviewed": false,
+      "verified_audio": false
+    },
+    "v_hsk25_1356": {
+      "zh": "会议将结束",
+      "pinyin": "huì yì jiāng jié shù",
+      "focus": "将",
+      "reading": "jiāng",
+      "focus_index": 2,
+      "note_vi": "Chỉ tương lai; không phải jiàng trong 将领.",
+      "source": "v1.1 AI disambiguating context checked against HSK source and tier2",
+      "native_reviewed": false,
+      "verified_audio": false
+    },
+    "v_hsk25_1220": {
+      "zh": "衣服干了",
+      "pinyin": "yī fu gān le",
+      "focus": "干",
+      "reading": "gān",
+      "focus_index": 2,
+      "note_vi": "Quần áo khô; không phải gàn trong 干活儿.",
+      "source": "v1.1 AI disambiguating context checked against HSK source and tier2",
+      "native_reviewed": false,
+      "verified_audio": false
+    },
+    "v_hsk25_1691": {
+      "zh": "人数",
+      "pinyin": "rén shù",
+      "focus": "数",
+      "reading": "shù",
+      "focus_index": 1,
+      "note_vi": "Số người; không phải shǔ trong 数一数.",
+      "source": "v1.1 AI disambiguating context checked against HSK source and tier2",
+      "native_reviewed": false,
+      "verified_audio": false
+    },
+    "v_hsk25_1718": {
+      "zh": "弹钢琴",
+      "pinyin": "tán gāng qín",
+      "focus": "弹",
+      "reading": "tán",
+      "focus_index": 0,
+      "note_vi": "Chơi đàn; không phải dàn trong 子弹.",
+      "source": "v1.1 AI disambiguating context checked against HSK source and tier2",
+      "native_reviewed": false,
+      "verified_audio": false
+    },
+    "v_hsk25_1472": {
+      "zh": "量体温",
+      "pinyin": "liáng tǐ wēn",
+      "focus": "量",
+      "reading": "liáng",
+      "focus_index": 0,
+      "note_vi": "Đo thân nhiệt; không phải liàng trong 数量.",
+      "source": "v1.1 AI disambiguating context checked against HSK source and tier2",
+      "native_reviewed": false,
+      "verified_audio": false
+    },
+    "v_hsk25_1345": {
+      "zh": "假货",
+      "pinyin": "jiǎ huò",
+      "focus": "假",
+      "reading": "jiǎ",
+      "focus_index": 0,
+      "note_vi": "Hàng giả; không phải jià trong 假期.",
+      "source": "v1.1 AI disambiguating context checked against HSK source and tier2",
+      "native_reviewed": false,
+      "verified_audio": false
+    },
+    "v_hsk25_1650": {
+      "zh": "一个省",
+      "pinyin": "yí ge shěng",
+      "focus": "省",
+      "reading": "shěng",
+      "focus_index": 2,
+      "note_vi": "Một tỉnh theo nghĩa danh từ của mục HSK; không phải xǐng trong 反省.",
+      "source": "v1.1 AI disambiguating context checked against HSK source and tier2",
+      "native_reviewed": false,
+      "verified_audio": false
+    },
+    "v_hsk25_1924": {
+      "zh": "着凉",
+      "pinyin": "zháo liáng",
+      "focus": "着",
+      "reading": "zháo",
+      "focus_index": 0,
+      "note_vi": "Bị lạnh; không phải zhe trong 站着 hay zhuó trong 着手.",
+      "source": "v1.1 AI disambiguating context checked against HSK source and tier2",
+      "native_reviewed": false,
+      "verified_audio": false
+    }
+  },
+  "tone_by_id": {
+    "v_hsk25_1043": {
+      "source_pattern": [
+        2,
+        4
+      ],
+      "source_pinyin": "búbì",
+      "dictionary_pattern": [
+        4,
+        4
+      ],
+      "dictionary_candidates": [
+        [
+          4,
+          4
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": [
+        2,
+        4
+      ],
+      "sandhi_verified": false,
+      "note_vi": "不 có thanh gốc bù (4); trước âm thanh 4 trong cùng cụm thường đổi bú (2). Mẫu nguồn HSK đã ghi dạng sau biến điệu, khác thanh gốc tham chiếu.",
+      "source": "cedict_word_spelling_only",
+      "native_reviewed": false
+    },
+    "v_hsk25_1044": {
+      "source_pattern": [
+        2,
+        4
+      ],
+      "source_pinyin": "búbiàn",
+      "dictionary_pattern": [
+        4,
+        4
+      ],
+      "dictionary_candidates": [
+        [
+          4,
+          4
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": [
+        2,
+        4
+      ],
+      "sandhi_verified": false,
+      "note_vi": "不 có thanh gốc bù (4); trước âm thanh 4 trong cùng cụm thường đổi bú (2). Mẫu nguồn HSK đã ghi dạng sau biến điệu, khác thanh gốc tham chiếu.",
+      "source": "cedict_word_spelling_only",
+      "native_reviewed": false
+    },
+    "v_hsk25_1045": {
+      "source_pattern": [
+        2,
+        4
+      ],
+      "source_pinyin": "búduàn",
+      "dictionary_pattern": [
+        4,
+        4
+      ],
+      "dictionary_candidates": [
+        [
+          4,
+          4
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": [
+        2,
+        4
+      ],
+      "sandhi_verified": false,
+      "note_vi": "不 có thanh gốc bù (4); trước âm thanh 4 trong cùng cụm thường đổi bú (2). Mẫu nguồn HSK đã ghi dạng sau biến điệu, khác thanh gốc tham chiếu.",
+      "source": "cedict_word_spelling_only",
+      "native_reviewed": false
+    },
+    "v_hsk25_1046": {
+      "source_pattern": [
+        2,
+        4
+      ],
+      "source_pinyin": "búgòu",
+      "dictionary_pattern": [
+        4,
+        4
+      ],
+      "dictionary_candidates": [
+        [
+          4,
+          4
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": [
+        2,
+        4
+      ],
+      "sandhi_verified": false,
+      "note_vi": "不 có thanh gốc bù (4); trước âm thanh 4 trong cùng cụm thường đổi bú (2). Mẫu nguồn HSK đã ghi dạng sau biến điệu, khác thanh gốc tham chiếu.",
+      "source": "cedict_word_spelling_only",
+      "native_reviewed": false
+    },
+    "v_hsk25_1047": {
+      "source_pattern": [
+        2,
+        4
+      ],
+      "source_pinyin": "búguò",
+      "dictionary_pattern": [
+        4,
+        4
+      ],
+      "dictionary_candidates": [
+        [
+          4,
+          4
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": [
+        2,
+        4
+      ],
+      "sandhi_verified": false,
+      "note_vi": "不 có thanh gốc bù (4); trước âm thanh 4 trong cùng cụm thường đổi bú (2). Mẫu nguồn HSK đã ghi dạng sau biến điệu, khác thanh gốc tham chiếu.",
+      "source": "cedict_word_spelling_only",
+      "native_reviewed": false
+    },
+    "v_hsk25_1048": {
+      "source_pattern": [
+        2,
+        4
+      ],
+      "source_pinyin": "búlùn",
+      "dictionary_pattern": [
+        4,
+        4
+      ],
+      "dictionary_candidates": [
+        [
+          4,
+          4
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": [
+        2,
+        4
+      ],
+      "sandhi_verified": false,
+      "note_vi": "不 có thanh gốc bù (4); trước âm thanh 4 trong cùng cụm thường đổi bú (2). Mẫu nguồn HSK đã ghi dạng sau biến điệu, khác thanh gốc tham chiếu.",
+      "source": "cedict_word_spelling_only",
+      "native_reviewed": false
+    },
+    "v_hsk25_1051": {
+      "source_pattern": [
+        4,
+        2,
+        4
+      ],
+      "source_pinyin": "bùdébù",
+      "dictionary_pattern": [
+        4,
+        2,
+        4
+      ],
+      "dictionary_candidates": [
+        [
+          4,
+          2,
+          4
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": null,
+      "sandhi_verified": false,
+      "note_vi": "HSK ghi bùdébù khi đọc riêng; 不 thứ hai có thể đổi bú trước thanh 4 của từ theo sau, ví dụ 不得不放弃. Thanh thực phụ thuộc cụm; không coi mẫu đọc riêng là bất biến.",
+      "source": "cedict_word_exact_source_tones",
+      "native_reviewed": false
+    },
+    "v_hsk25_1053": {
+      "source_pattern": [
+        4,
+        3
+      ],
+      "source_pinyin": "bùguǎn",
+      "dictionary_pattern": [
+        4,
+        3
+      ],
+      "dictionary_candidates": [
+        [
+          4,
+          3
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": [
+        4,
+        3
+      ],
+      "sandhi_verified": false,
+      "note_vi": "不 có thanh gốc bù (4); thông thường giữ bù trước thanh 1/2/3, đổi bú trước thanh 4 khi cùng cụm. Không chốt âm thực từ cách ghi pinyin đơn lẻ.",
+      "source": "cedict_word_exact_source_tones",
+      "native_reviewed": false
+    },
+    "v_hsk25_1054": {
+      "source_pattern": [
+        4,
+        1
+      ],
+      "source_pinyin": "bùguāng",
+      "dictionary_pattern": [
+        4,
+        1
+      ],
+      "dictionary_candidates": [
+        [
+          4,
+          1
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": [
+        4,
+        1
+      ],
+      "sandhi_verified": false,
+      "note_vi": "不 có thanh gốc bù (4); thông thường giữ bù trước thanh 1/2/3, đổi bú trước thanh 4 khi cùng cụm. Không chốt âm thực từ cách ghi pinyin đơn lẻ.",
+      "source": "cedict_word_exact_source_tones",
+      "native_reviewed": false
+    },
+    "v_hsk25_1055": {
+      "source_pattern": [
+        4,
+        3
+      ],
+      "source_pinyin": "bùjǐn",
+      "dictionary_pattern": [
+        4,
+        3
+      ],
+      "dictionary_candidates": [
+        [
+          4,
+          3
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": [
+        4,
+        3
+      ],
+      "sandhi_verified": false,
+      "note_vi": "不 có thanh gốc bù (4); thông thường giữ bù trước thanh 1/2/3, đổi bú trước thanh 4 khi cùng cụm. Không chốt âm thực từ cách ghi pinyin đơn lẻ.",
+      "source": "cedict_word_exact_source_tones",
+      "native_reviewed": false
+    },
+    "v_hsk25_1056": {
+      "source_pattern": [
+        4,
+        3
+      ],
+      "source_pinyin": "bùmǎn",
+      "dictionary_pattern": [
+        4,
+        3
+      ],
+      "dictionary_candidates": [
+        [
+          4,
+          3
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": [
+        4,
+        3
+      ],
+      "sandhi_verified": false,
+      "note_vi": "不 có thanh gốc bù (4); thông thường giữ bù trước thanh 1/2/3, đổi bú trước thanh 4 khi cùng cụm. Không chốt âm thực từ cách ghi pinyin đơn lẻ.",
+      "source": "cedict_word_exact_source_tones",
+      "native_reviewed": false
+    },
+    "v_hsk25_1058": {
+      "source_pattern": [
+        4,
+        2
+      ],
+      "source_pinyin": "bùrú",
+      "dictionary_pattern": [
+        4,
+        2
+      ],
+      "dictionary_candidates": [
+        [
+          4,
+          2
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": [
+        4,
+        2
+      ],
+      "sandhi_verified": false,
+      "note_vi": "不 có thanh gốc bù (4); thông thường giữ bù trước thanh 1/2/3, đổi bú trước thanh 4 khi cùng cụm. Không chốt âm thực từ cách ghi pinyin đơn lẻ.",
+      "source": "cedict_word_exact_source_tones",
+      "native_reviewed": false
+    },
+    "v_hsk25_1200": {
+      "source_pattern": [
+        4,
+        5
+      ],
+      "source_pinyin": "fèiyong",
+      "dictionary_pattern": [
+        4,
+        4
+      ],
+      "dictionary_candidates": [
+        [
+          4,
+          4
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": null,
+      "sandhi_verified": false,
+      "note_vi": "Đề cương HSK dùng fèiyong (yong thanh nhẹ). Dạng từ điển CC-CEDICT tham chiếu là fèiyòng (yòng thanh 4). Giữ cách ghi nguồn, chưa chốt chuẩn đọc hoặc âm thiết bị; không coi 4/5 là thanh gốc đã xác nhận.",
+      "source": "cedict_word_spelling_only",
+      "native_reviewed": false
+    },
+    "v_hsk25_1290": {
+      "source_pattern": [
+        3,
+        4
+      ],
+      "source_pinyin": "hǎochù",
+      "dictionary_pattern": null,
+      "dictionary_candidates": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": null,
+      "sandhi_verified": false,
+      "note_vi": "HSK ghi hǎochù. Từ điển tham chiếu có ứng viên 3/3 và 3/5; dữ liệu chưa chốt thanh gốc theo mục HSK, không tùy ý chọn.",
+      "source": "cedict_word_spelling_only",
+      "native_reviewed": false
+    },
+    "v_hsk25_1304": {
+      "source_pattern": [
+        4,
+        4
+      ],
+      "source_pinyin": "huàichù",
+      "dictionary_pattern": [
+        4,
+        5
+      ],
+      "dictionary_candidates": [
+        [
+          4,
+          5
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": null,
+      "sandhi_verified": false,
+      "note_vi": "Đề cương ghi huàichù; dữ liệu từ điển còn ứng viên hoặc cách ghi thanh khác. Không đổi dạng nguồn hoặc gắn nhãn thanh gốc đã xác nhận khi chưa có đối chiếu độc lập.",
+      "source": "cedict_word_spelling_only",
+      "native_reviewed": false
+    },
+    "v_hsk25_1313": {
+      "source_pattern": [
+        2,
+        1
+      ],
+      "source_pinyin": "huópō",
+      "dictionary_pattern": [
+        2,
+        5
+      ],
+      "dictionary_candidates": [
+        [
+          2,
+          5
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": null,
+      "sandhi_verified": false,
+      "note_vi": "Đề cương ghi huópō; dữ liệu từ điển còn ứng viên hoặc cách ghi thanh khác. Không đổi dạng nguồn hoặc gắn nhãn thanh gốc đã xác nhận khi chưa có đối chiếu độc lập.",
+      "source": "cedict_word_spelling_only",
+      "native_reviewed": false
+    },
+    "v_hsk25_1320": {
+      "source_pattern": [
+        1,
+        3,
+        4
+      ],
+      "source_pinyin": "jīběnshàng",
+      "dictionary_pattern": [
+        1,
+        3,
+        5
+      ],
+      "dictionary_candidates": [
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": null,
+      "sandhi_verified": false,
+      "note_vi": "Đề cương ghi jīběnshàng; dữ liệu từ điển còn ứng viên hoặc cách ghi thanh khác. Không đổi dạng nguồn hoặc gắn nhãn thanh gốc đã xác nhận khi chưa có đối chiếu độc lập.",
+      "source": "cedict_word_spelling_only",
+      "native_reviewed": false
+    },
+    "v_hsk25_1347": {
+      "source_pattern": [
+        4,
+        2
+      ],
+      "source_pinyin": "jiàqián",
+      "dictionary_pattern": [
+        4,
+        5
+      ],
+      "dictionary_candidates": [
+        [
+          4,
+          5
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": null,
+      "sandhi_verified": false,
+      "note_vi": "Đề cương ghi jiàqián; dữ liệu từ điển còn ứng viên hoặc cách ghi thanh khác. Không đổi dạng nguồn hoặc gắn nhãn thanh gốc đã xác nhận khi chưa có đối chiếu độc lập.",
+      "source": "cedict_word_spelling_only",
+      "native_reviewed": false
+    },
+    "v_hsk25_1450": {
+      "source_pattern": [
+        2,
+        5,
+        2
+      ],
+      "source_pinyin": "láibují",
+      "dictionary_pattern": [
+        2,
+        5,
+        2
+      ],
+      "dictionary_candidates": [
+        [
+          2,
+          5,
+          2
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": null,
+      "sandhi_verified": false,
+      "note_vi": "HSK ghi láibují với bu nhẹ, từ điển tham chiếu cũng có 2/5/2; 不 trong bổ ngữ khả năng thường nhẹ. Câu ví dụ có bù, không quy kết các biến thể là một âm đã được xác minh.",
+      "source": "cedict_word_exact_source_tones",
+      "native_reviewed": false
+    },
+    "v_hsk25_1458": {
+      "source_pattern": [
+        3,
+        4
+      ],
+      "source_pinyin": "lǎoshì",
+      "dictionary_pattern": [
+        3,
+        5
+      ],
+      "dictionary_candidates": [
+        [
+          3,
+          5
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": null,
+      "sandhi_verified": false,
+      "note_vi": "Đề cương ghi lǎoshì; dữ liệu từ điển còn ứng viên hoặc cách ghi thanh khác. Không đổi dạng nguồn hoặc gắn nhãn thanh gốc đã xác nhận khi chưa có đối chiếu độc lập.",
+      "source": "cedict_word_spelling_only",
+      "native_reviewed": false
+    },
+    "v_hsk25_1485": {
+      "source_pattern": [
+        2,
+        5
+      ],
+      "source_pinyin": "liúxia",
+      "dictionary_pattern": [
+        2,
+        4
+      ],
+      "dictionary_candidates": [
+        [
+          2,
+          4
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": null,
+      "sandhi_verified": false,
+      "note_vi": "Đề cương ghi liúxia; dữ liệu từ điển còn ứng viên hoặc cách ghi thanh khác. Không đổi dạng nguồn hoặc gắn nhãn thanh gốc đã xác nhận khi chưa có đối chiếu độc lập.",
+      "source": "cedict_word_spelling_only",
+      "native_reviewed": false
+    },
+    "v_hsk25_1534": {
+      "source_pattern": [
+        4
+      ],
+      "source_pinyin": "ǹg",
+      "dictionary_pattern": null,
+      "dictionary_candidates": [],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": null,
+      "sandhi_verified": false,
+      "note_vi": "嗯 là thán từ; nguồn HSK ghi ǹg. Không có ứng viên thanh gốc khớp trong dữ liệu ghép, và ngữ điệu phụ thuộc ý đáp. Không suy ra thanh của mọi tiếng 嗯.",
+      "source": "hsk_single_character_source",
+      "native_reviewed": false
+    },
+    "v_hsk25_1684": {
+      "source_pattern": [
+        4,
+        5,
+        3
+      ],
+      "source_pinyin": "shòubuliǎo",
+      "dictionary_pattern": [
+        4,
+        4,
+        3
+      ],
+      "dictionary_candidates": [
+        [
+          4,
+          4,
+          3
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": null,
+      "sandhi_verified": false,
+      "note_vi": "HSK ghi shòubuliǎo, bu nhẹ; nguồn từ điển có bù thanh 4 trong dạng ghi tham chiếu. Trong bổ ngữ khả năng, bu thường đọc nhẹ; câu ví dụ có phiên âm khác, chưa xác minh âm thực.",
+      "source": "cedict_word_spelling_only",
+      "native_reviewed": false
+    },
+    "v_hsk25_1689": {
+      "source_pattern": [
+        2,
+        5
+      ],
+      "source_pinyin": "shúxi",
+      "dictionary_pattern": [
+        2,
+        1
+      ],
+      "dictionary_candidates": [
+        [
+          2,
+          1
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": null,
+      "sandhi_verified": false,
+      "note_vi": "Đề cương ghi shúxi; dữ liệu từ điển còn ứng viên hoặc cách ghi thanh khác. Không đổi dạng nguồn hoặc gắn nhãn thanh gốc đã xác nhận khi chưa có đối chiếu độc lập.",
+      "source": "cedict_word_spelling_only",
+      "native_reviewed": false
+    },
+    "v_hsk25_1717": {
+      "source_pattern": [
+        4,
+        4
+      ],
+      "source_pinyin": "tàidù",
+      "dictionary_pattern": [
+        4,
+        5
+      ],
+      "dictionary_candidates": [
+        [
+          4,
+          5
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": null,
+      "sandhi_verified": false,
+      "note_vi": "Đề cương ghi tàidù; dữ liệu từ điển còn ứng viên hoặc cách ghi thanh khác. Không đổi dạng nguồn hoặc gắn nhãn thanh gốc đã xác nhận khi chưa có đối chiếu độc lập.",
+      "source": "cedict_word_spelling_only",
+      "native_reviewed": false
+    },
+    "v_hsk25_1773": {
+      "source_pattern": [
+        4,
+        4
+      ],
+      "source_pinyin": "wèidào",
+      "dictionary_pattern": [
+        4,
+        5
+      ],
+      "dictionary_candidates": [
+        [
+          4,
+          5
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": null,
+      "sandhi_verified": false,
+      "note_vi": "Đề cương ghi wèidào; dữ liệu từ điển còn ứng viên hoặc cách ghi thanh khác. Không đổi dạng nguồn hoặc gắn nhãn thanh gốc đã xác nhận khi chưa có đối chiếu độc lập.",
+      "source": "cedict_word_spelling_only",
+      "native_reviewed": false
+    },
+    "v_hsk25_1818": {
+      "source_pattern": [
+        3
+      ],
+      "source_pinyin": "xiě",
+      "dictionary_pattern": null,
+      "dictionary_candidates": [],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": null,
+      "sandhi_verified": false,
+      "note_vi": "Nguồn HSK ghi xiě. 血 trong hợp từ như 血液 thường đọc xuè; dữ liệu ghép chưa xác nhận thanh gốc của mục này. Cụm phát âm chỉ phục vụ ngữ cảnh.",
+      "source": "hsk_single_character_source",
+      "native_reviewed": false
+    },
+    "v_hsk25_1865": {
+      "source_pattern": [
+        2,
+        4
+      ],
+      "source_pinyin": "yíqiè",
+      "dictionary_pattern": [
+        1,
+        4
+      ],
+      "dictionary_candidates": [
+        [
+          1,
+          4
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": [
+        2,
+        4
+      ],
+      "sandhi_verified": false,
+      "note_vi": "一 có thanh gốc yī (1). Khi đứng trong cụm thường đọc yí trước thanh 4, yì trước thanh 1/2/3; số thứ tự, nhấn mạnh hoặc ngữ cảnh khác có thể giữ yī. Dạng nguồn ở đây đã ghi biến điệu.",
+      "source": "cedict_word_spelling_only",
+      "native_reviewed": false
+    },
+    "v_hsk25_1869": {
+      "source_pattern": [
+        4,
+        1
+      ],
+      "source_pinyin": "yìshēng",
+      "dictionary_pattern": [
+        1,
+        1
+      ],
+      "dictionary_candidates": [
+        [
+          1,
+          1
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": [
+        4,
+        1
+      ],
+      "sandhi_verified": false,
+      "note_vi": "一 có thanh gốc yī (1). Khi đứng trong cụm thường đọc yí trước thanh 4, yì trước thanh 1/2/3; số thứ tự, nhấn mạnh hoặc ngữ cảnh khác có thể giữ yī. Dạng nguồn ở đây đã ghi biến điệu.",
+      "source": "cedict_word_spelling_only",
+      "native_reviewed": false
+    },
+    "v_hsk25_1908": {
+      "source_pattern": [
+        4,
+        5
+      ],
+      "source_pinyin": "yuèbing",
+      "dictionary_pattern": [
+        4,
+        3
+      ],
+      "dictionary_candidates": [
+        [
+          4,
+          3
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": null,
+      "sandhi_verified": false,
+      "note_vi": "Đề cương ghi yuèbing; dữ liệu từ điển còn ứng viên hoặc cách ghi thanh khác. Không đổi dạng nguồn hoặc gắn nhãn thanh gốc đã xác nhận khi chưa có đối chiếu độc lập.",
+      "source": "cedict_word_spelling_only",
+      "native_reviewed": false
+    },
+    "v_hsk25_1919": {
+      "source_pattern": [
+        3,
+        5
+      ],
+      "source_pinyin": "zǎochen",
+      "dictionary_pattern": [
+        3,
+        2
+      ],
+      "dictionary_candidates": [
+        [
+          3,
+          2
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": null,
+      "sandhi_verified": false,
+      "note_vi": "Đề cương ghi zǎochen; dữ liệu từ điển còn ứng viên hoặc cách ghi thanh khác. Không đổi dạng nguồn hoặc gắn nhãn thanh gốc đã xác nhận khi chưa có đối chiếu độc lập.",
+      "source": "cedict_word_spelling_only",
+      "native_reviewed": false
+    },
+    "v_hsk25_1947": {
+      "source_pattern": [
+        2,
+        2
+      ],
+      "source_pinyin": "zhídé",
+      "dictionary_pattern": [
+        2,
+        5
+      ],
+      "dictionary_candidates": [
+        [
+          2,
+          5
+        ]
+      ],
+      "lexical_pattern": null,
+      "lexical_status": "unresolved",
+      "sandhi_pattern": null,
+      "sandhi_verified": false,
+      "note_vi": "Đề cương ghi zhídé; dữ liệu từ điển còn ứng viên hoặc cách ghi thanh khác. Không đổi dạng nguồn hoặc gắn nhãn thanh gốc đã xác nhận khi chưa có đối chiếu độc lập.",
+      "source": "cedict_word_spelling_only",
+      "native_reviewed": false
+    }
+  },
+  "example_corrections": {
+    "v_hsk25_1363": {
+      "en": "We need to reduce how often we use our phones.",
+      "note_vi": "Đồng bộ nghĩa tiếng Anh của ví dụ v1.0 về giảm tần suất 使用频率, không còn nói giảm thời lượng 使用时间.",
+      "expected_zh": "我们要降低手机使用频率。",
+      "expected_pinyin": "Wǒmen yào jiàngdī shǒujī shǐyòng pínlǜ.",
+      "previous": {
+        "zh": "我们要降低手机使用频率。",
+        "pinyin": "Wǒmen yào jiàngdī shǒujī shǐyòng pínlǜ.",
+        "en": "You should reduce the time you spend on your phone.",
+        "vi": "Chúng ta cần giảm tần suất sử dụng điện thoại.",
+        "source": "v1.0 AI replacement"
+      },
+      "source": "v1.1 AI correction, v1.0 example retained as provenance",
+      "review_status": "ai_corrected_v11",
+      "auto_checked": true,
+      "native_reviewed": false
+    },
+    "v_hsk25_1643": {
+      "vi": "Đi tàu hỏa cần mang theo thẻ căn cước.",
+      "note_vi": "身份证 là thẻ/giấy chứng minh danh tính cụ thể, không phải mọi giấy tờ tùy thân.",
+      "expected_zh": "坐火车要带身份证。",
+      "expected_pinyin": "Zuò huǒchē yào dài shēnfènzhèng.",
+      "previous": {
+        "zh": "坐火车要带身份证。",
+        "pinyin": "Zuò huǒchē yào dài shēnfènzhèng.",
+        "en": "Bring your ID card when taking the train.",
+        "vi": "Đi tàu hỏa cần mang theo giấy tờ tùy thân.",
+        "source": "hsk3-vocabulary"
+      },
+      "source": "v1.1 AI correction, v1.0 example retained as provenance",
+      "review_status": "ai_corrected_v11",
+      "auto_checked": true,
+      "native_reviewed": false
+    },
+    "v_hsk25_1899": {
+      "vi": "Trước giờ học, hãy học trước bài khóa.",
+      "note_vi": "预习 là đọc/học trước nội dung, không chỉ chuẩn bị tài liệu.",
+      "expected_zh": "上课前请预习课文。",
+      "expected_pinyin": "Shàngkè qián qǐng yùxí kèwén.",
+      "previous": {
+        "zh": "上课前请预习课文。",
+        "pinyin": "Shàngkè qián qǐng yùxí kèwén.",
+        "en": "Please preview the text before class.",
+        "vi": "Trước giờ học, hãy chuẩn bị bài khóa.",
+        "source": "hsk3-vocabulary"
+      },
+      "source": "v1.1 AI correction, v1.0 example retained as provenance",
+      "review_status": "ai_corrected_v11",
+      "auto_checked": true,
+      "native_reviewed": false
+    },
+    "v_hsk25_1910": {
+      "vi": "Đây là tháng tốt nhất trong năm.",
+      "note_vi": "最好 là tốt nhất, không mặc nhiên là đẹp nhất (最美).",
+      "expected_zh": "这是一年中最好的月份。",
+      "expected_pinyin": "Zhè shì yì nián zhōng zuì hǎo de yuèfèn.",
+      "previous": {
+        "zh": "这是一年中最好的月份。",
+        "pinyin": "Zhè shì yì nián zhōng zuì hǎo de yuèfèn.",
+        "en": "This is the best month of the year.",
+        "vi": "Đây là tháng đẹp nhất trong năm.",
+        "source": "hsk3-vocabulary"
+      },
+      "source": "v1.1 AI correction, v1.0 example retained as provenance",
+      "review_status": "ai_corrected_v11",
+      "auto_checked": true,
+      "native_reviewed": false
+    },
+    "v_hsk25_1794": {
+      "vi": "Món canh cá này có vị tươi ngon, đậm đà tự nhiên.",
+      "note_vi": "鲜 trong món ăn chỉ vị tươi ngon/umami, không nhất thiết ngọt như đường (甜).",
+      "expected_zh": "这个鱼汤很鲜。",
+      "expected_pinyin": "Zhège yútāng hěn xiān.",
+      "previous": {
+        "zh": "这个鱼汤很鲜。",
+        "pinyin": "Zhège yútāng hěn xiān.",
+        "en": "This fish soup is very tasty.",
+        "vi": "Món canh cá này có vị ngọt thanh.",
+        "source": "hsk3-vocabulary"
+      },
+      "source": "v1.1 AI correction, v1.0 example retained as provenance",
+      "review_status": "ai_corrected_v11",
+      "auto_checked": true,
+      "native_reviewed": false
+    },
+    "v_hsk25_1541": {
+      "vi": "Thỉnh thoảng anh ấy đến rạp xem phim.",
+      "note_vi": "Giữ nghĩa 看电影 (xem phim), không chỉ đến rạp.",
+      "expected_zh": "他偶尔去电影院看电影。",
+      "expected_pinyin": "Tā ǒu'ěr qù diànyǐngyuàn kàn diànyǐng.",
+      "previous": {
+        "zh": "他偶尔去电影院看电影。",
+        "pinyin": "Tā ǒu'ěr qù diànyǐngyuàn kàn diànyǐng.",
+        "en": "He occasionally goes to the cinema.",
+        "vi": "Thỉnh thoảng anh ấy đến rạp chiếu phim.",
+        "source": "hsk3-vocabulary"
+      },
+      "source": "v1.1 AI correction, v1.0 example retained as provenance",
+      "review_status": "ai_corrected_v11",
+      "auto_checked": true,
+      "native_reviewed": false
+    },
+    "v_hsk25_1827": {
+      "vi": "Mới sáu giờ sáng anh ấy đã tỉnh giấc.",
+      "note_vi": "就 thể hiện sắc thái sớm/đã ngay từ sáu giờ.",
+      "expected_zh": "他早上六点就醒了。",
+      "expected_pinyin": "Tā zǎoshang liù diǎn jiù xǐng le.",
+      "previous": {
+        "zh": "他早上六点就醒了。",
+        "pinyin": "Tā zǎoshang liù diǎn jiù xǐng le.",
+        "en": "He woke up as early as six in the morning.",
+        "vi": "Anh ấy tỉnh giấc lúc sáu giờ sáng.",
+        "source": "hsk3-vocabulary"
+      },
+      "source": "v1.1 AI correction, v1.0 example retained as provenance",
+      "review_status": "ai_corrected_v11",
+      "auto_checked": true,
+      "native_reviewed": false
+    },
+    "v_hsk25_1469": {
+      "vi": "Anh ấy bận đến mức ngay cả cơm cũng không ăn.",
+      "note_vi": "Giữ nhấn mạnh 连…都… và trạng thái/khái quát 不吃, không tự chuyển thành 没吃.",
+      "expected_zh": "他忙得连饭都不吃。",
+      "expected_pinyin": "Tā máng de lián fàn dōu bù chī.",
+      "previous": {
+        "zh": "他忙得连饭都不吃。",
+        "pinyin": "Tā máng de lián fàn dōu bù chī.",
+        "en": "He is so busy that he doesn't even eat.",
+        "vi": "Anh ấy bận đến mức chẳng ăn cơm.",
+        "source": "hsk3-vocabulary"
+      },
+      "source": "v1.1 AI correction, v1.0 example retained as provenance",
+      "review_status": "ai_corrected_v11",
+      "auto_checked": true,
+      "native_reviewed": false
+    },
+    "v_hsk25_1383": {
+      "vi": "Vào những ngày lễ và ngày nghỉ, mọi người thích đi chơi.",
+      "note_vi": "节假日 gồm ngày lễ và ngày nghỉ; 出游 không nhất thiết đi xa.",
+      "expected_zh": "节假日大家喜欢出游。",
+      "expected_pinyin": "Jiéjiàrì dàjiā xǐhuan chūyóu.",
+      "previous": {
+        "zh": "节假日大家喜欢出游。",
+        "pinyin": "Jiéjiàrì dàjiā xǐhuan chūyóu.",
+        "en": "On public holidays people like to travel.",
+        "vi": "Vào dịp lễ, mọi người thích đi chơi xa.",
+        "source": "hsk3-vocabulary"
+      },
+      "source": "v1.1 AI correction, v1.0 example retained as provenance",
+      "review_status": "ai_corrected_v11",
+      "auto_checked": true,
+      "native_reviewed": false
+    },
+    "v_hsk25_1047": {
+      "vi": "Món đồ này rất tốt, chỉ có điều quá đắt.",
+      "note_vi": "件衣服 chỉ một món quần áo, không mặc nhiên là một bộ (套衣服).",
+      "expected_zh": "这件衣服很好，不过太贵。",
+      "expected_pinyin": "Zhè jiàn yīfu hěn hǎo, búguò tài guì.",
+      "previous": {
+        "zh": "这件衣服很好，不过太贵。",
+        "pinyin": "Zhè jiàn yīfu hěn hǎo, búguò tài guì.",
+        "en": "These clothes are nice, but too expensive.",
+        "vi": "Bộ quần áo này rất tốt, nhưng quá đắt.",
+        "source": "hsk3-vocabulary"
+      },
+      "source": "v1.1 AI correction, v1.0 example retained as provenance",
+      "review_status": "ai_corrected_v11",
+      "auto_checked": true,
+      "native_reviewed": false
+    },
+    "v_hsk25_1121": {
+      "vi": "Món đồ này đã được giảm giá.",
+      "note_vi": "件衣服 không đồng nghĩa bộ quần áo; 了 đánh dấu việc giảm giá đã diễn ra.",
+      "expected_zh": "这件衣服打折了。",
+      "expected_pinyin": "Zhè jiàn yīfu dǎzhé le.",
+      "previous": {
+        "zh": "这件衣服打折了。",
+        "pinyin": "Zhè jiàn yīfu dǎzhé le.",
+        "en": "These clothes are on sale.",
+        "vi": "Bộ quần áo này đang được giảm giá.",
+        "source": "hsk3-vocabulary"
+      },
+      "source": "v1.1 AI correction, v1.0 example retained as provenance",
+      "review_status": "ai_corrected_v11",
+      "auto_checked": true,
+      "native_reviewed": false
+    },
+    "v_hsk25_1254": {
+      "vi": "Nơi này cách nhà ga hoặc bến xe năm ki-lô-mét.",
+      "note_vi": "车站 chỉ ga/bến nói chung, không khẳng định là bến xe ô tô.",
+      "expected_zh": "这里离车站五公里。",
+      "expected_pinyin": "Zhèlǐ lí chēzhàn wǔ gōnglǐ.",
+      "previous": {
+        "zh": "这里离车站五公里。",
+        "pinyin": "Zhèlǐ lí chēzhàn wǔ gōnglǐ.",
+        "en": "This place is five kilometers from the station.",
+        "vi": "Nơi này cách bến xe năm ki-lô-mét.",
+        "source": "hsk3-vocabulary"
+      },
+      "source": "v1.1 AI correction, v1.0 example retained as provenance",
+      "review_status": "ai_corrected_v11",
+      "auto_checked": true,
+      "native_reviewed": false
+    },
+    "v_hsk25_1283": {
+      "vi": "Trong đại dương có rất nhiều động vật.",
+      "note_vi": "很多动物 là nhiều động vật, không khẳng định nhiều loài (很多种动物).",
+      "expected_zh": "海洋里有很多动物。",
+      "expected_pinyin": "Hǎiyáng lǐ yǒu hěn duō dòngwù.",
+      "previous": {
+        "zh": "海洋里有很多动物。",
+        "pinyin": "Hǎiyáng lǐ yǒu hěn duō dòngwù.",
+        "en": "There are many animals in the ocean.",
+        "vi": "Đại dương có nhiều loài động vật.",
+        "source": "hsk3-vocabulary"
+      },
+      "source": "v1.1 AI correction, v1.0 example retained as provenance",
+      "review_status": "ai_corrected_v11",
+      "auto_checked": true,
+      "native_reviewed": false
+    }
+  },
+  "resolved_translation_ids": [
+    "v_hsk25_1047",
+    "v_hsk25_1121",
+    "v_hsk25_1254",
+    "v_hsk25_1283",
+    "v_hsk25_1383",
+    "v_hsk25_1469",
+    "v_hsk25_1541",
+    "v_hsk25_1643",
+    "v_hsk25_1794",
+    "v_hsk25_1827",
+    "v_hsk25_1899",
+    "v_hsk25_1910"
+  ],
+  "tier2_corrections": {
+    "v_hsk25_1200": {
+      "pronunciation_vi": "Đề cương HSK dùng fèiyong (yong thanh nhẹ). Dạng từ điển CC-CEDICT tham chiếu là fèiyòng (yòng thanh 4). Giữ cách ghi nguồn, chưa chốt chuẩn đọc hoặc âm thiết bị; không coi 4/5 là thanh gốc đã xác nhận.",
+      "vn_trap": "费用 là danh từ, không dùng như động từ trả tiền; cần 付/支付费用. Đề cương HSK dùng fèiyong (yong thanh nhẹ). Dạng từ điển CC-CEDICT tham chiếu là fèiyòng (yòng thanh 4). Giữ cách ghi nguồn, chưa chốt chuẩn đọc hoặc âm thiết bị; không coi 4/5 là thanh gốc đã xác nhận.",
+      "previous": {
+        "vn_trap": "费用 là danh từ, không dùng như động từ trả tiền; cần 付/支付费用."
+      },
+      "source": "HSK 3.0 source pinyin and CC-CEDICT reference in v09 tone_data",
+      "review_status": "ai_corrected_v11",
+      "native_reviewed": false
+    }
+  },
+  "source_note": "AI-authored contexts/translation corrections; original v1.0 datasets, IDs and review records retained. No native verification or measured TTS audio."
+}

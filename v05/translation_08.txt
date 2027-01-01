@@ -1,0 +1,100 @@
+1701 Hãy đọc hướng dẫn trước khi sử dụng.
+1702 Cô ấy đang học lấy bằng thạc sĩ. || Cách nói 读硕士学位 hơi gượng; dịch theo ý học chương trình thạc sĩ.
+1703 Ông nội anh ấy đã mất năm ngoái.
+1704 Anh ấy học rất nhanh.
+1705 Loại nhựa này rất rẻ.
+1706 Quả táo này hơi chua.
+1707 Bữa sáng tôi thích uống sữa chua.
+1708 Đây không được coi là một vấn đề lớn.
+1709 Đừng khách sáo, cứ tự nhiên ngồi nhé.
+1710 Theo thời gian, tiếng Trung của anh ấy đã tiến bộ.
+1711 Cháu gái nội của anh ấy năm nay năm tuổi.
+1712 Ông nội thường chơi cùng cháu trai nội.
+1713 Tất cả học sinh đều đã đến lớp.
+1714 Văn phòng có hai chiếc máy tính.
+1715 Hãy nhấc chiếc bàn lên.
+1716 Khi đi bộ cần ngẩng đầu lên.
+1717 Anh ấy rất nghiêm túc trong học tập, có thái độ rất tốt.
+1718 Anh ấy chơi piano một giờ mỗi ngày.
+1719 Chúng ta bàn một chút về kế hoạch này.
+1720 Món canh này rất ngon.
+1721 Anh ấy mệt rồi, nằm nghỉ trên giường.
+1722 Tuần này anh ấy đã đến bệnh viện ba lần.
+1723 Chúng ta hãy thảo luận một chút về kế hoạch này.
+1724 Anh ấy ghét ăn đồ quá ngọt.
+1725 Đặc điểm của món này là đặc biệt cay.
+1726 Anh ấy xách hai chiếc túi ra ngoài.
+1727 Anh ấy đưa ra một cách làm hay.
+1728 Anh ấy đã nhắc đến kỳ thi ngày mai.
+1729 Nhà trường cung cấp bữa trưa cho học sinh.
+1730 Hãy đến lớp sớm mười phút.
+1731 Hãy nhắc tôi ngày mai mang sách giáo khoa.
+1732 Công ty tổ chức khám sức khỏe mỗi năm.
+1733 Thân nhiệt của anh ấy hơi cao.
+1734 Cân nặng của anh ấy đã giảm năm ki-lô-gam.
+1735 Hãy điền vào biểu mẫu này.
+1736 Điều kiện của công việc này khá tốt.
+1737 Khả năng nghe tiếng Trung của anh ấy rất tốt.
+1738 Chương trình phát thanh này có nhiều thính giả.
+1739 Xe buýt dừng ở trạm tiếp theo.
+1740 Không được đỗ xe ở đây.
+1741 Bãi đỗ xe của trung tâm thương mại rất lớn.
+1742 Mọi người hãy ngừng nói chuyện.
+1743 Con đường này dẫn đến trường học.
+1744 Anh ấy đã vượt qua kỳ thi rồi.
+1745 Nhà trường đã thông báo thời gian thi ngày mai.
+1746 Anh ấy đã trải qua thời thơ ấu ở Trung Quốc.
+1747 Trong khi học tập cũng cần chú ý nghỉ ngơi.
+1748 Hai chiếc cốc này có cùng kích thước.
+1749 Trong thùng chứa đầy nước.
+1750 Chân anh ấy đau đến mức không thể đi được.
+1751 Khi có nhiều việc, anh ấy thường bị đau đầu.
+1752 Trong sách có rất nhiều hình ảnh.
+1753 Bài viết này có rất nhiều hình ảnh.
+1754 Trồng hoa cần đất tốt.
+1755 Anh ấy đẩy cửa văn phòng mở ra.
+1756 Cuộc họp được dời sang tuần sau.
+1757 Công ty này đã ra mắt một mẫu điện thoại mới.
+1758 Hãy cởi giày rồi mới vào.
+1759 Anh ấy đang mang tất trắng.
+1760 Khi ra ngoài cần mang theo điện thoại.
+1761 Trời lạnh rồi, mặc áo khoác vào.
+1762 Anh ấy hoàn toàn đồng ý với kế hoạch này.
+1763 Mẹ chúc con ngủ ngon.
+1764 Bữa tối hôm nay có cá và có thịt.
+1765 Nhược điểm của việc mua hàng trực tuyến là không nhìn thấy sản phẩm.
+1766 Anh ấy thường tăng ca vào cuối tuần.
+1767 Hãy mở trang web này.
+1768 Anh ấy đã quen một người bạn qua mạng.
+1769 Hãy gửi địa chỉ trang web cho tôi.
+1770 Chơi đùa bên bờ sông rất nguy hiểm.
+1771 Anh ấy là bác sĩ phục vụ mọi người.
+1772 Vị của loại thuốc này rất đắng.
+1773 Món này có vị rất ngon.
+1774 Trước khi ăn cần chú ý vệ sinh.
+1775 Nhiệt độ hôm nay là hai mươi độ C.
+1776 Anh ấy ngửi thấy hương thơm của hoa.
+1777 Hãy gửi tài liệu này cho tôi.
+1778 Anh ấy viết bài rất hay.
+1779 Chữ viết Trung Quốc có lịch sử lâu đời.
+1780 Nhà máy đã làm ô nhiễm nước sông.
+1781 Không ai phản đối đáp án của anh ấy.
+1782 Anh ấy không thể trả lời câu hỏi này.
+1783 Cuối tuần không có việc gì làm, rất chán.
+1784 Dù khó đến đâu, tôi vẫn phải học tiếng Trung.
+1785 Bữa trưa của công ty rất rẻ.
+1786 Đây là một hiểu lầm, xin hãy nghe tôi giải thích.
+1787 Anh ấy hít một hơi thật sâu.
+1788 Phía tây thành phố có rất nhiều nhà máy.
+1789 Mẹ đã mua vài quả cà chua.
+1790 Buổi biểu diễn này thu hút rất nhiều khán giả.
+1791 Tóc cô ấy rất mảnh.
+1792 Cô ấy là một y tá rất chu đáo.
+1793 Nhiệt độ hôm nay đã giảm rất nhiều.
+1794 Món canh cá này có vị ngọt thanh.
+1795 Anh ấy tặng mẹ rất nhiều hoa tươi.
+1796 Món này hơi mặn.
+1797 Hãy trả tiền xe bằng tiền mặt.
+1798 Tôi rất ngưỡng mộ trình độ tiếng Trung của anh ấy.
+1799 Có thể học khóa học này trực tuyến.
+1800 Hoạt động trực tiếp được tổ chức mỗi tuần một lần.

@@ -1,0 +1,859 @@
+{
+  "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf",
+  "pdf_sha256": "d8b6646599bc9a0c9616a4cb06d4b37461f8792f70a3171016d00fcd8eda09ad",
+  "printed_pages": [
+    392,
+    393,
+    394
+  ],
+  "scope": "Mỗi dòng nhóm từ loại và mỗi mẫu/công thức đánh số hoặc tách dòng được chuyển thành một bài (94 bài HSK4, 93 mới + một bài cũ); không khẳng định đây là số lượng điểm chính thức. Các mục từ trong một nhóm có ví dụ ngắn trong giải thích của bài. Ba cấu trúc HSK3 gốc vẫn được giữ. Crosswalk ghi một hàng mỗi bài.",
+  "total_hsk4_lessons": 94,
+  "rows": [
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "词类 / 能愿动词",
+      "point": "敢",
+      "lesson_id": "g_hsk4_2025_p392_01",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "词类 / 指示代词",
+      "point": "各、各位、各种、任何、此",
+      "lesson_id": "g_hsk4_2025_p392_02",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "词类 / 专用名量词",
+      "point": "打、袋、棵、台、幅",
+      "lesson_id": "g_hsk4_2025_p392_03",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "词类 / 借用名量词",
+      "point": "脸、手、盒、屋子、桌子",
+      "lesson_id": "g_hsk4_2025_p392_04",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "词类 / 动量词",
+      "point": "场、顿、趟",
+      "lesson_id": "g_hsk4_2025_p392_05",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "词类 / 程度副词",
+      "point": "十分、更加、稍、稍微、尤其、多么",
+      "lesson_id": "g_hsk4_2025_p392_06",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "词类 / 范围副词",
+      "point": "共、全、光、仅、仅仅、至少",
+      "lesson_id": "g_hsk4_2025_p392_07",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "词类 / 时间副词",
+      "point": "按时、从来、赶紧、赶快、已、忽然、将、将要、从、本来",
+      "lesson_id": "g_hsk4_2025_p392_08",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "词类 / 频率副词",
+      "point": "重新、往往、偶尔、再次、老",
+      "lesson_id": "g_hsk4_2025_p392_09",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "词类 / 方式副词",
+      "point": "故意、互相、相互",
+      "lesson_id": "g_hsk4_2025_p392_10",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "词类 / 关联副词",
+      "point": "却",
+      "lesson_id": "g_hsk4_2025_p392_11",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "词类 / 情态副词",
+      "point": "也许、恐怕",
+      "lesson_id": "g_hsk4_2025_p392_12",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "词类 / 语气副词",
+      "point": "才4、就5、并1、还4、竟然、究竟、正好、到底、难道、千万、确实、只好、差（一）点儿",
+      "lesson_id": "g_hsk4_2025_p392_13",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "词类 / 时间处所介词",
+      "point": "自、当、由1、随着、等1",
+      "lesson_id": "g_hsk4_2025_p392_14",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "词类 / 施事受事介词",
+      "point": "将、由2、叫、让",
+      "lesson_id": "g_hsk4_2025_p392_15",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "词类 / 原因介词",
+      "point": "由于1",
+      "lesson_id": "g_hsk4_2025_p392_16",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "词类 / 对象介词",
+      "point": "对于、与1",
+      "lesson_id": "g_hsk4_2025_p392_17",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "词类 / 凭借依据介词",
+      "point": "作为、按、按照",
+      "lesson_id": "g_hsk4_2025_p392_18",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "词类 / 连接词或词组",
+      "point": "并2、而1、与2",
+      "lesson_id": "g_hsk4_2025_p392_19",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "词类 / 连接分句或句子",
+      "point": "此外、而2、既然、甚至、不过、并且、不光、不仅、另外、要是、因此、由于2、加上",
+      "lesson_id": "g_hsk4_2025_p392_20",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "词类 / 其他助词",
+      "point": "等2、者、之、就是",
+      "lesson_id": "g_hsk4_2025_p392_21",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "词类 / 叹词",
+      "point": "啊、嗯",
+      "lesson_id": "g_hsk4_2025_p392_22",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "短语 / 结构类型",
+      "point": "数词 + 形容词 + 量词",
+      "lesson_id": "g_hsk4_2025_p392_23",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "短语 / 四字格",
+      "point": "一A一B",
+      "lesson_id": "g_hsk4_2025_p392_24",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "短语 / 四字格",
+      "point": "无A无B",
+      "lesson_id": "g_hsk4_2025_p392_25",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "短语 / 四字格",
+      "point": "有A有B",
+      "lesson_id": "g_hsk4_2025_p392_26",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "短语 / 固定短语",
+      "point": "来得及/来不及",
+      "lesson_id": "g_hsk4_2025_p392_27",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "短语 / 固定短语",
+      "point": "有的是",
+      "lesson_id": "g_hsk4_2025_p392_28",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "短语 / 固定短语",
+      "point": "说不定",
+      "lesson_id": "g_hsk4_2025_p392_29",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "短语 / 固定短语",
+      "point": "不怎么",
+      "lesson_id": "g_hsk4_2025_p392_30",
+      "existing": false
+    },
+    {
+      "printed_page": 392,
+      "pdf_page": 395,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+      "group": "短语 / 固定短语",
+      "point": "就是说/这就是说",
+      "lesson_id": "g_hsk4_2025_p392_31",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "固定格式",
+      "point": "一 + 量词 + 比 + 一 + 量词",
+      "lesson_id": "g_hsk4_2025_p393_01",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "固定格式",
+      "point": "在……方面",
+      "lesson_id": "g_hsk4_2025_p393_02",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "固定格式",
+      "point": "够……的",
+      "lesson_id": "g_hsk4_2025_p393_03",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "固定格式",
+      "point": "拿……来说",
+      "lesson_id": "g_hsk4_2025_p393_04",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "固定格式",
+      "point": "再也不/没……",
+      "lesson_id": "g_hsk4_2025_p393_05",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "固定格式",
+      "point": "怎么都/也 + 不/没……",
+      "lesson_id": "g_hsk4_2025_p393_06",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "固定格式",
+      "point": "为了……而……",
+      "lesson_id": "g_hsk4_2025_p393_07",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "固定格式",
+      "point": "动词 + 一X是一X",
+      "lesson_id": "g_hsk4_2025_p393_08",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "固定格式",
+      "point": "（没）有什么（好）X的",
+      "lesson_id": "g_hsk4_2025_p393_09",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "固定格式",
+      "point": "X是X，Y是Y",
+      "lesson_id": "g_hsk4_2025_p393_10",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "固定格式",
+      "point": "X也得X，不X也得X",
+      "lesson_id": "g_hsk4_2025_p393_11",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "固定格式",
+      "point": "X就是了",
+      "lesson_id": "g_hsk4_2025_p393_12",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "固定格式",
+      "point": "还X呢",
+      "lesson_id": "g_hsk4_2025_p393_13",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "固定格式",
+      "point": "你X你的吧",
+      "lesson_id": "g_hsk4_2025_p393_14",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "固定格式",
+      "point": "让/叫你X你就X",
+      "lesson_id": "g_hsk4_2025_p393_15",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "固定格式",
+      "point": "说什么/怎么（着）也得X",
+      "lesson_id": "g_hsk4_2025_p393_16",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "固定格式",
+      "point": "X就X（点儿）吧",
+      "lesson_id": "g_hsk4_2025_p393_17",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "固定格式",
+      "point": "X是X",
+      "lesson_id": "g_hsk4_2025_p393_18",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "句子成分 / 程度补语2",
+      "point": "程度补语2：形容词/心理动词+死了/厉害",
+      "lesson_id": "g_hsk4_2025_p393_19",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "句子成分 / 可能补语2",
+      "point": "可能补语2：动词+得/不+了",
+      "lesson_id": "g_hsk4_2025_p393_20",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "句类 / 反问句2",
+      "point": "难道……吗？",
+      "lesson_id": "g_hsk4_2025_p393_21",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "句类 / 反问句2",
+      "point": "由疑问代词构成的反问句",
+      "lesson_id": "g_hsk4_2025_p393_22",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "特殊句型 / 把字句2",
+      "point": "把 + O + V（+一/了）+ V",
+      "lesson_id": "g_hsk4_2025_p393_23",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "特殊句型 / 把字句2",
+      "point": "把 + O + V + 了",
+      "lesson_id": "g_hsk4_2025_p393_24",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "特殊句型 / 把字句2",
+      "point": "把 + O + V + 动量/时量补语",
+      "lesson_id": "g_hsk4_2025_p393_25",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "特殊句型 / 把字句2",
+      "point": "把 + O + 状语 + V",
+      "lesson_id": "g_hsk4_2025_p393_26",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "特殊句型 / 被动句2",
+      "point": "叫/让 + 宾语 + V",
+      "lesson_id": "g_hsk4_2025_p393_27",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "特殊句型 / 兼语句2",
+      "point": "表扬/批评 + 人 + V + O",
+      "lesson_id": "g_hsk4_2025_p393_28",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "特殊句型 / 兼语句2",
+      "point": "收/选 + 人 + 做/当/为 + 身份",
+      "lesson_id": "g_hsk4_2025_p393_29",
+      "existing": false
+    },
+    {
+      "printed_page": 393,
+      "pdf_page": 396,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+      "group": "特殊句型 / 兼语句2",
+      "point": "使/让 + 人称代词 + VP",
+      "lesson_id": "g_hsk4_2025_p393_30",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "特殊句型 / 比较句3",
+      "point": "A不如B（+形容词）",
+      "lesson_id": "g_hsk4_2025_p394_01",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "特殊句型 / 比较句3",
+      "point": "跟……相比",
+      "lesson_id": "g_hsk4_2025_p394_02",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "特殊句型 / 双重否定句",
+      "point": "双重否定",
+      "lesson_id": "g_hsk4_2025_p394_03",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 并列复句",
+      "point": "不是……，而是……",
+      "lesson_id": "g_hsk4_2025_p394_04",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 并列复句",
+      "point": "既……，又/也……",
+      "lesson_id": "g_hsk4_2025_p394_05",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 并列复句",
+      "point": "一方面……，另一方面……",
+      "lesson_id": "g_hsk4_2025_p394_06",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 承接复句",
+      "point": "首先……，其次……",
+      "lesson_id": "g_hsk4_2025_p394_07",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 承接复句",
+      "point": "首先……，然后……",
+      "lesson_id": "g_hsk4_2025_p394_08",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 承接复句",
+      "point": "……，于是……",
+      "lesson_id": "g_hsk4_2025_p394_09",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 递进复句",
+      "point": "……，甚至……",
+      "lesson_id": "g_hsk4_2025_p394_10",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 递进复句",
+      "point": "不仅/不光……，还/而且……",
+      "lesson_id": "g_hsk4_2025_p394_11",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 递进复句",
+      "point": "……，并且……",
+      "lesson_id": "g_hsk4_2025_p394_12",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 递进复句",
+      "point": "连……也/都……，……更……",
+      "lesson_id": "g_hsk4_2025_p394_13",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 选择复句",
+      "point": "不是……，就是……",
+      "lesson_id": "g_hsk4_2025_p394_14",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 转折复句",
+      "point": "尽管……，但是/可是……",
+      "lesson_id": "g_hsk4_2025_p394_15",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 转折复句",
+      "point": "……，然而……",
+      "lesson_id": "g_hsk4_2025_p394_16",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 转折复句",
+      "point": "……，不过……",
+      "lesson_id": "g_hsk4_2025_p394_17",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 转折复句",
+      "point": "X是X，就是/不过……",
+      "lesson_id": "g_hsk4_2025_p394_18",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 假设复句",
+      "point": "……，否则……",
+      "lesson_id": "g_hsk4_2025_p394_19",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 假设复句",
+      "point": "要是……，就……",
+      "lesson_id": "g_hsk4_2025_p394_20",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 假设复句",
+      "point": "要是……，（就）……，否则……",
+      "lesson_id": "g_hsk4_2025_p394_21",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 条件复句",
+      "point": "不管……，都/也……",
+      "lesson_id": "g_hsk4_2025_p394_22",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 条件复句",
+      "point": "无论……，都/也……",
+      "lesson_id": "g_hsk4_2025_p394_23",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 因果复句",
+      "point": "既然……，就……",
+      "lesson_id": "g_hsk4_2025_p394_24",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 因果复句",
+      "point": "（由于）……，因此……",
+      "lesson_id": "g_hsk4_2025_p394_25",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 目的复句",
+      "point": "……，好……",
+      "lesson_id": "g_hsk4_2025_p394_26",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 让步复句",
+      "point": "就是……，也……",
+      "lesson_id": "g_hsk4_2025_p394_27",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 紧缩复句",
+      "point": "无标记紧缩复句",
+      "lesson_id": "g_hsk4_2025_p394_28",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 紧缩复句",
+      "point": "不……也……",
+      "lesson_id": "g_hsk4_2025_p394_29",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "特殊表达法 / 数的表示法",
+      "point": "概数表示法3：数词+来+量词",
+      "lesson_id": "g_hsk4_2025_p394_30",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "特殊表达法 / 数的表示法",
+      "point": "用“大约、左右、前后”表示概数",
+      "lesson_id": "g_hsk4_2025_p394_31",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "特殊表达法 / 数的表示法",
+      "point": "小数、分数、百分数、倍数的表示法",
+      "lesson_id": "g_hsk4_2025_p394_32",
+      "existing": false
+    },
+    {
+      "printed_page": 394,
+      "pdf_page": 397,
+      "source": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+      "group": "复句 / 让步复句",
+      "point": "即使……，也……",
+      "lesson_id": "g_jishi_ye_01",
+      "existing": true
+    }
+  ]
+}

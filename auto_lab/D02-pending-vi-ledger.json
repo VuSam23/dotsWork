@@ -1,0 +1,2041 @@
+{
+  "schema": "hanzi-lab-D02-pending-vi-ledger-v1",
+  "native_reviewed": false,
+  "status": "comparison_only_not_applied",
+  "source": {
+    "repo": "https://github.com/ph0ngp/CVDICT",
+    "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+    "commit": "c379d909e308343a247e51619f7839a2060a271c",
+    "sha256": "4dde4b204193efa9c192d7f7daeab1bb579c8ccd7c41ed90d1b6caee22ba0948",
+    "author": "Phong Phan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license_verified_from": "https://github.com/ph0ngp/CVDICT/blob/c379d909e308343a247e51619f7839a2060a271c/README.md",
+    "use": "Meaning comparison only; AI-translated dictionary, not native review."
+  },
+  "stats": {
+    "hold_reading_conflict": 1,
+    "proposed_only": 95
+  },
+  "rows": [
+    {
+      "word_id": "v_hsk25_1534",
+      "hanzi": "嗯",
+      "pinyin_source": "ǹg",
+      "pos_hsk_source": "叹",
+      "meaning_vi_original": null,
+      "status": "hold_reading_conflict",
+      "proposed_meaning_vi": null,
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          22789,
+          22790
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT en4/en5 tương ứng thán từ đồng ý, catalog ghi ǹg. Bằng chứng nghĩa có, nhưng chưa đồng nhất cách ghi âm; giữ nghĩa null, giáo viên xác nhận."
+      },
+      "native_reviewed": false,
+      "batch": 1
+    },
+    {
+      "word_id": "v_hsk25_1865",
+      "hanzi": "一切",
+      "pinyin_source": "yíqiè",
+      "pos_hsk_source": "代",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "mọi thứ; tất cả",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          433
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT yi1 qie4; yíqiè là biến điệu của 一 trước thanh 4. Đề xuất nghĩa ngắn đúng ngữ cảnh."
+      },
+      "native_reviewed": false,
+      "batch": 1
+    },
+    {
+      "word_id": "v_hsk25_1538",
+      "hanzi": "弄",
+      "pinyin_source": "nòng",
+      "pos_hsk_source": "动",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "làm; xử lý (khẩu ngữ)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          38362
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "Chọn nong4 phù hợp động từ; không lấy nghĩa ngõ/hẻm long4."
+      },
+      "native_reviewed": false,
+      "batch": 1
+    },
+    {
+      "word_id": "v_hsk25_1965",
+      "hanzi": "祝",
+      "pinyin_source": "zhù",
+      "pos_hsk_source": "动",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "chúc; cầu chúc",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          78978
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "zhu4 động từ, khác họ Zhu4, câu nguồn chúc thành tích."
+      },
+      "native_reviewed": false,
+      "batch": 2
+    },
+    {
+      "word_id": "v_hsk25_1345",
+      "hanzi": "假",
+      "pinyin_source": "jiǎ",
+      "pos_hsk_source": "形",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "giả; không thật",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          8906
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "jia3 tính từ trong hàng giả; không lấy jia4 kỳ nghỉ."
+      },
+      "native_reviewed": false,
+      "batch": 2
+    },
+    {
+      "word_id": "v_hsk25_1862",
+      "hanzi": "夜",
+      "pinyin_source": "yè",
+      "pos_hsk_source": "名、量",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "đêm; lượng thời gian một đêm (一夜)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          27164
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT ghi nghĩa đêm (ye4); cách dùng 一夜 là lượng thời gian theo POS catalog, không tự thêm nghĩa khác."
+      },
+      "native_reviewed": false,
+      "batch": 3
+    },
+    {
+      "word_id": "v_hsk25_1689",
+      "hanzi": "熟悉",
+      "pinyin_source": "shúxi",
+      "pos_hsk_source": "动",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "quen thuộc với; biết rõ",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          69385
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT shu2 xi1; catalog shúxi (khinh thanh), cùng từ và nghĩa; giữ pinyin nguồn, giáo viên kiểm biến thể thanh cuối."
+      },
+      "native_reviewed": false,
+      "batch": 3
+    },
+    {
+      "word_id": "v_hsk25_1684",
+      "hanzi": "受不了",
+      "pinyin_source": "shòubuliǎo",
+      "pos_hsk_source": "动",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "không chịu nổi; không thể chịu đựng",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          18348
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT shou4 bu4 liao3, catalog shòubuliǎo (bu nhẹ), giữ âm nguồn; không đồng nhất với 了解."
+      },
+      "native_reviewed": false,
+      "batch": 3
+    },
+    {
+      "word_id": "v_hsk25_1220",
+      "hanzi": "干",
+      "pinyin_source": "gān",
+      "pos_hsk_source": "形、（名）",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "khô; đã khô",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          4428
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT 乾|干 [gan1] nghĩa khô, không dùng 干 gàn làm hoặc họ Gan1. POS tính từ của ID này."
+      },
+      "native_reviewed": false,
+      "batch": 4
+    },
+    {
+      "word_id": "v_hsk25_1473",
+      "hanzi": "两",
+      "pinyin_source": "liǎng",
+      "pos_hsk_source": "量",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "chừng hai; một đôi, vài (cách nói ước lượng)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          11364
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT liang3 có hai/một vài/lạng; ID HSK4 homograph 2 có POS 量, gloss_en a couple/a few và câu nguồn 过两天. Chỉ đề xuất nghĩa ước lượng đã có chứng cứ trong nguồn, không gộp ID HSK1 hoặc tự kết luận đơn vị lạng của ID này."
+      },
+      "native_reviewed": false,
+      "batch": 4
+    },
+    {
+      "word_id": "v_hsk25_1147",
+      "hanzi": "等",
+      "pinyin_source": "děng",
+      "pos_hsk_source": "助、（名、量）",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "vân vân; và những thứ/người tương tự (sau liệt kê)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          81503
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT deng3 chứa cả chờ và kết thúc liệt kê, chọn nghĩa trợ từ ID HSK4 homograph 2; không trộn nghĩa ID HSK1 động từ."
+      },
+      "native_reviewed": false,
+      "batch": 4
+    },
+    {
+      "word_id": "v_hsk25_1135",
+      "hanzi": "当",
+      "pinyin_source": "dāng",
+      "pos_hsk_source": "动、介",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "làm (nghề); trong lúc, khi (theo cấu trúc)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          74025
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT dang1; khớp POS động/giới từ và gloss nguồn. Không lấy dang4."
+      },
+      "native_reviewed": false,
+      "batch": 4
+    },
+    {
+      "word_id": "v_hsk25_1500",
+      "hanzi": "美",
+      "pinyin_source": "měi",
+      "pos_hsk_source": "形",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "đẹp; tốt đẹp",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          86184
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT mei3 tính từ, không phải Mỹ Mei3."
+      },
+      "native_reviewed": false,
+      "batch": 4
+    },
+    {
+      "word_id": "v_hsk25_1579",
+      "hanzi": "强",
+      "pinyin_source": "qiáng",
+      "pos_hsk_source": "形",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "mạnh; mạnh mẽ",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          38775
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "qiang2, tính từ chỉ sức mạnh, khác qiang3/jiang4."
+      },
+      "native_reviewed": false,
+      "batch": 5
+    },
+    {
+      "word_id": "v_hsk25_1818",
+      "hanzi": "血",
+      "pinyin_source": "xiě",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "máu",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          95905
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "Nguồn xue4, đồng thời ghi khẩu ngữ xie3; trùng cách đọc catalog xiě trong ngữ cảnh."
+      },
+      "native_reviewed": false,
+      "batch": 5
+    },
+    {
+      "word_id": "v_hsk25_1430",
+      "hanzi": "克",
+      "pinyin_source": "kè",
+      "pos_hsk_source": "量",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "gam (đơn vị khối lượng)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          10666
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "ke4: gram, lượng từ khối lượng; không lấy các nghĩa chế ngự."
+      },
+      "native_reviewed": false,
+      "batch": 5
+    },
+    {
+      "word_id": "v_hsk25_1496",
+      "hanzi": "满",
+      "pinyin_source": "mǎn",
+      "pos_hsk_source": "形、动",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "đầy; lấp đầy",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          66442
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "man3: nghĩa chỉ đầy/chứa đầy đúng ngữ cảnh."
+      },
+      "native_reviewed": false,
+      "batch": 5
+    },
+    {
+      "word_id": "v_hsk25_1137",
+      "hanzi": "刀",
+      "pinyin_source": "dāo",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "dao; lưỡi dao",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          13214
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "dao1, danh từ; khác họ Dao1."
+      },
+      "native_reviewed": false,
+      "batch": 5
+    },
+    {
+      "word_id": "v_hsk25_1695",
+      "hanzi": "帅",
+      "pinyin_source": "shuài",
+      "pos_hsk_source": "形",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "đẹp trai; bảnh bao",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          36795
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "shuai4, nghĩa tính từ/khẩu ngữ, không lấy nghĩa quân sự danh từ."
+      },
+      "native_reviewed": false,
+      "batch": 5
+    },
+    {
+      "word_id": "v_hsk25_1020",
+      "hanzi": "背",
+      "pinyin_source": "bēi",
+      "pos_hsk_source": "动",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "mang trên lưng; đeo trên lưng",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          88414
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "bei1, động từ mang trên lưng; khác bei4 học thuộc/lưng."
+      },
+      "native_reviewed": false,
+      "batch": 6
+    },
+    {
+      "word_id": "v_hsk25_1834",
+      "hanzi": "修",
+      "pinyin_source": "xiū",
+      "pos_hsk_source": "动",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "sửa; sửa chữa",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          8370
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "xiu1, sửa vật hoặc đường trong ngữ cảnh nguồn."
+      },
+      "native_reviewed": false,
+      "batch": 6
+    },
+    {
+      "word_id": "v_hsk25_1290",
+      "hanzi": "好处",
+      "pinyin_source": "hǎochù",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "lợi ích; điểm có lợi",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          29751
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "hao3 chu5, CVDICT ghi cũng đọc hao3 chu4 như catalog hǎochù; ưu tiên ngữ cảnh 对…有好处."
+      },
+      "native_reviewed": false,
+      "batch": 6
+    },
+    {
+      "word_id": "v_hsk25_1409",
+      "hanzi": "举",
+      "pinyin_source": "jǔ",
+      "pos_hsk_source": "动",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "giơ lên; nâng lên",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          90571
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "ju3, ngữ cảnh 举起手 là giơ tay."
+      },
+      "native_reviewed": false,
+      "batch": 6
+    },
+    {
+      "word_id": "v_hsk25_1449",
+      "hanzi": "辣",
+      "pinyin_source": "là",
+      "pos_hsk_source": "形",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "cay",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          104539
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "la4, nghĩa vị cay trong ngữ cảnh món ăn."
+      },
+      "native_reviewed": false,
+      "batch": 6
+    },
+    {
+      "word_id": "v_hsk25_1445",
+      "hanzi": "困",
+      "pinyin_source": "kùn",
+      "pos_hsk_source": "形、（动）",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "buồn ngủ; mệt mỏi",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          77166
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "kun4, giản thể 困 và dạng 睏; ngữ cảnh buồn ngủ không phải mắc kẹt."
+      },
+      "native_reviewed": false,
+      "batch": 6
+    },
+    {
+      "word_id": "v_hsk25_1833",
+      "hanzi": "熊",
+      "pinyin_source": "xióng",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "gấu",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          69296
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "xiong2, danh từ động vật, không phải họ hay khẩu ngữ mắng."
+      },
+      "native_reviewed": false,
+      "batch": 6
+    },
+    {
+      "word_id": "v_hsk25_1085",
+      "hanzi": "迟",
+      "pinyin_source": "chí",
+      "pos_hsk_source": "形",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "muộn; trễ",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          106876
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "chi2, ngữ cảnh 起得太迟."
+      },
+      "native_reviewed": false,
+      "batch": 6
+    },
+    {
+      "word_id": "v_hsk25_1717",
+      "hanzi": "态度",
+      "pinyin_source": "tàidù",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "thái độ; tác phong",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          42319
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "tai4 du5 nguồn ghi khinh thanh, catalog tàidù; nghĩa nhất quán, giữ đọc nguồn, chờ xác nhận biến thể."
+      },
+      "native_reviewed": false,
+      "batch": 6
+    },
+    {
+      "word_id": "v_hsk25_1045",
+      "hanzi": "不断",
+      "pinyin_source": "búduàn",
+      "pos_hsk_source": "动、副",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "không ngừng; liên tục",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          2552
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "bu4 duan4 dạng từ điển, búduàn biến điệu 不 trước thanh 4."
+      },
+      "native_reviewed": false,
+      "batch": 6
+    },
+    {
+      "word_id": "v_hsk25_1199",
+      "hanzi": "费",
+      "pinyin_source": "fèi",
+      "pos_hsk_source": "名、动",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "phí; chi phí; tốn",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          101360
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "fei4, danh từ phí trong ngữ cảnh 收费/一笔费; động từ tốn như 费时间."
+      },
+      "native_reviewed": false,
+      "batch": 7
+    },
+    {
+      "word_id": "v_hsk25_1931",
+      "hanzi": "证",
+      "pinyin_source": "zhèng",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "giấy chứng nhận; chứng chỉ",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          100030
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "zheng4, ngữ cảnh 办证/取证 là giấy tờ."
+      },
+      "native_reviewed": false,
+      "batch": 7
+    },
+    {
+      "word_id": "v_hsk25_1715",
+      "hanzi": "抬",
+      "pinyin_source": "tái",
+      "pos_hsk_source": "动",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "nâng; nhấc; khiêng",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          44986
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "tai2, ngữ cảnh nâng vật nặng."
+      },
+      "native_reviewed": false,
+      "batch": 6
+    },
+    {
+      "word_id": "v_hsk25_1720",
+      "hanzi": "汤",
+      "pinyin_source": "tāng",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "canh; súp",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          65841
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "tang1, danh từ món canh trong thực đơn; không đọc shang1."
+      },
+      "native_reviewed": false,
+      "batch": 7
+    },
+    {
+      "word_id": "v_hsk25_1754",
+      "hanzi": "土",
+      "pinyin_source": "tǔ",
+      "pos_hsk_source": "名、（形）",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "đất; đất nền",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          24463
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "tu3, ngữ cảnh 地上的土 còn ướt."
+      },
+      "native_reviewed": false,
+      "batch": 7
+    },
+    {
+      "word_id": "v_hsk25_1048",
+      "hanzi": "不论",
+      "pinyin_source": "búlùn",
+      "pos_hsk_source": "连",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "bất kể; dù",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          2852
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "bu4 lun4 dạng từ điển, búlùn biến điệu trước thanh 4, liên từ điều kiện."
+      },
+      "native_reviewed": false,
+      "batch": 7
+    },
+    {
+      "word_id": "v_hsk25_1889",
+      "hanzi": "友好",
+      "pinyin_source": "yǒuhǎo",
+      "pos_hsk_source": "形",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "thân thiện; hòa nhã",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          18014
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "you3 hao3 tính từ tính cách, không lấy địa danh."
+      },
+      "native_reviewed": false,
+      "batch": 7
+    },
+    {
+      "word_id": "v_hsk25_1893",
+      "hanzi": "友谊",
+      "pinyin_source": "yǒuyì",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "tình bạn",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          18021
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "you3 yi4, danh từ chỉ tình bạn; phù hợp ngữ cảnh."
+      },
+      "native_reviewed": false,
+      "batch": 7
+    },
+    {
+      "word_id": "v_hsk25_1693",
+      "hanzi": "树林",
+      "pinyin_source": "shùlín",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "rừng cây; khu cây cối",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          58311
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "shu4 lin2, ngữ cảnh đi bộ trong rừng cây, không lấy địa danh."
+      },
+      "native_reviewed": false,
+      "batch": 7
+    },
+    {
+      "word_id": "v_hsk25_1107",
+      "hanzi": "村",
+      "pinyin_source": "cūn",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "làng; thôn",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          55121
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "cun1, danh từ khu dân cư nông thôn."
+      },
+      "native_reviewed": false,
+      "batch": 7
+    },
+    {
+      "word_id": "v_hsk25_1458",
+      "hanzi": "老是",
+      "pinyin_source": "lǎoshì",
+      "pos_hsk_source": "副",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "cứ; luôn luôn (thường có sắc thái phàn nàn)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          86952
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "lao3 shi5 CVDICT khinh thanh, catalog lǎoshì âm đầy đủ; ngữ cảnh thói quen ít vận động, giữ âm catalog."
+      },
+      "native_reviewed": false,
+      "batch": 7
+    },
+    {
+      "word_id": "v_hsk25_1911",
+      "hanzi": "云",
+      "pinyin_source": "yún",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "mây; đám mây",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          114334
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "yun2, mây trên trời; không lấy họ hoặc nghĩa văn cổ nói."
+      },
+      "native_reviewed": false,
+      "batch": 7
+    },
+    {
+      "word_id": "v_hsk25_1585",
+      "hanzi": "琴",
+      "pinyin_source": "qín",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "đàn; nhạc cụ dây (tùy ngữ cảnh)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          72285
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "qin2, 弹琴 chơi đàn; không ép là piano hay cổ cầm khi nguồn không nói rõ."
+      },
+      "native_reviewed": false,
+      "batch": 7
+    },
+    {
+      "word_id": "v_hsk25_1452",
+      "hanzi": "懒",
+      "pinyin_source": "lǎn",
+      "pos_hsk_source": "形",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "lười; lười biếng",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          42823
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "lan3 tính từ chỉ ngại hoạt động, ngữ cảnh thể dục."
+      },
+      "native_reviewed": false,
+      "batch": 8
+    },
+    {
+      "word_id": "v_hsk25_1355",
+      "hanzi": "江",
+      "pinyin_source": "jiāng",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "sông",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          61693
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "jiang1 danh từ con sông trong ngữ cảnh thắng cảnh, không lấy họ Jiang."
+      },
+      "native_reviewed": false,
+      "batch": 8
+    },
+    {
+      "word_id": "v_hsk25_1371",
+      "hanzi": "郊区",
+      "pinyin_source": "jiāoqū",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "ngoại ô; vùng ngoại thành",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          107450
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "jiao1 qu1 địa điểm ngoại ô, không lấy tên riêng."
+      },
+      "native_reviewed": false,
+      "batch": 8
+    },
+    {
+      "word_id": "v_hsk25_1796",
+      "hanzi": "咸",
+      "pinyin_source": "xián",
+      "pos_hsk_source": "形",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "mặn",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          120810
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "xian2 giản thể 咸 từ 鹹, ngữ cảnh vị thức ăn, không lấy nghĩa cổ tất cả."
+      },
+      "native_reviewed": false,
+      "batch": 8
+    },
+    {
+      "word_id": "v_hsk25_1794",
+      "hanzi": "鲜",
+      "pinyin_source": "xiān",
+      "pos_hsk_source": "形",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "tươi; ngon ngọt thanh (vị)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          120108
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "xian1 ngữ cảnh món canh ngon tươi, khác xian3 hiếm."
+      },
+      "native_reviewed": false,
+      "batch": 8
+    },
+    {
+      "word_id": "v_hsk25_1313",
+      "hanzi": "活泼",
+      "pinyin_source": "huópō",
+      "pos_hsk_source": "形",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "hoạt bát; năng động",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          63691
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "huo2 po5 nguồn CVDICT, catalog huópō thanh đầy đủ; nghĩa đúng tính cách, giữ âm nguồn."
+      },
+      "native_reviewed": false,
+      "batch": 8
+    },
+    {
+      "word_id": "v_hsk25_1304",
+      "hanzi": "坏处",
+      "pinyin_source": "huàichù",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "tác hại; bất lợi",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          26483
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "huai4 chu5 nguồn khinh thanh, catalog huàichù; ngữ cảnh 对身体有坏处."
+      },
+      "native_reviewed": false,
+      "batch": 8
+    },
+    {
+      "word_id": "v_hsk25_1044",
+      "hanzi": "不便",
+      "pinyin_source": "búbiàn",
+      "pos_hsk_source": "形、动",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "bất tiện; không thuận tiện",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          2144
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "bu4 bian4, biến điệu búbiàn, ngữ cảnh sinh hoạt bất tiện."
+      },
+      "native_reviewed": false,
+      "batch": 8
+    },
+    {
+      "word_id": "v_hsk25_1908",
+      "hanzi": "月饼",
+      "pinyin_source": "yuèbing",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "bánh trung thu",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          53887
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "yue4 bing3 nguồn thanh đầy đủ, catalog yuèbing khinh thanh; giữ nguyên âm nguồn."
+      },
+      "native_reviewed": false,
+      "batch": 8
+    },
+    {
+      "word_id": "v_hsk25_1272",
+      "hanzi": "管",
+      "pinyin_source": "guǎn",
+      "pos_hsk_source": "动、（名、量）",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "quản lý; phụ trách; trông nom",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          81730
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "Chọn guan3 động từ; loại họ Guan3 và nghĩa ống."
+      },
+      "native_reviewed": false,
+      "batch": 1
+    },
+    {
+      "word_id": "v_hsk25_1771",
+      "hanzi": "为",
+      "pinyin_source": "wéi",
+      "pos_hsk_source": "动",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "làm; là; coi/lấy làm (như 以…为…)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          68166
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "wei2, chọn động từ trong 以十厘米为标准; không lẫn wei4 vì/cho."
+      },
+      "native_reviewed": false,
+      "batch": 2
+    },
+    {
+      "word_id": "v_hsk25_1598",
+      "hanzi": "全",
+      "pinyin_source": "quán",
+      "pos_hsk_source": "形、副",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "toàn bộ; tất cả; hoàn toàn",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          11166
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "quan2 từ chỉ phạm vi, không phải họ Quan2."
+      },
+      "native_reviewed": false,
+      "batch": 2
+    },
+    {
+      "word_id": "v_hsk25_1646",
+      "hanzi": "生",
+      "pinyin_source": "shēng",
+      "pos_hsk_source": "动",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "sinh; sinh con",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          72935
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "sheng1; câu nguồn 妻子刚生了孩子 xác định nghĩa động từ sinh con. Không gộp ID v_hsk25_1647 tính từ sống/chưa chín."
+      },
+      "native_reviewed": false,
+      "batch": 2
+    },
+    {
+      "word_id": "v_hsk25_1049",
+      "hanzi": "步",
+      "pinyin_source": "bù",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "bước; giai đoạn trong một quá trình",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          59574
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT bu4, không dùng mục họ Bu4."
+      },
+      "native_reviewed": false,
+      "batch": 3
+    },
+    {
+      "word_id": "v_hsk25_1869",
+      "hanzi": "一生",
+      "pinyin_source": "yìshēng",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "cả đời; suốt đời",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          745
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT ghi yi1 sheng1 dạng từ điển; yìshēng theo biến điệu 一 trong nguồn."
+      },
+      "native_reviewed": false,
+      "batch": 4
+    },
+    {
+      "word_id": "v_hsk25_1776",
+      "hanzi": "闻",
+      "pinyin_source": "wén",
+      "pos_hsk_source": "动",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "ngửi; ngửi thấy; nghe nói (tùy ngữ cảnh)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          87662
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT wen2 nhiều nghĩa, chọn động từ; mẫu dùng ngửi thấy. Không lấy họ Wen2."
+      },
+      "native_reviewed": false,
+      "batch": 4
+    },
+    {
+      "word_id": "v_hsk25_1975",
+      "hanzi": "准",
+      "pinyin_source": "zhǔn",
+      "pos_hsk_source": "形、（副）",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "chính xác; đúng (giờ, số liệu); chắc chắn",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          65926
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT 準|准 zhun3 khớp POS tính từ/phó từ, chọn nghĩa chính xác theo source; không nhập mục 准 cho phép (động từ)."
+      },
+      "native_reviewed": false,
+      "batch": 4
+    },
+    {
+      "word_id": "v_hsk25_1813",
+      "hanzi": "小伙子",
+      "pinyin_source": "xiǎohuǒzi",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "chàng trai trẻ; cậu thanh niên",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          33911
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT xiao3 huo3 zi5, khớp danh từ và khinh thanh nguồn."
+      },
+      "native_reviewed": false,
+      "batch": 4
+    },
+    {
+      "word_id": "v_hsk25_1843",
+      "hanzi": "烟",
+      "pinyin_source": "yān",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "khói; thuốc lá (tùy ngữ cảnh)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          69048
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT yān, nguồn gói dùng 烟味, mẫu mới dùng 吸烟 nghĩa thuốc lá."
+      },
+      "native_reviewed": false,
+      "batch": 4
+    },
+    {
+      "word_id": "v_hsk25_1078",
+      "hanzi": "乘",
+      "pinyin_source": "chéng",
+      "pos_hsk_source": "动",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "đi; lên (phương tiện)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          4154
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "cheng2 nghĩa đi/cưỡi/lên phương tiện; không lấy sheng4."
+      },
+      "native_reviewed": false,
+      "batch": 5
+    },
+    {
+      "word_id": "v_hsk25_1105",
+      "hanzi": "粗",
+      "pinyin_source": "cū",
+      "pos_hsk_source": "形",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "to; dày (đường kính); thô (hạt)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          82378
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "cu1, nguồn phân loại kích thước, không nhầm nghĩa thô lỗ."
+      },
+      "native_reviewed": false,
+      "batch": 6
+    },
+    {
+      "word_id": "v_hsk25_1320",
+      "hanzi": "基本上",
+      "pinyin_source": "jīběnshàng",
+      "pos_hsk_source": "副",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "về cơ bản; nhìn chung",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          25511
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT shang5, app shàng; khinh thanh là biến thể, đề xuất nghĩa có cùng ngữ cảnh; rà âm khi tạo TTS."
+      },
+      "native_reviewed": false,
+      "batch": 2
+    },
+    {
+      "word_id": "v_hsk25_1187",
+      "hanzi": "法",
+      "pinyin_source": "fǎ",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "phương pháp; cách thức; pháp luật (theo ngữ cảnh)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          62705
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT fa3 không phải Pháp Fa3; ví dụ 写法 dùng nghĩa cách thức."
+      },
+      "native_reviewed": false,
+      "batch": 3
+    },
+    {
+      "word_id": "v_hsk25_1564",
+      "hanzi": "期",
+      "pinyin_source": "qī",
+      "pos_hsk_source": "量",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "kỳ; số/tập (chương trình định kỳ)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          54464
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "qi1, lượng từ cho số phát hành, dùng cho chương trình phát định kỳ theo catalog."
+      },
+      "native_reviewed": false,
+      "batch": 5
+    },
+    {
+      "word_id": "v_hsk25_1924",
+      "hanzi": "着",
+      "pinyin_source": "zháo",
+      "pos_hsk_source": "动",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "bắt lửa; bị (ảnh hưởng, nhiễm lạnh)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          93228
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "zhao2, ngữ cảnh 纸着了/着凉; không nhầm zhe trợ từ hoặc zhuo2 mặc."
+      },
+      "native_reviewed": false,
+      "batch": 8
+    },
+    {
+      "word_id": "v_hsk25_1047",
+      "hanzi": "不过",
+      "pinyin_source": "búguò",
+      "pos_hsk_source": "连、（副）",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "nhưng; tuy nhiên; chỉ là",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          2919
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "bu4 guo4 từ điển, búguò biến điệu 不; nguồn là liên từ chuyển ý."
+      },
+      "native_reviewed": false,
+      "batch": 2
+    },
+    {
+      "word_id": "v_hsk25_1039",
+      "hanzi": "并",
+      "pinyin_source": "bìng",
+      "pos_hsk_source": "动、副、连",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "và; đồng thời; kết hợp; (đi với phủ định) không hề",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          3175,
+          7569
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "bing4; nguồn có 并+V và 并不+V, phân biệt hai chức năng, không chỉ dịch và."
+      },
+      "native_reviewed": false,
+      "batch": 2
+    },
+    {
+      "word_id": "v_hsk25_1606",
+      "hanzi": "却",
+      "pinyin_source": "què",
+      "pos_hsk_source": "副",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "lại; vậy mà; tuy nhiên",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          17596
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "que4 phó từ đứng trước vị ngữ, thể hiện trái kỳ vọng; không coi là liên từ thay thế tùy ý."
+      },
+      "native_reviewed": false,
+      "batch": 2
+    },
+    {
+      "word_id": "v_hsk25_1719",
+      "hanzi": "谈",
+      "pinyin_source": "tán",
+      "pos_hsk_source": "动",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "nói chuyện; bàn luận về",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          99585
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "tan2 động từ nói về chủ đề, loại họ Tan2."
+      },
+      "native_reviewed": false,
+      "batch": 2
+    },
+    {
+      "word_id": "v_hsk25_1073",
+      "hanzi": "场",
+      "pinyin_source": "chǎng",
+      "pos_hsk_source": "量",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "lượng từ chỉ một trận, buổi, cuộc (thể thao, biểu diễn, thi cử)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          25843
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT chang3; không nhập mục chang2 dùng cho cơn/sự kiện, giữ cách đọc và POS lượng từ của ID này."
+      },
+      "native_reviewed": false,
+      "batch": 3
+    },
+    {
+      "word_id": "v_hsk25_1482",
+      "hanzi": "留",
+      "pinyin_source": "liú",
+      "pos_hsk_source": "动",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "ở lại; giữ lại; để lại",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          73693
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT liu2; động từ theo catalog."
+      },
+      "native_reviewed": false,
+      "batch": 3
+    },
+    {
+      "word_id": "v_hsk25_1469",
+      "hanzi": "连",
+      "pinyin_source": "lián",
+      "pos_hsk_source": "介、（动、副）",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "ngay cả; thậm chí (với 也/都)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          105778
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "lian2 giới từ trong cấu trúc 连…都/也, khác nghĩa nối."
+      },
+      "native_reviewed": false,
+      "batch": 8
+    },
+    {
+      "word_id": "v_hsk25_1470",
+      "hanzi": "联系",
+      "pinyin_source": "liánxì",
+      "pos_hsk_source": "动",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "liên hệ; liên lạc",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          87766
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT lian2 xi4; chọn nghĩa động từ phù hợp POS."
+      },
+      "native_reviewed": false,
+      "batch": 3
+    },
+    {
+      "word_id": "v_hsk25_1647",
+      "hanzi": "生",
+      "pinyin_source": "shēng",
+      "pos_hsk_source": "形、（副）",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "sống; chưa chín; lạ (怕生)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          72935
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "sheng1, ngữ cảnh thịt sống và ngại người lạ, không lấy danh từ học sinh."
+      },
+      "native_reviewed": false,
+      "batch": 8
+    },
+    {
+      "word_id": "v_hsk25_1485",
+      "hanzi": "留下",
+      "pinyin_source": "liúxia",
+      "pos_hsk_source": "动",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "để lại; giữ lại; ở lại (tùy ngữ cảnh)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          73695
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "liu2 xia4 nguồn, catalog liúxia nhẹ; câu nguồn để lại cách liên hệ/rác."
+      },
+      "native_reviewed": false,
+      "batch": 8
+    },
+    {
+      "word_id": "v_hsk25_1209",
+      "hanzi": "付",
+      "pinyin_source": "fù",
+      "pos_hsk_source": "动",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "trả (tiền); giao cho",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          6181
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT fu4; không dùng mục họ Fu4 hoặc nghĩa lượng từ."
+      },
+      "native_reviewed": false,
+      "batch": 3
+    },
+    {
+      "word_id": "v_hsk25_1132",
+      "hanzi": "戴",
+      "pinyin_source": "dài",
+      "pos_hsk_source": "动",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "đeo; đội (kính, mũ…)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          43436
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT dai4 khớp động từ, không dùng họ Dai4."
+      },
+      "native_reviewed": false,
+      "batch": 4
+    },
+    {
+      "word_id": "v_hsk25_1714",
+      "hanzi": "台",
+      "pinyin_source": "tái",
+      "pos_hsk_source": "量、（名）",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "chiếc/cái (lượng từ máy móc); đài, bục (theo ngữ cảnh)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          90376
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT 臺|台 tai2, ưu tiên lượng từ máy móctheo  POS; không dùng mục Tai2 tên riêng."
+      },
+      "native_reviewed": false,
+      "batch": 4
+    },
+    {
+      "word_id": "v_hsk25_1314",
+      "hanzi": "火",
+      "pinyin_source": "huǒ",
+      "pos_hsk_source": "名、形",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "lửa; nổi tiếng, được ưa chuộng (nghĩa tính từ theo ngữ cảnh)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          67709
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT huo3 có nghĩa lửa và nóng/phổ biến, chỉ đề xuất các nghĩa POS catalog rõ; không dùng họ Huo3."
+      },
+      "native_reviewed": false,
+      "batch": 4
+    },
+    {
+      "word_id": "v_hsk25_1947",
+      "hanzi": "值得",
+      "pinyin_source": "zhídé",
+      "pos_hsk_source": "动",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "đáng; đáng để (làm gì)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          8883
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "CVDICT zhi2 de5 còn catalog zhídé, khinh thanh khác cách ghi; nghĩa khớp, giữ pinyin nguồn và cần giáo viên xác nhận."
+      },
+      "native_reviewed": false,
+      "batch": 4
+    },
+    {
+      "word_id": "v_hsk25_1773",
+      "hanzi": "味道",
+      "pinyin_source": "wèidào",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "mùi vị; hương vị",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          20803
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "wei4 dao5 nguồn khinh thanh, catalog wèidào; ngữ cảnh nước uống/canh, giữ âm catalog."
+      },
+      "native_reviewed": false,
+      "batch": 8
+    },
+    {
+      "word_id": "v_hsk25_1043",
+      "hanzi": "不必",
+      "pinyin_source": "búbì",
+      "pos_hsk_source": "副",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "không cần; không nhất thiết",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          2453
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "bu4 bi4, biến điệu búbì; không phải cấm."
+      },
+      "native_reviewed": false,
+      "batch": 9
+    },
+    {
+      "word_id": "v_hsk25_1642",
+      "hanzi": "深",
+      "pinyin_source": "shēn",
+      "pos_hsk_source": "形、（副）",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "sâu (nghĩa đen và bóng); đậm (màu)",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          64960
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "shen1, nghĩa sâu, đậm màu tùy ngữ cảnh; phân biệt độ sâu và độ đậm."
+      },
+      "native_reviewed": false,
+      "batch": 9
+    },
+    {
+      "word_id": "v_hsk25_1046",
+      "hanzi": "不够",
+      "pinyin_source": "búgòu",
+      "pos_hsk_source": "动、副",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "không đủ; chưa đủ mức",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          2360
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "bu4 gou4 biến điệu búgòu; thiếu so với nhu cầu/mức."
+      },
+      "native_reviewed": false,
+      "batch": 9
+    },
+    {
+      "word_id": "v_hsk25_1810",
+      "hanzi": "项",
+      "pinyin_source": "xiàng",
+      "pos_hsk_source": "量",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "lượng từ cho mục, nhiệm vụ, dự án",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          116160
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "xiang4 đúng nhóm lượng từ, không chọn họ Xiang."
+      },
+      "native_reviewed": false,
+      "batch": 9
+    },
+    {
+      "word_id": "v_hsk25_1033",
+      "hanzi": "表",
+      "pinyin_source": "biǎo",
+      "pos_hsk_source": "名、（动）",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "đồng hồ; đồng hồ đo",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          110013,
+          96427
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "biao3, ví dụ catalog 一块新的表 là đồng hồ; nghĩa bảng/biểu ở dòng 96427, cần phân biệt chữ phồn thể."
+      },
+      "native_reviewed": false,
+      "batch": 9
+    },
+    {
+      "word_id": "v_hsk25_1919",
+      "hanzi": "早晨",
+      "pinyin_source": "zǎochen",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "buổi sáng sớm",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          51862
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "zao3 chen2 và zao3 chen5 ghi rõ trong CVDICT, catalog zǎochen giữ nguyên."
+      },
+      "native_reviewed": false,
+      "batch": 9
+    },
+    {
+      "word_id": "v_hsk25_1347",
+      "hanzi": "价钱",
+      "pinyin_source": "jiàqián",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "giá cả; giá tiền",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          10039
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "jia4 qian5 nguồn có thanh nhẹ, catalog jiàqián thanh đủ; giữ cách đọc catalog."
+      },
+      "native_reviewed": false,
+      "batch": 9
+    },
+    {
+      "word_id": "v_hsk25_1200",
+      "hanzi": "费用",
+      "pinyin_source": "fèiyong",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "chi phí; kinh phí",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          101390
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "fei4 yong4 nguồn thanh đủ, catalog fèiyong khinh thanh; không đổi pinyin."
+      },
+      "native_reviewed": false,
+      "batch": 9
+    },
+    {
+      "word_id": "v_hsk25_1095",
+      "hanzi": "窗",
+      "pinyin_source": "chuāng",
+      "pos_hsk_source": "名",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "cửa sổ",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          80735
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "chuang1, dòng mục chính 窗, không chọn dị thể."
+      },
+      "native_reviewed": false,
+      "batch": 9
+    },
+    {
+      "word_id": "v_hsk25_1471",
+      "hanzi": "凉",
+      "pinyin_source": "liáng",
+      "pos_hsk_source": "形",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "mát; lạnh",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          64675
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "liang2 tính từ, khác liang4 để nguội và danh từ riêng."
+      },
+      "native_reviewed": false,
+      "batch": 9
+    },
+    {
+      "word_id": "v_hsk25_1079",
+      "hanzi": "成功",
+      "pinyin_source": "chénggōng",
+      "pos_hsk_source": "动、形",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "thành công; có kết quả tốt",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          43055
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "cheng2 gong1 động/tính từ; không lấy địa danh."
+      },
+      "native_reviewed": false,
+      "batch": 9
+    },
+    {
+      "word_id": "v_hsk25_1987",
+      "hanzi": "组",
+      "pinyin_source": "zǔ",
+      "pos_hsk_source": "名、（动、量）",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "nhóm; tổ; bộ (lượng từ); lập nhóm",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          83816
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "zu3 danh/động/lượng từ, phân biệt họ Zu."
+      },
+      "native_reviewed": false,
+      "batch": 9
+    },
+    {
+      "word_id": "v_hsk25_1651",
+      "hanzi": "剩",
+      "pinyin_source": "shèng",
+      "pos_hsk_source": "动",
+      "meaning_vi_original": null,
+      "status": "proposed_only",
+      "proposed_meaning_vi": "còn lại; dư lại",
+      "src": {
+        "dict": "CVDICT",
+        "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+        "line_numbers": [
+          14486
+        ],
+        "license": "CC BY-SA 4.0",
+        "author": "Phong Phan",
+        "note_vi": "sheng4 phần dư sau khi đã sử dụng hoặc lấy đi."
+      },
+      "native_reviewed": false,
+      "batch": 9
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+[
+  {
+    "id": "v_hsk25_1039",
+    "hanzi": "并",
+    "suggestion": "tịnh",
+    "reason": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+    "review_status": "needs_review"
+  },
+  {
+    "id": "v_hsk25_1045",
+    "hanzi": "不断",
+    "suggestion": "bất đoạn",
+    "reason": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+    "review_status": "components_two_sources_agree_not_word_level"
+  },
+  {
+    "id": "v_hsk25_1046",
+    "hanzi": "不够",
+    "suggestion": "bất cú",
+    "reason": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+    "review_status": "needs_review"
+  },
+  {
+    "id": "v_hsk25_1048",
+    "hanzi": "不论",
+    "suggestion": "bất luận",
+    "reason": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+    "review_status": "components_two_sources_agree_not_word_level"
+  },
+  {
+    "id": "v_hsk25_1132",
+    "hanzi": "戴",
+    "suggestion": "đái",
+    "reason": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+    "review_status": "needs_review"
+  },
+  {
+    "id": "v_hsk25_1200",
+    "hanzi": "费用",
+    "suggestion": "phí dụng",
+    "reason": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+    "review_status": "components_two_sources_agree_not_word_level"
+  },
+  {
+    "id": "v_hsk25_1220",
+    "hanzi": "干",
+    "suggestion": "can",
+    "reason": "干/乾: âm can trong dạng giản thể, kiền trong Unihan dạng phồn thể; nguồn Kai ghi cán cũ. Không kết luận can cho nghĩa khô.",
+    "review_status": "needs_review"
+  },
+  {
+    "id": "v_hsk25_1304",
+    "hanzi": "坏处",
+    "suggestion": "hoại xứ",
+    "reason": "坏/壞: dữ liệu cũ phôi/bùi, Kai hoại; 處: xứ/xử. Không coi âm giản thể khác nghĩa là âm của từ ghép.",
+    "review_status": "needs_review"
+  },
+  {
+    "id": "v_hsk25_1313",
+    "hanzi": "活泼",
+    "suggestion": "hoạt bát",
+    "reason": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+    "review_status": "needs_review"
+  },
+  {
+    "id": "v_hsk25_1320",
+    "hanzi": "基本上",
+    "suggestion": "cơ bản thượng",
+    "reason": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+    "review_status": "components_two_sources_agree_not_word_level"
+  },
+  {
+    "id": "v_hsk25_1347",
+    "hanzi": "价钱",
+    "suggestion": "giá tiền",
+    "reason": "价/價: dữ liệu Thiều Chửu cho 价 ghi giới, Unicode cho 價/价 ghi giá. Cần đối chiếu đúng dạng chữ và nghĩa.",
+    "review_status": "needs_review"
+  },
+  {
+    "id": "v_hsk25_1371",
+    "hanzi": "郊区",
+    "suggestion": "giao khu",
+    "reason": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+    "review_status": "needs_review"
+  },
+  {
+    "id": "v_hsk25_1452",
+    "hanzi": "懒",
+    "suggestion": "lãn",
+    "reason": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+    "review_status": "needs_review"
+  },
+  {
+    "id": "v_hsk25_1470",
+    "hanzi": "联系",
+    "suggestion": "liên hệ",
+    "reason": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+    "review_status": "components_two_sources_agree_not_word_level"
+  },
+  {
+    "id": "v_hsk25_1473",
+    "hanzi": "两",
+    "suggestion": "lưỡng",
+    "reason": "两/兩: dữ liệu cũ lạng, Kai lưỡng và Unihan lưỡng. Không tự chọn khi nguồn trước đó xung đột.",
+    "review_status": "needs_review"
+  },
+  {
+    "id": "v_hsk25_1534",
+    "hanzi": "嗯",
+    "suggestion": "ân",
+    "reason": "嗯 là thán từ hiện đại, âm ân là gợi ý từ xử lý cũ; không có dữ liệu Thiều Chửu hoặc Unihan phục vụ xác minh.",
+    "review_status": "needs_review"
+  },
+  {
+    "id": "v_hsk25_1579",
+    "hanzi": "强",
+    "suggestion": "cường",
+    "reason": "强/強: Thiều Chửu cường, Unihan càng. Đây có thể là âm Nôm hay khác hệ đọc; không lấy càng thay Hán Việt.",
+    "review_status": "needs_review"
+  },
+  {
+    "id": "v_hsk25_1651",
+    "hanzi": "剩",
+    "suggestion": "thặng",
+    "reason": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+    "review_status": "needs_review"
+  },
+  {
+    "id": "v_hsk25_1684",
+    "hanzi": "受不了",
+    "suggestion": "thụ bất liễu",
+    "reason": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+    "review_status": "components_two_sources_agree_not_word_level"
+  },
+  {
+    "id": "v_hsk25_1689",
+    "hanzi": "熟悉",
+    "suggestion": "thục tất",
+    "reason": "悉: Thiều Chửu tất, Unihan tạt. Không hòa lẫn âm Nôm/Hán Việt.",
+    "review_status": "needs_review"
+  },
+  {
+    "id": "v_hsk25_1693",
+    "hanzi": "树林",
+    "suggestion": "thụ lâm",
+    "reason": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+    "review_status": "components_two_sources_agree_not_word_level"
+  },
+  {
+    "id": "v_hsk25_1695",
+    "hanzi": "帅",
+    "suggestion": "soái",
+    "reason": "帅/帥: Kai suý, Unihan soái; nguồn cũ có nhiều âm. Không tự coi biến thể suý và soái là một.",
+    "review_status": "needs_review"
+  },
+  {
+    "id": "v_hsk25_1714",
+    "hanzi": "台",
+    "suggestion": "đài",
+    "reason": "台 là giản thể của nhiều dạng chữ. Unihan 台 ghi thai, còn 臺 không có kVietnamese trong bản này; không xác nhận đài theo ngữ cảnh.",
+    "review_status": "needs_review"
+  },
+  {
+    "id": "v_hsk25_1715",
+    "hanzi": "抬",
+    "suggestion": "đài",
+    "reason": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+    "review_status": "needs_review"
+  },
+  {
+    "id": "v_hsk25_1717",
+    "hanzi": "态度",
+    "suggestion": "thái độ",
+    "reason": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+    "review_status": "components_two_sources_agree_not_word_level"
+  },
+  {
+    "id": "v_hsk25_1773",
+    "hanzi": "味道",
+    "suggestion": "vị đạo",
+    "reason": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+    "review_status": "components_two_sources_agree_not_word_level"
+  },
+  {
+    "id": "v_hsk25_1796",
+    "hanzi": "咸",
+    "suggestion": "hàm",
+    "reason": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+    "review_status": "needs_review"
+  },
+  {
+    "id": "v_hsk25_1813",
+    "hanzi": "小伙子",
+    "suggestion": "tiểu khỏa tử",
+    "reason": "伙/夥: dữ liệu cũ hỏa, ứng viên khỏa; 子 Unihan tí, cách đọc gợi ý tử. Không tự xác nhận từ ghép xưng hô khẩu ngữ.",
+    "review_status": "needs_review"
+  },
+  {
+    "id": "v_hsk25_1843",
+    "hanzi": "烟",
+    "suggestion": "yên",
+    "reason": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+    "review_status": "needs_review"
+  },
+  {
+    "id": "v_hsk25_1893",
+    "hanzi": "友谊",
+    "suggestion": "hữu nghị",
+    "reason": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+    "review_status": "needs_review"
+  },
+  {
+    "id": "v_hsk25_1908",
+    "hanzi": "月饼",
+    "suggestion": "nguyệt bính",
+    "reason": "餅: dữ liệu Thiều Chửu bính, Unihan bánh; đây không nhất thiết cùng loại âm Hán Việt, giữ chưa duyệt.",
+    "review_status": "needs_review"
+  },
+  {
+    "id": "v_hsk25_1919",
+    "hanzi": "早晨",
+    "suggestion": "tảo thần",
+    "reason": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+    "review_status": "components_two_sources_agree_not_word_level"
+  },
+  {
+    "id": "v_hsk25_1924",
+    "hanzi": "着",
+    "suggestion": "trứ",
+    "reason": "着/著: nghĩa zháo hiện đại, Thiều Chửu cho 着 khán, Unicode cho 著 trứ, Kai trước. Không suy ra âm từ hai dạng chữ khác nghĩa.",
+    "review_status": "needs_review"
+  },
+  {
+    "id": "v_hsk25_1947",
+    "hanzi": "值得",
+    "suggestion": "trị đắc",
+    "reason": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+    "review_status": "needs_review"
+  }
+]

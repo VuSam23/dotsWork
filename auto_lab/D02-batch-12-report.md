@@ -1,0 +1,8 @@
+# Luồng 1 · Vòng 47 · D-02 lô 12 (50 tình huống)
+**GREEN kiểm định tĩnh; native_reviewed:false, chưa audio.** Lũy kế 600/657 (300 đời thường/180 công việc/120 HSK), còn 57. Nguồn D01 50 daily, topic_group mới 25/15/10; không đổi D01, tất cả singleton.
+- Đời thường: hội viên, khu đồ nam, thói quen lười, lên máy bay, thân nhiệt, hoa tươi, chủ nhà, nho, ho, khăn giấy, sữa chua, phong cảnh, cháu nội gái, món địa phương, phố náo nhiệt, ngoại ô, ho, thị thực, vị mặn/ngọt thanh, hành khách, kem đánh răng, đồ ăn vặt, nối chuyến.
+- Công việc: bổ sung ghi nhận lỗi, bao bì và môi trường, viện trưởng chủ trì, hồi âm thư, hẹn lịch bất tiện, khen ngợi, vấn đề phổ biến, tháng báo cáo, lịch khám sức khỏe, lượng nhỏ vật liệu trình diễn, làm giấy tờ, số đo so mốc, chỗ đỗ xe, ăn tập thể, đọc nhãn bảo quản nhiệt độ thấp. Dữ liệu giả định, không suy diễn dung sai/giá/quy định thật.
+- HSK: 青年/首都/感人/北部/民族/往往/友情/江/寒冷/中年; hướng luyện D04, không phải đề thi chính thức. Câu AI tự viết, không lấy Tatoeba/Hanzii hay app thương mại.
+- Rà 登机 vs 起飞, 量体温 liáng, 咳 ké/咳嗽 késou, 孙女 vs 外孙女, 鲜 xiān vs xiǎn, 咸/盐, 旅客/游客, 理发 fà, 转机 (nối chuyến), 院长 zhǎng, 高于 không tự suy ra không đạt, 少量 shǎo, 感人 vs 感动, 民族 vs 国籍, 往往 xu hướng, không tuyệt đối. Đọc pinyin theo ngữ cảnh; không chứng thực bản ngữ.
+- Ledger byte-identical 95 proposed/1 hold (嗯)/0 unchecked. Gates: 50/50 JSON–TSV, 600 unique IDs, 100 câu mới không trùng nguyên văn lô trước/catalog, exact nguồn/task/line, 12 negative fixtures chặn, base pinyin 94/100 +6 contextual (谁 shéi, 得 děi, 哪儿 nǎr), preserve PASS, protected diff 0, L100D/WORK_MAP nguyên. Không runtime/UI hoặc đo hiệu quả thật.
+- Bàn giao Codex lô12 JSON/TSV/report + needs_native_review; phần nghe chờ edge-tts. Không merge/deploy. Lô13 50, lô14 7; tất cả source daily.

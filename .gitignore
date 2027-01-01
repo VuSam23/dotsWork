@@ -1,0 +1,89 @@
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# ===== Node =====
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ===== Secrets & credentials (TUYỆT ĐỐI KHÔNG COMMIT) =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+credentials.json
+secrets.json
+secrets.yaml
+secrets.yml
+*.secret
+*.token
+
+# ===== Hồ sơ học thật / dữ liệu người học (KHÔNG COMMIT) =====
+learner_state.json
+learner_state*.json
+study_profile*.json
+hanzi_lab_practice_backup*.json
+*_backup_*.json
+courseDrafts*.json
+*.local.json
+
+# ===== Cache & file tạm =====
+.cache/
+.tmp/
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.swp
+*~
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ===== Log & audit tạm =====
+*.log
+!release15/qa/*.log
+_scan_out.txt
+_secret_scan*.txt
+_size_probe.ps1
+_secret_scan.ps1
+
+# ===== Git internals =====
+refs/
+.git-credentials
+
+# ===== IDE =====
+.vscode/settings.json
+.idea/
+*.suo
+*.user
+
+# ===== Archive / build artifacts nặng (không cần cho source) =====
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.bundle
+
+_*.ps1
+_*.txt
+_*.log

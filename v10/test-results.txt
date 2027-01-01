@@ -1,0 +1,38 @@
+=== v1.0 data checks ===
+PASS v1.0 merge schema/ID integrity, original 2000 preserved, 1000 tier2, 500+ unique coverage, all token joins and exercise refs
+=== v0.3 catalog check ===
+Passed catalog, ambiguity, source mapping, examples and legacy-ID checks.
+=== v0.3 scheduler ===
+PASS: release limit across days
+PASS: intervals, early answers, 5 leech scenarios, separation, recovery, caps, day rollover, v0.2 migration, JSON round trips and 6 invalid inputs
+┌─────────┬──────┬──────┬───────┬─────────────┬─────────┬───────┬─────────┬──────┬─────────┬────────┬─────────┐
+│ (index) │ N    │ days │ pause │ alternating │ started │ count │ peakDue │ peak │ maxLate │ paused │ backlog │
+├─────────┼──────┼──────┼───────┼─────────────┼─────────┼───────┼─────────┼──────┼─────────┼────────┼─────────┤
+│ 0       │ 21   │ 30   │ true  │ false       │ 21      │ 236   │ 14      │ 17   │ 5       │ 5      │ 0       │
+│ 1       │ 21   │ 30   │ false │ true        │ 21      │ 252   │ 20      │ 24   │ 0       │ 42     │ 0       │
+│ 2       │ 100  │ 60   │ true  │ false       │ 100     │ 1235  │ 50      │ 35   │ 5       │ 16     │ 0       │
+│ 3       │ 1728 │ 365  │ true  │ false       │ 519     │ 11309 │ 50      │ 35   │ 5       │ 167    │ 5       │
+└─────────┴──────┴──────┴───────┴─────────────┴─────────┴───────┴─────────┴──────┴─────────┴────────┴─────────┘
+=== v0.5 data regression ===
+HSK4 vocab 1000 Patch 457 AI ready original pending 96 VI examples 1000 HSK4 grammar 94
+=== v0.9 data regression ===
+PASS: catalog, 1000 reviews, blind hash, tone/metadata, 94 grammar contrasts, 12 context coverage, no native review
+=== v0.9 adapters regression ===
+PASS: exported 12 SCT2 draft packs and 12 listening draft packs, ID/references and join tests; external interoperability UNKNOWN
+=== v0.9 sandhi checks ===
+PASS 17 deterministic sandhi unit scenarios + 1000 IDs + erhua/readings/never-invent-verified-surface checks.
+=== rebuild final ===
+=== JS syntax ===
+=== v1.0 runtime ===
+PASS v1.0 runtime: corrected flag and example; flashcard hides answer; tier2 all; grammar microdrills and focused hint; timer phases and no synthetic review; preserve conversation stage; Chinese reading prompts; export/import
+=== v1.0 existing regression ===
+PASS v1.0 regression: HSK4 cards, 94 grammar IDs, context packs, FSRS real review and export/import
+Passed 2000 entries + 1096 Hanzi + local review and restore
+PASS, all grammar and workplace items, 4 modes, 110 clips, 7 legacy checks, isolated progress
+=== FSRS ===
+PASS official UMD ts-fsrs 6.0.1/FSRS-7, retention=.90, 60 default, presets+custom, strict legacy+new backups, due preservation, actual compact logs, full imported revlog untouched, malformed rejected, both skills, cap+leech/release, exact due math
+=== legacy migration boot/quota ===
+PASS browser-style UMD + async classic boot, actual catalog+app initialization, old custom cap and due retained, record/save, simulated quota failure leaves prior persisted bytes intact with export warning
+=== git diff check ===
+=== scheduler and official bundle unchanged ===
+PASS all checks

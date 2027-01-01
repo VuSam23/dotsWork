@@ -1,0 +1,134 @@
+== historical v1.1 expansion (exact old checkout; current contract superseded intentionally) ==
+PASS 77 old+new packs, 1944 line/stage renders; 88 5-choice questions, all correct & wrong routes, 77 drafts after switching and rehydration; unchanged in-memory FSRS, 0 logs. Source IDs and legacy content identical.
+== historical v1.0 lesson regression (archived v1.0) ==
+PASS v1.0 runtime: corrected flag and example; flashcard hides answer; tier2 all; grammar microdrills and focused hint; timer phases and no synthetic review; preserve conversation stage; Chinese reading prompts; export/import
+== historical v0.9 and v0.3/v0.5 content/data/fixed scheduler (archived v0.9) ==
+Passed catalog, ambiguity, source mapping, examples and legacy-ID checks.
+HSK4 vocab 1000 Patch 457 AI ready original pending 96 VI examples 1000 HSK4 grammar 94
+{
+  "overview": "1.000 nghĩa Việt rà soát AI; 1.000 kiểm định mù; 94 bài ngữ pháp đối chiếu; 12 gói hội thoại.",
+  "total_words": 2000,
+  "hsk4_words": 1000,
+  "v07_meanings_newly_reviewed": 543,
+  "v07_hanviet_resolved": 24,
+  "v07_blind_checked": 1000,
+  "blind_semantic_match": 975,
+  "grammar_reviewed": 94,
+  "metadata_all": 1000,
+  "separable": {
+    "False": 948,
+    "None": 10,
+    "True": 42
+  },
+  "register": {
+    "spoken": 44,
+    "neutral": 844,
+    "workplace": 26,
+    "written": 86
+  },
+  "tone_source_nonnull": 999,
+  "tone_lexical_nonnull": 967,
+  "contexts": 12,
+  "context_lines": 96,
+  "context_coverage": [
+    {
+      "pack_id": "ctx_shipment_008",
+      "matched": 87,
+      "total": 88,
+      "coverage": 98.86
+    },
+    {
+      "pack_id": "ctx_clinic_008",
+      "matched": 90,
+      "total": 90,
+      "coverage": 100.0
+    },
+    {
+      "pack_id": "ctx_train_008",
+      "matched": 84,
+      "total": 86,
+      "coverage": 97.67
+    },
+    {
+      "pack_id": "ctx_rental_008",
+      "matched": 83,
+      "total": 85,
+      "coverage": 97.65
+    },
+    {
+      "pack_id": "ctx_online_008",
+      "matched": 97,
+      "total": 97,
+      "coverage": 100.0
+    },
+    {
+      "pack_id": "ctx_interview_008",
+      "matched": 96,
+      "total": 96,
+      "coverage": 100.0
+    },
+    {
+      "pack_id": "ctx_exam_008",
+      "matched": 91,
+      "total": 91,
+      "coverage": 100.0
+    },
+    {
+      "pack_id": "ctx_meal_008",
+      "matched": 108,
+      "total": 109,
+      "coverage": 99.08
+    },
+    {
+      "pack_id": "ctx_environment_008",
+      "matched": 87,
+      "total": 87,
+      "coverage": 100.0
+    },
+    {
+      "pack_id": "ctx_budget_008",
+      "matched": 91,
+      "total": 91,
+      "coverage": 100.0
+    },
+    {
+      "pack_id": "ctx_weekend_008",
+      "matched": 90,
+      "total": 91,
+      "coverage": 98.9
+    },
+    {
+      "pack_id": "ctx_deadline_008",
+      "matched": 87,
+      "total": 87,
+      "coverage": 100.0
+    }
+  ],
+  "hsk4_unique_dialogue_exposure": 179,
+  "needs_review_counts": {
+    "meaning_vi": 1,
+    "han_viet": 34,
+    "blind_examples": 25,
+    "separable": 10,
+    "tone_lexical": 33,
+    "tone_context": 53,
+    "grammar": 23,
+    "adapter_compatibility": 2
+  },
+  "native_reviewed_count": 0,
+  "adapter_compatibility": "unverified_target_importer",
+  "learner_data": "no synthetic logs; historical records preserved"
+}
+PASS: catalog, 1000 reviews, blind hash, tone/metadata, 94 grammar contrasts, 12 context coverage, no native review
+PASS: release limit across days
+PASS: intervals, early answers, 5 leech scenarios, separation, recovery, caps, day rollover, v0.2 migration, JSON round trips and 6 invalid inputs
+┌─────────┬──────┬──────┬───────┬─────────────┬─────────┬───────┬─────────┬──────┬─────────┬────────┬─────────┐
+│ (index) │ N    │ days │ pause │ alternating │ started │ count │ peakDue │ peak │ maxLate │ paused │ backlog │
+├─────────┼──────┼──────┼───────┼─────────────┼─────────┼───────┼─────────┼──────┼─────────┼────────┼─────────┤
+│ 0       │ 21   │ 30   │ true  │ false       │ 21      │ 236   │ 14      │ 17   │ 5       │ 5      │ 0       │
+│ 1       │ 21   │ 30   │ false │ true        │ 21      │ 252   │ 20      │ 24   │ 0       │ 42     │ 0       │
+│ 2       │ 100  │ 60   │ true  │ false       │ 100     │ 1235  │ 50      │ 35   │ 5       │ 16     │ 0       │
+│ 3       │ 1728 │ 365  │ true  │ false       │ 519     │ 11309 │ 50      │ 35   │ 5       │ 167    │ 5       │
+└─────────┴──────┴──────┴───────┴─────────────┴─────────┴───────┴─────────┴──────┴─────────┴────────┴─────────┘
+PASS browser-style UMD + async classic boot, actual catalog+app initialization, old custom cap and due retained, record/save, simulated quota failure leaves prior persisted bytes intact with export warning
+PASS all historical snapshot regressions; no user data touched.

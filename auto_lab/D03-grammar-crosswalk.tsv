@@ -1,0 +1,95 @@
+app_id	app_pattern	app_name_vi	official_printed_page	official_pdf_page	lookup_ids	relation	missing	duplicate	context_target_count	note_vi	native_reviewed
+g_hsk4_2025_p392_01	敢	Dám làm	392	395	245	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p392_02	各、各位、各种、任何、此	Chỉ định từng đối tượng	392	395	246	match_normalized_title	False	False	3	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p392_03	打、袋、棵、台、幅	Lượng từ chuyên dụng	392	395	247	renamed_or_abbreviated	False	False	0	Tên bỏ tiền tố phân loại lượng từ chuyên dụng; danh sách từ vẫn đủ.	false
+g_hsk4_2025_p392_04	脸、手、盒、屋子、桌子	Danh từ làm lượng từ	392	395	248	renamed_or_abbreviated	False	False	0	Tên bỏ tiền tố danh từ mượn làm lượng từ; danh sách từ vẫn đủ.	false
+g_hsk4_2025_p392_05	场、顿、趟	Lượng từ động tác	392	395	249	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p392_06	十分、更加、稍、稍微、尤其、多么	Phó từ mức độ	392	395	250	match_normalized_title	False	False	3	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p392_07	共、全、光、仅、仅仅、至少	Phó từ phạm vi	392	395	251	match_normalized_title	False	False	3	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p392_08	按时、从来、赶紧、赶快、已、忽然、将、将要、从、本来	Phó từ thời gian	392	395	252	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p392_09	重新、往往、偶尔、再次、老	Phó từ tần suất	392	395	253	match_normalized_title	False	False	1	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p392_10	故意、互相、相互	Phó từ cách thức	392	395	254	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p392_11	却	Trái với kỳ vọng	392	395	255	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p392_12	也许、恐怕	Phỏng đoán	392	395	256	match_normalized_title	False	False	1	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p392_13	才、就、并、还、竟然、究竟、正好、到底、难道、千万、确实、只好、差（一）点儿	Sắc thái và thái độ người nói	392	395	257	renamed_or_abbreviated	False	False	5	Tên bỏ chỉ số nghĩa 才4/就5/并1/还4. Không coi các nghĩa khác của cùng chữ là tương đương. Rà từng tiểu nghĩa khi biên soạn luyện tập.	false
+g_hsk4_2025_p392_14	自、当、由、随着、等	Giới từ dẫn thời gian hoặc nơi chốn	392	395	258	renamed_or_abbreviated	False	False	1	Tên bỏ chỉ số nghĩa 由1 và 等1; cần phân biệt với 由2/等2 ở các thẻ khác.	false
+g_hsk4_2025_p392_15	将、由、叫、让	Giới từ dẫn đối tượng, tác nhân	392	395	259	renamed_or_abbreviated	False	False	1	Tên bỏ chỉ số 由2 (tác nhân), khác 由1 ở thẻ thời gian/địa điểm.	false
+g_hsk4_2025_p392_16	由于	Giới từ chỉ nguyên nhân	392	395	260	renamed_or_abbreviated	False	False	1	Tên bỏ chỉ số 由于1 (giới từ); phân biệt 由于2 trong liên từ.	false
+g_hsk4_2025_p392_17	对于、与	Giới từ dẫn đối tượng	392	395	261	renamed_or_abbreviated	False	False	2	Tên bỏ chỉ số 与1 (giới từ), khác 与2 liên từ.	false
+g_hsk4_2025_p392_18	作为、按、按照	Giới từ vai trò và căn cứ	392	395	262	match_normalized_title	False	False	1	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p392_19	并、而、与	Liên từ nối từ/cụm	392	395	263	renamed_or_abbreviated	False	False	0	Tên bỏ chỉ số 并2/而1/与2; chức năng nối từ/cụm từ khác 264 và phó từ 并1.	false
+g_hsk4_2025_p392_20	此外、而、既然、甚至、不过、并且、不光、不仅、另外、要是、因此、由于、加上	Liên từ nối mệnh đề hoặc câu	392	395	264,265	merged_two_lookup_rows	False	False	1	Hai hàng 264 và 265 chung một thẻ có 13 liên từ; không thiếu hàng. Chưa khẳng định từng từ đã được luyện đủ. Nếu chia sau, giữ ID cũ và tiến độ; chỉ đề xuất dữ liệu, không sửa runtime.	false
+g_hsk4_2025_p392_21	等、者、之、就是	Trợ từ khác	392	395	266	renamed_or_abbreviated	False	False	2	Tên bỏ chỉ số 等2; khác 等1 ở giới từ.	false
+g_hsk4_2025_p392_22	啊、嗯	Thán từ	392	395	267	match_normalized_title	False	False	1	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p392_23	数词 + 形容词 + 量词	Số + tính từ + lượng từ	392	395	268	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p392_24	一A一B	Thành ngữ song song 一A一B	392	395	269	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p392_25	无A无B	Thành ngữ song song 无A无B	392	395	270	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p392_26	有A有B	Thành ngữ song song 有A有B	392	395	271	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p392_27	来得及/来不及	Kịp/không kịp	392	395	272	match_normalized_title	False	False	1	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p392_28	有的是	Có rất nhiều	392	395	273	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p392_29	说不定	Biết đâu	392	395	274	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p392_30	不怎么	Không...lắm	392	395	275	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p392_31	就是说/这就是说	Nói cách khác	392	395	276	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p393_01	一 + 量词 + 比 + 一 + 量词	Mỗi lúc một hơn	393	396	277	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p393_02	在……方面	Về phương diện	393	396	278	match_normalized_title	False	False	1	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p393_03	够……的	Khá là, thật là	393	396	279	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p393_04	拿……来说	Lấy...mà nói	393	396	280	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p393_05	再也不/没……	Không còn bao giờ	393	396	281	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p393_06	怎么都/也 + 不/没……	Thế nào cũng không	393	396	282	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p393_07	为了……而……	Vì mục đích mà	393	396	283	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p393_08	动词 + 一X是一X	Làm đến đâu tính đến đó	393	396	284	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p393_09	（没）有什么（好）X的	Có gì đáng... đâu	393	396	285	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p393_10	X是X，Y是Y	Việc nào ra việc ấy	393	396	286	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p393_11	X也得X，不X也得X	Dù muốn hay không vẫn phải	393	396	287	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p393_12	X就是了	Cứ...là được	393	396	288	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p393_13	还X呢	Vậy mà còn...	393	396	289	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p393_14	你X你的吧	Bạn cứ việc...	393	396	290	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p393_15	让/叫你X你就X	Bảo làm gì thì làm vậy	393	396	291	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p393_16	说什么/怎么（着）也得X	Dù thế nào cũng phải	393	396	292	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p393_17	X就X（点儿）吧	...thì cứ...một chút vậy	393	396	293	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p393_18	X是X	Đúng là...	393	396	294	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p393_19	形容词/心理动词 + 死了/厉害	Bổ ngữ mức độ mạnh	393	396	295	match_normalized_title	False	False	1	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p393_20	动词 + 得/不 + 了	Có thể/không thể làm được	393	396	296	match_normalized_title	False	False	1	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p393_21	难道……吗？	Chẳng lẽ...sao?	393	396	297	match_normalized_title	False	False	1	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p393_22	由疑问代词构成的反问句	Phản vấn bằng đại từ nghi vấn	393	396	298	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p393_23	把 + O + V（+一/了）+ V	Câu 把 với động từ lặp	393	396	299	renamed_or_abbreviated	False	False	0	Tên viết tắt O/V, bỏ S; công thức thẻ có chủ ngữ.	false
+g_hsk4_2025_p393_24	把 + O + V + 了	Câu 把 kết thúc bằng 了	393	396	300	renamed_or_abbreviated	False	False	0	Tên viết tắt O/V, bỏ S; công thức thẻ có chủ ngữ.	false
+g_hsk4_2025_p393_25	把 + O + V + 动量/时量补语	Câu 把 với bổ ngữ số lần/thời lượng	393	396	301	renamed_or_abbreviated	False	False	0	Tên viết tắt O/V, gộp chữ 补语; kiểm hai loại bổ ngữ khi ra bài.	false
+g_hsk4_2025_p393_26	把 + O + 状语 + V	Câu 把 có trạng ngữ	393	396	302	renamed_or_abbreviated	False	False	0	Tên viết tắt O/V, bỏ S; công thức thẻ có chủ ngữ.	false
+g_hsk4_2025_p393_27	叫/让 + 宾语 + V	Câu bị động với 叫/让	393	396	303	renamed_or_abbreviated	False	False	0	Tên rút gọn, công thức có S và thành phần bổ sung. Đây là bị động 叫/让 (không phải mọi câu sai khiến).	false
+g_hsk4_2025_p393_28	表扬/批评 + 人 + V + O	Kiêm ngữ chỉ khen, chê	393	396	304	renamed_or_abbreviated	False	False	0	Tên rút gọn quan hệ tân ngữ/VP; cần giáo viên xác nhận cách giảng kiêm ngữ và tân ngữ nội dung; tránh khóa cứng phân tích.	false
+g_hsk4_2025_p393_29	收/选 + 人 + 做/当/为 + 身份	Kiêm ngữ chỉ nhận hoặc bầu chọn	393	396	305	renamed_or_abbreviated	False	False	0	Tên rút gọn dùng người/vai trò thay ký hiệu hai tân ngữ; chức năng nhận/chọn vai trò tương ứng.	false
+g_hsk4_2025_p393_30	使/让 + 人称代词 + VP	Kiêm ngữ gây khiến	393	396	306	renamed_or_abbreviated	False	False	0	Tên rút gọn VP và bỏ S; công thức thể hiện quan hệ sai khiến.	false
+g_hsk4_2025_p394_01	A不如B（+形容词）	A không bằng B	394	397	307	match_normalized_title	False	False	1	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_02	跟……相比	So với...	394	397	308	match_normalized_title	False	False	2	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_03	双重否定	Phủ định kép nhấn mạnh	394	397	309	renamed_or_abbreviated	False	False	0	Tên rút gọn bỏ mục đích nhấn mạnh; công thức có phủ định kép, không đồng nhất mọi hai chữ 不.	false
+g_hsk4_2025_p394_04	不是……，而是……	Không phải...mà là...	394	397	310	match_normalized_title	False	False	2	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_05	既……，又/也……	Vừa...vừa...	394	397	311	match_normalized_title	False	False	3	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_06	一方面……，另一方面……	Một mặt...mặt khác...	394	397	312	match_normalized_title	False	False	2	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_07	首先……，其次……	Thứ nhất...thứ hai...	394	397	313	match_normalized_title	False	False	2	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_08	首先……，然后……	Trước hết...sau đó...	394	397	314	match_normalized_title	False	False	1	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_09	……，于是……	Thế là...	394	397	315	match_normalized_title	False	False	2	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_10	……，甚至……	Thậm chí...	394	397	316	match_normalized_title	False	False	1	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_11	不仅/不光……，还/而且……	Không chỉ...mà còn...	394	397	317	match_normalized_title	False	False	4	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_12	……，并且……	Và hơn nữa...	394	397	318	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_13	连……也/都……，……更……	Ngay cả...thì càng...	394	397	319	match_normalized_title	False	False	2	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_14	不是……，就是……	Hoặc...hoặc...	394	397	320	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_15	尽管……，但是/可是……	Mặc dù...nhưng...	394	397	321	match_normalized_title	False	False	4	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_16	……，然而……	Tuy nhiên...	394	397	322	match_normalized_title	False	False	2	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_17	……，不过……	Nhưng, có điều...	394	397	323	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_18	X是X，就是/不过……	Đúng là...chỉ có điều...	394	397	324	renamed_or_abbreviated	False	False	2	Tên bỏ dấu lược đầu; cấu trúc vẫn cùng mẫu nhượng bộ/chuyển ý.	false
+g_hsk4_2025_p394_19	……，否则……	Nếu không thì...	394	397	325	match_normalized_title	False	False	2	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_20	要是……，就……	Nếu...thì...	394	397	326	match_normalized_title	False	False	3	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_21	要是……，（就）……，否则……	Nếu...thì..., nếu không...	394	397	327	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_22	不管……，都/也……	Bất kể...vẫn...	394	397	328	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_23	无论……，都/也……	Dù...đều...	394	397	329	match_normalized_title	False	False	2	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_24	既然……，就……	Đã...thì...	394	397	330	match_normalized_title	False	False	2	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_25	（由于）……，因此……	Do...cho nên...	394	397	331	match_normalized_title	False	False	1	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_26	……，好……	...để tiện...	394	397	332	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_27	就是……，也……	Dù có...cũng...	394	397	334	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_28	无标记紧缩复句	Câu ghép rút gọn không liên từ	394	397	335	renamed_or_abbreviated	False	False	0	Tên thêm loại câu ghép rút gọn; không thiếu mẫu không dấu hiệu.	false
+g_hsk4_2025_p394_29	不……也……	Không...cũng...	394	397	336	match_normalized_title	False	False	0	Khớp tên sau chuẩn hóa khoảng trắng/dấu câu; không phải xác nhận chất lượng bài tập.	false
+g_hsk4_2025_p394_30	数词 + 来 + 量词	Số lượng xấp xỉ với 来	394	397	337	renamed_or_abbreviated	False	False	0	Tên rút gọn bỏ tiền tố phân loại số xấp xỉ; công thức giữ đúng số + 来 + lượng từ.	false
+g_hsk4_2025_p394_31	大约、左右、前后	Diễn đạt xấp xỉ	394	397	338	renamed_or_abbreviated	False	False	1	Tên chỉ nêu ba biểu thức, công thức phân biệt vị trí và thời điểm xấp xỉ.	false
+g_hsk4_2025_p394_32	小数、分数、百分数、倍数	Thập phân, phân số, phần trăm, bội số	394	397	339	renamed_or_abbreviated	False	False	1	Tên rút gọn bỏ hậu tố “cách biểu thị”; công thức chứa bốn loại số.	false
+g_jishi_ye_01	即使……也……	cho dù… vẫn…	394	397	333	match_normalized_title	False	False	1	ID cũ được giữ; dấu phẩy trong tên nguồn không đổi cấu trúc.	false

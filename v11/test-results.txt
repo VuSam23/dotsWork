@@ -1,0 +1,145 @@
+=== original data checks ===
+Passed catalog, ambiguity, source mapping, examples and legacy-ID checks.
+HSK4 vocab 1000 Patch 457 AI ready original pending 96 VI examples 1000 HSK4 grammar 94
+{
+  "overview": "1.000 nghĩa Việt rà soát AI; 1.000 kiểm định mù; 94 bài ngữ pháp đối chiếu; 12 gói hội thoại.",
+  "total_words": 2000,
+  "hsk4_words": 1000,
+  "v07_meanings_newly_reviewed": 543,
+  "v07_hanviet_resolved": 24,
+  "v07_blind_checked": 1000,
+  "blind_semantic_match": 975,
+  "grammar_reviewed": 94,
+  "metadata_all": 1000,
+  "separable": {
+    "False": 948,
+    "None": 10,
+    "True": 42
+  },
+  "register": {
+    "spoken": 44,
+    "neutral": 844,
+    "workplace": 26,
+    "written": 86
+  },
+  "tone_source_nonnull": 999,
+  "tone_lexical_nonnull": 967,
+  "contexts": 12,
+  "context_lines": 96,
+  "context_coverage": [
+    {
+      "pack_id": "ctx_shipment_008",
+      "matched": 87,
+      "total": 88,
+      "coverage": 98.86
+    },
+    {
+      "pack_id": "ctx_clinic_008",
+      "matched": 90,
+      "total": 90,
+      "coverage": 100.0
+    },
+    {
+      "pack_id": "ctx_train_008",
+      "matched": 84,
+      "total": 86,
+      "coverage": 97.67
+    },
+    {
+      "pack_id": "ctx_rental_008",
+      "matched": 83,
+      "total": 85,
+      "coverage": 97.65
+    },
+    {
+      "pack_id": "ctx_online_008",
+      "matched": 97,
+      "total": 97,
+      "coverage": 100.0
+    },
+    {
+      "pack_id": "ctx_interview_008",
+      "matched": 96,
+      "total": 96,
+      "coverage": 100.0
+    },
+    {
+      "pack_id": "ctx_exam_008",
+      "matched": 91,
+      "total": 91,
+      "coverage": 100.0
+    },
+    {
+      "pack_id": "ctx_meal_008",
+      "matched": 108,
+      "total": 109,
+      "coverage": 99.08
+    },
+    {
+      "pack_id": "ctx_environment_008",
+      "matched": 87,
+      "total": 87,
+      "coverage": 100.0
+    },
+    {
+      "pack_id": "ctx_budget_008",
+      "matched": 91,
+      "total": 91,
+      "coverage": 100.0
+    },
+    {
+      "pack_id": "ctx_weekend_008",
+      "matched": 90,
+      "total": 91,
+      "coverage": 98.9
+    },
+    {
+      "pack_id": "ctx_deadline_008",
+      "matched": 87,
+      "total": 87,
+      "coverage": 100.0
+    }
+  ],
+  "hsk4_unique_dialogue_exposure": 179,
+  "needs_review_counts": {
+    "meaning_vi": 1,
+    "han_viet": 34,
+    "blind_examples": 25,
+    "separable": 10,
+    "tone_lexical": 33,
+    "tone_context": 53,
+    "grammar": 23,
+    "adapter_compatibility": 2
+  },
+  "native_reviewed_count": 0,
+  "adapter_compatibility": "unverified_target_importer",
+  "learner_data": "no synthetic logs; historical records preserved"
+}
+PASS: catalog, 1000 reviews, blind hash, tone/metadata, 94 grammar contrasts, 12 context coverage, no native review
+PASS 17 deterministic sandhi unit scenarios + 1000 IDs + erhua/readings/never-invent-verified-surface checks.
+=== original scheduler and bundle comparison ===
+PASS: release limit across days
+PASS: intervals, early answers, 5 leech scenarios, separation, recovery, caps, day rollover, v0.2 migration, JSON round trips and 6 invalid inputs
+┌─────────┬──────┬──────┬───────┬─────────────┬─────────┬───────┬─────────┬──────┬─────────┬────────┬─────────┐
+│ (index) │ N    │ days │ pause │ alternating │ started │ count │ peakDue │ peak │ maxLate │ paused │ backlog │
+├─────────┼──────┼──────┼───────┼─────────────┼─────────┼───────┼─────────┼──────┼─────────┼────────┼─────────┤
+│ 0       │ 21   │ 30   │ true  │ false       │ 21      │ 236   │ 14      │ 17   │ 5       │ 5      │ 0       │
+│ 1       │ 21   │ 30   │ false │ true        │ 21      │ 252   │ 20      │ 24   │ 0       │ 42     │ 0       │
+│ 2       │ 100  │ 60   │ true  │ false       │ 100     │ 1235  │ 50      │ 35   │ 5       │ 16     │ 0       │
+│ 3       │ 1728 │ 365  │ true  │ false       │ 519     │ 11309 │ 50      │ 35   │ 5       │ 167    │ 5       │
+└─────────┴──────┴──────┴───────┴─────────────┴─────────┴───────┴─────────┴──────┴─────────┴────────┴─────────┘
+PASS official UMD ts-fsrs 6.0.1/FSRS-7, retention=.90, 60 default, presets+custom, strict legacy+new backups, due preservation, actual compact logs, full imported revlog untouched, malformed rejected, both skills, cap+leech/release, exact due math
+=== v1.1 regression ===
+PASS browser-style UMD + async classic boot, actual catalog+app initialization, old custom cap and due retained, record/save, simulated quota failure leaves prior persisted bytes intact with export warning
+PASS v1.0 regression: HSK4 cards, 94 grammar IDs, context packs, FSRS real review and export/import
+Passed 2000 entries + 1096 Hanzi + local review and restore
+PASS, all grammar and workplace items, 4 modes, 110 clips, 7 legacy checks, isolated progress
+PASS grammar v1.1: 3 mother IDs; 15 micro units; 38 unique focused listening/production pairs; exact focus rotation both modes; correct 从 slots and 来得及 formula; old mother records preserved; self-grades independent and duplicate-protected; mother successful grade hook does not create extra FSRS logs; micro progress roundtrip
+PASS: all 22 actual card audio routes, both 重 contexts, 32 distinct tone labels, 13 integrated example corrections, fee note, source/IDs preserved, no real records.
+PASS: 2,000 preserved IDs; 22 contextual TTS routes; 32 unresolved lexical labels separated; 13 corrected example records; 12 VN translation flags revised as overlays; fee note; idempotence and provenance.
+=== existing v1.0 source test against exact v1.0 snapshot ===
+PASS v1.0 runtime: corrected flag and example; flashcard hides answer; tier2 all; grammar microdrills and focused hint; timer phases and no synthetic review; preserve conversation stage; Chinese reading prompts; export/import
+=== v1.1 session and drill test ===
+PASS 30 authenticated-by-test days: 60 distinct introduced, both skills, no logs before grade. 30 view-only days: 60 distinct seen, zero records/logs. Timer 27:10 including 2:10 overrun; 1m paused excluded. All 33 drafts persisted; 46 probes {"correct":27,"incorrect":9,"review":3,"variant":7}, exact feedback and alternatives.
+=== syntax / diff ===
+PASS final gate

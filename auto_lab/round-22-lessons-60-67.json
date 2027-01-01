@@ -1,0 +1,1900 @@
+{
+  "schema": "hanzi-lab-content-proposals-v1",
+  "round": 22,
+  "base_commit": "f54ffef1afae31738dceef72174c6c488894f835",
+  "scope": {
+    "first": 60,
+    "last": 67
+  },
+  "native_reviewed": false,
+  "status": "proposal_only_not_applied",
+  "lessons": [
+    {
+      "lesson": 60,
+      "pack_id": "ctx_x_film_radio_011",
+      "topic": "Giải trí: phim truyền hình và chương trình phát thanh",
+      "grammar_id": "g_hsk4_2025_p394_04",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 142,
+        "dialogue_lines": 6,
+        "hsk4_ids": 22,
+        "passage": "P1 l03 câu Trung và MP3 đã do Codex/chủ xử lý, không chạm hoặc tạo thêm đề xuất cho dòng này. l04 男演员 là nam diễn viên, không phải nhân vật chính; VI cần sửa và đồng bộ rewrite khi Codex gộp.",
+        "reading_questions": 2,
+        "reading": "Q1 nhiễu cùng kỳ vọng ban đầu thay vì phán xét diễn viên/đối tượng. Q2 khóa 人物对家人的感情 hợp ý kể chuyện nhưng l04 dùng 男演员/他们, cần phân biệt diễn viên và nhân vật; giữ khóa, ghi chú duyệt, không sửa nguồn.",
+        "listening": "Nhiễu cùng câu và phân biệt dữ kiện nguồn.",
+        "cloze": "Gợi nghĩa khôi phục từ nguồn; ví dụ khác không phải khóa.",
+        "reorder": "5 cụm → 6 cụm; giữ mẫu.",
+        "writing": "Đầu ra cụ thể theo ngữ pháp, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_film_radio_011_l02",
+            "zh": "我本来以为会很无聊，没有想到其中有很多感人的故事。",
+            "vi": "Tôi vốn nghĩ sẽ rất tẻ nhạt, không ngờ trong đó có nhiều câu chuyện cảm động."
+          },
+          "after": {
+            "line_id": "ctx_x_film_radio_011_l02",
+            "options_vi": [
+              "Tôi vốn nghĩ phim sẽ có nhiều câu chuyện cảm động, không ngờ lại rất tẻ nhạt.",
+              "Tôi vốn nghĩ sẽ rất tẻ nhạt, không ngờ trong đó có nhiều câu chuyện cảm động.",
+              "Tôi vốn nghĩ phim sẽ rất tẻ nhạt, không ngờ trong đó có nhiều câu chuyện buồn cười."
+            ],
+            "correct_index": 1,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "本来以为…无聊，没有想到…感人: hai ý bị đảo.",
+              "1": "Khớp nguồn.",
+              "2": "感人的故事 là câu chuyện cảm động, không phải buồn cười."
+            }
+          },
+          "reason_vi": "Nhiễu sát câu nguồn để phân biệt chi tiết nghe.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_film_radio_011_l02"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_film_radio_011_l01",
+            "target_id": "v_hsk25_1160",
+            "zh": "昨天晚上我看了一部电视剧，内容是一个普通家庭的生活。",
+            "answer": "电视剧",
+            "cloze_zh": "昨天晚上我看了一部 ___ ，内容是一个普通家庭的生活。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: phim truyền hình nhiều tập hoặc bộ phim chiếu trên truyền hình). Từ khác có thể phù hợp ngữ pháp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1160",
+            "answer": "电视剧",
+            "possible_other_fill_example": "连续剧",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Phân biệt phục hồi từ đích với mọi câu đúng.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_film_radio_011_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p394_04",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 不是……，而是……. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "是那些男演员",
+              "是他们对家人",
+              "我喜欢的不",
+              "有多帅而",
+              "的感情"
+            ],
+            "answer_zh": "我喜欢的不是那些男演员有多帅，而是他们对家人的感情。",
+            "answer_vi": "Điều tôi thích không phải các nhân vật chính đẹp trai thế nào, mà là tình cảm của họ với gia đình."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p394_04",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 不是……，而是……. Có thể thêm dấu câu. 不是/而是 phân biệt điều không phải nguyên nhân yêu thích và tình cảm gia đình; giữ mẫu nguồn.",
+            "chunks_zh": [
+              "不是",
+              "有多帅",
+              "他们对家人的感情",
+              "我喜欢的",
+              "那些男演员",
+              "而是"
+            ],
+            "answer_zh": "我喜欢的不是那些男演员有多帅，而是他们对家人的感情。",
+            "answer_vi": "Điều tôi thích không phải các nhân vật chính đẹp trai thế nào, mà là tình cảm của họ với gia đình."
+          },
+          "reason_vi": "Tách theo ranh giới cú pháp để thật sự luyện mẫu câu, giữ nguyên đáp án.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_04",
+            "answer_order_indices": [
+              3,
+              0,
+              4,
+              1,
+              5,
+              2
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Giải trí: phim truyền hình và chương trình phát thanh",
+            "example_vocab_ids": [
+              "v_hsk25_1050",
+              "v_hsk25_1160",
+              "v_hsk25_1529",
+              "v_hsk25_1562"
+            ],
+            "grammar_id": "g_hsk4_2025_p394_04",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu nhận xét một bộ phim: kỳ vọng ban đầu, điều bất ngờ, điều bạn đánh giá cao; dùng 不是…而是…, ít nhất hai từ gợi ý.",
+            "grammar_id": "g_hsk4_2025_p394_04",
+            "suggested_vocab_ids": [
+              "v_hsk25_1050",
+              "v_hsk25_1160",
+              "v_hsk25_1529",
+              "v_hsk25_1562"
+            ],
+            "self_check_vi": [
+              "3–5 câu liên kết đúng tình huống",
+              "Ít nhất hai từ đích đúng nghĩa",
+              "Ngữ pháp đúng chức năng và quan hệ",
+              "Tự đối chiếu trật tự chữ và ý; không tự chấm điểm"
+            ]
+          },
+          "reason_vi": "Đầu ra có ngữ pháp cụ thể, tình huống thực tế hư cấu, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_04"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[0]",
+          "before": {
+            "question_zh": "说话人原来对电视剧有什么看法？",
+            "question_vi": "Ban đầu người kể nghĩ gì về phim?",
+            "options_zh": [
+              "不适合任何人",
+              "演员都不认真",
+              "只适合孩子",
+              "可能很无聊",
+              "一定特别感人"
+            ],
+            "options_vi": [
+              "Không hợp bất kỳ ai",
+              "Diễn viên đều không nghiêm túc",
+              "Chỉ hợp trẻ con",
+              "Có thể rất tẻ nhạt",
+              "Chắc chắn cảm động"
+            ],
+            "answer_index": 3,
+            "explanation_vi": "Dòng 2 nói vốn tưởng vô聊."
+          },
+          "after": {
+            "question_zh": "说话人原来对电视剧有什么看法？",
+            "question_vi": "Ban đầu người kể nghĩ gì về phim?",
+            "options_zh": [
+              "可能很有趣",
+              "可能太复杂",
+              "觉得很浪漫",
+              "可能很无聊",
+              "一定很感人"
+            ],
+            "options_vi": [
+              "Có thể rất thú vị",
+              "Có thể quá phức tạp",
+              "Thấy rất lãng mạn",
+              "Có thể rất tẻ nhạt",
+              "Chắc chắn rất cảm động"
+            ],
+            "answer_index": 3,
+            "explanation_vi": "Dòng 2 nói vốn tưởng vô聊."
+          },
+          "reason_vi": "Nhiễu cùng dữ kiện và bối cảnh; giữ nguyên khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": true
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[1]",
+          "before": {
+            "question_zh": "说话人最喜欢电视剧的哪一点？",
+            "question_vi": "Người kể thích điều gì nhất ở phim?",
+            "options_zh": [
+              "演员长得帅",
+              "节目的网址",
+              "人物对家人的感情",
+              "电视剧的广告",
+              "每天播放的时间"
+            ],
+            "options_vi": [
+              "Diễn viên đẹp trai",
+              "Địa chỉ web",
+              "Tình cảm nhân vật dành cho gia đình",
+              "Quảng cáo phim",
+              "Giờ chiếu"
+            ],
+            "answer_index": 2,
+            "explanation_vi": "Dòng 4 dùng 不是…而是… phân biệt đúng điều người kể thích."
+          },
+          "after": {
+            "question_zh": "说话人最喜欢电视剧的哪一点？",
+            "question_vi": "Người kể thích điều gì nhất ở phim?",
+            "options_zh": [
+              "那些演员长得很帅",
+              "故事的结局很有趣",
+              "人物对家人的感情",
+              "人物之间的友谊",
+              "普通家庭的生活方式"
+            ],
+            "options_vi": [
+              "Những diễn viên rất đẹp trai",
+              "Kết thúc chuyện rất thú vị",
+              "Tình cảm nhân vật dành cho gia đình",
+              "Tình bạn giữa các nhân vật",
+              "Cách sống của gia đình bình thường"
+            ],
+            "answer_index": 2,
+            "explanation_vi": "Dòng 4 dùng 不是…而是… phân biệt đúng điều người kể thích."
+          },
+          "reason_vi": "Nhiễu cùng dữ kiện và bối cảnh; giữ nguyên khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": false
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "items[3].vi",
+          "before": "Điều tôi thích không phải các nhân vật chính đẹp trai thế nào, mà là tình cảm của họ với gia đình.",
+          "after": "Điều tôi thích không phải là các nam diễn viên đẹp trai đến mức nào, mà là tình cảm của họ với gia đình.",
+          "reason_vi": "男演员 là nam diễn viên, không phải nhân vật chính. Khi gộp rà rewrite.answer_vi, ngữ cảnh chỉ ý nhân vật do diễn viên thủ vai; không đổi l03 P1.",
+          "severity": "P0",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_film_radio_011_l04"
+            ],
+            "zh_original": "我喜欢的不是那些男演员有多帅，而是他们对家人的感情。"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 61,
+      "pack_id": "ctx_x_haircut_011",
+      "topic": "Dịch vụ: cắt tóc và góp ý lịch sự",
+      "grammar_id": "g_hsk4_2025_p392_13",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 132,
+        "dialogue_lines": 6,
+        "hsk4_ids": 13,
+        "passage": "l04 正好 không mang nghĩa bắt buộc lịch chung; l05 缺点 là điểm chưa ổn, không suy diễn tình trạng hỏng tóc. Không cần trau chuốt câu nguồn.",
+        "reading_questions": 2,
+        "reading": "Q1 nhiễu vẫn gần tình huống, giữ. Q2 khóa dài nhất, bốn distractor có hành động phi thực tế như khách tự cắt hoặc nhân viên rời tiệm.",
+        "listening": "Nhiễu cùng câu và phân biệt dữ kiện nguồn.",
+        "cloze": "Gợi nghĩa khôi phục từ nguồn; ví dụ khác không phải khóa.",
+        "reorder": "5 cụm → 7 cụm; giữ mẫu.",
+        "writing": "Đầu ra cụ thể theo ngữ pháp, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_haircut_011_l03",
+            "zh": "我说头发不用太短，只想改一点儿样子，方便日常工作。",
+            "vi": "Tôi nói tóc không cần quá ngắn, chỉ muốn đổi kiểu một chút cho tiện đi làm."
+          },
+          "after": {
+            "line_id": "ctx_x_haircut_011_l03",
+            "options_vi": [
+              "Tôi nói muốn cắt tóc thật ngắn, thay đổi hoàn toàn kiểu tóc cho tiện đi làm.",
+              "Tôi nói tóc không cần quá ngắn, chỉ muốn đổi kiểu một chút để tiện đi chơi cuối tuần.",
+              "Tôi nói tóc không cần quá ngắn, chỉ muốn đổi kiểu một chút cho tiện đi làm."
+            ],
+            "correct_index": 2,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "不用太短、只想改一点儿 khác cắt thật ngắn/đổi hoàn toàn.",
+              "1": "方便日常工作 là tiện công việc thường ngày, không nói đi chơi cuối tuần.",
+              "2": "Khớp nguồn."
+            }
+          },
+          "reason_vi": "Nhiễu sát câu nguồn để phân biệt chi tiết nghe.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_haircut_011_l03"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_haircut_011_l01",
+            "target_id": "v_hsk25_1460",
+            "zh": "我想理发，就进了一家新开的店，店里有男性和女性顾客。",
+            "answer": "理发",
+            "cloze_zh": "我想 ___ ，就进了一家新开的店，店里有男性和女性顾客。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: cắt tóc). Từ khác có thể phù hợp ngữ pháp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1460",
+            "answer": "理发",
+            "possible_other_fill_example": "剪头发",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Phân biệt phục hồi từ đích với mọi câu đúng.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_haircut_011_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p392_13",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 才、就、并、还、竟然、究竟、正好、到底、难道、千万、确实、只好、差（一）点儿. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "正好要去",
+              "请她细心",
+              "理发以后我",
+              "见客户所以",
+              "一点儿"
+            ],
+            "answer_zh": "理发以后我正好要去见客户，所以请她细心一点儿。",
+            "answer_vi": "Sau cắt tóc tôi vừa hay phải gặp khách nên nhờ cô tỉ mỉ một chút."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p392_13",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 才、就、并、还、竟然、究竟、正好、到底、难道、千万、确实、只好、差（一）点儿. Có thể thêm dấu câu. 正好 chỉ sự trùng hợp về lịch, 所以 nối lý do và yêu cầu.",
+            "chunks_zh": [
+              "我",
+              "要去见客户",
+              "请她",
+              "理发以后",
+              "正好",
+              "所以",
+              "细心一点儿"
+            ],
+            "answer_zh": "理发以后我正好要去见客户，所以请她细心一点儿。",
+            "answer_vi": "Sau cắt tóc tôi vừa hay phải gặp khách nên nhờ cô tỉ mỉ một chút."
+          },
+          "reason_vi": "Tách theo ranh giới cú pháp để thật sự luyện mẫu câu, giữ nguyên đáp án.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_13",
+            "answer_order_indices": [
+              3,
+              0,
+              4,
+              1,
+              5,
+              2,
+              6
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Dịch vụ: cắt tóc và góp ý lịch sự",
+            "example_vocab_ids": [
+              "v_hsk25_1460",
+              "v_hsk25_1527",
+              "v_hsk25_1539",
+              "v_hsk25_1266"
+            ],
+            "grammar_id": "g_hsk4_2025_p392_13",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu trao đổi khi cắt tóc: kiểu muốn, mức độ thay đổi, lý do và góp ý sau khi cắt. Dùng 正好 và 所以, ít nhất hai từ gợi ý.",
+            "grammar_id": "g_hsk4_2025_p392_13",
+            "suggested_vocab_ids": [
+              "v_hsk25_1460",
+              "v_hsk25_1527",
+              "v_hsk25_1539",
+              "v_hsk25_1266"
+            ],
+            "self_check_vi": [
+              "3–5 câu liên kết đúng tình huống",
+              "Ít nhất hai từ đích đúng nghĩa",
+              "Ngữ pháp đúng chức năng và quan hệ",
+              "Tự đối chiếu trật tự chữ và ý; không tự chấm điểm"
+            ]
+          },
+          "reason_vi": "Đầu ra có ngữ pháp cụ thể, tình huống thực tế hư cấu, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_13"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[1]",
+          "before": {
+            "question_zh": "店员最后是怎么做的？",
+            "question_vi": "Cuối cùng nhân viên đã làm gì?",
+            "options_zh": [
+              "让顾客自行理发",
+              "根据意见再次修改头发",
+              "拒绝继续理发",
+              "换了一张图片",
+              "马上离开商店"
+            ],
+            "options_vi": [
+              "Bảo khách tự cắt",
+              "Sửa lại tóc theo ý kiến",
+              "Từ chối cắt tiếp",
+              "Đổi ảnh",
+              "Rời tiệm ngay"
+            ],
+            "answer_index": 1,
+            "explanation_vi": "Dòng 5–6 cho biết người kể chỉ vị trí, cô sửa thêm và khách hài lòng."
+          },
+          "after": {
+            "question_zh": "店员最后是怎么做的？",
+            "question_vi": "Cuối cùng nhân viên đã làm gì?",
+            "options_zh": [
+              "按照图片换成很短的发型",
+              "根据意见再次修改头发",
+              "请顾客再选择一种发型",
+              "按照原来的样子继续理发",
+              "根据意见换了一张图片"
+            ],
+            "options_vi": [
+              "Đổi sang kiểu tóc rất ngắn theo ảnh",
+              "Sửa lại tóc theo ý kiến",
+              "Yêu cầu khách chọn lại một kiểu tóc",
+              "Tiếp tục cắt theo kiểu ban đầu",
+              "Đổi một tấm hình khác theo ý kiến"
+            ],
+            "answer_index": 1,
+            "explanation_vi": "Dòng 5–6 cho biết người kể chỉ vị trí, cô sửa thêm và khách hài lòng."
+          },
+          "reason_vi": "Nhiễu cùng dữ kiện và bối cảnh; giữ nguyên khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": false
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 62,
+      "pack_id": "ctx_x_legal_advice_011",
+      "topic": "Công việc: trao đổi hợp đồng và pháp luật",
+      "grammar_id": "g_hsk4_2025_p392_17",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 138,
+        "dialogue_lines": 6,
+        "hsk4_ids": 23,
+        "passage": "l05 不一定正确 chỉ chưa chắc đúng, không khẳng định sai. Tình huống hư cấu, không coi là hướng dẫn pháp luật. l06 交流 = trao đổi, không ngụ ý đã giải quyết tranh chấp.",
+        "reading_questions": 2,
+        "reading": "Q1 các lý do liên quan hợp đồng, giữ. Q2 việc 'đọc hợp đồng' là hành động cùng nhau ở l04, không trích nguyên lời khuyên; giữ khóa, phân biệt diễn giải với lời trực tiếp.",
+        "listening": "Nhiễu cùng câu và phân biệt dữ kiện nguồn.",
+        "cloze": "Gợi nghĩa khôi phục từ nguồn; ví dụ khác không phải khóa.",
+        "reorder": "4 cụm → 7 cụm; giữ mẫu.",
+        "writing": "Đầu ra cụ thể theo ngữ pháp, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_legal_advice_011_l05",
+            "zh": "朋友提了几个问题，律师说明哪些要求符合法律，哪些说法不一定正确。",
+            "vi": "Bạn đặt vài câu hỏi, luật sư giải thích yêu cầu nào hợp pháp và cách nói nào chưa chắc đúng."
+          },
+          "after": {
+            "line_id": "ctx_x_legal_advice_011_l05",
+            "options_vi": [
+              "Bạn đặt vài câu hỏi, luật sư giải thích yêu cầu nào hợp pháp và cách nói nào chưa chắc đúng.",
+              "Bạn đặt vài câu hỏi, luật sư giải thích yêu cầu nào đúng pháp luật và mọi cách nói đều đúng.",
+              "Bạn đặt vài câu hỏi, luật sư nói mọi yêu cầu đều trái pháp luật và không cần đọc hợp đồng."
+            ],
+            "correct_index": 0,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "Khớp nguồn.",
+              "1": "哪些说法不一定正确 là có cách nói chưa chắc đúng, không phải mọi cách đều đúng.",
+              "2": "哪些要求符合法律 cho thấy phân loại, không nói tất cả trái luật hoặc bỏ đọc."
+            }
+          },
+          "reason_vi": "Nhiễu sát câu nguồn để phân biệt chi tiết nghe.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_legal_advice_011_l05"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_legal_advice_011_l01",
+            "target_id": "v_hsk25_1649",
+            "zh": "朋友做生意时遇到了一个麻烦，对方拒绝按合同付钱。",
+            "answer": "生意",
+            "cloze_zh": "朋友做 ___ 时遇到了一个麻烦，对方拒绝按合同付钱。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: làm ăn, kinh doanh). Từ khác có thể phù hợp ngữ pháp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1649",
+            "answer": "生意",
+            "possible_other_fill_example": "买卖",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Phân biệt phục hồi từ đích với mọi câu đúng.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_legal_advice_011_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p392_17",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 对于、与. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "律师与朋友一起",
+              "每一条内容",
+              "对于这份合同",
+              "认真地看了"
+            ],
+            "answer_zh": "对于这份合同，律师与朋友一起认真地看了每一条内容。",
+            "answer_vi": "Đối với hợp đồng này, luật sư và bạn cùng đọc kỹ từng điều."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p392_17",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 对于、与. Có thể thêm dấu câu. 对于 mở chủ đề, 与 nối hai người, 认真地 bổ nghĩa 看.",
+            "chunks_zh": [
+              "这份合同",
+              "一起",
+              "看了",
+              "对于",
+              "律师与朋友",
+              "认真地",
+              "每一条内容"
+            ],
+            "answer_zh": "对于这份合同，律师与朋友一起认真地看了每一条内容。",
+            "answer_vi": "Đối với hợp đồng này, luật sư và bạn cùng đọc kỹ từng điều."
+          },
+          "reason_vi": "Tách theo ranh giới cú pháp để thật sự luyện mẫu câu, giữ nguyên đáp án.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_17",
+            "answer_order_indices": [
+              3,
+              0,
+              4,
+              1,
+              5,
+              2,
+              6
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Công việc: trao đổi hợp đồng và pháp luật",
+            "example_vocab_ids": [
+              "v_hsk25_1649",
+              "v_hsk25_1494",
+              "v_hsk25_1174",
+              "v_hsk25_1416"
+            ],
+            "grammar_id": "g_hsk4_2025_p392_17",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu thuật lại một tranh chấp hư cấu theo bài: vấn đề, người được hỏi, nội dung kiểm tra, quyết định trao đổi. Dùng 对于 và 与, ít nhất hai từ gợi ý. Không đưa tư vấn pháp lý mới.",
+            "grammar_id": "g_hsk4_2025_p392_17",
+            "suggested_vocab_ids": [
+              "v_hsk25_1649",
+              "v_hsk25_1494",
+              "v_hsk25_1174",
+              "v_hsk25_1416"
+            ],
+            "self_check_vi": [
+              "3–5 câu liên kết đúng tình huống",
+              "Ít nhất hai từ đích đúng nghĩa",
+              "Ngữ pháp đúng chức năng và quan hệ",
+              "Tự đối chiếu trật tự chữ và ý; không tự chấm điểm"
+            ]
+          },
+          "reason_vi": "Đầu ra có ngữ pháp cụ thể, tình huống thực tế hư cấu, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_17"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 63,
+      "pack_id": "ctx_x_lost_wallet_011",
+      "topic": "Đường phố: mất ví và tìm hỗ trợ",
+      "grammar_id": "g_hsk4_2025_p392_13",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 132,
+        "dialogue_lines": 6,
+        "hsk4_ids": 14,
+        "passage": "l06 真巧 là thật trùng hợp/tình cờ, không chỉ 'mình thật may'; ngữ pháp 正好/难道 và mạch sự việc cần giữ nghĩa này. l05 chỉ nói người kể mô tả đồ, không nêu cảnh sát yêu cầu trước.",
+        "reading_questions": 2,
+        "reading": "Q1 khóa và nhiễu đều thông tin về ví, giữ. Q2 khóa 让他说出… có chi tiết yêu cầu không xuất hiện rõ, nhưng xác minh qua đồ bên trong là suy luận hợp lý; giữ khóa và flag wording.",
+        "listening": "Nhiễu cùng câu và phân biệt dữ kiện nguồn.",
+        "cloze": "Gợi nghĩa khôi phục từ nguồn; ví dụ khác không phải khóa.",
+        "reorder": "5 cụm → 6 cụm; giữ mẫu.",
+        "writing": "Đầu ra cụ thể theo ngữ pháp, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_lost_wallet_011_l05",
+            "zh": "我去找警察，准确说出里面的东西，有身份证和一张银行卡。",
+            "vi": "Tôi đi gặp cảnh sát, nói chính xác đồ bên trong, gồm căn cước và một thẻ ngân hàng."
+          },
+          "after": {
+            "line_id": "ctx_x_lost_wallet_011_l05",
+            "options_vi": [
+              "Tôi đi gặp cảnh sát, nói chính xác đồ bên trong gồm thẻ căn cước và một tấm vé tàu.",
+              "Tôi đi gặp cảnh sát, nói chính xác đồ bên trong gồm hai thẻ ngân hàng.",
+              "Tôi đi gặp cảnh sát, nói chính xác đồ bên trong, gồm căn cước và một thẻ ngân hàng."
+            ],
+            "correct_index": 2,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "银行卡 là thẻ ngân hàng, không phải vé tàu.",
+              "1": "身份证和一张银行卡 là căn cước và một thẻ ngân hàng, không phải hai thẻ.",
+              "2": "Khớp nguồn."
+            }
+          },
+          "reason_vi": "Nhiễu sát câu nguồn để phân biệt chi tiết nghe.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_lost_wallet_011_l05"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_lost_wallet_011_l01",
+            "target_id": "v_hsk25_1298",
+            "zh": "我上午在街上走着，忽然发现钱包不见了，不知道究竟掉在哪里。",
+            "answer": "忽然",
+            "cloze_zh": "我上午在街上走着， ___ 发现钱包不见了，不知道究竟掉在哪里。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: bỗng nhiên). Từ khác có thể phù hợp ngữ pháp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1298",
+            "answer": "忽然",
+            "possible_other_fill_example": "突然",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Phân biệt phục hồi từ đích với mọi câu đúng.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_lost_wallet_011_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p392_13",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 才、就、并、还、竟然、究竟、正好、到底、难道、千万、确实、只好、差（一）点儿. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "吃惊难道",
+              "我的",
+              "我很",
+              "正好是",
+              "钱包吗"
+            ],
+            "answer_zh": "我很吃惊，难道正好是我的钱包吗？",
+            "answer_vi": "Tôi giật mình, chẳng lẽ vừa hay là ví của tôi?"
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p392_13",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 才、就、并、还、竟然、究竟、正好、到底、难道、千万、确实、只好、差（一）点儿. Có thể thêm dấu câu. 难道…吗 nghi vấn tu từ/bất ngờ, 正好 là sự trùng hợp.",
+            "chunks_zh": [
+              "难道",
+              "是",
+              "吗",
+              "我很吃惊",
+              "正好",
+              "我的钱包"
+            ],
+            "answer_zh": "我很吃惊，难道正好是我的钱包吗？",
+            "answer_vi": "Tôi giật mình, chẳng lẽ vừa hay là ví của tôi?"
+          },
+          "reason_vi": "Tách theo ranh giới cú pháp để thật sự luyện mẫu câu, giữ nguyên đáp án.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_13",
+            "answer_order_indices": [
+              3,
+              0,
+              4,
+              1,
+              5,
+              2
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Đường phố: mất ví và tìm hỗ trợ",
+            "example_vocab_ids": [
+              "v_hsk25_1298",
+              "v_hsk25_1407",
+              "v_hsk25_1161",
+              "v_hsk25_1266"
+            ],
+            "grammar_id": "g_hsk4_2025_p392_13",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu kể một tình huống mất đồ hư cấu: phát hiện, nơi hỏi, đặc điểm đồ và kết quả. Dùng 忽然/难道/正好, ít nhất hai từ gợi ý. Không đưa số giấy tờ thật.",
+            "grammar_id": "g_hsk4_2025_p392_13",
+            "suggested_vocab_ids": [
+              "v_hsk25_1298",
+              "v_hsk25_1407",
+              "v_hsk25_1161",
+              "v_hsk25_1266"
+            ],
+            "self_check_vi": [
+              "3–5 câu liên kết đúng tình huống",
+              "Ít nhất hai từ đích đúng nghĩa",
+              "Ngữ pháp đúng chức năng và quan hệ",
+              "Tự đối chiếu trật tự chữ và ý; không tự chấm điểm"
+            ]
+          },
+          "reason_vi": "Đầu ra có ngữ pháp cụ thể, tình huống thực tế hư cấu, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_13"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "items[5].vi",
+          "before": "Sau khi kiểm tra cảnh sát trả ví cho tôi, tôi cảm ơn anh ấy, thấy mình thật may.",
+          "after": "Sau khi kiểm tra, cảnh sát trả ví cho tôi; tôi cảm ơn anh ấy và thấy sự việc thật trùng hợp.",
+          "reason_vi": "真巧 là thật trùng hợp/tình cờ, liên kết 正好 ở l04, không chỉ may mắn.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_lost_wallet_011_l06"
+            ],
+            "zh_original": "警察检查后把它还给我，我向他表示感谢，觉得这件事真巧。"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 64,
+      "pack_id": "ctx_x_park_weather_011",
+      "topic": "Thiên nhiên: đi rừng và thời tiết",
+      "grammar_id": "g_hsk4_2025_p394_15",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 137,
+        "dialogue_lines": 6,
+        "hsk4_ids": 21,
+        "passage": "l03 đất ẩm và giày bẩn liền nhau, nguyên nhân ngầm; l06 chỉ nhắc trẻ không để rác. Không thêm dữ kiện môi trường.",
+        "reading_questions": 2,
+        "reading": "Q1 hiện khóa ngắn, bốn nhiễu đều rất xa đất ẩm; thay cùng tác nhân làm bẩn. Q2 nhiễu như thu hết lá/rời rừng vĩnh viễn dễ loại.",
+        "listening": "Nhiễu cùng câu và phân biệt dữ kiện nguồn.",
+        "cloze": "Gợi nghĩa khôi phục từ nguồn; ví dụ khác không phải khóa.",
+        "reorder": "5 cụm → 6 cụm; giữ mẫu.",
+        "writing": "Đầu ra cụ thể theo ngữ pháp, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_park_weather_011_l03",
+            "zh": "下过雨以后，树上的叶子很漂亮，地上的土还湿，鞋很快就脏了。",
+            "vi": "Sau mưa, lá cây rất đẹp, đất còn ẩm, giày nhanh chóng bị bẩn."
+          },
+          "after": {
+            "line_id": "ctx_x_park_weather_011_l03",
+            "options_vi": [
+              "Sau mưa, lá cây vẫn đẹp, đất đã khô nhưng giày nhanh bị bẩn.",
+              "Sau mưa, lá cây rất đẹp, đất còn ẩm, giày nhanh chóng bị bẩn.",
+              "Sau mưa, lá cây rụng hết, đất còn ẩm nhưng giày vẫn sạch."
+            ],
+            "correct_index": 1,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "还湿 là vẫn ẩm, không khô.",
+              "1": "Khớp nguồn.",
+              "2": "叶子很漂亮 và 鞋很快就脏了, không nói lá rụng hết hay giày sạch."
+            }
+          },
+          "reason_vi": "Nhiễu sát câu nguồn để phân biệt chi tiết nghe.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_park_weather_011_l03"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_park_weather_011_l01",
+            "target_id": "v_hsk25_1341",
+            "zh": "家乡夏天的气候比较热，最近几年雨也多了，山上的植物长得很好。",
+            "answer": "家乡",
+            "cloze_zh": " ___ 夏天的气候比较热，最近几年雨也多了，山上的植物长得很好。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: quê hương). Từ khác có thể phù hợp ngữ pháp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1341",
+            "answer": "家乡",
+            "possible_other_fill_example": "老家",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Phân biệt phục hồi từ đích với mọi câu đúng.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_park_weather_011_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p394_15",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 尽管……，但是/可是……. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "好走但是",
+              "风景让人",
+              "尽管路不",
+              "眼前的自然",
+              "忘记了烦恼"
+            ],
+            "answer_zh": "尽管路不好走，但是眼前的自然风景让人忘记了烦恼。",
+            "answer_vi": "Dù đường khó đi nhưng cảnh thiên nhiên trước mắt khiến người ta quên phiền não."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p394_15",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 尽管……，但是/可是……. Có thể thêm dấu câu. 尽管 nêu trở ngại, 但是 chuyển tác động trái kỳ vọng.",
+            "chunks_zh": [
+              "路不好走",
+              "眼前的自然风景",
+              "忘记了烦恼",
+              "尽管",
+              "但是",
+              "让人"
+            ],
+            "answer_zh": "尽管路不好走，但是眼前的自然风景让人忘记了烦恼。",
+            "answer_vi": "Dù đường khó đi nhưng cảnh thiên nhiên trước mắt khiến người ta quên phiền não."
+          },
+          "reason_vi": "Tách theo ranh giới cú pháp để thật sự luyện mẫu câu, giữ nguyên đáp án.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_15",
+            "answer_order_indices": [
+              3,
+              0,
+              4,
+              1,
+              5,
+              2
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Thiên nhiên: đi rừng và thời tiết",
+            "example_vocab_ids": [
+              "v_hsk25_1341",
+              "v_hsk25_1571",
+              "v_hsk25_1949",
+              "v_hsk25_1628"
+            ],
+            "grammar_id": "g_hsk4_2025_p394_15",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu kể một chuyến đi hư cấu: thời tiết, trở ngại, cảnh vật và cảm nhận; dùng 尽管…但是…, ít nhất hai từ gợi ý.",
+            "grammar_id": "g_hsk4_2025_p394_15",
+            "suggested_vocab_ids": [
+              "v_hsk25_1341",
+              "v_hsk25_1571",
+              "v_hsk25_1949",
+              "v_hsk25_1628"
+            ],
+            "self_check_vi": [
+              "3–5 câu liên kết đúng tình huống",
+              "Ít nhất hai từ đích đúng nghĩa",
+              "Ngữ pháp đúng chức năng và quan hệ",
+              "Tự đối chiếu trật tự chữ và ý; không tự chấm điểm"
+            ]
+          },
+          "reason_vi": "Đầu ra có ngữ pháp cụ thể, tình huống thực tế hư cấu, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_15"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[0]",
+          "before": {
+            "question_zh": "鞋子为什么很快就脏了？",
+            "question_vi": "Vì sao giày nhanh chóng bẩn?",
+            "options_zh": [
+              "森林里到处是垃圾",
+              "孩子把喝的水倒在鞋上",
+              "走路时经过了一条小河",
+              "地上的土有点儿湿",
+              "树上的叶子全掉在鞋上"
+            ],
+            "options_vi": [
+              "Trong rừng đầy rác",
+              "Trẻ đổ nước uống lên giày",
+              "Đi qua một con suối nhỏ",
+              "Đất trên mặt đất hơi ẩm",
+              "Lá cây rơi hết lên giày"
+            ],
+            "answer_index": 3,
+            "explanation_vi": "Dòng 3 mô tả đất ẩm."
+          },
+          "after": {
+            "question_zh": "鞋子为什么很快就脏了？",
+            "question_vi": "Vì sao giày nhanh chóng bẩn?",
+            "options_zh": [
+              "路上的泥土很干",
+              "路上的水很深",
+              "鞋上掉了湿叶子",
+              "地上的土有点儿湿",
+              "走过了一条小河"
+            ],
+            "options_vi": [
+              "Đất trên đường rất khô",
+              "Nước trên đường rất sâu",
+              "Lá ướt rơi trên giày",
+              "Đất trên mặt đất hơi ẩm",
+              "Đi qua một con suối nhỏ"
+            ],
+            "answer_index": 3,
+            "explanation_vi": "Dòng 3 mô tả đất ẩm."
+          },
+          "reason_vi": "Nhiễu cùng dữ kiện và bối cảnh; giữ nguyên khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": true
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[1]",
+          "before": {
+            "question_zh": "他们怎样保护环境？",
+            "question_vi": "Họ bảo vệ môi trường thế nào?",
+            "options_zh": [
+              "把掉下来的叶子全部收走",
+              "只允许沿河边走路",
+              "不让孩子靠近树木",
+              "提醒孩子不要留下垃圾",
+              "走完后不再进入森林"
+            ],
+            "options_vi": [
+              "Thu hết lá rụng",
+              "Chỉ cho phép đi ven sông",
+              "Không cho trẻ đến gần cây",
+              "Nhắc trẻ không để lại rác",
+              "Đi xong không vào rừng nữa"
+            ],
+            "answer_index": 3,
+            "explanation_vi": "Dòng cuối nói rõ không để rác lại."
+          },
+          "after": {
+            "question_zh": "他们怎样保护环境？",
+            "question_vi": "Họ bảo vệ môi trường thế nào?",
+            "options_zh": [
+              "提醒孩子把叶子收起来",
+              "提醒孩子不要走进树林",
+              "告诉孩子不要靠近树木",
+              "提醒孩子不要留下垃圾",
+              "告诉孩子不要踩湿的土"
+            ],
+            "options_vi": [
+              "Nhắc trẻ thu lá lại",
+              "Nhắc trẻ không đi vào rừng",
+              "Bảo trẻ không tới gần cây",
+              "Nhắc trẻ không để lại rác",
+              "Bảo trẻ không giẫm đất ẩm"
+            ],
+            "answer_index": 3,
+            "explanation_vi": "Dòng cuối nói rõ không để rác lại."
+          },
+          "reason_vi": "Nhiễu cùng dữ kiện và bối cảnh; giữ nguyên khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": false
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 65,
+      "pack_id": "ctx_x_night_camping_011",
+      "topic": "Ngoài trời: đêm cắm trại",
+      "grammar_id": "g_hsk4_2025_p392_16",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 118,
+        "dialogue_lines": 6,
+        "hsk4_ids": 20,
+        "passage": "l04 降 chỉ giảm nhiệt, không nêu bao nhiêu độ; giữ. l05 然后说晚安 là sau đó chúc ngủ ngon, chưa nêu với ai.",
+        "reading_questions": 2,
+        "reading": "Q1 khóa vị trí 5 chữ so với 2–3; cân các vị trí quanh chỗ cắm trại. Q2 khóa ngắn hơn nhiễu, cùng lý do điều kiện trong tình huống.",
+        "listening": "Nhiễu cùng câu và phân biệt dữ kiện nguồn.",
+        "cloze": "Gợi nghĩa khôi phục từ nguồn; ví dụ khác không phải khóa.",
+        "reorder": "5 cụm → 6 cụm; giữ mẫu.",
+        "writing": "Đầu ra cụ thể theo ngữ pháp, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_night_camping_011_l04",
+            "zh": "由于夜里温度会降，我们没有脱掉外套。",
+            "vi": "Vì nhiệt độ đêm sẽ hạ xuống nên chúng tôi không cởi áo khoác."
+          },
+          "after": {
+            "line_id": "ctx_x_night_camping_011_l04",
+            "options_vi": [
+              "Vì dự báo nhiệt độ ban đêm sẽ tăng nên chúng tôi đã cởi áo khoác.",
+              "Vì ban đêm nhiệt độ sẽ hạ xuống nên chúng tôi mặc thêm hai chiếc áo khoác.",
+              "Vì nhiệt độ đêm sẽ hạ xuống nên chúng tôi không cởi áo khoác."
+            ],
+            "correct_index": 2,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "温度会降、没有脱掉外套, không phải tăng/cởi.",
+              "1": "没有脱掉 là không cởi, không khẳng định mặc thêm hai chiếc.",
+              "2": "Khớp nguồn."
+            }
+          },
+          "reason_vi": "Nhiễu sát câu nguồn để phân biệt chi tiết nghe.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_night_camping_011_l04"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_night_camping_011_l02",
+            "target_id": "v_hsk25_1826",
+            "zh": "吃完晚饭后，大家躺在草地上看星星，感觉非常安静。",
+            "answer": "星星",
+            "cloze_zh": "吃完晚饭后，大家躺在草地上看 ___ ，感觉非常安静。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: ngôi sao (trên trời)). Từ khác có thể phù hợp ngữ pháp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1826",
+            "answer": "星星",
+            "possible_other_fill_example": "星空",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Phân biệt phục hồi từ đích với mọi câu đúng.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_night_camping_011_l02"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p392_16",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 由于. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "温度会",
+              "没有脱",
+              "由于夜里",
+              "降我们",
+              "掉外套"
+            ],
+            "answer_zh": "由于夜里温度会降，我们没有脱掉外套。",
+            "answer_vi": "Vì nhiệt độ đêm sẽ hạ xuống nên chúng tôi không cởi áo khoác."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p392_16",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 由于. Có thể thêm dấu câu. Nêu nguyên nhân với 由于, rồi kết quả phủ định; giữ 脱掉 liền cụm.",
+            "chunks_zh": [
+              "夜里",
+              "我们",
+              "脱掉外套",
+              "由于",
+              "温度会降",
+              "没有"
+            ],
+            "answer_zh": "由于夜里温度会降，我们没有脱掉外套。",
+            "answer_vi": "Vì nhiệt độ đêm sẽ hạ xuống nên chúng tôi không cởi áo khoác."
+          },
+          "reason_vi": "Tách theo ranh giới cú pháp để thật sự luyện mẫu câu, giữ nguyên đáp án.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_16",
+            "answer_order_indices": [
+              3,
+              0,
+              4,
+              1,
+              5,
+              2
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Ngoài trời: đêm cắm trại",
+            "example_vocab_ids": [
+              "v_hsk25_1482",
+              "v_hsk25_1862",
+              "v_hsk25_1721",
+              "v_hsk25_1826"
+            ],
+            "grammar_id": "g_hsk4_2025_p392_16",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu kể một đêm đi chơi hư cấu: việc trước/sau bữa tối, đồ bị lạc, thời tiết, kết quả. Dùng 由于, ít nhất hai từ gợi ý.",
+            "grammar_id": "g_hsk4_2025_p392_16",
+            "suggested_vocab_ids": [
+              "v_hsk25_1482",
+              "v_hsk25_1862",
+              "v_hsk25_1721",
+              "v_hsk25_1826"
+            ],
+            "self_check_vi": [
+              "3–5 câu liên kết đúng tình huống",
+              "Ít nhất hai từ đích đúng nghĩa",
+              "Ngữ pháp đúng chức năng và quan hệ",
+              "Tự đối chiếu trật tự chữ và ý; không tự chấm điểm"
+            ]
+          },
+          "reason_vi": "Đầu ra có ngữ pháp cụ thể, tình huống thực tế hư cấu, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_16"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[0]",
+          "before": {
+            "question_zh": "帽子掉到了哪里？",
+            "question_vi": "Mũ rơi xuống đâu?",
+            "options_zh": [
+              "河里",
+              "树上",
+              "山顶",
+              "车里",
+              "桌子底下"
+            ],
+            "options_vi": [
+              "Dưới sông",
+              "Trên cây",
+              "Đỉnh núi",
+              "Trong xe",
+              "Dưới bàn"
+            ],
+            "answer_index": 4,
+            "explanation_vi": "Dòng 3 nói 帽子掉到桌子底下."
+          },
+          "after": {
+            "question_zh": "帽子掉到了哪里？",
+            "question_vi": "Mũ rơi xuống đâu?",
+            "options_zh": [
+              "桌子上面",
+              "椅子底下",
+              "草地旁边",
+              "车子里面",
+              "桌子底下"
+            ],
+            "options_vi": [
+              "Trên bàn",
+              "Dưới ghế",
+              "Cạnh bãi cỏ",
+              "Trong xe",
+              "Dưới bàn"
+            ],
+            "answer_index": 4,
+            "explanation_vi": "Dòng 3 nói 帽子掉到桌子底下."
+          },
+          "reason_vi": "Nhiễu cùng dữ kiện và bối cảnh; giữ nguyên khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": true
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[1]",
+          "before": {
+            "question_zh": "他们为什么没脱外套？",
+            "question_vi": "Vì sao họ không cởi áo khoác?",
+            "options_zh": [
+              "要到山上继续走路",
+              "晚上风太大，帽子已经掉了",
+              "晚上可能要下大雨",
+              "夜里温度会降",
+              "怕外套放在桌子上被吹走"
+            ],
+            "options_vi": [
+              "Cần lên núi đi tiếp",
+              "Gió tối quá mạnh làm mũ rơi",
+              "Tối có thể mưa lớn",
+              "Nhiệt độ đêm sẽ giảm",
+              "Sợ đặt áo trên bàn bị gió thổi"
+            ],
+            "answer_index": 3,
+            "explanation_vi": "Dòng 4 nêu nguyên nhân nhiệt độ hạ."
+          },
+          "after": {
+            "question_zh": "他们为什么没脱外套？",
+            "question_vi": "Vì sao họ không cởi áo khoác?",
+            "options_zh": [
+              "还要继续走路",
+              "夜里风会更大",
+              "夜里可能下雨",
+              "夜里温度会降",
+              "怕外套被吹走"
+            ],
+            "options_vi": [
+              "Còn phải đi bộ tiếp",
+              "Ban đêm gió sẽ mạnh hơn",
+              "Ban đêm có thể mưa",
+              "Nhiệt độ đêm sẽ giảm",
+              "Sợ áo khoác bị gió thổi bay"
+            ],
+            "answer_index": 3,
+            "explanation_vi": "Dòng 4 nêu nguyên nhân nhiệt độ hạ."
+          },
+          "reason_vi": "Nhiễu cùng dữ kiện và bối cảnh; giữ nguyên khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": false
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 66,
+      "pack_id": "ctx_x_work_meeting_011",
+      "topic": "Công việc: họp đề xuất cải tiến",
+      "grammar_id": "g_hsk4_2025_p392_17",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 152,
+        "dialogue_lines": 6,
+        "hsk4_ids": 36,
+        "passage": "l05 他们 có thể chỉ nhóm phản đối trong mạch nhưng không gọi là toàn bộ người tham gia; l06 chưa kết luận thử nghiệm thành công. Không suy ra từ đề xuất đến hiệu quả thực.",
+        "reading_questions": 2,
+        "reading": "Q1 nhiễu hợp lý, giữ. Q2 khóa dài vượt trội và nhiễu 'dùng tại nhà' vô lý; thay bằng quyết định gần thời gian/thử/đánh giá.",
+        "listening": "Nhiễu cùng câu và phân biệt dữ kiện nguồn.",
+        "cloze": "Gợi nghĩa khôi phục từ nguồn; ví dụ khác không phải khóa.",
+        "reorder": "4 cụm → 6 cụm; giữ mẫu.",
+        "writing": "Đầu ra cụ thể theo ngữ pháp, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_work_meeting_011_l06",
+            "zh": "最终大家同意先试用一周，看它能否起到积极的作用，再决定怎么改。",
+            "vi": "Cuối cùng mọi người đồng ý dùng thử một tuần, xem có phát huy tác dụng tích cực không rồi quyết định sửa thế nào."
+          },
+          "after": {
+            "line_id": "ctx_x_work_meeting_011_l06",
+            "options_vi": [
+              "Cuối cùng mọi người đồng ý dùng thử một tuần, xem có phát huy tác dụng tích cực không rồi quyết định sửa thế nào.",
+              "Cuối cùng mọi người đồng ý dùng thử một tháng, sau đó mới quyết định có sửa không.",
+              "Cuối cùng mọi người đồng ý áp dụng ngay, không cần thử hay đánh giá tác dụng."
+            ],
+            "correct_index": 0,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "Khớp nguồn.",
+              "1": "一周 là một tuần, không phải một tháng.",
+              "2": "先试用…看…再决定 là thử và đánh giá trước, không áp dụng ngay."
+            }
+          },
+          "reason_vi": "Nhiễu sát câu nguồn để phân biệt chi tiết nghe.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_work_meeting_011_l06"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_work_meeting_011_l01",
+            "target_id": "v_hsk25_1518",
+            "zh": "今天的会议目的是讨论现有的工作方法，找出其中的缺点。",
+            "answer": "目的",
+            "cloze_zh": "今天的会议 ___ 是讨论现有的工作方法，找出其中的缺点。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: mục đích). Từ khác có thể phù hợp ngữ pháp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1518",
+            "answer": "目的",
+            "possible_other_fill_example": "目标",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Phân biệt phục hồi từ đích với mọi câu đúng.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_work_meeting_011_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p392_17",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 对于、与. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "想法多数人",
+              "少数人反对",
+              "对于我的",
+              "表示支持只有"
+            ],
+            "answer_zh": "对于我的想法，多数人表示支持，只有少数人反对。",
+            "answer_vi": "Đối với ý tưởng của tôi, đa số ủng hộ, chỉ một số ít phản đối."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p392_17",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 对于、与. Có thể thêm dấu câu. 多数和少数 đối lập, 对于 mở chủ đề ý tưởng.",
+            "chunks_zh": [
+              "多数人",
+              "只有",
+              "反对",
+              "对于我的想法",
+              "表示支持",
+              "少数人"
+            ],
+            "answer_zh": "对于我的想法，多数人表示支持，只有少数人反对。",
+            "answer_vi": "Đối với ý tưởng của tôi, đa số ủng hộ, chỉ một số ít phản đối."
+          },
+          "reason_vi": "Tách theo ranh giới cú pháp để thật sự luyện mẫu câu, giữ nguyên đáp án.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_17",
+            "answer_order_indices": [
+              3,
+              0,
+              4,
+              1,
+              5,
+              2
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Công việc: họp đề xuất cải tiến",
+            "example_vocab_ids": [
+              "v_hsk25_1518",
+              "v_hsk25_1723",
+              "v_hsk25_1801",
+              "v_hsk25_1568"
+            ],
+            "grammar_id": "g_hsk4_2025_p392_17",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu báo cáo họp cải tiến hư cấu: vấn đề, đề xuất, ý kiến hai nhóm, thời gian thử. Dùng 对于 và 只有, ít nhất hai từ gợi ý.",
+            "grammar_id": "g_hsk4_2025_p392_17",
+            "suggested_vocab_ids": [
+              "v_hsk25_1518",
+              "v_hsk25_1723",
+              "v_hsk25_1801",
+              "v_hsk25_1568"
+            ],
+            "self_check_vi": [
+              "3–5 câu liên kết đúng tình huống",
+              "Ít nhất hai từ đích đúng nghĩa",
+              "Ngữ pháp đúng chức năng và quan hệ",
+              "Tự đối chiếu trật tự chữ và ý; không tự chấm điểm"
+            ]
+          },
+          "reason_vi": "Đầu ra có ngữ pháp cụ thể, tình huống thực tế hư cấu, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_17"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[1]",
+          "before": {
+            "question_zh": "大家最终决定怎样处理建议？",
+            "question_vi": "Cuối cùng mọi người xử lý đề xuất thế nào?",
+            "options_zh": [
+              "先试用一周，再决定修改方法",
+              "只在一个人家里使用",
+              "直接使用一年",
+              "马上拒绝所有建议",
+              "不再讨论工作"
+            ],
+            "options_vi": [
+              "Dùng thử một tuần rồi quyết định chỉnh",
+              "Chỉ dùng tại nhà một người",
+              "Dùng ngay một năm",
+              "Bác hết đề xuất",
+              "Không bàn công việc nữa"
+            ],
+            "answer_index": 0,
+            "explanation_vi": "Dòng 6 nêu rõ thử một tuần."
+          },
+          "after": {
+            "question_zh": "大家最终决定怎样处理建议？",
+            "question_vi": "Cuối cùng mọi người xử lý đề xuất thế nào?",
+            "options_zh": [
+              "先试用一周，再决定修改方法",
+              "先试用一个月，再决定怎么改",
+              "先修改工作方法，再试用一周",
+              "先在各组使用，不再进行讨论",
+              "先继续讨论一周，再决定是否试用"
+            ],
+            "options_vi": [
+              "Dùng thử một tuần rồi quyết định chỉnh",
+              "Dùng thử một tháng rồi quyết định sửa thế nào",
+              "Sửa cách làm trước rồi thử một tuần",
+              "Dùng ở các nhóm trước, không thảo luận nữa",
+              "Thảo luận thêm một tuần rồi quyết định có thử không"
+            ],
+            "answer_index": 0,
+            "explanation_vi": "Dòng 6 nêu rõ thử một tuần."
+          },
+          "reason_vi": "Nhiễu cùng dữ kiện và bối cảnh; giữ nguyên khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": false
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 67,
+      "pack_id": "ctx_x_water_clean_011",
+      "topic": "Xưởng: dọn dẹp cuối ca",
+      "grammar_id": "g_ba_result_01",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 127,
+        "dialogue_lines": 6,
+        "hsk4_ids": 20,
+        "passage": "l02 thùng có chất đen, không xác nhận đó là gì; l05 大大减少 là giảm đáng kể, không nói triệt tiêu. Cách nói giữ nguyên.",
+        "reading_questions": 2,
+        "reading": "Q1 khóa dài nhất, nhiễu xa lý do rửa thùng (đổi bàn/giao nước); Q2 nhiễu quá dài, cần cùng thao tác kiểm tra cuối.",
+        "listening": "Nhiễu cùng câu và phân biệt dữ kiện nguồn.",
+        "cloze": "Gợi nghĩa khôi phục từ nguồn; ví dụ khác không phải khóa.",
+        "reorder": "4 cụm → 6 cụm; giữ mẫu.",
+        "writing": "Đầu ra cụ thể theo ngữ pháp, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_water_clean_011_l03",
+            "zh": "我把桶里的水倒掉了，再用干净的水洗桶。",
+            "vi": "Tôi đổ hết nước trong thùng, rồi dùng nước sạch rửa thùng."
+          },
+          "after": {
+            "line_id": "ctx_x_water_clean_011_l03",
+            "options_vi": [
+              "Tôi đổ hết nước trong thùng, rồi dùng nước trong thùng đó rửa bàn.",
+              "Tôi đổ hết nước trong thùng, rồi dùng nước sạch rửa thùng.",
+              "Tôi chỉ đổ một ít nước trong thùng, rồi dùng nước sạch rửa thùng."
+            ],
+            "correct_index": 1,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "干净的水洗桶 là nước sạch rửa thùng, không phải lấy nước cũ rửa bàn.",
+              "1": "Khớp nguồn.",
+              "2": "倒掉了 ở câu này là đổ bỏ nước, không nói chỉ một ít."
+            }
+          },
+          "reason_vi": "Nhiễu sát câu nguồn để phân biệt chi tiết nghe.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_water_clean_011_l03"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_water_clean_011_l01",
+            "target_id": "v_hsk25_1485",
+            "zh": "下班以前，我们要把整间房子打扫干净，不可以留下垃圾。",
+            "answer": "留下",
+            "cloze_zh": "下班以前，我们要把整间房子打扫干净，不可以 ___ 垃圾。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: để lại (rác)). Từ khác có thể phù hợp ngữ pháp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1485",
+            "answer": "留下",
+            "possible_other_fill_example": "扔下",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Phân biệt phục hồi từ đích với mọi câu đúng.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_water_clean_011_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_ba_result_01",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 把 + O + V + 结果补语. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "的水倒掉",
+              "的水洗桶",
+              "我把桶里",
+              "了再用干净"
+            ],
+            "answer_zh": "我把桶里的水倒掉了，再用干净的水洗桶。",
+            "answer_vi": "Tôi đổ hết nước trong thùng, rồi dùng nước sạch rửa thùng."
+          },
+          "after": {
+            "grammar_id": "g_ba_result_01",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 把 + O + V + 结果补语. Có thể thêm dấu câu. 把+O+V掉 nhấn kết quả, 再 nối bước thứ hai; không tách 倒掉.",
+            "chunks_zh": [
+              "把桶里的水",
+              "再",
+              "洗桶",
+              "我",
+              "倒掉了",
+              "用干净的水"
+            ],
+            "answer_zh": "我把桶里的水倒掉了，再用干净的水洗桶。",
+            "answer_vi": "Tôi đổ hết nước trong thùng, rồi dùng nước sạch rửa thùng."
+          },
+          "reason_vi": "Tách theo ranh giới cú pháp để thật sự luyện mẫu câu, giữ nguyên đáp án.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_ba_result_01",
+            "answer_order_indices": [
+              3,
+              0,
+              4,
+              1,
+              5,
+              2
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Xưởng: dọn dẹp cuối ca",
+            "example_vocab_ids": [
+              "v_hsk25_1928",
+              "v_hsk25_1485",
+              "v_hsk25_1448",
+              "v_hsk25_1749"
+            ],
+            "grammar_id": "g_ba_result_01",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu mô tả công việc cuối ca hư cấu: đồ cần dọn, việc đã hoàn thành, bước kiểm tra. Dùng 把+O+V+结果补语 và 再, ít nhất hai từ gợi ý. Không coi bài là quy trình an toàn thực tế.",
+            "grammar_id": "g_ba_result_01",
+            "suggested_vocab_ids": [
+              "v_hsk25_1928",
+              "v_hsk25_1485",
+              "v_hsk25_1448",
+              "v_hsk25_1749"
+            ],
+            "self_check_vi": [
+              "3–5 câu liên kết đúng tình huống",
+              "Ít nhất hai từ đích đúng nghĩa",
+              "Ngữ pháp đúng chức năng và quan hệ",
+              "Tự đối chiếu trật tự chữ và ý; không tự chấm điểm"
+            ]
+          },
+          "reason_vi": "Đầu ra có ngữ pháp cụ thể, tình huống thực tế hư cấu, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_ba_result_01"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[0]",
+          "before": {
+            "question_zh": "说话人为什么要洗桶？",
+            "question_vi": "Vì sao người kể phải rửa thùng?",
+            "options_zh": [
+              "桶底有一层黑色的东西",
+              "桶没有盖子",
+              "同事要换桌子",
+              "要给客户送水",
+              "桶里的水太热"
+            ],
+            "options_vi": [
+              "Đáy thùng có lớp chất màu đen",
+              "Thùng không có nắp",
+              "Đồng nghiệp muốn đổi bàn",
+              "Cần đưa nước cho khách",
+              "Nước quá nóng"
+            ],
+            "answer_index": 0,
+            "explanation_vi": "Dòng 2 ghi rõ dưới đáy thùng có chất màu đen."
+          },
+          "after": {
+            "question_zh": "说话人为什么要洗桶？",
+            "question_vi": "Vì sao người kể phải rửa thùng?",
+            "options_zh": [
+              "桶底有一层黑色的东西",
+              "桶底的水有异味",
+              "桶里有一层灰尘",
+              "桶外面有些黑色污迹",
+              "桶里的水已经用完了"
+            ],
+            "options_vi": [
+              "Đáy thùng có lớp chất màu đen",
+              "Nước dưới đáy thùng có mùi lạ",
+              "Trong thùng có một lớp bụi",
+              "Bên ngoài thùng có vài vết bẩn đen",
+              "Nước trong thùng đã dùng hết"
+            ],
+            "answer_index": 0,
+            "explanation_vi": "Dòng 2 ghi rõ dưới đáy thùng có chất màu đen."
+          },
+          "reason_vi": "Nhiễu cùng dữ kiện và bối cảnh; giữ nguyên khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": true
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[1]",
+          "before": {
+            "question_zh": "关门以前大家做什么？",
+            "question_vi": "Trước khi đóng cửa mọi người làm gì?",
+            "options_zh": [
+              "把使用过的布拿回家",
+              "把所有桶里的水重新装满",
+              "再把房间里的桌子换个地方",
+              "检查东西是否整齐",
+              "检查窗户打开了多久"
+            ],
+            "options_vi": [
+              "Mang vải đã dùng về nhà",
+              "Đổ đầy nước vào tất cả thùng",
+              "Chuyển vị trí các bàn thêm lần nữa",
+              "Kiểm tra đồ đạc gọn gàng chưa",
+              "Kiểm tra cửa sổ đã mở bao lâu"
+            ],
+            "answer_index": 3,
+            "explanation_vi": "Dòng cuối nêu bước kiểm tra cuối cùng."
+          },
+          "after": {
+            "question_zh": "关门以前大家做什么？",
+            "question_vi": "Trước khi đóng cửa mọi người làm gì?",
+            "options_zh": [
+              "检查桶里有多少水",
+              "检查桌子是否干净",
+              "检查桶是否装满了水",
+              "检查东西是否整齐",
+              "检查窗户是否打开"
+            ],
+            "options_vi": [
+              "Kiểm tra có bao nhiêu nước trong thùng",
+              "Kiểm tra bàn có sạch không",
+              "Kiểm tra thùng đã đầy nước chưa",
+              "Kiểm tra đồ đạc gọn gàng chưa",
+              "Kiểm tra cửa sổ đã mở chưa"
+            ],
+            "answer_index": 3,
+            "explanation_vi": "Dòng cuối nêu bước kiểm tra cuối cùng."
+          },
+          "reason_vi": "Nhiễu cùng dữ kiện và bối cảnh; giữ nguyên khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": false
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    }
+  ]
+}

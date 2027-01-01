@@ -1,0 +1,73 @@
+[
+  {
+    "item_id": "D02-B14-001",
+    "status": "FIXED",
+    "changes": {
+      "usage_note_vi": "月饼 là bánh trung thu. Có thể gặp cách đọc đủ thanh yuèbǐng và cách đọc nhẹ yuèbing trong lời nói."
+    },
+    "reason": "月饼 gắn với Trung thu. Duy trì cách đọc nhẹ của nguồn và ghi rõ biến thể đầy đủ cho người học.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B14-002",
+    "status": "PASS",
+    "changes": {},
+    "reason": "一条短信 đúng lượng từ, gửi địa chỉ thay cho báo tin tìm được ba lô.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B14-003",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Kể về một người bạn học cùng",
+      "model_zh": "我们是网友，一起在网上练习中文。",
+      "model_pinyin": "Wǒmen shì wǎngyǒu, yìqǐ zài wǎngshàng liànxí Zhōngwén.",
+      "model_vi": "Chúng tôi là bạn trên mạng, cùng luyện tiếng Trung trực tuyến."
+    },
+    "reason": "Tránh lặp hai vế cùng nghĩa và làm rõ bối cảnh quen nhau để luyện ngoại ngữ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B14-004",
+    "status": "PASS",
+    "changes": {},
+    "reason": "点儿 đọc diǎnr và 馒头 đọc mántou, hai chiếc màn thầu là món sáng phù hợp.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B14-005",
+    "status": "PASS",
+    "changes": {},
+    "reason": "扫码 tra hồ sơ thùng hàng là cách dùng mới so với trả tiền trong bài gốc.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B14-006",
+    "status": "PASS",
+    "changes": {},
+    "reason": "年底前 nêu rõ hạn nộp báo cáo trước cuối năm.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B14-007",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Giới thiệu môn nghệ thuật truyền thống đang học",
+      "question_zh": "你最近学的是什么传统艺术？",
+      "question_pinyin": "Nǐ zuìjìn xué de shì shénme chuántǒng yìshù?",
+      "question_vi": "Gần đây bạn học môn nghệ thuật truyền thống nào?",
+      "model_zh": "我在学京剧，正在练习舞台上的动作。",
+      "model_pinyin": "Wǒ zài xué jīngjù, zhèngzài liànxí wǔtái shàng de dòngzuò.",
+      "model_vi": "Tôi đang học Kinh kịch và tập các động tác trên sân khấu."
+    },
+    "reason": "Đổi từ xem buổi biểu diễn giống bài cũ sang học loại hình sân khấu và luyện động tác.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  }
+]

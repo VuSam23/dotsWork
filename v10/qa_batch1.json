@@ -1,0 +1,64 @@
+{
+  "v_hsk25_1001": {
+    "polyphone_vi": "Trong mục từ HSK này, 啊 đọc ā. Thán từ đầu câu có thể mang thanh khác tùy cảm xúc; trợ từ cuối câu thường đọc nhẹ a."
+  },
+  "v_hsk25_1078": {
+    "vn_trap": "乘火车/乘飞机 nghĩa là đi tàu/đi máy bay; không dịch máy móc là “cưỡi”. Cưỡi ngựa thông thường nói 骑马."
+  },
+  "v_hsk25_1088": {
+    "polyphone_vi": "差 đọc chāi trong 出差; chà trong 差点儿; chā trong 差别 (sự khác biệt)."
+  },
+  "v_hsk25_1131": {
+    "contrast_vi": "留 trong 留在 thiên kết quả hoặc quyết định ở lại; 待在 nhấn mạnh đang ở một địa điểm trong khoảng thời gian.",
+    "confusing_pairs": [
+      {
+        "target_id": "v_hsk25_1482",
+        "target_word": "留",
+        "distinction_note": "留 trong 留在 thiên kết quả hoặc quyết định ở lại; 待在 nhấn mạnh đang ở một địa điểm trong khoảng thời gian."
+      }
+    ]
+  },
+  "v_hsk25_1041": {
+    "vn_trap": "播放 là hành động phát nội dung từ thiết bị/kênh; người thao tác có thể nói 我播放视频. Hành động người xem là 看/收看, không phải 播放."
+  },
+  "v_hsk25_1056": {
+    "contrast_vi": "满意 là hài lòng, 不满意 chỉ không hài lòng; 不满 thường mang thêm sắc thái bất mãn/phản đối và có thể dùng như danh từ.",
+    "confusing_pairs": [
+      {
+        "target_id": "v_hsk25_0767",
+        "target_word": "满意",
+        "distinction_note": "满意 là hài lòng, 不满意 chỉ không hài lòng; 不满 thường mang thêm sắc thái bất mãn/phản đối và có thể dùng như danh từ."
+      }
+    ]
+  },
+  "v_hsk25_1086": {
+    "contrast_vi": "重新 đứng trước động từ và nhấn làm lại/điều chỉnh từ đầu hoặc một lần nữa; 重 chóng là yếu tố đứng ngay trước động từ để chỉ sự lặp lại (重写, 重做).",
+    "confusing_pairs": [
+      {
+        "target_id": "v_hsk25_1087",
+        "target_word": "重新",
+        "distinction_note": "重新 đứng trước động từ và nhấn làm lại/điều chỉnh từ đầu hoặc một lần nữa; 重 chóng là yếu tố đứng ngay trước động từ để chỉ sự lặp lại (重写, 重做)."
+      }
+    ]
+  },
+  "v_hsk25_1139": {
+    "contrast_vi": "倒 dào là rót/đổ chất lỏng hoặc đảo ngược; 掉 thiên chỉ vật rơi hoặc rời khỏi vị trí. 倒 đọc dǎo mới nói vật hoặc người bị đổ ngã.",
+    "confusing_pairs": [
+      {
+        "target_id": "v_hsk25_1161",
+        "target_word": "掉",
+        "distinction_note": "倒 dào là rót/đổ chất lỏng hoặc đảo ngược; 掉 thiên chỉ vật rơi hoặc rời khỏi vị trí. 倒 đọc dǎo mới nói vật hoặc người bị đổ ngã."
+      }
+    ]
+  },
+  "v_hsk25_1246": {
+    "contrast_vi": "每个 nhấn từng cá thể, thường xét lần lượt không bỏ sót; 各个 nhấn các cá thể/nhóm khác nhau trong một phạm vi.",
+    "confusing_pairs": [
+      {
+        "target_id": null,
+        "target_word": "每个",
+        "distinction_note": "每个 nhấn từng cá thể, thường xét lần lượt không bỏ sót; 各个 nhấn các cá thể/nhóm khác nhau trong một phạm vi."
+      }
+    ]
+  }
+}

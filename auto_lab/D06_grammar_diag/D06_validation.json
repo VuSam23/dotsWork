@@ -1,0 +1,22 @@
+{
+  "groups": 5,
+  "diagnoses": 15,
+  "rewrites": 5,
+  "hsk4_cards": 94,
+  "context_packs": 77,
+  "direct_focus_cards": 41,
+  "missing_direct_focus_cards": 53,
+  "D06_mapped_HSK4_cards": 10,
+  "D06_mapped_missing_focus": 9,
+  "D06_mapped_existing_focus": 1,
+  "D06_untouched_catalog": true,
+  "meaning_reversal_diagnostics": 4,
+  "literal_bei_bridge_diagnostics": 2,
+  "passive_rang_direct_examples": 2,
+  "TSV_JSON": "PASS (exact)",
+  "negative_fixtures_rejected": 13,
+  "source_D03_catalog_focus_counts": "PASS 94/94",
+  "native_reviewed": false,
+  "runtime_tested": false,
+  "audio_status": "chờ edge-tts"
+}

@@ -1,0 +1,95 @@
+{
+  "schema": "hanzi-lab-D05-review-overlay-v1",
+  "snapshot_commit": "5283163772008c7a15f2aefe2051f9d85996c661",
+  "main_before": "c7fa6e347d734b9cdacbf6e6a1535175bfe32e60",
+  "status": "AI_reviewed_proposal_not_runtime",
+  "native_reviewed": false,
+  "patches": [
+    {
+      "drill_id": "D05-B01-017-C01",
+      "pair_id": "D05-B01-017",
+      "status": "FIXED",
+      "before": {
+        "context_vi": "Tàu sắp rời ga"
+      },
+      "after": {
+        "context_vi": "Tàu đã rời ga"
+      },
+      "reason_vi": "Tiêu đề cũ nói sắp rời nhưng câu 已经开了 xác nhận tàu đã đi. Giữ nguyên câu, phiên âm, nghĩa.",
+      "native_reviewed": false,
+      "native_reviewer": "",
+      "audio_status": "chờ edge-tts"
+    },
+    {
+      "drill_id": "D05-B01-015-C02",
+      "pair_id": "D05-B01-015",
+      "status": "FIXED",
+      "before": {
+        "context_vi": "Điều chỉnh quy trình",
+        "sentence_blank_zh": "请把每班的检查次数从六次___到四次。",
+        "model_zh": "请把每班的检查次数从六次减少到四次。",
+        "model_pinyin": "Qǐng bǎ měi bān de jiǎnchá cìshù cóng liù cì jiǎnshǎo dào sì cì.",
+        "model_vi": "Hãy giảm số lần kiểm tra mỗi ca từ sáu xuống bốn.",
+        "why_others_wrong_vi": "减轻 đi với gánh nặng/đau; 降低 thường đi với mức đo, còn 次数 là số lần đếm được nên 减少 tự nhiên hơn."
+      },
+      "after": {
+        "context_vi": "Giảm cuộc họp bị xếp trùng",
+        "sentence_blank_zh": "为了节省时间，请___两场重复安排的会议。",
+        "model_zh": "为了节省时间，请减少两场重复安排的会议。",
+        "model_pinyin": "Wèile jiéshěng shíjiān, qǐng jiǎnshǎo liǎng chǎng chóngfù ānpái de huìyì.",
+        "model_vi": "Để tiết kiệm thời gian, hãy bớt hai cuộc họp bị xếp trùng.",
+        "why_others_wrong_vi": "减轻 dùng làm nhẹ gánh nặng; 降低 dùng hạ mức/thang đo. 两场会议 là hai cuộc họp cụ thể nên dùng 减少."
+      },
+      "reason_vi": "降低次数 tuy kém tự nhiên hơn 减少次数 nhưng không sai tuyệt đối. Chuyển bối cảnh sang bớt các cuộc họp cụ thể để hạn chế hai đáp án hợp nghĩa.",
+      "native_reviewed": false,
+      "native_reviewer": "",
+      "audio_status": "chờ edge-tts"
+    },
+    {
+      "drill_id": "D05-B02-015-C02",
+      "pair_id": "D05-B02-015",
+      "status": "FIXED",
+      "before": {
+        "sentence_blank_zh": "保护孩子的安全是父母的___。",
+        "model_zh": "保护孩子的安全是父母的责任。",
+        "model_pinyin": "Bǎohù háizi de ānquán shì fùmǔ de zérèn.",
+        "model_vi": "Bảo vệ an toàn của trẻ là trách nhiệm của cha mẹ.",
+        "why_others_wrong_vi": "任务 là công việc được giao, còn nghĩa vụ lâu dài của cha mẹ phù hợp hơn với 责任."
+      },
+      "after": {
+        "sentence_blank_zh": "父母有___保护孩子的安全。",
+        "model_zh": "父母有责任保护孩子的安全。",
+        "model_pinyin": "Fùmǔ yǒu zérèn bǎohù háizi de ānquán.",
+        "model_vi": "Cha mẹ có trách nhiệm bảo vệ sự an toàn của con.",
+        "why_others_wrong_vi": "有责任 + hành động chỉ nghĩa vụ nói chung. 有任务 thường nêu nhiệm vụ cụ thể được giao, không phải nghĩa vụ cha mẹ trong ngữ cảnh này."
+      },
+      "reason_vi": "Câu gốc có thể đi với 任务 trong một số cách hiểu. Chọn kết hợp 有责任 + V thể hiện nghĩa vụ, tránh dạy rằng mọi cách dùng 任务 đều sai.",
+      "native_reviewed": false,
+      "native_reviewer": "",
+      "audio_status": "chờ edge-tts"
+    },
+    {
+      "drill_id": "D05-B02-023-C01",
+      "pair_id": "D05-B02-023",
+      "status": "FIXED",
+      "before": {
+        "sentence_blank_zh": "我每月的___大约是三千元。",
+        "model_zh": "我每月的收入大约是三千元。",
+        "model_pinyin": "Wǒ měi yuè de shōurù dàyuē shì sānqiān yuán.",
+        "model_vi": "Thu nhập hằng tháng của tôi khoảng ba nghìn tệ.",
+        "why_others_wrong_vi": "收费 là hành động/mức thu phí dịch vụ, không chỉ khoản tiền mình kiếm được mỗi tháng."
+      },
+      "after": {
+        "sentence_blank_zh": "我在餐厅打工，每月的___大约是三千元。",
+        "model_zh": "我在餐厅打工，每月的收入大约是三千元。",
+        "model_pinyin": "Wǒ zài cāntīng dǎgōng, měi yuè de shōurù dàyuē shì sānqiān yuán.",
+        "model_vi": "Tôi làm thêm ở nhà hàng, thu nhập mỗi tháng khoảng ba nghìn tệ.",
+        "why_others_wrong_vi": "收入 là tiền người làm công kiếm được; 收费 là khoản phí do bên cung cấp dịch vụ thu, không phải tiền công của nhân viên."
+      },
+      "reason_vi": "Câu hỏi cũ không nói nghề nghiệp, có thể là người thu phí dịch vụ mỗi tháng. Đưa ngữ cảnh làm công vào câu để phân biệt.",
+      "native_reviewed": false,
+      "native_reviewer": "",
+      "audio_status": "chờ edge-tts"
+    }
+  ]
+}

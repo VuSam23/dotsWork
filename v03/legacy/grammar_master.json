@@ -1,0 +1,102 @@
+[
+  {
+    "id": "g_jishi_ye_01",
+    "pattern": "即使……也……",
+    "name_vi": "cho dù… vẫn…",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "即使 + giả định bất lợi，chủ ngữ + 也 + kết quả không đổi",
+      "when_to_use": "Nói kết quả vẫn giữ nguyên dù giả định bất lợi xảy ra.",
+      "vn_trap": "Khác 虽然…但是: hay diễn đạt nhượng bộ giả định; giữ 也 ở mệnh đề sau.",
+      "contrast_pair": {
+        "wrong_zh": "即使下雨，我们但是会按时到。",
+        "right_zh": "即使下雨，我们也会按时到。",
+        "why_vi": "Để nói dù mưa vẫn đến, dùng 也 trước 会, tránh ghép 但是 vào vị trí này."
+      }
+    },
+    "audit": {
+      "source": [
+        "base-v0.1",
+        "draft-v0.2",
+        "hsk30-2025"
+      ],
+      "verified": false,
+      "review_note": "Chờ duyệt ví dụ đối chiếu."
+    }
+  },
+  {
+    "id": "g_zhiyou_cai_01",
+    "pattern": "只有……才……",
+    "name_vi": "chỉ khi… thì mới…",
+    "hsk30_level": 3,
+    "tier2": {
+      "formula": "只有 + điều kiện cần，chủ ngữ + 才 + kết quả",
+      "when_to_use": "Nêu điều kiện cần cho một hành động.",
+      "vn_trap": "Không nhầm 只要…就… (chỉ cần… thì…) là điều kiện đủ.",
+      "contrast_pair": {
+        "wrong_zh": "只有检查合格，就能出厂。",
+        "right_zh": "只有检查合格，才能出厂。",
+        "why_vi": "Để diễn đạt chỉ khi đạt chuẩn mới được xuất xưởng, dùng 只有…才…. Cặp 只要…就… diễn đạt điều kiện đủ."
+      }
+    },
+    "audit": {
+      "source": [
+        "base-v0.1",
+        "draft-v0.2",
+        "hsk30-2025"
+      ],
+      "verified": false,
+      "review_note": "Chờ duyệt ví dụ đối chiếu."
+    }
+  },
+  {
+    "id": "g_xian_zai_01",
+    "pattern": "先……再……",
+    "name_vi": "trước tiên… rồi…",
+    "hsk30_level": 3,
+    "tier2": {
+      "formula": "先 + hành động 1，再 + hành động 2",
+      "when_to_use": "Nêu hai hành động tiếp nối theo trình tự.",
+      "vn_trap": "再 chỉ hành động tiếp theo; không tự động thay bằng 又.",
+      "contrast_pair": {
+        "wrong_zh": "明天请先检查，又交货。",
+        "right_zh": "明天请先检查，再交货。",
+        "why_vi": "Khi dặn việc cho ngày mai, dùng 再 để nối bước giao hàng sau bước kiểm tra."
+      }
+    },
+    "audit": {
+      "source": [
+        "base-v0.1",
+        "draft-v0.2",
+        "hsk30-2025"
+      ],
+      "verified": false,
+      "review_note": "Chờ duyệt ví dụ đối chiếu."
+    }
+  },
+  {
+    "id": "g_ba_result_01",
+    "pattern": "把 + O + V + 结果补语",
+    "name_vi": "Câu chữ 把 với bổ ngữ kết quả",
+    "hsk30_level": 3,
+    "tier2": {
+      "formula": "S + 把 + O + V + bổ ngữ kết quả",
+      "when_to_use": "Nhấn mạnh kết quả của hành động đối với một đối tượng đã xác định.",
+      "vn_trap": "我检查了质量 là câu có thể dùng được. Để nhấn mạnh đã kiểm tra xong lô hàng này, có thể nói 我把这批货检查完了。",
+      "contrast_pair": {
+        "wrong_zh": "请你把今天的工作安排。",
+        "right_zh": "请你把今天的工作安排好。",
+        "why_vi": "Trong lời nhờ này, 好 diễn đạt yêu cầu bố trí công việc cho ổn thỏa. 一下 làm nhẹ lời nhờ và không biểu đạt cùng kết quả."
+      }
+    },
+    "audit": {
+      "source": [
+        "user-v0.2",
+        "draft-v0.2",
+        "hsk30-2025"
+      ],
+      "verified": false,
+      "review_note": "ID nội bộ, tách riêng mẫu chỉ kết quả."
+    }
+  }
+]

@@ -1,0 +1,4630 @@
+{
+  "version": "1.2",
+  "total_packs": 77,
+  "unchanged_old_packs": 33,
+  "new_packs_shuffled": 44,
+  "new_questions_shuffled": 88,
+  "all_options_remapped": true,
+  "original_answers_preserved": true,
+  "stable_independent_seed": "HanziLab-v1.2-reading-shuffle",
+  "old_period_5_removed": true,
+  "no_exact_repeating_periods": true,
+  "old_key_matches": 12,
+  "position_counts": [
+    {
+      "0": 6,
+      "1": 8,
+      "2": 7,
+      "3": 13,
+      "4": 10
+    },
+    {
+      "0": 8,
+      "1": 5,
+      "2": 11,
+      "3": 10,
+      "4": 10
+    }
+  ],
+  "new_key_pairs": [
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      4
+    ]
+  ],
+  "option_permutations": [
+    {
+      "pack_id": "ctx_x_factory_orders_011",
+      "question": 1,
+      "permutation_old_indices": [
+        3,
+        0,
+        2,
+        1,
+        4
+      ],
+      "old_answer_index": 1,
+      "new_answer_index": 3,
+      "answer_zh": "订单数量增加了",
+      "answer_vi": "Số lượng đơn tăng"
+    },
+    {
+      "pack_id": "ctx_x_factory_orders_011",
+      "question": 2,
+      "permutation_old_indices": [
+        0,
+        1,
+        3,
+        4,
+        2
+      ],
+      "old_answer_index": 3,
+      "new_answer_index": 2,
+      "answer_zh": "检查设备",
+      "answer_vi": "Kiểm tra thiết bị"
+    },
+    {
+      "pack_id": "ctx_x_inspection_table_011",
+      "question": 1,
+      "permutation_old_indices": [
+        4,
+        1,
+        3,
+        2,
+        0
+      ],
+      "old_answer_index": 2,
+      "new_answer_index": 3,
+      "answer_zh": "尺寸符合标准的商品",
+      "answer_vi": "Sản phẩm có kích thước đạt chuẩn"
+    },
+    {
+      "pack_id": "ctx_x_inspection_table_011",
+      "question": 2,
+      "permutation_old_indices": [
+        2,
+        0,
+        4,
+        1,
+        3
+      ],
+      "old_answer_index": 4,
+      "new_answer_index": 2,
+      "answer_zh": "为了准确判断是否合格",
+      "answer_vi": "Để phán đoán chính xác có đạt chuẩn không"
+    },
+    {
+      "pack_id": "ctx_x_heat_break_011",
+      "question": 1,
+      "permutation_old_indices": [
+        2,
+        1,
+        0,
+        4,
+        3
+      ],
+      "old_answer_index": 3,
+      "new_answer_index": 4,
+      "answer_zh": "停止工作，去休息",
+      "answer_vi": "Dừng làm và nghỉ ngơi"
+    },
+    {
+      "pack_id": "ctx_x_heat_break_011",
+      "question": 2,
+      "permutation_old_indices": [
+        0,
+        4,
+        1,
+        2,
+        3
+      ],
+      "old_answer_index": 0,
+      "new_answer_index": 0,
+      "answer_zh": "确认安全以后",
+      "answer_vi": "Sau khi xác nhận an toàn"
+    },
+    {
+      "pack_id": "ctx_x_machine_layout_011",
+      "question": 1,
+      "permutation_old_indices": [
+        1,
+        2,
+        4,
+        0,
+        3
+      ],
+      "old_answer_index": 4,
+      "new_answer_index": 2,
+      "answer_zh": "帮助找到工具的位置",
+      "answer_vi": "Giúp tìm vị trí dụng cụ"
+    },
+    {
+      "pack_id": "ctx_x_machine_layout_011",
+      "question": 2,
+      "permutation_old_indices": [
+        1,
+        4,
+        2,
+        3,
+        0
+      ],
+      "old_answer_index": 1,
+      "new_answer_index": 0,
+      "answer_zh": "放回原来的地方",
+      "answer_vi": "Đặt về chỗ cũ"
+    },
+    {
+      "pack_id": "ctx_x_fire_notice_011",
+      "question": 1,
+      "permutation_old_indices": [
+        1,
+        4,
+        3,
+        2,
+        0
+      ],
+      "old_answer_index": 0,
+      "new_answer_index": 4,
+      "answer_zh": "地上的纸着了",
+      "answer_vi": "Giấy trên đất bắt lửa"
+    },
+    {
+      "pack_id": "ctx_x_fire_notice_011",
+      "question": 2,
+      "permutation_old_indices": [
+        0,
+        2,
+        3,
+        1,
+        4
+      ],
+      "old_answer_index": 2,
+      "new_answer_index": 1,
+      "answer_zh": "点名并报告人数",
+      "answer_vi": "Điểm danh và báo số người"
+    },
+    {
+      "pack_id": "ctx_x_salary_discussion_011",
+      "question": 1,
+      "permutation_old_indices": [
+        4,
+        2,
+        0,
+        1,
+        3
+      ],
+      "old_answer_index": 1,
+      "new_answer_index": 3,
+      "answer_zh": "身体和生活更适合白班",
+      "answer_vi": "Ca ngày hợp với sức khỏe và cuộc sống hơn"
+    },
+    {
+      "pack_id": "ctx_x_salary_discussion_011",
+      "question": 2,
+      "permutation_old_indices": [
+        0,
+        4,
+        2,
+        1,
+        3
+      ],
+      "old_answer_index": 3,
+      "new_answer_index": 4,
+      "answer_zh": "每月能多赚一些钱",
+      "answer_vi": "Mỗi tháng kiếm thêm tiền"
+    },
+    {
+      "pack_id": "ctx_x_training_day_011",
+      "question": 1,
+      "permutation_old_indices": [
+        1,
+        4,
+        0,
+        2,
+        3
+      ],
+      "old_answer_index": 2,
+      "new_answer_index": 3,
+      "answer_zh": "一段视频",
+      "answer_vi": "Một đoạn video"
+    },
+    {
+      "pack_id": "ctx_x_training_day_011",
+      "question": 2,
+      "permutation_old_indices": [
+        0,
+        4,
+        3,
+        2,
+        1
+      ],
+      "old_answer_index": 4,
+      "new_answer_index": 1,
+      "answer_zh": "答对一道试题",
+      "answer_vi": "Trả lời đúng một câu kiểm tra"
+    },
+    {
+      "pack_id": "ctx_x_shift_clock_011",
+      "question": 1,
+      "permutation_old_indices": [
+        4,
+        0,
+        2,
+        3,
+        1
+      ],
+      "old_answer_index": 3,
+      "new_answer_index": 3,
+      "answer_zh": "一项检查",
+      "answer_vi": "Một mục kiểm tra"
+    },
+    {
+      "pack_id": "ctx_x_shift_clock_011",
+      "question": 2,
+      "permutation_old_indices": [
+        0,
+        4,
+        1,
+        3,
+        2
+      ],
+      "old_answer_index": 0,
+      "new_answer_index": 0,
+      "answer_zh": "能，时间还够",
+      "answer_vi": "Có, vẫn đủ thời gian"
+    },
+    {
+      "pack_id": "ctx_x_doctor_visit_011",
+      "question": 1,
+      "permutation_old_indices": [
+        3,
+        4,
+        1,
+        2,
+        0
+      ],
+      "old_answer_index": 4,
+      "new_answer_index": 1,
+      "answer_zh": "鼻子不舒服，还咳",
+      "answer_vi": "Mũi khó chịu, còn ho"
+    },
+    {
+      "pack_id": "ctx_x_doctor_visit_011",
+      "question": 2,
+      "permutation_old_indices": [
+        2,
+        4,
+        0,
+        1,
+        3
+      ],
+      "old_answer_index": 1,
+      "new_answer_index": 3,
+      "answer_zh": "多喝水，好好休息",
+      "answer_vi": "Uống nước, nghỉ ngơi tốt"
+    },
+    {
+      "pack_id": "ctx_x_clinic_help_011",
+      "question": 1,
+      "permutation_old_indices": [
+        2,
+        4,
+        0,
+        1,
+        3
+      ],
+      "old_answer_index": 0,
+      "new_answer_index": 2,
+      "answer_zh": "停下来找医生帮忙",
+      "answer_vi": "Dừng lại tìm bác sĩ hỗ trợ"
+    },
+    {
+      "pack_id": "ctx_x_clinic_help_011",
+      "question": 2,
+      "permutation_old_indices": [
+        4,
+        1,
+        3,
+        2,
+        0
+      ],
+      "old_answer_index": 2,
+      "new_answer_index": 3,
+      "answer_zh": "很感动，认为他的爱心值得学习",
+      "answer_vi": "Cảm động, thấy tấm lòng đáng học"
+    },
+    {
+      "pack_id": "ctx_x_healthy_habits_011",
+      "question": 1,
+      "permutation_old_indices": [
+        4,
+        0,
+        1,
+        3,
+        2
+      ],
+      "old_answer_index": 1,
+      "new_answer_index": 2,
+      "answer_zh": "吃生的肉",
+      "answer_vi": "Ăn thịt sống"
+    },
+    {
+      "pack_id": "ctx_x_healthy_habits_011",
+      "question": 2,
+      "permutation_old_indices": [
+        1,
+        4,
+        2,
+        0,
+        3
+      ],
+      "old_answer_index": 3,
+      "new_answer_index": 4,
+      "answer_zh": "更注意吃早餐和口腔卫生",
+      "answer_vi": "Chú ý ăn sáng và vệ sinh răng miệng hơn"
+    },
+    {
+      "pack_id": "ctx_x_rented_flat_011",
+      "question": 1,
+      "permutation_old_indices": [
+        3,
+        2,
+        0,
+        4,
+        1
+      ],
+      "old_answer_index": 2,
+      "new_answer_index": 1,
+      "answer_zh": "厕所在楼下",
+      "answer_vi": "Nhà vệ sinh ở tầng dưới"
+    },
+    {
+      "pack_id": "ctx_x_rented_flat_011",
+      "question": 2,
+      "permutation_old_indices": [
+        1,
+        3,
+        4,
+        0,
+        2
+      ],
+      "old_answer_index": 4,
+      "new_answer_index": 2,
+      "answer_zh": "过几天来签租房合同",
+      "answer_vi": "Vài ngày nữa đến ký hợp đồng"
+    },
+    {
+      "pack_id": "ctx_x_kitchen_cooking_011",
+      "question": 1,
+      "permutation_old_indices": [
+        3,
+        4,
+        2,
+        1,
+        0
+      ],
+      "old_answer_index": 3,
+      "new_answer_index": 0,
+      "answer_zh": "把菜洗干净",
+      "answer_vi": "Rửa sạch rau"
+    },
+    {
+      "pack_id": "ctx_x_kitchen_cooking_011",
+      "question": 2,
+      "permutation_old_indices": [
+        3,
+        4,
+        0,
+        2,
+        1
+      ],
+      "old_answer_index": 0,
+      "new_answer_index": 2,
+      "answer_zh": "菜可能有苦味",
+      "answer_vi": "Rau có thể bị đắng"
+    },
+    {
+      "pack_id": "ctx_x_market_trip_011",
+      "question": 1,
+      "permutation_old_indices": [
+        0,
+        1,
+        2,
+        4,
+        3
+      ],
+      "old_answer_index": 4,
+      "new_answer_index": 3,
+      "answer_zh": "价格稍高",
+      "answer_vi": "Giá hơi cao"
+    },
+    {
+      "pack_id": "ctx_x_market_trip_011",
+      "question": 2,
+      "permutation_old_indices": [
+        4,
+        0,
+        1,
+        2,
+        3
+      ],
+      "old_answer_index": 1,
+      "new_answer_index": 2,
+      "answer_zh": "价格更便宜的另一家店",
+      "answer_vi": "Cửa hàng khác rẻ hơn"
+    },
+    {
+      "pack_id": "ctx_x_online_shop_011",
+      "question": 1,
+      "permutation_old_indices": [
+        1,
+        3,
+        2,
+        4,
+        0
+      ],
+      "old_answer_index": 0,
+      "new_answer_index": 4,
+      "answer_zh": "图片跟别家完全相同",
+      "answer_vi": "Ảnh giống hệt cửa hàng khác"
+    },
+    {
+      "pack_id": "ctx_x_online_shop_011",
+      "question": 2,
+      "permutation_old_indices": [
+        0,
+        1,
+        3,
+        4,
+        2
+      ],
+      "old_answer_index": 2,
+      "new_answer_index": 4,
+      "answer_zh": "不买，也提醒网友不要随便转发",
+      "answer_vi": "Không mua và nhắc đừng chia sẻ bừa"
+    },
+    {
+      "pack_id": "ctx_x_commute_bus_011",
+      "question": 1,
+      "permutation_old_indices": [
+        2,
+        4,
+        3,
+        1,
+        0
+      ],
+      "old_answer_index": 1,
+      "new_answer_index": 3,
+      "answer_zh": "起晚了，怕错过车",
+      "answer_vi": "Dậy muộn, sợ lỡ xe"
+    },
+    {
+      "pack_id": "ctx_x_commute_bus_011",
+      "question": 2,
+      "permutation_old_indices": [
+        0,
+        2,
+        1,
+        3,
+        4
+      ],
+      "old_answer_index": 3,
+      "new_answer_index": 3,
+      "answer_zh": "坐上了，还有空位子",
+      "answer_vi": "Có, còn chỗ trống"
+    },
+    {
+      "pack_id": "ctx_x_business_trip_011",
+      "question": 1,
+      "permutation_old_indices": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "old_answer_index": 2,
+      "new_answer_index": 1,
+      "answer_zh": "大雨导致火车时间推迟",
+      "answer_vi": "Mưa lớn làm hoãn giờ tàu"
+    },
+    {
+      "pack_id": "ctx_x_business_trip_011",
+      "question": 2,
+      "permutation_old_indices": [
+        0,
+        2,
+        3,
+        4,
+        1
+      ],
+      "old_answer_index": 4,
+      "new_answer_index": 3,
+      "answer_zh": "改到第二天",
+      "answer_vi": "Chuyển sang ngày hôm sau"
+    },
+    {
+      "pack_id": "ctx_x_school_exams_011",
+      "question": 1,
+      "permutation_old_indices": [
+        4,
+        1,
+        3,
+        0,
+        2
+      ],
+      "old_answer_index": 3,
+      "new_answer_index": 2,
+      "answer_zh": "期末考试时",
+      "answer_vi": "Kỳ thi cuối kỳ"
+    },
+    {
+      "pack_id": "ctx_x_school_exams_011",
+      "question": 2,
+      "permutation_old_indices": [
+        0,
+        3,
+        1,
+        4,
+        2
+      ],
+      "old_answer_index": 0,
+      "new_answer_index": 0,
+      "answer_zh": "把内容分组，每天完成任务",
+      "answer_vi": "Chia nhóm nội dung, làm việc mỗi ngày"
+    },
+    {
+      "pack_id": "ctx_x_school_new_term_011",
+      "question": 1,
+      "permutation_old_indices": [
+        1,
+        4,
+        3,
+        2,
+        0
+      ],
+      "old_answer_index": 4,
+      "new_answer_index": 1,
+      "answer_zh": "自己选择内容",
+      "answer_vi": "Tự chọn nội dung"
+    },
+    {
+      "pack_id": "ctx_x_school_new_term_011",
+      "question": 2,
+      "permutation_old_indices": [
+        2,
+        0,
+        4,
+        1,
+        3
+      ],
+      "old_answer_index": 1,
+      "new_answer_index": 3,
+      "answer_zh": "排队等午餐",
+      "answer_vi": "Xếp hàng chờ ăn trưa"
+    },
+    {
+      "pack_id": "ctx_x_language_club_011",
+      "question": 1,
+      "permutation_old_indices": [
+        4,
+        1,
+        2,
+        3,
+        0
+      ],
+      "old_answer_index": 0,
+      "new_answer_index": 4,
+      "answer_zh": "怕生，又怕打扰别人",
+      "answer_vi": "Ngại người lạ, sợ làm phiền người khác"
+    },
+    {
+      "pack_id": "ctx_x_language_club_011",
+      "question": 2,
+      "permutation_old_indices": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "old_answer_index": 2,
+      "new_answer_index": 3,
+      "answer_zh": "能讲两分钟了",
+      "answer_vi": "Đã nói được hai phút"
+    },
+    {
+      "pack_id": "ctx_x_school_award_011",
+      "question": 1,
+      "permutation_old_indices": [
+        3,
+        0,
+        4,
+        2,
+        1
+      ],
+      "old_answer_index": 1,
+      "new_answer_index": 4,
+      "answer_zh": "太紧张，忘了一部分内容",
+      "answer_vi": "Quá căng thẳng, quên một phần"
+    },
+    {
+      "pack_id": "ctx_x_school_award_011",
+      "question": 2,
+      "permutation_old_indices": [
+        0,
+        2,
+        3,
+        4,
+        1
+      ],
+      "old_answer_index": 3,
+      "new_answer_index": 2,
+      "answer_zh": "没有得意，认为还应努力",
+      "answer_vi": "Không đắc ý, cho rằng vẫn nên cố gắng"
+    },
+    {
+      "pack_id": "ctx_x_football_fans_011",
+      "question": 1,
+      "permutation_old_indices": [
+        4,
+        1,
+        0,
+        3,
+        2
+      ],
+      "old_answer_index": 2,
+      "new_answer_index": 4,
+      "answer_zh": "对方又进了一个球",
+      "answer_vi": "Đối phương ghi thêm một bàn"
+    },
+    {
+      "pack_id": "ctx_x_football_fans_011",
+      "question": 2,
+      "permutation_old_indices": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "old_answer_index": 4,
+      "new_answer_index": 0,
+      "answer_zh": "为了放松",
+      "answer_vi": "Để thư giãn"
+    },
+    {
+      "pack_id": "ctx_x_table_tennis_011",
+      "question": 1,
+      "permutation_old_indices": [
+        2,
+        1,
+        3,
+        4,
+        0
+      ],
+      "old_answer_index": 3,
+      "new_answer_index": 2,
+      "answer_zh": "打乒乓球",
+      "answer_vi": "Chơi bóng bàn"
+    },
+    {
+      "pack_id": "ctx_x_table_tennis_011",
+      "question": 2,
+      "permutation_old_indices": [
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "old_answer_index": 0,
+      "new_answer_index": 4,
+      "answer_zh": "同事打球很厉害，他自己输了",
+      "answer_vi": "Đồng nghiệp chơi giỏi và mình thua"
+    },
+    {
+      "pack_id": "ctx_x_zoo_family_011",
+      "question": 1,
+      "permutation_old_indices": [
+        4,
+        1,
+        3,
+        0,
+        2
+      ],
+      "old_answer_index": 4,
+      "new_answer_index": 0,
+      "answer_zh": "很吃惊，觉得它很大",
+      "answer_vi": "Ngạc nhiên vì nó rất to"
+    },
+    {
+      "pack_id": "ctx_x_zoo_family_011",
+      "question": 2,
+      "permutation_old_indices": [
+        3,
+        4,
+        1,
+        2,
+        0
+      ],
+      "old_answer_index": 1,
+      "new_answer_index": 2,
+      "answer_zh": "不打扰动物",
+      "answer_vi": "Không làm phiền động vật"
+    },
+    {
+      "pack_id": "ctx_x_dating_evening_011",
+      "question": 1,
+      "permutation_old_indices": [
+        0,
+        1,
+        4,
+        3,
+        2
+      ],
+      "old_answer_index": 0,
+      "new_answer_index": 0,
+      "answer_zh": "鲜花",
+      "answer_vi": "Hoa"
+    },
+    {
+      "pack_id": "ctx_x_dating_evening_011",
+      "question": 2,
+      "permutation_old_indices": [
+        3,
+        1,
+        2,
+        4,
+        0
+      ],
+      "old_answer_index": 2,
+      "new_answer_index": 2,
+      "answer_zh": "互相理解和关心",
+      "answer_vi": "Hiểu và quan tâm lẫn nhau"
+    },
+    {
+      "pack_id": "ctx_x_family_homecoming_011",
+      "question": 1,
+      "permutation_old_indices": [
+        1,
+        4,
+        2,
+        3,
+        0
+      ],
+      "old_answer_index": 1,
+      "new_answer_index": 0,
+      "answer_zh": "节假日",
+      "answer_vi": "Ngày nghỉ lễ"
+    },
+    {
+      "pack_id": "ctx_x_family_homecoming_011",
+      "question": 2,
+      "permutation_old_indices": [
+        0,
+        3,
+        1,
+        2,
+        4
+      ],
+      "old_answer_index": 3,
+      "new_answer_index": 1,
+      "answer_zh": "见亲人，感到放松",
+      "answer_vi": "Gặp người thân, thấy thư thái"
+    },
+    {
+      "pack_id": "ctx_x_film_radio_011",
+      "question": 1,
+      "permutation_old_indices": [
+        1,
+        4,
+        3,
+        2,
+        0
+      ],
+      "old_answer_index": 2,
+      "new_answer_index": 3,
+      "answer_zh": "可能很无聊",
+      "answer_vi": "Có thể rất tẻ nhạt"
+    },
+    {
+      "pack_id": "ctx_x_film_radio_011",
+      "question": 2,
+      "permutation_old_indices": [
+        0,
+        2,
+        4,
+        3,
+        1
+      ],
+      "old_answer_index": 4,
+      "new_answer_index": 2,
+      "answer_zh": "人物对家人的感情",
+      "answer_vi": "Tình cảm nhân vật dành cho gia đình"
+    },
+    {
+      "pack_id": "ctx_x_haircut_011",
+      "question": 1,
+      "permutation_old_indices": [
+        0,
+        2,
+        1,
+        3,
+        4
+      ],
+      "old_answer_index": 3,
+      "new_answer_index": 3,
+      "answer_zh": "理发后要见客户",
+      "answer_vi": "Sau cắt tóc cần gặp khách"
+    },
+    {
+      "pack_id": "ctx_x_haircut_011",
+      "question": 2,
+      "permutation_old_indices": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "old_answer_index": 0,
+      "new_answer_index": 1,
+      "answer_zh": "根据意见再次修改头发",
+      "answer_vi": "Sửa lại tóc theo ý kiến"
+    },
+    {
+      "pack_id": "ctx_x_legal_advice_011",
+      "question": 1,
+      "permutation_old_indices": [
+        2,
+        1,
+        0,
+        4,
+        3
+      ],
+      "old_answer_index": 4,
+      "new_answer_index": 3,
+      "answer_zh": "对方拒绝按合同付款",
+      "answer_vi": "Đối phương không trả theo hợp đồng"
+    },
+    {
+      "pack_id": "ctx_x_legal_advice_011",
+      "question": 2,
+      "permutation_old_indices": [
+        0,
+        3,
+        4,
+        2,
+        1
+      ],
+      "old_answer_index": 1,
+      "new_answer_index": 4,
+      "answer_zh": "了解法律并认真看合同",
+      "answer_vi": "Hiểu pháp luật và đọc kỹ hợp đồng"
+    },
+    {
+      "pack_id": "ctx_x_lost_wallet_011",
+      "question": 1,
+      "permutation_old_indices": [
+        3,
+        1,
+        4,
+        0,
+        2
+      ],
+      "old_answer_index": 0,
+      "new_answer_index": 3,
+      "answer_zh": "有人捡到钱包交给警察",
+      "answer_vi": "Có người nhặt ví nộp cảnh sát"
+    },
+    {
+      "pack_id": "ctx_x_lost_wallet_011",
+      "question": 2,
+      "permutation_old_indices": [
+        2,
+        3,
+        4,
+        0,
+        1
+      ],
+      "old_answer_index": 2,
+      "new_answer_index": 0,
+      "answer_zh": "让他说出钱包里的东西并检查",
+      "answer_vi": "Yêu cầu nói đồ trong ví rồi kiểm tra"
+    },
+    {
+      "pack_id": "ctx_x_park_weather_011",
+      "question": 1,
+      "permutation_old_indices": [
+        3,
+        2,
+        0,
+        1,
+        4
+      ],
+      "old_answer_index": 1,
+      "new_answer_index": 3,
+      "answer_zh": "地上的土有点儿湿",
+      "answer_vi": "Đất trên mặt đất hơi ẩm"
+    },
+    {
+      "pack_id": "ctx_x_park_weather_011",
+      "question": 2,
+      "permutation_old_indices": [
+        1,
+        4,
+        0,
+        3,
+        2
+      ],
+      "old_answer_index": 3,
+      "new_answer_index": 3,
+      "answer_zh": "提醒孩子不要留下垃圾",
+      "answer_vi": "Nhắc trẻ không để lại rác"
+    },
+    {
+      "pack_id": "ctx_x_night_camping_011",
+      "question": 1,
+      "permutation_old_indices": [
+        0,
+        3,
+        1,
+        4,
+        2
+      ],
+      "old_answer_index": 2,
+      "new_answer_index": 4,
+      "answer_zh": "桌子底下",
+      "answer_vi": "Dưới bàn"
+    },
+    {
+      "pack_id": "ctx_x_night_camping_011",
+      "question": 2,
+      "permutation_old_indices": [
+        1,
+        0,
+        3,
+        4,
+        2
+      ],
+      "old_answer_index": 4,
+      "new_answer_index": 3,
+      "answer_zh": "夜里温度会降",
+      "answer_vi": "Nhiệt độ đêm sẽ giảm"
+    },
+    {
+      "pack_id": "ctx_x_work_meeting_011",
+      "question": 1,
+      "permutation_old_indices": [
+        0,
+        3,
+        1,
+        4,
+        2
+      ],
+      "old_answer_index": 3,
+      "new_answer_index": 1,
+      "answer_zh": "用表列出每一步的工作",
+      "answer_vi": "Dùng bảng liệt kê từng bước việc"
+    },
+    {
+      "pack_id": "ctx_x_work_meeting_011",
+      "question": 2,
+      "permutation_old_indices": [
+        0,
+        3,
+        1,
+        2,
+        4
+      ],
+      "old_answer_index": 0,
+      "new_answer_index": 0,
+      "answer_zh": "先试用一周，再决定修改方法",
+      "answer_vi": "Dùng thử một tuần rồi quyết định chỉnh"
+    },
+    {
+      "pack_id": "ctx_x_water_clean_011",
+      "question": 1,
+      "permutation_old_indices": [
+        4,
+        3,
+        1,
+        2,
+        0
+      ],
+      "old_answer_index": 4,
+      "new_answer_index": 0,
+      "answer_zh": "桶底有一层黑色的东西",
+      "answer_vi": "Đáy thùng có lớp chất màu đen"
+    },
+    {
+      "pack_id": "ctx_x_water_clean_011",
+      "question": 2,
+      "permutation_old_indices": [
+        2,
+        0,
+        4,
+        1,
+        3
+      ],
+      "old_answer_index": 1,
+      "new_answer_index": 3,
+      "answer_zh": "检查东西是否整齐",
+      "answer_vi": "Kiểm tra đồ đạc gọn gàng chưa"
+    },
+    {
+      "pack_id": "ctx_x_skin_health_011",
+      "question": 1,
+      "permutation_old_indices": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "old_answer_index": 0,
+      "new_answer_index": 4,
+      "answer_zh": "使用新的商品以后皮肤不舒服",
+      "answer_vi": "Da khó chịu sau dùng sản phẩm mới"
+    },
+    {
+      "pack_id": "ctx_x_skin_health_011",
+      "question": 2,
+      "permutation_old_indices": [
+        3,
+        4,
+        0,
+        2,
+        1
+      ],
+      "old_answer_index": 2,
+      "new_answer_index": 3,
+      "answer_zh": "先停止使用这个商品",
+      "answer_vi": "Ngừng dùng sản phẩm trước"
+    },
+    {
+      "pack_id": "ctx_x_online_course_011",
+      "question": 1,
+      "permutation_old_indices": [
+        2,
+        4,
+        0,
+        3,
+        1
+      ],
+      "old_answer_index": 1,
+      "new_answer_index": 4,
+      "answer_zh": "线下课程",
+      "answer_vi": "Khóa trực tiếp"
+    },
+    {
+      "pack_id": "ctx_x_online_course_011",
+      "question": 2,
+      "permutation_old_indices": [
+        2,
+        3,
+        0,
+        1,
+        4
+      ],
+      "old_answer_index": 3,
+      "new_answer_index": 1,
+      "answer_zh": "不用出门，更喜欢线上练习",
+      "answer_vi": "Không phải ra ngoài, thích luyện online hơn"
+    },
+    {
+      "pack_id": "ctx_x_embassy_form_011",
+      "question": 1,
+      "permutation_old_indices": [
+        2,
+        3,
+        4,
+        0,
+        1
+      ],
+      "old_answer_index": 2,
+      "new_answer_index": 0,
+      "answer_zh": "必须本人签字",
+      "answer_vi": "Chính người khai phải ký"
+    },
+    {
+      "pack_id": "ctx_x_embassy_form_011",
+      "question": 2,
+      "permutation_old_indices": [
+        1,
+        0,
+        4,
+        3,
+        2
+      ],
+      "old_answer_index": 4,
+      "new_answer_index": 2,
+      "answer_zh": "一周后",
+      "answer_vi": "Một tuần sau"
+    },
+    {
+      "pack_id": "ctx_x_museum_history_011",
+      "question": 1,
+      "permutation_old_indices": [
+        0,
+        4,
+        2,
+        1,
+        3
+      ],
+      "old_answer_index": 3,
+      "new_answer_index": 4,
+      "answer_zh": "说明商店的名字",
+      "answer_vi": "Ghi tên cửa hàng"
+    },
+    {
+      "pack_id": "ctx_x_museum_history_011",
+      "question": 2,
+      "permutation_old_indices": [
+        4,
+        3,
+        1,
+        2,
+        0
+      ],
+      "old_answer_index": 0,
+      "new_answer_index": 4,
+      "answer_zh": "看图片或请工作人员介绍",
+      "answer_vi": "Xem ảnh hoặc nhờ nhân viên giới thiệu"
+    },
+    {
+      "pack_id": "ctx_x_late_evening_011",
+      "question": 1,
+      "permutation_old_indices": [
+        2,
+        3,
+        1,
+        4,
+        0
+      ],
+      "old_answer_index": 4,
+      "new_answer_index": 3,
+      "answer_zh": "借一点盐",
+      "answer_vi": "Mượn chút muối"
+    },
+    {
+      "pack_id": "ctx_x_late_evening_011",
+      "question": 2,
+      "permutation_old_indices": [
+        0,
+        3,
+        1,
+        2,
+        4
+      ],
+      "old_answer_index": 1,
+      "new_answer_index": 2,
+      "answer_zh": "不讨厌，但希望别太晚打扰",
+      "answer_vi": "Không ghét, nhưng mong đừng làm phiền quá muộn"
+    },
+    {
+      "pack_id": "ctx_x_careful_choices_011",
+      "question": 1,
+      "permutation_old_indices": [
+        4,
+        0,
+        2,
+        1,
+        3
+      ],
+      "old_answer_index": 0,
+      "new_answer_index": 1,
+      "answer_zh": "学习和写文件",
+      "answer_vi": "Học và viết tài liệu"
+    },
+    {
+      "pack_id": "ctx_x_careful_choices_011",
+      "question": 2,
+      "permutation_old_indices": [
+        2,
+        0,
+        4,
+        3,
+        1
+      ],
+      "old_answer_index": 2,
+      "new_answer_index": 0,
+      "answer_zh": "一千元",
+      "answer_vi": "1.000 tệ"
+    },
+    {
+      "pack_id": "ctx_x_radio_episode_011",
+      "question": 1,
+      "permutation_old_indices": [
+        0,
+        2,
+        1,
+        3,
+        4
+      ],
+      "old_answer_index": 1,
+      "new_answer_index": 2,
+      "answer_zh": "听一遍后跟着读",
+      "answer_vi": "Nghe một lần rồi đọc theo"
+    },
+    {
+      "pack_id": "ctx_x_radio_episode_011",
+      "question": 2,
+      "permutation_old_indices": [
+        1,
+        2,
+        4,
+        0,
+        3
+      ],
+      "old_answer_index": 3,
+      "new_answer_index": 4,
+      "answer_zh": "根据自己的水平选短句",
+      "answer_vi": "Chọn câu ngắn theo trình độ"
+    },
+    {
+      "pack_id": "ctx_x_factory_stock_011",
+      "question": 1,
+      "permutation_old_indices": [
+        3,
+        0,
+        2,
+        1,
+        4
+      ],
+      "old_answer_index": 2,
+      "new_answer_index": 2,
+      "answer_zh": "一百件",
+      "answer_vi": "100 món"
+    },
+    {
+      "pack_id": "ctx_x_factory_stock_011",
+      "question": 2,
+      "permutation_old_indices": [
+        3,
+        1,
+        2,
+        0,
+        4
+      ],
+      "old_answer_index": 4,
+      "new_answer_index": 4,
+      "answer_zh": "都写得很准",
+      "answer_vi": "Đều ghi chính xác"
+    },
+    {
+      "pack_id": "ctx_x_town_tour_011",
+      "question": 1,
+      "permutation_old_indices": [
+        0,
+        3,
+        1,
+        4,
+        2
+      ],
+      "old_answer_index": 3,
+      "new_answer_index": 1,
+      "answer_zh": "向右转，沿小路走",
+      "answer_vi": "Rẽ phải đi đường nhỏ"
+    },
+    {
+      "pack_id": "ctx_x_town_tour_011",
+      "question": 2,
+      "permutation_old_indices": [
+        1,
+        3,
+        4,
+        2,
+        0
+      ],
+      "old_answer_index": 0,
+      "new_answer_index": 4,
+      "answer_zh": "周一",
+      "answer_vi": "Thứ Hai"
+    },
+    {
+      "pack_id": "ctx_x_protect_team_011",
+      "question": 1,
+      "permutation_old_indices": [
+        2,
+        4,
+        1,
+        0,
+        3
+      ],
+      "old_answer_index": 4,
+      "new_answer_index": 1,
+      "answer_zh": "妻子刚生了孩子",
+      "answer_vi": "Vợ vừa sinh con"
+    },
+    {
+      "pack_id": "ctx_x_protect_team_011",
+      "question": 2,
+      "permutation_old_indices": [
+        3,
+        0,
+        4,
+        2,
+        1
+      ],
+      "old_answer_index": 1,
+      "new_answer_index": 4,
+      "answer_zh": "帮他找合适的时间并通知大家",
+      "answer_vi": "Giúp tìm giờ phù hợp và thông báo mọi người"
+    }
+  ],
+  "total_lines": 486,
+  "total_questions": 154,
+  "hsk4_unique_context": 1000,
+  "remaining_hsk4_ids": [],
+  "hsk1_4_token_coverage": 0.9822125813449024,
+  "context_min_coverage": 0.9504950495049505,
+  "context_coverage": [
+    {
+      "pack_id": "ctx_shipment_008",
+      "coverage": 0.9886363636363636,
+      "matched_tokens": 87,
+      "lexical_tokens": 88,
+      "hsk4_ids": [
+        "v_anshi_01",
+        "v_anzhao_01",
+        "v_biaozhun_01",
+        "v_hege_01",
+        "v_hsk25_1015",
+        "v_hsk25_1040",
+        "v_hsk25_1061",
+        "v_hsk25_1206",
+        "v_hsk25_1216",
+        "v_hsk25_1266",
+        "v_hsk25_1301",
+        "v_hsk25_1382",
+        "v_hsk25_1470",
+        "v_hsk25_1481",
+        "v_hsk25_1567",
+        "v_hsk25_1630",
+        "v_hsk25_1683",
+        "v_hsk25_1692",
+        "v_hsk25_1700",
+        "v_hsk25_1730",
+        "v_jiaoliu_01",
+        "v_jishi_01",
+        "v_qingkuang_01",
+        "v_renwu_01",
+        "v_zhiliang_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_clinic_008",
+      "coverage": 1.0,
+      "matched_tokens": 90,
+      "lexical_tokens": 90,
+      "hsk4_ids": [
+        "v_anpai_01",
+        "v_hsk25_1034",
+        "v_hsk25_1067",
+        "v_hsk25_1087",
+        "v_hsk25_1194",
+        "v_hsk25_1206",
+        "v_hsk25_1216",
+        "v_hsk25_1227",
+        "v_hsk25_1240",
+        "v_hsk25_1249",
+        "v_hsk25_1307",
+        "v_hsk25_1382",
+        "v_hsk25_1428",
+        "v_hsk25_1438",
+        "v_hsk25_1470",
+        "v_hsk25_1485",
+        "v_hsk25_1525",
+        "v_hsk25_1597",
+        "v_hsk25_1620",
+        "v_hsk25_1732",
+        "v_hsk25_1733",
+        "v_hsk25_1735",
+        "v_hsk25_1751",
+        "v_hsk25_1848",
+        "v_hsk25_1900",
+        "v_hsk25_1921",
+        "v_hsk25_1932",
+        "v_hsk25_1943",
+        "v_hsk25_1962",
+        "v_qingkuang_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_train_008",
+      "coverage": 0.9767441860465116,
+      "matched_tokens": 84,
+      "lexical_tokens": 86,
+      "hsk4_ids": [
+        "v_hsk25_1046",
+        "v_hsk25_1047",
+        "v_hsk25_1166",
+        "v_hsk25_1231",
+        "v_hsk25_1261",
+        "v_hsk25_1306",
+        "v_hsk25_1330",
+        "v_hsk25_1438",
+        "v_hsk25_1450",
+        "v_hsk25_1643",
+        "v_hsk25_1697",
+        "v_hsk25_1704",
+        "v_hsk25_1722",
+        "v_hsk25_1730",
+        "v_hsk25_1871",
+        "v_hsk25_1932",
+        "v_hsk25_1940",
+        "v_qingkuang_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_rental_008",
+      "coverage": 0.9764705882352941,
+      "matched_tokens": 83,
+      "lexical_tokens": 85,
+      "hsk4_ids": [
+        "v_hsk25_1047",
+        "v_hsk25_1092",
+        "v_hsk25_1149",
+        "v_hsk25_1169",
+        "v_hsk25_1196",
+        "v_hsk25_1200",
+        "v_hsk25_1307",
+        "v_hsk25_1335",
+        "v_hsk25_1372",
+        "v_hsk25_1422",
+        "v_hsk25_1481",
+        "v_hsk25_1520",
+        "v_hsk25_1671",
+        "v_hsk25_1674",
+        "v_hsk25_1766",
+        "v_hsk25_1803",
+        "v_hsk25_1855",
+        "v_hsk25_1919",
+        "v_hsk25_1940"
+      ]
+    },
+    {
+      "pack_id": "ctx_online_008",
+      "coverage": 1.0,
+      "matched_tokens": 97,
+      "lexical_tokens": 97,
+      "hsk4_ids": [
+        "v_anpai_01",
+        "v_anzhao_01",
+        "v_hsk25_1019",
+        "v_hsk25_1040",
+        "v_hsk25_1067",
+        "v_hsk25_1087",
+        "v_hsk25_1162",
+        "v_hsk25_1183",
+        "v_hsk25_1208",
+        "v_hsk25_1261",
+        "v_hsk25_1262",
+        "v_hsk25_1307",
+        "v_hsk25_1328",
+        "v_hsk25_1382",
+        "v_hsk25_1443",
+        "v_hsk25_1606",
+        "v_hsk25_1630",
+        "v_hsk25_1700",
+        "v_hsk25_1729",
+        "v_hsk25_1744",
+        "v_hsk25_1767",
+        "v_jishi_01",
+        "v_qingkuang_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_interview_008",
+      "coverage": 1.0,
+      "matched_tokens": 96,
+      "lexical_tokens": 96,
+      "hsk4_ids": [
+        "v_anzhao_01",
+        "v_guiding_01",
+        "v_hsk25_1029",
+        "v_hsk25_1055",
+        "v_hsk25_1189",
+        "v_hsk25_1193",
+        "v_hsk25_1194",
+        "v_hsk25_1233",
+        "v_hsk25_1324",
+        "v_hsk25_1334",
+        "v_hsk25_1393",
+        "v_hsk25_1399",
+        "v_hsk25_1510",
+        "v_hsk25_1520",
+        "v_hsk25_1533",
+        "v_hsk25_1658",
+        "v_hsk25_1676",
+        "v_hsk25_1777",
+        "v_hsk25_1811",
+        "v_hsk25_1876",
+        "v_hsk25_1923",
+        "v_hsk25_1969",
+        "v_jiaoliu_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_exam_008",
+      "coverage": 1.0,
+      "matched_tokens": 91,
+      "lexical_tokens": 91,
+      "hsk4_ids": [
+        "v_anzhao_01",
+        "v_hsk25_1047",
+        "v_hsk25_1110",
+        "v_hsk25_1193",
+        "v_hsk25_1265",
+        "v_hsk25_1326",
+        "v_hsk25_1393",
+        "v_hsk25_1446",
+        "v_hsk25_1520",
+        "v_hsk25_1529",
+        "v_hsk25_1533",
+        "v_hsk25_1554",
+        "v_hsk25_1697",
+        "v_hsk25_1704",
+        "v_hsk25_1737",
+        "v_hsk25_1778",
+        "v_hsk25_1816",
+        "v_hsk25_1840",
+        "v_hsk25_1898",
+        "v_hsk25_1909",
+        "v_hsk25_1985",
+        "v_jihua_01",
+        "v_zhengli_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_meal_008",
+      "coverage": 0.9908256880733946,
+      "matched_tokens": 108,
+      "lexical_tokens": 109,
+      "hsk4_ids": [
+        "v_hsk25_1101",
+        "v_hsk25_1140",
+        "v_hsk25_1194",
+        "v_hsk25_1260",
+        "v_hsk25_1266",
+        "v_hsk25_1281",
+        "v_hsk25_1327",
+        "v_hsk25_1346",
+        "v_hsk25_1385",
+        "v_hsk25_1449",
+        "v_hsk25_1504",
+        "v_hsk25_1661",
+        "v_hsk25_1707",
+        "v_hsk25_1720",
+        "v_hsk25_1773",
+        "v_hsk25_1794",
+        "v_hsk25_1797",
+        "v_hsk25_1844",
+        "v_hsk25_1940",
+        "v_hsk25_1962"
+      ]
+    },
+    {
+      "pack_id": "ctx_environment_008",
+      "coverage": 1.0,
+      "matched_tokens": 87,
+      "lexical_tokens": 87,
+      "hsk4_ids": [
+        "v_anshi_01",
+        "v_fuze_01",
+        "v_gongtong_01",
+        "v_hsk25_1014",
+        "v_hsk25_1133",
+        "v_hsk25_1301",
+        "v_hsk25_1305",
+        "v_hsk25_1312",
+        "v_hsk25_1354",
+        "v_hsk25_1448",
+        "v_hsk25_1453",
+        "v_hsk25_1731",
+        "v_hsk25_1744",
+        "v_hsk25_1871",
+        "v_hsk25_1888",
+        "v_hsk25_1920",
+        "v_hsk25_1939",
+        "v_hsk25_1962",
+        "v_hsk25_1964",
+        "v_renwu_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_budget_008",
+      "coverage": 1.0,
+      "matched_tokens": 91,
+      "lexical_tokens": 91,
+      "hsk4_ids": [
+        "v_hsk25_1039",
+        "v_hsk25_1055",
+        "v_hsk25_1193",
+        "v_hsk25_1196",
+        "v_hsk25_1200",
+        "v_hsk25_1262",
+        "v_hsk25_1301",
+        "v_hsk25_1324",
+        "v_hsk25_1340",
+        "v_hsk25_1346",
+        "v_hsk25_1350",
+        "v_hsk25_1351",
+        "v_hsk25_1354",
+        "v_hsk25_1372",
+        "v_hsk25_1422",
+        "v_hsk25_1453",
+        "v_hsk25_1630",
+        "v_hsk25_1671",
+        "v_hsk25_1678",
+        "v_hsk25_1723",
+        "v_hsk25_1731",
+        "v_hsk25_1803",
+        "v_hsk25_1840",
+        "v_hsk25_1886",
+        "v_hsk25_1921",
+        "v_zhengli_01",
+        "v_zhiliang_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_weekend_008",
+      "coverage": 0.989010989010989,
+      "matched_tokens": 90,
+      "lexical_tokens": 91,
+      "hsk4_ids": [
+        "v_anpai_01",
+        "v_hsk25_1047",
+        "v_hsk25_1053",
+        "v_hsk25_1067",
+        "v_hsk25_1262",
+        "v_hsk25_1366",
+        "v_hsk25_1371",
+        "v_hsk25_1391",
+        "v_hsk25_1438",
+        "v_hsk25_1490",
+        "v_hsk25_1499",
+        "v_hsk25_1519",
+        "v_hsk25_1597",
+        "v_hsk25_1629",
+        "v_hsk25_1696",
+        "v_hsk25_1730",
+        "v_hsk25_1859",
+        "v_hsk25_1895",
+        "v_hsk25_1900",
+        "v_jihua_01",
+        "v_qingkuang_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_deadline_008",
+      "coverage": 1.0,
+      "matched_tokens": 87,
+      "lexical_tokens": 87,
+      "hsk4_ids": [
+        "v_anpai_01",
+        "v_anshi_01",
+        "v_gongtong_01",
+        "v_hsk25_1019",
+        "v_hsk25_1046",
+        "v_hsk25_1052",
+        "v_hsk25_1087",
+        "v_hsk25_1216",
+        "v_hsk25_1298",
+        "v_hsk25_1386",
+        "v_hsk25_1389",
+        "v_hsk25_1461",
+        "v_hsk25_1470",
+        "v_hsk25_1658",
+        "v_hsk25_1700",
+        "v_hsk25_1714",
+        "v_hsk25_1871",
+        "v_hsk25_1953",
+        "v_jiaoliu_01",
+        "v_jishi_01",
+        "v_qingkuang_01",
+        "v_renwu_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_airport_010",
+      "coverage": 0.9868421052631579,
+      "matched_tokens": 75,
+      "lexical_tokens": 76,
+      "hsk4_ids": [
+        "v_anzhao_01",
+        "v_hsk25_1004",
+        "v_hsk25_1067",
+        "v_hsk25_1087",
+        "v_hsk25_1089",
+        "v_hsk25_1128",
+        "v_hsk25_1146",
+        "v_hsk25_1206",
+        "v_hsk25_1219",
+        "v_hsk25_1247",
+        "v_hsk25_1275",
+        "v_hsk25_1289",
+        "v_hsk25_1358",
+        "v_hsk25_1365",
+        "v_hsk25_1392",
+        "v_hsk25_1450",
+        "v_hsk25_1489",
+        "v_hsk25_1576",
+        "v_hsk25_1612",
+        "v_hsk25_1682",
+        "v_hsk25_1729",
+        "v_hsk25_1744",
+        "v_hsk25_1823",
+        "v_hsk25_1866",
+        "v_hsk25_1900",
+        "v_hsk25_1934",
+        "v_hsk25_1941",
+        "v_hsk25_1948",
+        "v_hsk25_1972",
+        "v_hsk25_1997"
+      ]
+    },
+    {
+      "pack_id": "ctx_scholarship_010",
+      "coverage": 0.9855072463768116,
+      "matched_tokens": 68,
+      "lexical_tokens": 69,
+      "hsk4_ids": [
+        "v_hsk25_1017",
+        "v_hsk25_1018",
+        "v_hsk25_1024",
+        "v_hsk25_1028",
+        "v_hsk25_1030",
+        "v_hsk25_1042",
+        "v_hsk25_1052",
+        "v_hsk25_1073",
+        "v_hsk25_1201",
+        "v_hsk25_1206",
+        "v_hsk25_1312",
+        "v_hsk25_1356",
+        "v_hsk25_1361",
+        "v_hsk25_1375",
+        "v_hsk25_1399",
+        "v_hsk25_1410",
+        "v_hsk25_1423",
+        "v_hsk25_1529",
+        "v_hsk25_1644",
+        "v_hsk25_1700",
+        "v_hsk25_1702",
+        "v_hsk25_1736",
+        "v_hsk25_1782",
+        "v_hsk25_1837",
+        "v_hsk25_1838",
+        "v_hsk25_1846",
+        "v_hsk25_1847",
+        "v_hsk25_1883",
+        "v_hsk25_1935",
+        "v_hsk25_1969",
+        "v_jixu_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_sports_010",
+      "coverage": 0.9871794871794872,
+      "matched_tokens": 77,
+      "lexical_tokens": 78,
+      "hsk4_ids": [
+        "v_hsk25_1036",
+        "v_hsk25_1037",
+        "v_hsk25_1063",
+        "v_hsk25_1065",
+        "v_hsk25_1073",
+        "v_hsk25_1116",
+        "v_hsk25_1127",
+        "v_hsk25_1174",
+        "v_hsk25_1177",
+        "v_hsk25_1178",
+        "v_hsk25_1249",
+        "v_hsk25_1265",
+        "v_hsk25_1316",
+        "v_hsk25_1322",
+        "v_hsk25_1360",
+        "v_hsk25_1373",
+        "v_hsk25_1389",
+        "v_hsk25_1391",
+        "v_hsk25_1398",
+        "v_hsk25_1412",
+        "v_hsk25_1546",
+        "v_hsk25_1579",
+        "v_hsk25_1591",
+        "v_hsk25_1596",
+        "v_hsk25_1617",
+        "v_hsk25_1657",
+        "v_hsk25_1666",
+        "v_hsk25_1687",
+        "v_hsk25_1824",
+        "v_hsk25_1875"
+      ]
+    },
+    {
+      "pack_id": "ctx_cooking_010",
+      "coverage": 0.9642857142857143,
+      "matched_tokens": 81,
+      "lexical_tokens": 84,
+      "hsk4_ids": [
+        "v_gongtong_01",
+        "v_hsk25_1093",
+        "v_hsk25_1137",
+        "v_hsk25_1179",
+        "v_hsk25_1421",
+        "v_hsk25_1495",
+        "v_hsk25_1555",
+        "v_hsk25_1559",
+        "v_hsk25_1636",
+        "v_hsk25_1683",
+        "v_hsk25_1688",
+        "v_hsk25_1706",
+        "v_hsk25_1764",
+        "v_hsk25_1789",
+        "v_hsk25_1796",
+        "v_hsk25_1802",
+        "v_hsk25_1844",
+        "v_hsk25_1885"
+      ]
+    },
+    {
+      "pack_id": "ctx_theater_010",
+      "coverage": 1.0,
+      "matched_tokens": 83,
+      "lexical_tokens": 83,
+      "hsk4_ids": [
+        "v_hsk25_1050",
+        "v_hsk25_1055",
+        "v_hsk25_1062",
+        "v_hsk25_1128",
+        "v_hsk25_1207",
+        "v_hsk25_1242",
+        "v_hsk25_1243",
+        "v_hsk25_1245",
+        "v_hsk25_1270",
+        "v_hsk25_1271",
+        "v_hsk25_1302",
+        "v_hsk25_1312",
+        "v_hsk25_1356",
+        "v_hsk25_1392",
+        "v_hsk25_1395",
+        "v_hsk25_1397",
+        "v_hsk25_1410",
+        "v_hsk25_1418",
+        "v_hsk25_1508",
+        "v_hsk25_1512",
+        "v_hsk25_1528",
+        "v_hsk25_1612",
+        "v_hsk25_1681",
+        "v_hsk25_1849",
+        "v_hsk25_1850",
+        "v_hsk25_1851",
+        "v_hsk25_1854",
+        "v_hsk25_1868",
+        "v_hsk25_1870",
+        "v_hsk25_1967",
+        "v_hsk25_1993",
+        "v_hsk25_1995",
+        "v_hsk25_2000"
+      ]
+    },
+    {
+      "pack_id": "ctx_traffic_010",
+      "coverage": 0.974025974025974,
+      "matched_tokens": 75,
+      "lexical_tokens": 77,
+      "hsk4_ids": [
+        "v_hsk25_1075",
+        "v_hsk25_1076",
+        "v_hsk25_1080",
+        "v_hsk25_1083",
+        "v_hsk25_1100",
+        "v_hsk25_1143",
+        "v_hsk25_1159",
+        "v_hsk25_1175",
+        "v_hsk25_1185",
+        "v_hsk25_1252",
+        "v_hsk25_1255",
+        "v_hsk25_1356",
+        "v_hsk25_1363",
+        "v_hsk25_1369",
+        "v_hsk25_1392",
+        "v_hsk25_1394",
+        "v_hsk25_1528",
+        "v_hsk25_1577",
+        "v_hsk25_1665",
+        "v_hsk25_1668",
+        "v_hsk25_1740",
+        "v_hsk25_1741",
+        "v_hsk25_1745",
+        "v_hsk25_1770",
+        "v_hsk25_1834",
+        "v_hsk25_1835",
+        "v_hsk25_1859",
+        "v_hsk25_1900",
+        "v_hsk25_1914",
+        "v_hsk25_1916",
+        "v_hsk25_1917",
+        "v_hsk25_1941",
+        "v_hsk25_1952"
+      ]
+    },
+    {
+      "pack_id": "ctx_childhood_010",
+      "coverage": 0.9895833333333334,
+      "matched_tokens": 95,
+      "lexical_tokens": 96,
+      "hsk4_ids": [
+        "v_hsk25_1107",
+        "v_hsk25_1210",
+        "v_hsk25_1212",
+        "v_hsk25_1295",
+        "v_hsk25_1309",
+        "v_hsk25_1348",
+        "v_hsk25_1424",
+        "v_hsk25_1456",
+        "v_hsk25_1515",
+        "v_hsk25_1526",
+        "v_hsk25_1537",
+        "v_hsk25_1584",
+        "v_hsk25_1621",
+        "v_hsk25_1626",
+        "v_hsk25_1693",
+        "v_hsk25_1711",
+        "v_hsk25_1712",
+        "v_hsk25_1746",
+        "v_hsk25_1884",
+        "v_hsk25_1896",
+        "v_hsk25_1905",
+        "v_hsk25_1959"
+      ]
+    },
+    {
+      "pack_id": "ctx_library_010",
+      "coverage": 1.0,
+      "matched_tokens": 88,
+      "lexical_tokens": 88,
+      "hsk4_ids": [
+        "v_hsk25_1047",
+        "v_hsk25_1069",
+        "v_hsk25_1098",
+        "v_hsk25_1168",
+        "v_hsk25_1214",
+        "v_hsk25_1249",
+        "v_hsk25_1260",
+        "v_hsk25_1320",
+        "v_hsk25_1321",
+        "v_hsk25_1411",
+        "v_hsk25_1440",
+        "v_hsk25_1467",
+        "v_hsk25_1484",
+        "v_hsk25_1567",
+        "v_hsk25_1683",
+        "v_hsk25_1700",
+        "v_hsk25_1778",
+        "v_hsk25_1779",
+        "v_hsk25_1790",
+        "v_hsk25_1814",
+        "v_hsk25_1836",
+        "v_hsk25_1899",
+        "v_hsk25_1909",
+        "v_hsk25_1913",
+        "v_hsk25_1962",
+        "v_hsk25_1978",
+        "v_hsk25_1982",
+        "v_hsk25_1984",
+        "v_hsk25_1998"
+      ]
+    },
+    {
+      "pack_id": "ctx_coldweather_010",
+      "coverage": 0.9746835443037974,
+      "matched_tokens": 77,
+      "lexical_tokens": 79,
+      "hsk4_ids": [
+        "v_anpai_01",
+        "v_hsk25_1022",
+        "v_hsk25_1091",
+        "v_hsk25_1131",
+        "v_hsk25_1132",
+        "v_hsk25_1143",
+        "v_hsk25_1151",
+        "v_hsk25_1220",
+        "v_hsk25_1249",
+        "v_hsk25_1286",
+        "v_hsk25_1476",
+        "v_hsk25_1498",
+        "v_hsk25_1499",
+        "v_hsk25_1540",
+        "v_hsk25_1573",
+        "v_hsk25_1626",
+        "v_hsk25_1640",
+        "v_hsk25_1759",
+        "v_hsk25_1760",
+        "v_hsk25_1761",
+        "v_hsk25_1793",
+        "v_hsk25_1886",
+        "v_hsk25_1888",
+        "v_hsk25_1919",
+        "v_hsk25_1941",
+        "v_qingkuang_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_officeit_010",
+      "coverage": 0.9875,
+      "matched_tokens": 79,
+      "lexical_tokens": 80,
+      "hsk4_ids": [
+        "v_hsk25_1010",
+        "v_hsk25_1025",
+        "v_hsk25_1057",
+        "v_hsk25_1067",
+        "v_hsk25_1119",
+        "v_hsk25_1120",
+        "v_hsk25_1148",
+        "v_hsk25_1186",
+        "v_hsk25_1194",
+        "v_hsk25_1213",
+        "v_hsk25_1299",
+        "v_hsk25_1331",
+        "v_hsk25_1444",
+        "v_hsk25_1507",
+        "v_hsk25_1608",
+        "v_hsk25_1612",
+        "v_hsk25_1668",
+        "v_hsk25_1673",
+        "v_hsk25_1689",
+        "v_hsk25_1701",
+        "v_hsk25_1744",
+        "v_hsk25_1767",
+        "v_hsk25_1777",
+        "v_hsk25_1782",
+        "v_hsk25_1822",
+        "v_hsk25_1823",
+        "v_hsk25_1835",
+        "v_hsk25_1909",
+        "v_hsk25_1916"
+      ]
+    },
+    {
+      "pack_id": "ctx_vacation_010",
+      "coverage": 0.9896907216494846,
+      "matched_tokens": 96,
+      "lexical_tokens": 97,
+      "hsk4_ids": [
+        "v_hsk25_1014",
+        "v_hsk25_1062",
+        "v_hsk25_1083",
+        "v_hsk25_1123",
+        "v_hsk25_1129",
+        "v_hsk25_1130",
+        "v_hsk25_1138",
+        "v_hsk25_1155",
+        "v_hsk25_1170",
+        "v_hsk25_1232",
+        "v_hsk25_1249",
+        "v_hsk25_1254",
+        "v_hsk25_1283",
+        "v_hsk25_1348",
+        "v_hsk25_1355",
+        "v_hsk25_1401",
+        "v_hsk25_1402",
+        "v_hsk25_1403",
+        "v_hsk25_1483",
+        "v_hsk25_1488",
+        "v_hsk25_1490",
+        "v_hsk25_1501",
+        "v_hsk25_1502",
+        "v_hsk25_1503",
+        "v_hsk25_1522",
+        "v_hsk25_1581",
+        "v_hsk25_1625",
+        "v_hsk25_1730",
+        "v_hsk25_1760",
+        "v_hsk25_1887",
+        "v_hsk25_1896",
+        "v_hsk25_1967",
+        "v_hsk25_1991"
+      ]
+    },
+    {
+      "pack_id": "ctx_friend_010",
+      "coverage": 0.9887640449438202,
+      "matched_tokens": 88,
+      "lexical_tokens": 89,
+      "hsk4_ids": [
+        "v_hsk25_1081",
+        "v_hsk25_1136",
+        "v_hsk25_1144",
+        "v_hsk25_1203",
+        "v_hsk25_1267",
+        "v_hsk25_1297",
+        "v_hsk25_1408",
+        "v_hsk25_1459",
+        "v_hsk25_1550",
+        "v_hsk25_1552",
+        "v_hsk25_1631",
+        "v_hsk25_1656",
+        "v_hsk25_1657",
+        "v_hsk25_1717",
+        "v_hsk25_1786",
+        "v_hsk25_1805",
+        "v_hsk25_1868",
+        "v_hsk25_1878",
+        "v_hsk25_1890",
+        "v_hsk25_1893",
+        "v_hsk25_1901",
+        "v_hsk25_1927",
+        "v_hsk25_1989",
+        "v_jiaoliu_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_family_010",
+      "coverage": 0.9893617021276596,
+      "matched_tokens": 93,
+      "lexical_tokens": 94,
+      "hsk4_ids": [
+        "v_hsk25_1115",
+        "v_hsk25_1184",
+        "v_hsk25_1211",
+        "v_hsk25_1212",
+        "v_hsk25_1223",
+        "v_hsk25_1264",
+        "v_hsk25_1284",
+        "v_hsk25_1313",
+        "v_hsk25_1327",
+        "v_hsk25_1514",
+        "v_hsk25_1515",
+        "v_hsk25_1536",
+        "v_hsk25_1557",
+        "v_hsk25_1584",
+        "v_hsk25_1585",
+        "v_hsk25_1587",
+        "v_hsk25_1718",
+        "v_hsk25_1825",
+        "v_hsk25_1831",
+        "v_hsk25_1858",
+        "v_hsk25_1877",
+        "v_hsk25_1881",
+        "v_hsk25_1889",
+        "v_hsk25_1958",
+        "v_jiaoliu_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_fitness_010",
+      "coverage": 0.9891304347826086,
+      "matched_tokens": 91,
+      "lexical_tokens": 92,
+      "hsk4_ids": [
+        "v_hsk25_1046",
+        "v_hsk25_1167",
+        "v_hsk25_1193",
+        "v_hsk25_1206",
+        "v_hsk25_1219",
+        "v_hsk25_1241",
+        "v_hsk25_1288",
+        "v_hsk25_1349",
+        "v_hsk25_1352",
+        "v_hsk25_1353",
+        "v_hsk25_1373",
+        "v_hsk25_1465",
+        "v_hsk25_1588",
+        "v_hsk25_1602",
+        "v_hsk25_1686",
+        "v_hsk25_1715",
+        "v_hsk25_1734",
+        "v_hsk25_1744",
+        "v_hsk25_1750",
+        "v_hsk25_1896",
+        "v_hsk25_1941",
+        "v_hsk25_1960",
+        "v_jihua_01",
+        "v_jixu_01",
+        "v_qingkuang_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_sale_010",
+      "coverage": 0.9767441860465116,
+      "matched_tokens": 84,
+      "lexical_tokens": 86,
+      "hsk4_ids": [
+        "v_hsk25_1033",
+        "v_hsk25_1052",
+        "v_hsk25_1067",
+        "v_hsk25_1121",
+        "v_hsk25_1133",
+        "v_hsk25_1150",
+        "v_hsk25_1209",
+        "v_hsk25_1236",
+        "v_hsk25_1261",
+        "v_hsk25_1266",
+        "v_hsk25_1294",
+        "v_hsk25_1310",
+        "v_hsk25_1346",
+        "v_hsk25_1347",
+        "v_hsk25_1354",
+        "v_hsk25_1364",
+        "v_hsk25_1388",
+        "v_hsk25_1478",
+        "v_hsk25_1508",
+        "v_hsk25_1535",
+        "v_hsk25_1547",
+        "v_hsk25_1553",
+        "v_hsk25_1558",
+        "v_hsk25_1590",
+        "v_hsk25_1612",
+        "v_hsk25_1627",
+        "v_hsk25_1630",
+        "v_hsk25_1700",
+        "v_hsk25_1705",
+        "v_hsk25_1729",
+        "v_hsk25_1761",
+        "v_hsk25_1797",
+        "v_hsk25_1836",
+        "v_hsk25_1900",
+        "v_hsk25_1940"
+      ]
+    },
+    {
+      "pack_id": "ctx_bank_010",
+      "coverage": 0.9882352941176471,
+      "matched_tokens": 84,
+      "lexical_tokens": 85,
+      "hsk4_ids": [
+        "v_fuze_01",
+        "v_hsk25_1011",
+        "v_hsk25_1012",
+        "v_hsk25_1043",
+        "v_hsk25_1057",
+        "v_hsk25_1108",
+        "v_hsk25_1134",
+        "v_hsk25_1147",
+        "v_hsk25_1186",
+        "v_hsk25_1200",
+        "v_hsk25_1279",
+        "v_hsk25_1308",
+        "v_hsk25_1381",
+        "v_hsk25_1532",
+        "v_hsk25_1595",
+        "v_hsk25_1612",
+        "v_hsk25_1643",
+        "v_hsk25_1644",
+        "v_hsk25_1670",
+        "v_hsk25_1700",
+        "v_hsk25_1727",
+        "v_hsk25_1729",
+        "v_hsk25_1823",
+        "v_hsk25_1866",
+        "v_hsk25_1884",
+        "v_hsk25_1937",
+        "v_hsk25_1948",
+        "v_hsk25_1978",
+        "v_jishi_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_goals_010",
+      "coverage": 0.9651162790697675,
+      "matched_tokens": 83,
+      "lexical_tokens": 86,
+      "hsk4_ids": [
+        "v_hsk25_1017",
+        "v_hsk25_1055",
+        "v_hsk25_1079",
+        "v_hsk25_1082",
+        "v_hsk25_1197",
+        "v_hsk25_1282",
+        "v_hsk25_1357",
+        "v_hsk25_1377",
+        "v_hsk25_1446",
+        "v_hsk25_1463",
+        "v_hsk25_1506",
+        "v_hsk25_1509",
+        "v_hsk25_1517",
+        "v_hsk25_1521",
+        "v_hsk25_1532",
+        "v_hsk25_1652",
+        "v_hsk25_1654",
+        "v_hsk25_1658",
+        "v_hsk25_1784",
+        "v_hsk25_1824",
+        "v_hsk25_1869",
+        "v_hsk25_1877",
+        "v_hsk25_1950",
+        "v_hsk25_1969",
+        "v_hsk25_1983",
+        "v_hsk25_1993",
+        "v_jixu_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_market_010",
+      "coverage": 0.9761904761904762,
+      "matched_tokens": 82,
+      "lexical_tokens": 84,
+      "hsk4_ids": [
+        "v_hsk25_1052",
+        "v_hsk25_1062",
+        "v_hsk25_1071",
+        "v_hsk25_1082",
+        "v_hsk25_1150",
+        "v_hsk25_1216",
+        "v_hsk25_1250",
+        "v_hsk25_1256",
+        "v_hsk25_1269",
+        "v_hsk25_1273",
+        "v_hsk25_1299",
+        "v_hsk25_1331",
+        "v_hsk25_1333",
+        "v_hsk25_1337",
+        "v_hsk25_1396",
+        "v_hsk25_1405",
+        "v_hsk25_1422",
+        "v_hsk25_1425",
+        "v_hsk25_1426",
+        "v_hsk25_1601",
+        "v_hsk25_1606",
+        "v_hsk25_1608",
+        "v_hsk25_1630",
+        "v_hsk25_1639",
+        "v_hsk25_1669",
+        "v_hsk25_1678",
+        "v_hsk25_1710",
+        "v_hsk25_1727",
+        "v_hsk25_1744",
+        "v_hsk25_1793",
+        "v_hsk25_1922",
+        "v_hsk25_1962",
+        "v_hsk25_1999",
+        "v_zhiliang_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_birthday_010",
+      "coverage": 0.9651162790697675,
+      "matched_tokens": 83,
+      "lexical_tokens": 86,
+      "hsk4_ids": [
+        "v_hsk25_1038",
+        "v_hsk25_1064",
+        "v_hsk25_1221",
+        "v_hsk25_1235",
+        "v_hsk25_1249",
+        "v_hsk25_1294",
+        "v_hsk25_1330",
+        "v_hsk25_1387",
+        "v_hsk25_1414",
+        "v_hsk25_1415",
+        "v_hsk25_1434",
+        "v_hsk25_1560",
+        "v_hsk25_1572",
+        "v_hsk25_1583",
+        "v_hsk25_1681",
+        "v_hsk25_1718",
+        "v_hsk25_1764",
+        "v_hsk25_1795",
+        "v_hsk25_1830",
+        "v_hsk25_1858",
+        "v_hsk25_1966"
+      ]
+    },
+    {
+      "pack_id": "ctx_lostbag_010",
+      "coverage": 0.98,
+      "matched_tokens": 98,
+      "lexical_tokens": 100,
+      "hsk4_ids": [
+        "v_hsk25_1021",
+        "v_hsk25_1043",
+        "v_hsk25_1069",
+        "v_hsk25_1080",
+        "v_hsk25_1083",
+        "v_hsk25_1156",
+        "v_hsk25_1166",
+        "v_hsk25_1172",
+        "v_hsk25_1296",
+        "v_hsk25_1328",
+        "v_hsk25_1367",
+        "v_hsk25_1470",
+        "v_hsk25_1612",
+        "v_hsk25_1852",
+        "v_hsk25_1860",
+        "v_hsk25_1861",
+        "v_hsk25_1941",
+        "v_hsk25_1974",
+        "v_hsk25_1997",
+        "v_jishi_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_repair_010",
+      "coverage": 0.9764705882352941,
+      "matched_tokens": 83,
+      "lexical_tokens": 85,
+      "hsk4_ids": [
+        "v_hsk25_1096",
+        "v_hsk25_1200",
+        "v_hsk25_1347",
+        "v_hsk25_1406",
+        "v_hsk25_1434",
+        "v_hsk25_1497",
+        "v_hsk25_1557",
+        "v_hsk25_1653",
+        "v_hsk25_1668",
+        "v_hsk25_1679",
+        "v_hsk25_1700",
+        "v_hsk25_1755",
+        "v_hsk25_1835",
+        "v_hsk25_1941",
+        "v_hsk25_1960",
+        "v_hsk25_1979",
+        "v_qingkuang_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_factory_orders_011",
+      "coverage": 0.961038961038961,
+      "matched_tokens": 74,
+      "lexical_tokens": 77,
+      "hsk4_ids": [
+        "v_hsk25_1006",
+        "v_hsk25_1023",
+        "v_hsk25_1051",
+        "v_hsk25_1061",
+        "v_hsk25_1072",
+        "v_hsk25_1126",
+        "v_hsk25_1216",
+        "v_hsk25_1234",
+        "v_hsk25_1246",
+        "v_hsk25_1256",
+        "v_hsk25_1260",
+        "v_hsk25_1263",
+        "v_hsk25_1266",
+        "v_hsk25_1315",
+        "v_hsk25_1319",
+        "v_hsk25_1334",
+        "v_hsk25_1336",
+        "v_hsk25_1599",
+        "v_hsk25_1606",
+        "v_hsk25_1692",
+        "v_hsk25_1704",
+        "v_hsk25_1747",
+        "v_hsk25_1801",
+        "v_hsk25_1815",
+        "v_hsk25_1996",
+        "v_jihua_01",
+        "v_renwu_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_inspection_table_011",
+      "coverage": 0.9775280898876404,
+      "matched_tokens": 87,
+      "lexical_tokens": 89,
+      "hsk4_ids": [
+        "v_biaozhun_01",
+        "v_hege_01",
+        "v_hsk25_1006",
+        "v_hsk25_1070",
+        "v_hsk25_1074",
+        "v_hsk25_1105",
+        "v_hsk25_1106",
+        "v_hsk25_1110",
+        "v_hsk25_1152",
+        "v_hsk25_1218",
+        "v_hsk25_1266",
+        "v_hsk25_1469",
+        "v_hsk25_1472",
+        "v_hsk25_1548",
+        "v_hsk25_1612",
+        "v_hsk25_1630",
+        "v_hsk25_1670",
+        "v_hsk25_1694",
+        "v_hsk25_1752",
+        "v_hsk25_1771",
+        "v_hsk25_1791",
+        "v_hsk25_1845",
+        "v_hsk25_1976",
+        "v_hsk25_1987"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_heat_break_011",
+      "coverage": 0.987012987012987,
+      "matched_tokens": 76,
+      "lexical_tokens": 77,
+      "hsk4_ids": [
+        "v_hsk25_1015",
+        "v_hsk25_1072",
+        "v_hsk25_1090",
+        "v_hsk25_1095",
+        "v_hsk25_1216",
+        "v_hsk25_1226",
+        "v_hsk25_1239",
+        "v_hsk25_1288",
+        "v_hsk25_1339",
+        "v_hsk25_1437",
+        "v_hsk25_1471",
+        "v_hsk25_1598",
+        "v_hsk25_1641",
+        "v_hsk25_1739",
+        "v_hsk25_1742",
+        "v_hsk25_1747",
+        "v_hsk25_1775",
+        "v_hsk25_1813",
+        "v_hsk25_1888",
+        "v_hsk25_1900",
+        "v_hsk25_1916"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_machine_layout_011",
+      "coverage": 0.99,
+      "matched_tokens": 99,
+      "lexical_tokens": 100,
+      "hsk4_ids": [
+        "v_hsk25_1006",
+        "v_hsk25_1031",
+        "v_hsk25_1248",
+        "v_hsk25_1256",
+        "v_hsk25_1258",
+        "v_hsk25_1268",
+        "v_hsk25_1273",
+        "v_hsk25_1291",
+        "v_hsk25_1318",
+        "v_hsk25_1384",
+        "v_hsk25_1436",
+        "v_hsk25_1538",
+        "v_hsk25_1543",
+        "v_hsk25_1593",
+        "v_hsk25_1612",
+        "v_hsk25_1615",
+        "v_hsk25_1668",
+        "v_hsk25_1698",
+        "v_hsk25_1709",
+        "v_hsk25_1713",
+        "v_hsk25_1752",
+        "v_hsk25_1900",
+        "v_hsk25_1992"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_fire_notice_011",
+      "coverage": 0.9864864864864865,
+      "matched_tokens": 73,
+      "lexical_tokens": 74,
+      "hsk4_ids": [
+        "v_hsk25_1089",
+        "v_hsk25_1157",
+        "v_hsk25_1216",
+        "v_hsk25_1256",
+        "v_hsk25_1287",
+        "v_hsk25_1298",
+        "v_hsk25_1303",
+        "v_hsk25_1314",
+        "v_hsk25_1575",
+        "v_hsk25_1611",
+        "v_hsk25_1686",
+        "v_hsk25_1700",
+        "v_hsk25_1713",
+        "v_hsk25_1772",
+        "v_hsk25_1776",
+        "v_hsk25_1843",
+        "v_hsk25_1903",
+        "v_hsk25_1924",
+        "v_hsk25_1925",
+        "v_qingkuang_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_salary_discussion_011",
+      "coverage": 1.0,
+      "matched_tokens": 90,
+      "lexical_tokens": 90,
+      "hsk4_ids": [
+        "v_anpai_01",
+        "v_hsk25_1054",
+        "v_hsk25_1058",
+        "v_hsk25_1072",
+        "v_hsk25_1117",
+        "v_hsk25_1257",
+        "v_hsk25_1338",
+        "v_hsk25_1340",
+        "v_hsk25_1380",
+        "v_hsk25_1420",
+        "v_hsk25_1422",
+        "v_hsk25_1664",
+        "v_hsk25_1671",
+        "v_hsk25_1684",
+        "v_hsk25_1821",
+        "v_hsk25_1863",
+        "v_hsk25_1929",
+        "v_hsk25_1973",
+        "v_hsk25_1988"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_training_day_011",
+      "coverage": 0.9896907216494846,
+      "matched_tokens": 96,
+      "lexical_tokens": 97,
+      "hsk4_ids": [
+        "v_anpai_01",
+        "v_hsk25_1006",
+        "v_hsk25_1041",
+        "v_hsk25_1054",
+        "v_hsk25_1112",
+        "v_hsk25_1132",
+        "v_hsk25_1140",
+        "v_hsk25_1194",
+        "v_hsk25_1246",
+        "v_hsk25_1256",
+        "v_hsk25_1319",
+        "v_hsk25_1323",
+        "v_hsk25_1374",
+        "v_hsk25_1376",
+        "v_hsk25_1431",
+        "v_hsk25_1433",
+        "v_hsk25_1568",
+        "v_hsk25_1618",
+        "v_hsk25_1673",
+        "v_hsk25_1675",
+        "v_hsk25_1698",
+        "v_hsk25_1727",
+        "v_hsk25_1748",
+        "v_hsk25_1856",
+        "v_hsk25_1892",
+        "v_hsk25_1943",
+        "v_hsk25_1944",
+        "v_hsk25_1961",
+        "v_renwu_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_shift_clock_011",
+      "coverage": 0.9891304347826086,
+      "matched_tokens": 91,
+      "lexical_tokens": 92,
+      "hsk4_ids": [
+        "v_hsk25_1015",
+        "v_hsk25_1035",
+        "v_hsk25_1039",
+        "v_hsk25_1072",
+        "v_hsk25_1086",
+        "v_hsk25_1158",
+        "v_hsk25_1260",
+        "v_hsk25_1382",
+        "v_hsk25_1451",
+        "v_hsk25_1531",
+        "v_hsk25_1578",
+        "v_hsk25_1651",
+        "v_hsk25_1659",
+        "v_hsk25_1807",
+        "v_hsk25_1810",
+        "v_hsk25_1867",
+        "v_hsk25_1936",
+        "v_hsk25_1977",
+        "v_qingkuang_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_doctor_visit_011",
+      "coverage": 0.961038961038961,
+      "matched_tokens": 74,
+      "lexical_tokens": 77,
+      "hsk4_ids": [
+        "v_hsk25_1027",
+        "v_hsk25_1045",
+        "v_hsk25_1122",
+        "v_hsk25_1125",
+        "v_hsk25_1171",
+        "v_hsk25_1291",
+        "v_hsk25_1300",
+        "v_hsk25_1427",
+        "v_hsk25_1471",
+        "v_hsk25_1549",
+        "v_hsk25_1634",
+        "v_hsk25_1731",
+        "v_hsk25_1820",
+        "v_hsk25_1827",
+        "v_hsk25_1859",
+        "v_hsk25_1924"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_clinic_help_011",
+      "coverage": 0.9770114942528736,
+      "matched_tokens": 85,
+      "lexical_tokens": 87,
+      "hsk4_ids": [
+        "v_hsk25_1003",
+        "v_hsk25_1014",
+        "v_hsk25_1035",
+        "v_hsk25_1039",
+        "v_hsk25_1225",
+        "v_hsk25_1233",
+        "v_hsk25_1354",
+        "v_hsk25_1468",
+        "v_hsk25_1487",
+        "v_hsk25_1515",
+        "v_hsk25_1516",
+        "v_hsk25_1524",
+        "v_hsk25_1638",
+        "v_hsk25_1648",
+        "v_hsk25_1739",
+        "v_hsk25_1818",
+        "v_hsk25_1904",
+        "v_hsk25_1944",
+        "v_hsk25_1947",
+        "v_hsk25_1992"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_healthy_habits_011",
+      "coverage": 0.9595959595959596,
+      "matched_tokens": 95,
+      "lexical_tokens": 99,
+      "hsk4_ids": [
+        "v_hsk25_1009",
+        "v_hsk25_1039",
+        "v_hsk25_1054",
+        "v_hsk25_1059",
+        "v_hsk25_1182",
+        "v_hsk25_1204",
+        "v_hsk25_1219",
+        "v_hsk25_1290",
+        "v_hsk25_1304",
+        "v_hsk25_1442",
+        "v_hsk25_1479",
+        "v_hsk25_1618",
+        "v_hsk25_1647",
+        "v_hsk25_1663",
+        "v_hsk25_1764",
+        "v_hsk25_1774",
+        "v_hsk25_1785",
+        "v_hsk25_1841",
+        "v_hsk25_1900",
+        "v_hsk25_1918",
+        "v_hsk25_1954"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_rented_flat_011",
+      "coverage": 0.9504950495049505,
+      "matched_tokens": 96,
+      "lexical_tokens": 101,
+      "hsk4_ids": [
+        "v_hsk25_1044",
+        "v_hsk25_1066",
+        "v_hsk25_1095",
+        "v_hsk25_1111",
+        "v_hsk25_1195",
+        "v_hsk25_1199",
+        "v_hsk25_1263",
+        "v_hsk25_1274",
+        "v_hsk25_1367",
+        "v_hsk25_1389",
+        "v_hsk25_1473",
+        "v_hsk25_1474",
+        "v_hsk25_1480",
+        "v_hsk25_1606",
+        "v_hsk25_1632",
+        "v_hsk25_1671",
+        "v_hsk25_1677",
+        "v_hsk25_1835",
+        "v_hsk25_1963",
+        "v_hsk25_1986"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_kitchen_cooking_011",
+      "coverage": 0.9764705882352941,
+      "matched_tokens": 83,
+      "lexical_tokens": 85,
+      "hsk4_ids": [
+        "v_hsk25_1026",
+        "v_hsk25_1094",
+        "v_hsk25_1135",
+        "v_hsk25_1139",
+        "v_hsk25_1206",
+        "v_hsk25_1251",
+        "v_hsk25_1314",
+        "v_hsk25_1430",
+        "v_hsk25_1441",
+        "v_hsk25_1541",
+        "v_hsk25_1574",
+        "v_hsk25_1688",
+        "v_hsk25_1698",
+        "v_hsk25_1772",
+        "v_hsk25_1785",
+        "v_hsk25_1789",
+        "v_hsk25_1885",
+        "v_hsk25_1957"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_market_trip_011",
+      "coverage": 1.0,
+      "matched_tokens": 90,
+      "lexical_tokens": 90,
+      "hsk4_ids": [
+        "v_hsk25_1047",
+        "v_hsk25_1068",
+        "v_hsk25_1248",
+        "v_hsk25_1268",
+        "v_hsk25_1276",
+        "v_hsk25_1277",
+        "v_hsk25_1346",
+        "v_hsk25_1379",
+        "v_hsk25_1480",
+        "v_hsk25_1633",
+        "v_hsk25_1650",
+        "v_hsk25_1806",
+        "v_hsk25_1812",
+        "v_hsk25_1908",
+        "v_hsk25_1992"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_online_shop_011",
+      "coverage": 0.967741935483871,
+      "matched_tokens": 90,
+      "lexical_tokens": 93,
+      "hsk4_ids": [
+        "v_hsk25_1035",
+        "v_hsk25_1149",
+        "v_hsk25_1276",
+        "v_hsk25_1345",
+        "v_hsk25_1346",
+        "v_hsk25_1523",
+        "v_hsk25_1542",
+        "v_hsk25_1561",
+        "v_hsk25_1600",
+        "v_hsk25_1606",
+        "v_hsk25_1630",
+        "v_hsk25_1670",
+        "v_hsk25_1709",
+        "v_hsk25_1731",
+        "v_hsk25_1753",
+        "v_hsk25_1762",
+        "v_hsk25_1765",
+        "v_hsk25_1768",
+        "v_hsk25_1769",
+        "v_hsk25_1806",
+        "v_hsk25_1823",
+        "v_hsk25_1971",
+        "v_hsk25_1988"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_commute_bus_011",
+      "coverage": 0.9761904761904762,
+      "matched_tokens": 82,
+      "lexical_tokens": 84,
+      "hsk4_ids": [
+        "v_hsk25_1020",
+        "v_hsk25_1070",
+        "v_hsk25_1085",
+        "v_hsk25_1109",
+        "v_hsk25_1228",
+        "v_hsk25_1231",
+        "v_hsk25_1252",
+        "v_hsk25_1409",
+        "v_hsk25_1436",
+        "v_hsk25_1685",
+        "v_hsk25_1731",
+        "v_hsk25_1823",
+        "v_hsk25_1933"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_business_trip_011",
+      "coverage": 0.979381443298969,
+      "matched_tokens": 95,
+      "lexical_tokens": 97,
+      "hsk4_ids": [
+        "v_hsk25_1078",
+        "v_hsk25_1088",
+        "v_hsk25_1129",
+        "v_hsk25_1163",
+        "v_hsk25_1164",
+        "v_hsk25_1165",
+        "v_hsk25_1174",
+        "v_hsk25_1218",
+        "v_hsk25_1222",
+        "v_hsk25_1238",
+        "v_hsk25_1254",
+        "v_hsk25_1343",
+        "v_hsk25_1354",
+        "v_hsk25_1417",
+        "v_hsk25_1700",
+        "v_hsk25_1756",
+        "v_hsk25_1900",
+        "v_hsk25_1902",
+        "v_hsk25_1990"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_school_exams_011",
+      "coverage": 0.9759036144578314,
+      "matched_tokens": 81,
+      "lexical_tokens": 83,
+      "hsk4_ids": [
+        "v_hsk25_1060",
+        "v_hsk25_1113",
+        "v_hsk25_1114",
+        "v_hsk25_1140",
+        "v_hsk25_1183",
+        "v_hsk25_1202",
+        "v_hsk25_1237",
+        "v_hsk25_1253",
+        "v_hsk25_1291",
+        "v_hsk25_1344",
+        "v_hsk25_1391",
+        "v_hsk25_1529",
+        "v_hsk25_1565",
+        "v_hsk25_1566",
+        "v_hsk25_1575",
+        "v_hsk25_1606",
+        "v_hsk25_1624",
+        "v_hsk25_1987"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_school_new_term_011",
+      "coverage": 0.9666666666666667,
+      "matched_tokens": 87,
+      "lexical_tokens": 90,
+      "hsk4_ids": [
+        "v_hsk25_1244",
+        "v_hsk25_1285",
+        "v_hsk25_1312",
+        "v_hsk25_1435",
+        "v_hsk25_1529",
+        "v_hsk25_1545",
+        "v_hsk25_1563",
+        "v_hsk25_1613",
+        "v_hsk25_1655",
+        "v_hsk25_1662",
+        "v_hsk25_1690",
+        "v_hsk25_1785",
+        "v_hsk25_1809",
+        "v_jihua_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_language_club_011",
+      "coverage": 0.9887640449438202,
+      "matched_tokens": 88,
+      "lexical_tokens": 89,
+      "hsk4_ids": [
+        "v_hsk25_1013",
+        "v_hsk25_1036",
+        "v_hsk25_1102",
+        "v_hsk25_1103",
+        "v_hsk25_1118",
+        "v_hsk25_1223",
+        "v_hsk25_1265",
+        "v_hsk25_1292",
+        "v_hsk25_1312",
+        "v_hsk25_1391",
+        "v_hsk25_1432",
+        "v_hsk25_1433",
+        "v_hsk25_1462",
+        "v_hsk25_1469",
+        "v_hsk25_1530",
+        "v_hsk25_1563",
+        "v_hsk25_1647",
+        "v_hsk25_1817",
+        "v_hsk25_1824",
+        "v_hsk25_1882"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_school_award_011",
+      "coverage": 0.989010989010989,
+      "matched_tokens": 90,
+      "lexical_tokens": 91,
+      "hsk4_ids": [
+        "v_hsk25_1047",
+        "v_hsk25_1052",
+        "v_hsk25_1104",
+        "v_hsk25_1145",
+        "v_hsk25_1301",
+        "v_hsk25_1317",
+        "v_hsk25_1342",
+        "v_hsk25_1359",
+        "v_hsk25_1368",
+        "v_hsk25_1382",
+        "v_hsk25_1391",
+        "v_hsk25_1404",
+        "v_hsk25_1412",
+        "v_hsk25_1429",
+        "v_hsk25_1529",
+        "v_hsk25_1606",
+        "v_hsk25_1607",
+        "v_hsk25_1947",
+        "v_hsk25_1965",
+        "v_jixu_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_football_fans_011",
+      "coverage": 0.9642857142857143,
+      "matched_tokens": 81,
+      "lexical_tokens": 84,
+      "hsk4_ids": [
+        "v_hsk25_1025",
+        "v_hsk25_1036",
+        "v_hsk25_1056",
+        "v_hsk25_1073",
+        "v_hsk25_1173",
+        "v_hsk25_1174",
+        "v_hsk25_1177",
+        "v_hsk25_1198",
+        "v_hsk25_1212",
+        "v_hsk25_1229",
+        "v_hsk25_1287",
+        "v_hsk25_1511",
+        "v_hsk25_1570",
+        "v_hsk25_1592",
+        "v_hsk25_1645",
+        "v_hsk25_1680",
+        "v_hsk25_1874",
+        "v_hsk25_1939"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_table_tennis_011",
+      "coverage": 0.975609756097561,
+      "matched_tokens": 80,
+      "lexical_tokens": 82,
+      "hsk4_ids": [
+        "v_hsk25_1198",
+        "v_hsk25_1327",
+        "v_hsk25_1404",
+        "v_hsk25_1439",
+        "v_hsk25_1452",
+        "v_hsk25_1458",
+        "v_hsk25_1464",
+        "v_hsk25_1469",
+        "v_hsk25_1541",
+        "v_hsk25_1549",
+        "v_hsk25_1556",
+        "v_hsk25_1660",
+        "v_hsk25_1687",
+        "v_hsk25_1821",
+        "v_hsk25_1906"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_zoo_family_011",
+      "coverage": 0.9753086419753086,
+      "matched_tokens": 79,
+      "lexical_tokens": 81,
+      "hsk4_ids": [
+        "v_hsk25_1001",
+        "v_hsk25_1077",
+        "v_hsk25_1084",
+        "v_hsk25_1097",
+        "v_hsk25_1180",
+        "v_hsk25_1217",
+        "v_hsk25_1287",
+        "v_hsk25_1383",
+        "v_hsk25_1455",
+        "v_hsk25_1468",
+        "v_hsk25_1542",
+        "v_hsk25_1642",
+        "v_hsk25_1753",
+        "v_hsk25_1833",
+        "v_hsk25_1857",
+        "v_hsk25_1873",
+        "v_hsk25_1891"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_dating_evening_011",
+      "coverage": 0.9777777777777777,
+      "matched_tokens": 88,
+      "lexical_tokens": 90,
+      "hsk4_ids": [
+        "v_hsk25_1002",
+        "v_hsk25_1016",
+        "v_hsk25_1142",
+        "v_hsk25_1205",
+        "v_hsk25_1301",
+        "v_hsk25_1327",
+        "v_hsk25_1454",
+        "v_hsk25_1461",
+        "v_hsk25_1500",
+        "v_hsk25_1626",
+        "v_hsk25_1763",
+        "v_hsk25_1863",
+        "v_hsk25_1907"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_family_homecoming_011",
+      "coverage": 0.9905660377358491,
+      "matched_tokens": 105,
+      "lexical_tokens": 106,
+      "hsk4_ids": [
+        "v_hsk25_1048",
+        "v_hsk25_1077",
+        "v_hsk25_1093",
+        "v_hsk25_1198",
+        "v_hsk25_1217",
+        "v_hsk25_1341",
+        "v_hsk25_1383",
+        "v_hsk25_1413",
+        "v_hsk25_1434",
+        "v_hsk25_1457",
+        "v_hsk25_1477",
+        "v_hsk25_1557",
+        "v_hsk25_1609",
+        "v_hsk25_1616",
+        "v_hsk25_1657",
+        "v_hsk25_1719",
+        "v_hsk25_1784",
+        "v_hsk25_1788",
+        "v_hsk25_1812",
+        "v_hsk25_1819",
+        "v_hsk25_1832"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_film_radio_011",
+      "coverage": 0.99,
+      "matched_tokens": 99,
+      "lexical_tokens": 100,
+      "hsk4_ids": [
+        "v_hsk25_1025",
+        "v_hsk25_1050",
+        "v_hsk25_1160",
+        "v_hsk25_1183",
+        "v_hsk25_1219",
+        "v_hsk25_1229",
+        "v_hsk25_1230",
+        "v_hsk25_1340",
+        "v_hsk25_1420",
+        "v_hsk25_1529",
+        "v_hsk25_1562",
+        "v_hsk25_1568",
+        "v_hsk25_1610",
+        "v_hsk25_1680",
+        "v_hsk25_1695",
+        "v_hsk25_1719",
+        "v_hsk25_1728",
+        "v_hsk25_1738",
+        "v_hsk25_1769",
+        "v_hsk25_1783",
+        "v_hsk25_1854",
+        "v_hsk25_1971"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_haircut_011",
+      "coverage": 0.9789473684210527,
+      "matched_tokens": 93,
+      "lexical_tokens": 95,
+      "hsk4_ids": [
+        "v_hsk25_1218",
+        "v_hsk25_1266",
+        "v_hsk25_1460",
+        "v_hsk25_1527",
+        "v_hsk25_1539",
+        "v_hsk25_1604",
+        "v_hsk25_1618",
+        "v_hsk25_1753",
+        "v_hsk25_1792",
+        "v_hsk25_1816",
+        "v_hsk25_1857",
+        "v_hsk25_1933",
+        "v_hsk25_1951"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_legal_advice_011",
+      "coverage": 0.967391304347826,
+      "matched_tokens": 89,
+      "lexical_tokens": 92,
+      "hsk4_ids": [
+        "v_hsk25_1006",
+        "v_hsk25_1141",
+        "v_hsk25_1174",
+        "v_hsk25_1176",
+        "v_hsk25_1188",
+        "v_hsk25_1190",
+        "v_hsk25_1191",
+        "v_hsk25_1203",
+        "v_hsk25_1208",
+        "v_hsk25_1209",
+        "v_hsk25_1416",
+        "v_hsk25_1491",
+        "v_hsk25_1492",
+        "v_hsk25_1494",
+        "v_hsk25_1529",
+        "v_hsk25_1649",
+        "v_hsk25_1699",
+        "v_hsk25_1700",
+        "v_hsk25_1709",
+        "v_hsk25_1726",
+        "v_hsk25_1897",
+        "v_hsk25_1936",
+        "v_jiaoliu_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_lost_wallet_011",
+      "coverage": 0.9595959595959596,
+      "matched_tokens": 95,
+      "lexical_tokens": 99,
+      "hsk4_ids": [
+        "v_hsk25_1035",
+        "v_hsk25_1084",
+        "v_hsk25_1161",
+        "v_hsk25_1233",
+        "v_hsk25_1266",
+        "v_hsk25_1298",
+        "v_hsk25_1367",
+        "v_hsk25_1400",
+        "v_hsk25_1407",
+        "v_hsk25_1523",
+        "v_hsk25_1582",
+        "v_hsk25_1643",
+        "v_hsk25_1933",
+        "v_hsk25_1976"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_park_weather_011",
+      "coverage": 0.9801980198019802,
+      "matched_tokens": 99,
+      "lexical_tokens": 101,
+      "hsk4_ids": [
+        "v_hsk25_1191",
+        "v_hsk25_1205",
+        "v_hsk25_1227",
+        "v_hsk25_1341",
+        "v_hsk25_1389",
+        "v_hsk25_1437",
+        "v_hsk25_1448",
+        "v_hsk25_1485",
+        "v_hsk25_1555",
+        "v_hsk25_1571",
+        "v_hsk25_1628",
+        "v_hsk25_1716",
+        "v_hsk25_1731",
+        "v_hsk25_1754",
+        "v_hsk25_1780",
+        "v_hsk25_1787",
+        "v_hsk25_1853",
+        "v_hsk25_1864",
+        "v_hsk25_1911",
+        "v_hsk25_1949",
+        "v_hsk25_1981"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_night_camping_011",
+      "coverage": 0.9651162790697675,
+      "matched_tokens": 83,
+      "lexical_tokens": 86,
+      "hsk4_ids": [
+        "v_hsk25_1097",
+        "v_hsk25_1154",
+        "v_hsk25_1161",
+        "v_hsk25_1227",
+        "v_hsk25_1362",
+        "v_hsk25_1398",
+        "v_hsk25_1482",
+        "v_hsk25_1496",
+        "v_hsk25_1499",
+        "v_hsk25_1505",
+        "v_hsk25_1619",
+        "v_hsk25_1721",
+        "v_hsk25_1758",
+        "v_hsk25_1761",
+        "v_hsk25_1763",
+        "v_hsk25_1775",
+        "v_hsk25_1826",
+        "v_hsk25_1862",
+        "v_hsk25_1888",
+        "v_hsk25_1994"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_work_meeting_011",
+      "coverage": 0.9797979797979798,
+      "matched_tokens": 97,
+      "lexical_tokens": 99,
+      "hsk4_ids": [
+        "v_biaozhun_01",
+        "v_hsk25_1033",
+        "v_hsk25_1035",
+        "v_hsk25_1049",
+        "v_hsk25_1176",
+        "v_hsk25_1181",
+        "v_hsk25_1192",
+        "v_hsk25_1216",
+        "v_hsk25_1218",
+        "v_hsk25_1244",
+        "v_hsk25_1256",
+        "v_hsk25_1323",
+        "v_hsk25_1354",
+        "v_hsk25_1466",
+        "v_hsk25_1475",
+        "v_hsk25_1518",
+        "v_hsk25_1531",
+        "v_hsk25_1568",
+        "v_hsk25_1569",
+        "v_hsk25_1604",
+        "v_hsk25_1605",
+        "v_hsk25_1637",
+        "v_hsk25_1723",
+        "v_hsk25_1727",
+        "v_hsk25_1801",
+        "v_hsk25_1806",
+        "v_hsk25_1809",
+        "v_hsk25_1815",
+        "v_hsk25_1840",
+        "v_hsk25_1845",
+        "v_hsk25_1861",
+        "v_hsk25_1939",
+        "v_hsk25_1942",
+        "v_hsk25_1988",
+        "v_hsk25_1999",
+        "v_jixu_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_water_clean_011",
+      "coverage": 0.9891304347826086,
+      "matched_tokens": 91,
+      "lexical_tokens": 92,
+      "hsk4_ids": [
+        "v_hsk25_1059",
+        "v_hsk25_1095",
+        "v_hsk25_1124",
+        "v_hsk25_1139",
+        "v_hsk25_1153",
+        "v_hsk25_1161",
+        "v_hsk25_1351",
+        "v_hsk25_1437",
+        "v_hsk25_1447",
+        "v_hsk25_1448",
+        "v_hsk25_1480",
+        "v_hsk25_1485",
+        "v_hsk25_1586",
+        "v_hsk25_1670",
+        "v_hsk25_1749",
+        "v_hsk25_1773",
+        "v_hsk25_1774",
+        "v_hsk25_1865",
+        "v_hsk25_1928",
+        "v_hsk25_1992"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_skin_health_011",
+      "coverage": 0.9791666666666666,
+      "matched_tokens": 94,
+      "lexical_tokens": 96,
+      "hsk4_ids": [
+        "v_hsk25_1043",
+        "v_hsk25_1354",
+        "v_hsk25_1486",
+        "v_hsk25_1551",
+        "v_hsk25_1594",
+        "v_hsk25_1616",
+        "v_hsk25_1630",
+        "v_hsk25_1668",
+        "v_hsk25_1671",
+        "v_hsk25_1713",
+        "v_hsk25_1725",
+        "v_hsk25_1742",
+        "v_hsk25_1753",
+        "v_hsk25_1773",
+        "v_hsk25_1798",
+        "v_hsk25_1803",
+        "v_hsk25_1872",
+        "v_hsk25_1943"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_online_course_011",
+      "coverage": 0.967032967032967,
+      "matched_tokens": 88,
+      "lexical_tokens": 91,
+      "hsk4_ids": [
+        "v_anpai_01",
+        "v_hsk25_1018",
+        "v_hsk25_1193",
+        "v_hsk25_1202",
+        "v_hsk25_1431",
+        "v_hsk25_1440",
+        "v_hsk25_1480",
+        "v_hsk25_1606",
+        "v_hsk25_1757",
+        "v_hsk25_1799",
+        "v_hsk25_1800",
+        "v_hsk25_1804",
+        "v_hsk25_1809",
+        "v_hsk25_1880",
+        "v_hsk25_1897",
+        "v_hsk25_1933",
+        "v_hsk25_1968",
+        "v_hsk25_1988",
+        "v_jiaoliu_01"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_embassy_form_011",
+      "coverage": 0.968421052631579,
+      "matched_tokens": 92,
+      "lexical_tokens": 95,
+      "hsk4_ids": [
+        "v_hsk25_1033",
+        "v_hsk25_1099",
+        "v_hsk25_1279",
+        "v_hsk25_1280",
+        "v_hsk25_1367",
+        "v_hsk25_1490",
+        "v_hsk25_1595",
+        "v_hsk25_1612",
+        "v_hsk25_1613",
+        "v_hsk25_1643",
+        "v_hsk25_1667",
+        "v_hsk25_1735",
+        "v_hsk25_1810",
+        "v_hsk25_1829",
+        "v_hsk25_1910",
+        "v_hsk25_1912",
+        "v_hsk25_1931",
+        "v_hsk25_1941"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_museum_history_011",
+      "coverage": 0.98989898989899,
+      "matched_tokens": 98,
+      "lexical_tokens": 99,
+      "hsk4_ids": [
+        "v_hsk25_1062",
+        "v_hsk25_1482",
+        "v_hsk25_1544",
+        "v_hsk25_1568",
+        "v_hsk25_1612",
+        "v_hsk25_1635",
+        "v_hsk25_1642",
+        "v_hsk25_1672",
+        "v_hsk25_1700",
+        "v_hsk25_1753",
+        "v_hsk25_1836",
+        "v_hsk25_1842",
+        "v_hsk25_1873",
+        "v_hsk25_1879",
+        "v_hsk25_1900",
+        "v_hsk25_1926",
+        "v_hsk25_1938",
+        "v_hsk25_1945"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_late_evening_011",
+      "coverage": 0.9887640449438202,
+      "matched_tokens": 88,
+      "lexical_tokens": 89,
+      "hsk4_ids": [
+        "v_hsk25_1039",
+        "v_hsk25_1118",
+        "v_hsk25_1226",
+        "v_hsk25_1298",
+        "v_hsk25_1334",
+        "v_hsk25_1445",
+        "v_hsk25_1494",
+        "v_hsk25_1580",
+        "v_hsk25_1703",
+        "v_hsk25_1724",
+        "v_hsk25_1808",
+        "v_hsk25_1844",
+        "v_hsk25_1900"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_careful_choices_011",
+      "coverage": 0.98,
+      "matched_tokens": 98,
+      "lexical_tokens": 100,
+      "hsk4_ids": [
+        "v_hsk25_1039",
+        "v_hsk25_1043",
+        "v_hsk25_1053",
+        "v_hsk25_1196",
+        "v_hsk25_1257",
+        "v_hsk25_1274",
+        "v_hsk25_1346",
+        "v_hsk25_1347",
+        "v_hsk25_1367",
+        "v_hsk25_1390",
+        "v_hsk25_1435",
+        "v_hsk25_1482",
+        "v_hsk25_1562",
+        "v_hsk25_1673",
+        "v_hsk25_1708",
+        "v_hsk25_1714",
+        "v_hsk25_1777",
+        "v_hsk25_1879",
+        "v_hsk25_1915",
+        "v_hsk25_1946",
+        "v_hsk25_1956"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_radio_episode_011",
+      "coverage": 0.9560439560439561,
+      "matched_tokens": 87,
+      "lexical_tokens": 91,
+      "hsk4_ids": [
+        "v_hsk25_1158",
+        "v_hsk25_1187",
+        "v_hsk25_1354",
+        "v_hsk25_1378",
+        "v_hsk25_1419",
+        "v_hsk25_1534",
+        "v_hsk25_1564",
+        "v_hsk25_1680",
+        "v_hsk25_1738"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_factory_stock_011",
+      "coverage": 1.0,
+      "matched_tokens": 104,
+      "lexical_tokens": 104,
+      "hsk4_ids": [
+        "v_hsk25_1023",
+        "v_hsk25_1033",
+        "v_hsk25_1061",
+        "v_hsk25_1087",
+        "v_hsk25_1110",
+        "v_hsk25_1272",
+        "v_hsk25_1382",
+        "v_hsk25_1387",
+        "v_hsk25_1480",
+        "v_hsk25_1481",
+        "v_hsk25_1513",
+        "v_hsk25_1603",
+        "v_hsk25_1651",
+        "v_hsk25_1658",
+        "v_hsk25_1691",
+        "v_hsk25_1692",
+        "v_hsk25_1748",
+        "v_hsk25_1792",
+        "v_hsk25_1815",
+        "v_hsk25_1839",
+        "v_hsk25_1902",
+        "v_hsk25_1933",
+        "v_hsk25_1975",
+        "v_hsk25_1987"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_town_tour_011",
+      "coverage": 0.9895833333333334,
+      "matched_tokens": 95,
+      "lexical_tokens": 96,
+      "hsk4_ids": [
+        "v_hsk25_1077",
+        "v_hsk25_1252",
+        "v_hsk25_1311",
+        "v_hsk25_1341",
+        "v_hsk25_1493",
+        "v_hsk25_1508",
+        "v_hsk25_1622",
+        "v_hsk25_1623",
+        "v_hsk25_1626",
+        "v_hsk25_1743",
+        "v_hsk25_1781",
+        "v_hsk25_1830",
+        "v_hsk25_1864",
+        "v_hsk25_1894",
+        "v_hsk25_1921",
+        "v_hsk25_1970",
+        "v_hsk25_1980"
+      ]
+    },
+    {
+      "pack_id": "ctx_x_protect_team_011",
+      "coverage": 1.0,
+      "matched_tokens": 93,
+      "lexical_tokens": 93,
+      "hsk4_ids": [
+        "v_anpai_01",
+        "v_hsk25_1079",
+        "v_hsk25_1216",
+        "v_hsk25_1219",
+        "v_hsk25_1224",
+        "v_hsk25_1233",
+        "v_hsk25_1422",
+        "v_hsk25_1646",
+        "v_hsk25_1727",
+        "v_hsk25_1729",
+        "v_hsk25_1828",
+        "v_hsk25_1938",
+        "v_jihua_01",
+        "v_qingkuang_01",
+        "v_renwu_01"
+      ]
+    }
+  ],
+  "rewrites_fixed": [
+    "machine_layout",
+    "language_club",
+    "online_course"
+  ],
+  "rewrites_synchronized_with_source": [
+    "salary_discussion"
+  ],
+  "content_changes": [
+    {
+      "object": "ctx_x_machine_layout_011/rewrite",
+      "field": "chunks_zh",
+      "before": [
+        "十件要用",
+        "都必须好好使用",
+        "这里共有三",
+        "的东西所有工人"
+      ],
+      "after": [
+        "所有工人",
+        "三十件",
+        "这里",
+        "都必须好好使用",
+        "要用的东西",
+        "共有"
+      ]
+    },
+    {
+      "object": "ctx_x_language_club_011/rewrite",
+      "field": "chunks_zh",
+      "before": [
+        "面前用汉语说一",
+        "能讲两分钟了",
+        "我以前连在同学",
+        "句都不敢现在"
+      ],
+      "after": [
+        "都不敢",
+        "能讲两分钟了",
+        "连在同学面前",
+        "现在",
+        "我以前",
+        "用汉语说一句"
+      ]
+    },
+    {
+      "object": "ctx_x_online_course_011/rewrite",
+      "field": "chunks_zh",
+      "before": [
+        "线上比较方便另",
+        "有更多机会",
+        "一方面我觉得",
+        "一方面却希望",
+        "练习说话"
+      ],
+      "after": [
+        "练习说话",
+        "我觉得",
+        "却希望",
+        "一方面",
+        "有更多机会",
+        "另一方面",
+        "线上比较方便"
+      ]
+    },
+    {
+      "object": "ctx_x_shift_clock_011_l06",
+      "field": "vi",
+      "before": "Vài ngày nữa chúng tôi sẽ kiểm tra lại một lần để bảo đảm kết quả đúng.",
+      "after": "Hai ngày sau chúng tôi sẽ kiểm tra lại một lần để bảo đảm kết quả đúng."
+    },
+    {
+      "object": "ctx_x_shift_clock_011_l06",
+      "field": "tokens",
+      "before": [
+        {
+          "t": "两",
+          "p": "liǎng",
+          "v_id": "v_hsk25_1473"
+        },
+        {
+          "t": "天",
+          "p": "tiān",
+          "v_id": "v_hsk25_0207"
+        },
+        {
+          "t": "后",
+          "p": "hòu",
+          "v_id": "v_hsk25_0080"
+        },
+        {
+          "t": "我们",
+          "p": "wǒmen",
+          "v_id": "v_hsk25_0222"
+        },
+        {
+          "t": "要",
+          "p": "yào",
+          "v_id": "v_hsk25_0252"
+        },
+        {
+          "t": "重",
+          "p": "chóng",
+          "v_id": "v_hsk25_1086"
+        },
+        {
+          "t": "做",
+          "p": "zuò",
+          "v_id": "v_hsk25_0299"
+        },
+        {
+          "t": "一",
+          "p": "yī",
+          "v_id": "v_hsk25_0254"
+        },
+        {
+          "t": "次",
+          "p": "cì",
+          "v_id": "v_hsk25_0323"
+        },
+        {
+          "t": "检查",
+          "p": "jiǎnchá",
+          "v_id": "v_jiancha_01"
+        },
+        {
+          "t": "，",
+          "p": "",
+          "v_id": null
+        },
+        {
+          "t": "保证",
+          "p": "bǎozhèng",
+          "v_id": "v_hsk25_1015"
+        },
+        {
+          "t": "结果",
+          "p": "jiéguǒ",
+          "v_id": "v_hsk25_1382"
+        },
+        {
+          "t": "正确",
+          "p": "zhèngquè",
+          "v_id": "v_hsk25_1936"
+        },
+        {
+          "t": "。",
+          "p": "",
+          "v_id": null
+        }
+      ],
+      "after": [
+        {
+          "t": "两",
+          "p": "liǎng",
+          "v_id": "v_hsk25_0111"
+        },
+        {
+          "t": "天",
+          "p": "tiān",
+          "v_id": "v_hsk25_0207"
+        },
+        {
+          "t": "后",
+          "p": "hòu",
+          "v_id": "v_hsk25_0080"
+        },
+        {
+          "t": "我们",
+          "p": "wǒmen",
+          "v_id": "v_hsk25_0222"
+        },
+        {
+          "t": "要",
+          "p": "yào",
+          "v_id": "v_hsk25_0252"
+        },
+        {
+          "t": "重",
+          "p": "chóng",
+          "v_id": "v_hsk25_1086"
+        },
+        {
+          "t": "做",
+          "p": "zuò",
+          "v_id": "v_hsk25_0299"
+        },
+        {
+          "t": "一",
+          "p": "yī",
+          "v_id": "v_hsk25_0254"
+        },
+        {
+          "t": "次",
+          "p": "cì",
+          "v_id": "v_hsk25_0323"
+        },
+        {
+          "t": "检查",
+          "p": "jiǎnchá",
+          "v_id": "v_jiancha_01"
+        },
+        {
+          "t": "，",
+          "p": "",
+          "v_id": null
+        },
+        {
+          "t": "保证",
+          "p": "bǎozhèng",
+          "v_id": "v_hsk25_1015"
+        },
+        {
+          "t": "结果",
+          "p": "jiéguǒ",
+          "v_id": "v_hsk25_1382"
+        },
+        {
+          "t": "正确",
+          "p": "zhèngquè",
+          "v_id": "v_hsk25_1936"
+        },
+        {
+          "t": "。",
+          "p": "",
+          "v_id": null
+        }
+      ]
+    },
+    {
+      "object": "ctx_x_shift_clock_011_l06",
+      "field": "vocab_ids",
+      "before": [
+        "v_hsk25_1473",
+        "v_hsk25_0207",
+        "v_hsk25_0080",
+        "v_hsk25_0222",
+        "v_hsk25_0252",
+        "v_hsk25_1086",
+        "v_hsk25_0299",
+        "v_hsk25_0254",
+        "v_hsk25_0323",
+        "v_jiancha_01",
+        "v_hsk25_1015",
+        "v_hsk25_1382",
+        "v_hsk25_1936"
+      ],
+      "after": [
+        "v_hsk25_0111",
+        "v_hsk25_0207",
+        "v_hsk25_0080",
+        "v_hsk25_0222",
+        "v_hsk25_0252",
+        "v_hsk25_1086",
+        "v_hsk25_0299",
+        "v_hsk25_0254",
+        "v_hsk25_0323",
+        "v_jiancha_01",
+        "v_hsk25_1015",
+        "v_hsk25_1382",
+        "v_hsk25_1936"
+      ]
+    },
+    {
+      "object": "ctx_x_shift_clock_011/speaking",
+      "field": "model_vi",
+      "before": "Mỗi ngày tôi đến xưởng đúng giờ, xem thời gian biểu trước rồi xác nhận hôm nay phải làm những mục nào. Khoảng bảy giờ sáng nay, đồng nghiệp ca trước nói còn một mục kiểm tra chưa xong. Anh hỏi tôi có thể hoàn thành trong vòng một giờ không; tôi xem phần việc còn lại. Thời gian vẫn đủ, tôi kịp hoàn thành kiểm tra trước tám giờ. Anh ấy gật đầu bày tỏ đồng ý và viết tình hình chi tiết vào sổ. Vài ngày nữa chúng tôi sẽ kiểm tra lại một lần để bảo đảm kết quả đúng.",
+      "after": "Mỗi ngày tôi đến xưởng đúng giờ, xem thời gian biểu trước rồi xác nhận hôm nay phải làm những mục nào. Khoảng bảy giờ sáng nay, đồng nghiệp ca trước nói còn một mục kiểm tra chưa xong. Anh hỏi tôi có thể hoàn thành trong vòng một giờ không; tôi xem phần việc còn lại. Thời gian vẫn đủ, tôi kịp hoàn thành kiểm tra trước tám giờ. Anh ấy gật đầu bày tỏ đồng ý và viết tình hình chi tiết vào sổ. Hai ngày sau chúng tôi sẽ kiểm tra lại một lần để bảo đảm kết quả đúng."
+    },
+    {
+      "object": "ctx_x_shift_clock_011_l06",
+      "field": "phonetic_notes",
+      "before": "两 ở đây đọc liǎng. 重 ở đây đọc chóng. 一: Pinyin gốc yī, thường biến điệu yí/yì theo thanh sau. Đọc theo cụm ý; Pinyin cấp từ, TTS chưa được người bản ngữ xác minh.",
+      "after": "两 ở đây đọc liǎng, là số hai xác định trong 两天后. 重 ở đây đọc chóng. 一: Pinyin gốc yī, thường biến điệu yí/yì theo thanh sau. Đọc theo cụm ý; Pinyin cấp từ, TTS chưa được người bản ngữ xác minh."
+    },
+    {
+      "object": "ctx_x_business_trip_011_l06",
+      "field": "vi",
+      "before": "Đối phương đồng ý chuyển cuộc họp sang ngày thứ hai, vậy tôi có thể yên tâm khởi hành.",
+      "after": "Đối phương đồng ý chuyển cuộc họp sang ngày hôm sau, vậy tôi có thể yên tâm khởi hành."
+    },
+    {
+      "object": "ctx_x_business_trip_011/speaking",
+      "field": "model_vi",
+      "before": "Tuần sau tôi đi công tác ở một thành phố miền đông Trung Quốc, ban đầu định thứ Hai khởi hành. Tôi đã đặt vé tàu, nhưng vì mưa lớn, giờ tàu bị hoãn. Đồng nghiệp đề nghị đổi sang đi ô tô, đi theo đường cao tốc, trên đường còn có thể nghỉ ở trạm xăng. Từ đây đến thành phố đó khoảng hai trăm ki-lô-mét, lái xe cần ba tiếng. Tôi sợ không kịp cuộc họp chiều nên gọi điện cho đối phương, giải thích lý do. Đối phương đồng ý chuyển cuộc họp sang ngày thứ hai, vậy tôi có thể yên tâm khởi hành.",
+      "after": "Tuần sau tôi đi công tác ở một thành phố miền đông Trung Quốc, ban đầu định thứ Hai khởi hành. Tôi đã đặt vé tàu, nhưng vì mưa lớn, giờ tàu bị hoãn. Đồng nghiệp đề nghị đổi sang đi ô tô, đi theo đường cao tốc, trên đường còn có thể nghỉ ở trạm xăng. Từ đây đến thành phố đó khoảng hai trăm ki-lô-mét, lái xe cần ba tiếng. Tôi sợ không kịp cuộc họp chiều nên gọi điện cho đối phương, giải thích lý do. Đối phương đồng ý chuyển cuộc họp sang ngày hôm sau, vậy tôi có thể yên tâm khởi hành."
+    },
+    {
+      "object": "ctx_x_salary_discussion_011_l04",
+      "field": "zh",
+      "before": "虽然晚上上班的工资高，但是不如白天上班适合我。",
+      "after": "虽然晚上上班的工资高，但是晚上上班不如白天上班适合我。"
+    },
+    {
+      "object": "ctx_x_salary_discussion_011_l04",
+      "field": "vi",
+      "before": "Dù ca đêm lương cao nhưng không phù hợp với tôi bằng ca ngày.",
+      "after": "Dù làm ca đêm có lương cao, nhưng làm ca đêm không phù hợp với tôi bằng làm ca ngày."
+    },
+    {
+      "object": "ctx_x_salary_discussion_011_l04",
+      "field": "tokens",
+      "before": [
+        {
+          "t": "虽然",
+          "p": "suīrán",
+          "v_id": "v_hsk25_0438"
+        },
+        {
+          "t": "晚上",
+          "p": "wǎnshang",
+          "v_id": "v_hsk25_0217"
+        },
+        {
+          "t": "上班",
+          "p": "shàngbān",
+          "v_id": "v_hsk25_0176"
+        },
+        {
+          "t": "的",
+          "p": "de",
+          "v_id": "v_hsk25_0030"
+        },
+        {
+          "t": "工资",
+          "p": "gōngzī",
+          "v_id": "v_hsk25_1257"
+        },
+        {
+          "t": "高",
+          "p": "gāo",
+          "v_id": "v_hsk25_0341"
+        },
+        {
+          "t": "，",
+          "p": "",
+          "v_id": null
+        },
+        {
+          "t": "但是",
+          "p": "dànshì",
+          "v_id": "v_hsk25_0331"
+        },
+        {
+          "t": "不如",
+          "p": "bùrú",
+          "v_id": "v_hsk25_1058"
+        },
+        {
+          "t": "白天",
+          "p": "báitiān",
+          "v_id": "v_hsk25_0005"
+        },
+        {
+          "t": "上班",
+          "p": "shàngbān",
+          "v_id": "v_hsk25_0176"
+        },
+        {
+          "t": "适合",
+          "p": "shìhé",
+          "v_id": "v_hsk25_1671"
+        },
+        {
+          "t": "我",
+          "p": "wǒ",
+          "v_id": "v_hsk25_0221"
+        },
+        {
+          "t": "。",
+          "p": "",
+          "v_id": null
+        }
+      ],
+      "after": [
+        {
+          "t": "虽然",
+          "p": "suīrán",
+          "v_id": "v_hsk25_0438"
+        },
+        {
+          "t": "晚上",
+          "p": "wǎnshang",
+          "v_id": "v_hsk25_0217"
+        },
+        {
+          "t": "上班",
+          "p": "shàngbān",
+          "v_id": "v_hsk25_0176"
+        },
+        {
+          "t": "的",
+          "p": "de",
+          "v_id": "v_hsk25_0030"
+        },
+        {
+          "t": "工资",
+          "p": "gōngzī",
+          "v_id": "v_hsk25_1257"
+        },
+        {
+          "t": "高",
+          "p": "gāo",
+          "v_id": "v_hsk25_0341"
+        },
+        {
+          "t": "，",
+          "p": "",
+          "v_id": null
+        },
+        {
+          "t": "但是",
+          "p": "dànshì",
+          "v_id": "v_hsk25_0331"
+        },
+        {
+          "t": "晚上",
+          "p": "wǎnshang",
+          "v_id": "v_hsk25_0217"
+        },
+        {
+          "t": "上班",
+          "p": "shàngbān",
+          "v_id": "v_hsk25_0176"
+        },
+        {
+          "t": "不如",
+          "p": "bùrú",
+          "v_id": "v_hsk25_1058"
+        },
+        {
+          "t": "白天",
+          "p": "báitiān",
+          "v_id": "v_hsk25_0005"
+        },
+        {
+          "t": "上班",
+          "p": "shàngbān",
+          "v_id": "v_hsk25_0176"
+        },
+        {
+          "t": "适合",
+          "p": "shìhé",
+          "v_id": "v_hsk25_1671"
+        },
+        {
+          "t": "我",
+          "p": "wǒ",
+          "v_id": "v_hsk25_0221"
+        },
+        {
+          "t": "。",
+          "p": "",
+          "v_id": null
+        }
+      ]
+    },
+    {
+      "object": "ctx_x_salary_discussion_011/speaking",
+      "field": "model_zh",
+      "before": "我以前在一家小公司打工，虽然工资不高，但是离家很近。后来我加入了这家厂，每个月可以多赚一些钱。晚上上班的工资比白天高，但我实在受不了整个夜晚都不睡觉。虽然晚上上班的工资高，但是不如白天上班适合我。我的看法是，工作不光是为了钱，也要考虑身体和家庭。我最终接受了白天上班的安排，心情也好多了。",
+      "after": "我以前在一家小公司打工，虽然工资不高，但是离家很近。后来我加入了这家厂，每个月可以多赚一些钱。晚上上班的工资比白天高，但我实在受不了整个夜晚都不睡觉。虽然晚上上班的工资高，但是晚上上班不如白天上班适合我。我的看法是，工作不光是为了钱，也要考虑身体和家庭。我最终接受了白天上班的安排，心情也好多了。"
+    },
+    {
+      "object": "ctx_x_salary_discussion_011/speaking",
+      "field": "model_vi",
+      "before": "Trước đây tôi làm thuê tại công ty nhỏ, dù lương không cao nhưng gần nhà. Sau đó tôi vào xưởng này, mỗi tháng có thể kiếm thêm một ít tiền. Lương ca đêm cao hơn ca ngày, nhưng tôi thực sự không chịu nổi việc thức cả đêm. Dù ca đêm lương cao nhưng không phù hợp với tôi bằng ca ngày. Quan điểm của tôi là làm việc không chỉ vì tiền, cũng phải cân nhắc sức khỏe và gia đình. Cuối cùng tôi chấp nhận lịch ca ngày và tâm trạng cũng tốt hơn nhiều.",
+      "after": "Trước đây tôi làm thuê tại công ty nhỏ, dù lương không cao nhưng gần nhà. Sau đó tôi vào xưởng này, mỗi tháng có thể kiếm thêm một ít tiền. Lương ca đêm cao hơn ca ngày, nhưng tôi thực sự không chịu nổi việc thức cả đêm. Dù làm ca đêm có lương cao, nhưng làm ca đêm không phù hợp với tôi bằng làm ca ngày. Quan điểm của tôi là làm việc không chỉ vì tiền, cũng phải cân nhắc sức khỏe và gia đình. Cuối cùng tôi chấp nhận lịch ca ngày và tâm trạng cũng tốt hơn nhiều."
+    },
+    {
+      "object": "ctx_x_salary_discussion_011/rewrite",
+      "field": "answer_zh",
+      "before": "虽然晚上上班的工资高，但是不如白天上班适合我。",
+      "after": "虽然晚上上班的工资高，但是晚上上班不如白天上班适合我。"
+    },
+    {
+      "object": "ctx_x_salary_discussion_011/rewrite",
+      "field": "answer_vi",
+      "before": "Dù ca đêm lương cao nhưng không phù hợp với tôi bằng ca ngày.",
+      "after": "Dù làm ca đêm có lương cao, nhưng làm ca đêm không phù hợp với tôi bằng làm ca ngày."
+    },
+    {
+      "object": "ctx_x_salary_discussion_011/rewrite",
+      "field": "chunks_zh",
+      "before": [
+        "的工资高",
+        "上班适合我",
+        "虽然晚上上班",
+        "但是不如白天"
+      ],
+      "after": [
+        "不如",
+        "晚上上班的工资高",
+        "适合我",
+        "晚上上班",
+        "虽然",
+        "白天上班",
+        "但是"
+      ]
+    },
+    {
+      "object": "ctx_x_rented_flat_011/Q2",
+      "field": "wrong_option_3",
+      "before": [
+        "请房东减工资",
+        "Nhờ chủ giảm lương"
+      ],
+      "after": [
+        "请房东降低房租",
+        "Nhờ chủ nhà giảm tiền thuê"
+      ]
+    },
+    {
+      "object": "ctx_x_healthy_habits_011/Q1",
+      "field": "wrong_option_3",
+      "before": [
+        "注意卫生地吃",
+        "Ăn đảm bảo vệ sinh"
+      ],
+      "after": [
+        "适量吃肉",
+        "Ăn thịt với lượng vừa phải"
+      ]
+    },
+    {
+      "object": "ctx_x_healthy_habits_011/Q1",
+      "field": "wrong_option_4",
+      "before": [
+        "选择不同食物时吃",
+        "Ăn khi chọn thức ăn đa dạng"
+      ],
+      "after": [
+        "选择不同种类的肉",
+        "Chọn nhiều loại thịt khác nhau"
+      ]
+    },
+    {
+      "object": "ctx_x_market_trip_011/Q1",
+      "field": "question_zh",
+      "before": "第一家店为什么没买？",
+      "after": "他们为什么没在第一家店买东西？"
+    },
+    {
+      "object": "ctx_x_market_trip_011/Q1",
+      "field": "question_vi",
+      "before": "Vì sao không mua ở cửa hàng đầu tiên?",
+      "after": "Vì sao họ không mua đồ ở cửa hàng đầu tiên?"
+    },
+    {
+      "object": "ctx_x_market_trip_011/Q2",
+      "field": "wrong_option_2",
+      "before": [
+        "学校食堂",
+        "Căng tin trường"
+      ],
+      "after": [
+        "最先那家店的另一家分店",
+        "Chi nhánh khác của cửa hàng đầu tiên"
+      ]
+    },
+    {
+      "object": "ctx_x_market_trip_011/Q2",
+      "field": "wrong_option_3",
+      "before": [
+        "家附近的医院",
+        "Bệnh viện gần nhà"
+      ],
+      "after": [
+        "一家只卖茶叶的店",
+        "Một cửa hàng chỉ bán trà"
+      ]
+    },
+    {
+      "object": "ctx_x_market_trip_011/Q2",
+      "field": "wrong_option_4",
+      "before": [
+        "网上商店",
+        "Cửa hàng trực tuyến"
+      ],
+      "after": [
+        "一家价格更贵的店",
+        "Một cửa hàng có giá cao hơn"
+      ]
+    },
+    {
+      "object": "ctx_x_football_fans_011/Q2",
+      "field": "wrong_option_0",
+      "before": [
+        "为了让父亲生气",
+        "Để làm bố giận"
+      ],
+      "after": [
+        "为了支持自己喜欢的球队",
+        "Để cổ vũ đội bóng mình yêu thích"
+      ]
+    },
+    {
+      "object": "ctx_x_football_fans_011/Q2",
+      "field": "wrong_option_1",
+      "before": [
+        "为了找一份工作",
+        "Để tìm việc"
+      ],
+      "after": [
+        "为了了解比赛结果",
+        "Để biết kết quả trận đấu"
+      ]
+    },
+    {
+      "object": "ctx_x_football_fans_011/Q2",
+      "field": "wrong_option_2",
+      "before": [
+        "为了参加比赛",
+        "Để dự thi"
+      ],
+      "after": [
+        "为了学习球员的踢球方法",
+        "Để học cách chơi bóng của cầu thủ"
+      ]
+    },
+    {
+      "object": "ctx_x_football_fans_011/Q2",
+      "field": "wrong_option_3",
+      "before": [
+        "为了讨论工资",
+        "Để bàn lương"
+      ],
+      "after": [
+        "为了比较两支球队的表现",
+        "Để so sánh phong độ hai đội"
+      ]
+    },
+    {
+      "object": "ctx_x_table_tennis_011/Q1",
+      "field": "wrong_option_0",
+      "before": [
+        "看电视剧",
+        "Xem phim bộ"
+      ],
+      "after": [
+        "一起跑步",
+        "Cùng chạy bộ"
+      ]
+    },
+    {
+      "object": "ctx_x_table_tennis_011/Q1",
+      "field": "wrong_option_1",
+      "before": [
+        "一起加班",
+        "Cùng tăng ca"
+      ],
+      "after": [
+        "打羽毛球",
+        "Chơi cầu lông"
+      ]
+    },
+    {
+      "object": "ctx_x_table_tennis_011/Q1",
+      "field": "wrong_option_2",
+      "before": [
+        "去买手机",
+        "Đi mua điện thoại"
+      ],
+      "after": [
+        "踢足球",
+        "Đá bóng"
+      ]
+    },
+    {
+      "object": "ctx_x_table_tennis_011/Q1",
+      "field": "wrong_option_4",
+      "before": [
+        "上普通话课",
+        "Học tiếng phổ thông"
+      ],
+      "after": [
+        "一起去游泳",
+        "Cùng đi bơi"
+      ]
+    },
+    {
+      "object": "ctx_x_fire_notice_011/Q1",
+      "field": "wrong_option_1",
+      "before": [
+        "桌上的水倒了",
+        "Nước trên bàn đổ"
+      ],
+      "after": [
+        "门口的纸箱着火了",
+        "Thùng giấy ở cửa bắt lửa"
+      ]
+    },
+    {
+      "object": "ctx_x_fire_notice_011/Q1",
+      "field": "wrong_option_2",
+      "before": [
+        "门口的灯坏了",
+        "Đèn cửa hỏng"
+      ],
+      "after": [
+        "仓库角落的电线冒烟了",
+        "Dây điện ở góc kho bốc khói"
+      ]
+    },
+    {
+      "object": "ctx_x_fire_notice_011/Q1",
+      "field": "wrong_option_3",
+      "before": [
+        "客户正在等货",
+        "Khách đang chờ hàng"
+      ],
+      "after": [
+        "桌子底下有烟",
+        "Dưới bàn có khói"
+      ]
+    },
+    {
+      "object": "ctx_x_fire_notice_011/Q1",
+      "field": "wrong_option_4",
+      "before": [
+        "设备发出了音乐",
+        "Thiết bị phát nhạc"
+      ],
+      "after": [
+        "烟从窗外飘进来了",
+        "Khói bay từ ngoài cửa sổ vào"
+      ]
+    },
+    {
+      "object": "ctx_x_lost_wallet_011/Q1",
+      "field": "question_zh",
+      "before": "店员告诉了说话人什么？",
+      "after": "店里的人告诉了说话人什么？"
+    },
+    {
+      "object": "ctx_x_lost_wallet_011/Q1",
+      "field": "question_vi",
+      "before": "Nhân viên nói với người kể điều gì?",
+      "after": "Người ở cửa hàng nói với người kể điều gì?"
+    },
+    {
+      "object": "ctx_x_lost_wallet_011/Q1",
+      "field": "wrong_option_1",
+      "before": [
+        "钱包在店门底下",
+        "Ví ở dưới cửa hàng"
+      ],
+      "after": [
+        "钱包在店门口的地上",
+        "Ví ở trên mặt đất trước cửa hàng"
+      ]
+    },
+    {
+      "object": "ctx_x_lost_wallet_011/Q1",
+      "field": "wrong_option_2",
+      "before": [
+        "他没有见过任何顾客",
+        "Không thấy khách nào"
+      ],
+      "after": [
+        "他把钱包留在了店里",
+        "Anh ấy giữ ví lại trong cửa hàng"
+      ]
+    },
+    {
+      "object": "ctx_x_lost_wallet_011/Q1",
+      "field": "wrong_option_3",
+      "before": [
+        "顾客拿走后不愿意还",
+        "Khách lấy và không chịu trả"
+      ],
+      "after": [
+        "顾客带着钱包离开了",
+        "Khách mang ví rời đi"
+      ]
+    },
+    {
+      "object": "ctx_x_lost_wallet_011/Q1",
+      "field": "wrong_option_4",
+      "before": [
+        "银行已经找到了钱包",
+        "Ngân hàng đã tìm được ví"
+      ],
+      "after": [
+        "有顾客看到钱包掉在路上",
+        "Một vị khách thấy ví rơi trên đường"
+      ]
+    }
+  ],
+  "native_reviewed_count": 0,
+  "verification": "Schema, contextual ID/body token coverage, stable pairing and key positions, three rewrite boundaries + salary synchronization. No native or acoustic review."
+}

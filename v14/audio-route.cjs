@@ -1,0 +1,6 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const script=fs.readFileSync('dist/voice.js','utf8');
+let play=[],stop=0,spoken=0;const playing=new Set();const b={classList:{contains:x=>playing.has(x),add:x=>playing.add(x),remove:x=>playing.delete(x)}};
+const window={addEventListener(){},speechSynthesis:{cancel(){},getVoices:()=>[],speak(){spoken++}}};
+vm.runInNewContext(script,{window,document:{querySelector(){return{content:'rev131'}},querySelectorAll:()=>[b]},location:{protocol:'https:'},fetch:async()=>({ok:true,json:()=>({ctx:'audio/ctx.mp3'})}),localStorage:{getItem(){return null}},Audio:class{constructor(src){this.src=src}pause(){stop++}async play(){play.push(this.src)}},SpeechSynthesisUtterance:class{}});
+(async()=>{const voice=window.HanziVoice;await voice.play('ctx','你好',b,1);assert.equal(play[0],'audio/ctx.mp3?v=rev131','MP3 cache not versioned');assert.equal(spoken,0);await voice.play('ctx','你好',b,1);assert.equal(play.length,1,'second tap restarts instead of stopping');assert(!playing.has('playing'));assert(stop>0);await voice.play('ctx','你好',b,1);assert.equal(play.length,2,'third tap should play');console.log('PASS mapped clip revision, one-tap stop, replay, no TTS fallback');})().catch(e=>{console.error(e);process.exitCode=1})

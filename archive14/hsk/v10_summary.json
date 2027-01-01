@@ -1,0 +1,238 @@
+{
+  "version": "1.0",
+  "source_vocab_ids_preserved": 2000,
+  "hsk4_total": 1000,
+  "tier2_complete": 1000,
+  "tier2_new": 984,
+  "tier2_collocations": 2000,
+  "tier2_with_pair": 997,
+  "tier2_confusing_pairs": 1094,
+  "tier2_flags": 61,
+  "lookalike_chars": 273,
+  "lookalike_links": 361,
+  "pinyin_clean_count": 2000,
+  "context_packs": 33,
+  "new_context_packs": 21,
+  "context_lines": 222,
+  "hsk4_unique_context": 568,
+  "hsk1_4_token_coverage": 98.69,
+  "context_min_coverage": 96.43,
+  "context_coverage": [
+    {
+      "pack_id": "ctx_shipment_008",
+      "matched": 87,
+      "total": 88,
+      "coverage": 98.86
+    },
+    {
+      "pack_id": "ctx_clinic_008",
+      "matched": 90,
+      "total": 90,
+      "coverage": 100.0
+    },
+    {
+      "pack_id": "ctx_train_008",
+      "matched": 84,
+      "total": 86,
+      "coverage": 97.67
+    },
+    {
+      "pack_id": "ctx_rental_008",
+      "matched": 83,
+      "total": 85,
+      "coverage": 97.65
+    },
+    {
+      "pack_id": "ctx_online_008",
+      "matched": 97,
+      "total": 97,
+      "coverage": 100.0
+    },
+    {
+      "pack_id": "ctx_interview_008",
+      "matched": 96,
+      "total": 96,
+      "coverage": 100.0
+    },
+    {
+      "pack_id": "ctx_exam_008",
+      "matched": 91,
+      "total": 91,
+      "coverage": 100.0
+    },
+    {
+      "pack_id": "ctx_meal_008",
+      "matched": 108,
+      "total": 109,
+      "coverage": 99.08
+    },
+    {
+      "pack_id": "ctx_environment_008",
+      "matched": 87,
+      "total": 87,
+      "coverage": 100.0
+    },
+    {
+      "pack_id": "ctx_budget_008",
+      "matched": 91,
+      "total": 91,
+      "coverage": 100.0
+    },
+    {
+      "pack_id": "ctx_weekend_008",
+      "matched": 90,
+      "total": 91,
+      "coverage": 98.9
+    },
+    {
+      "pack_id": "ctx_deadline_008",
+      "matched": 87,
+      "total": 87,
+      "coverage": 100.0
+    },
+    {
+      "pack_id": "ctx_airport_010",
+      "matched": 75,
+      "total": 76,
+      "coverage": 98.68
+    },
+    {
+      "pack_id": "ctx_scholarship_010",
+      "matched": 68,
+      "total": 69,
+      "coverage": 98.55
+    },
+    {
+      "pack_id": "ctx_sports_010",
+      "matched": 77,
+      "total": 78,
+      "coverage": 98.72
+    },
+    {
+      "pack_id": "ctx_cooking_010",
+      "matched": 81,
+      "total": 84,
+      "coverage": 96.43
+    },
+    {
+      "pack_id": "ctx_theater_010",
+      "matched": 83,
+      "total": 83,
+      "coverage": 100.0
+    },
+    {
+      "pack_id": "ctx_traffic_010",
+      "matched": 75,
+      "total": 77,
+      "coverage": 97.4
+    },
+    {
+      "pack_id": "ctx_childhood_010",
+      "matched": 95,
+      "total": 96,
+      "coverage": 98.96
+    },
+    {
+      "pack_id": "ctx_library_010",
+      "matched": 88,
+      "total": 88,
+      "coverage": 100.0
+    },
+    {
+      "pack_id": "ctx_coldweather_010",
+      "matched": 77,
+      "total": 79,
+      "coverage": 97.47
+    },
+    {
+      "pack_id": "ctx_officeit_010",
+      "matched": 79,
+      "total": 80,
+      "coverage": 98.75
+    },
+    {
+      "pack_id": "ctx_vacation_010",
+      "matched": 96,
+      "total": 97,
+      "coverage": 98.97
+    },
+    {
+      "pack_id": "ctx_friend_010",
+      "matched": 88,
+      "total": 89,
+      "coverage": 98.88
+    },
+    {
+      "pack_id": "ctx_family_010",
+      "matched": 93,
+      "total": 94,
+      "coverage": 98.94
+    },
+    {
+      "pack_id": "ctx_fitness_010",
+      "matched": 91,
+      "total": 92,
+      "coverage": 98.91
+    },
+    {
+      "pack_id": "ctx_sale_010",
+      "matched": 84,
+      "total": 86,
+      "coverage": 97.67
+    },
+    {
+      "pack_id": "ctx_bank_010",
+      "matched": 84,
+      "total": 85,
+      "coverage": 98.82
+    },
+    {
+      "pack_id": "ctx_goals_010",
+      "matched": 83,
+      "total": 86,
+      "coverage": 96.51
+    },
+    {
+      "pack_id": "ctx_market_010",
+      "matched": 82,
+      "total": 84,
+      "coverage": 97.62
+    },
+    {
+      "pack_id": "ctx_birthday_010",
+      "matched": 83,
+      "total": 86,
+      "coverage": 96.51
+    },
+    {
+      "pack_id": "ctx_lostbag_010",
+      "matched": 98,
+      "total": 100,
+      "coverage": 98.0
+    },
+    {
+      "pack_id": "ctx_repair_010",
+      "matched": 83,
+      "total": 85,
+      "coverage": 97.65
+    }
+  ],
+  "chinese_reading_questions": 66,
+  "grammar_micro_units": 4,
+  "grammar_micro_drills": 10,
+  "contrast_drills": 27,
+  "needs_review_counts": {
+    "meaning_vi": 0,
+    "han_viet": 34,
+    "blind_examples": 25,
+    "separable": 10,
+    "tone_lexical": 33,
+    "tone_context": 53,
+    "grammar": 23,
+    "adapter_compatibility": 2,
+    "tier2": 61
+  },
+  "native_reviewed_count": 0,
+  "correction_note": "Original example preserved; derived card uses 降低手机使用频率.",
+  "quality": "AI item-level authored and auto structural checked, not native validation or measured learner outcome"
+}

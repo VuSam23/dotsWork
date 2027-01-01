@@ -1,0 +1,556 @@
+[
+  {
+    "item_id": "D02-B08-001",
+    "status": "PASS",
+    "changes": {},
+    "reason": "干杯 đọc gānbēi, phù hợp lời mời nâng ly khi bạn tìm được việc.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-002",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hỏi lý do thường đến bảo tàng mỹ thuật"
+    },
+    "reason": "Câu hỏi tìm lý do đến bảo tàng, không hỏi môn nào. Sửa tiêu đề.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-003",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hỏi lý do đến muộn"
+    },
+    "reason": "Đến muộn chưa chắc đã lỡ cả buổi hẹn. Giữ nghĩa 迟.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-004",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Nghe tiếng chuông báo thức",
+      "model_zh": "好像是闹钟响了。",
+      "model_pinyin": "Hǎoxiàng shì nàozhōng xiǎng le.",
+      "model_vi": "Hình như đồng hồ báo thức vừa reo.",
+      "usage_note_vi": "闹钟响了 nghĩa là đồng hồ báo thức đã reo. 响 diễn tả phát ra âm thanh."
+    },
+    "reason": "Thay chuông cửa của bài gốc bằng đồng hồ báo thức.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-005",
+    "status": "PASS",
+    "changes": {},
+    "reason": "省运费 nêu lợi ích cụ thể khi mua chung, 一点儿 giữ biến điệu và âm cuốn lưỡi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-006",
+    "status": "FIXED",
+    "changes": {
+      "question_pinyin": "Wǒ yòu jì cuò le mìmǎ, nǐ huì bu huì xiào wǒ?"
+    },
+    "reason": "Trong 会不会 nối liền, 不 thường đọc nhẹ. Giữ bú huì khi phủ định trực tiếp.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-007",
+    "status": "PASS",
+    "changes": {},
+    "reason": "一位越南歌手 nêu nghề nghiệp và quốc tịch người hát, dùng lượng từ lịch sự.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-008",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hỏi vị trí phòng ăn",
+      "question_zh": "你家平时在哪儿吃饭？",
+      "question_pinyin": "Nǐ jiā píngshí zài nǎr chīfàn?",
+      "question_vi": "Gia đình bạn thường ăn ở đâu?",
+      "model_zh": "在厨房旁边的餐厅里。",
+      "model_pinyin": "Zài chúfáng pángbiān de cāntīng lǐ.",
+      "model_vi": "Trong phòng ăn cạnh bếp.",
+      "usage_note_vi": "餐厅 trong nhà là phòng ăn. Từ này cũng có nghĩa là nhà hàng."
+    },
+    "reason": "Chuyển từ ăn tối ở nhà hàng sang tìm phòng ăn trong nhà.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-009",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Nhận xét nét giống nhau trong gia đình",
+      "question_zh": "孩子长得像谁？",
+      "question_pinyin": "Háizi zhǎng de xiàng shéi?",
+      "question_vi": "Đứa bé trông giống ai?",
+      "model_zh": "眼睛像妈妈，鼻子像爸爸。",
+      "model_pinyin": "Yǎnjing xiàng māma, bízi xiàng bàba.",
+      "model_vi": "Mắt giống mẹ, mũi giống bố.",
+      "usage_note_vi": "鼻子 là mũi. 子 đọc nhẹ. 像 dùng để nói giống ai."
+    },
+    "reason": "Chuyển từ nghẹt mũi ban đêm sang tả ngoại hình, tránh lặp nội dung gốc.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-010",
+    "status": "PASS",
+    "changes": {},
+    "reason": "还没关 giải thích nguồn lạnh trong phòng, không lặp ý cửa hỏng. 户 đọc nhẹ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-011",
+    "status": "PASS",
+    "changes": {},
+    "reason": "护士 chỉ người đo thân nhiệt. 量 là động từ, đọc liáng.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-012",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Tiếc vì chần chừ mua vé",
+      "question_zh": "现在票都卖完了，你有什么感受？",
+      "question_pinyin": "Xiànzài piào dōu màiwán le, nǐ yǒu shénme gǎnshòu?",
+      "question_vi": "Giờ vé bán hết rồi, bạn thấy thế nào?",
+      "model_zh": "我很后悔没早点儿买票。",
+      "model_pinyin": "Wǒ hěn hòuhuǐ méi zǎodiǎnr mǎi piào.",
+      "model_vi": "Tôi rất tiếc vì đã không mua vé sớm hơn.",
+      "usage_note_vi": "后悔没… dùng khi nuối tiếc vì đã không làm điều gì."
+    },
+    "reason": "Chuyển từ hối hận vì lời nói sang tiếc vì không mua vé sớm.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-013",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Kể một chuyến đi ngắn",
+      "question_zh": "你在上海待了很久吗？",
+      "question_pinyin": "Nǐ zài Shànghǎi dāi le hěn jiǔ ma?",
+      "question_vi": "Bạn ở Thượng Hải lâu lắm à?",
+      "model_zh": "没有，我仅仅待了两天。",
+      "model_pinyin": "Méiyǒu, wǒ jǐnjǐn dāi le liǎng tiān.",
+      "model_vi": "Không, tôi chỉ ở đó hai ngày."
+    },
+    "reason": "Chuyển sang giới hạn thời lượng, tránh lặp nhu cầu mua máy tính.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-014",
+    "status": "PASS",
+    "changes": {},
+    "reason": "提到了下周的考试 nêu chủ đề thầy vừa nhắc đến, không hàm ý đã giải thích chi tiết.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-015",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "大人买票要二十块，小朋友只要十块，怎么介绍这个优惠？",
+      "question_pinyin": "Dàren mǎi piào yào èrshí kuài, xiǎopéngyou zhǐ yào shí kuài, zěnme jièshào zhè ge yōuhuì?",
+      "question_vi": "Vé người lớn hai mươi tệ, trẻ em chỉ mười tệ. Giới thiệu ưu đãi này thế nào?",
+      "model_zh": "儿童票半价。",
+      "model_pinyin": "Értóngpiào bànjià.",
+      "model_vi": "Vé trẻ em được giảm một nửa.",
+      "new_context_vi": "Giới thiệu giá vé giả định"
+    },
+    "reason": "Thêm giá giả định để suy ra nửa giá ngay từ câu hỏi, không dựa vào bảng không hiển thị. Đối chiếu mục từ 大人 trong catalog và CVDICT. Khi so sánh vé người lớn với trẻ em, dùng dạng khẩu ngữ dàren với âm 人 nhẹ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-016",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Đề xuất cách đi chơi trong công viên",
+      "question_zh": "公园这么大，我们怎么逛？",
+      "question_pinyin": "Gōngyuán zhème dà, wǒmen zěnme guàng?",
+      "question_vi": "Công viên rộng thế này, chúng ta đi tham quan bằng cách nào?",
+      "model_zh": "我们租两辆自行车吧。",
+      "model_pinyin": "Wǒmen zū liǎng liàng zìxíngchē ba.",
+      "model_vi": "Chúng ta thuê hai chiếc xe đạp nhé."
+    },
+    "reason": "Chuyển từ thuê phòng gần công ty sang thuê xe ở công viên.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-017",
+    "status": "PASS",
+    "changes": {},
+    "reason": "打败了上届冠军 xác định rõ người nói thuộc đội thắng và đối thủ là nhà vô địch kỳ trước.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-018",
+    "status": "FIXED",
+    "changes": {
+      "question_vi": "Hai bạn muốn kỷ niệm ngày cưới thế nào?"
+    },
+    "reason": "Dịch 过 trong câu hỏi kỷ niệm ngày cưới tự nhiên hơn.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-019",
+    "status": "PASS",
+    "changes": {},
+    "reason": "服务满意 và 态度很好 tạo cặp đánh giá dịch vụ có căn cứ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-020",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hỏi dịch vụ đi kèm phòng khách sạn",
+      "question_zh": "房费里包括哪一餐？",
+      "question_pinyin": "Fángfèi lǐ bāokuò nǎ yì cān?",
+      "question_vi": "Giá phòng bao gồm bữa ăn nào?",
+      "model_zh": "只包括早餐。",
+      "model_pinyin": "Zhǐ bāokuò zǎocān.",
+      "model_vi": "Chỉ bao gồm bữa sáng."
+    },
+    "reason": "Đổi thói quen ăn sáng sang câu hỏi về dịch vụ của khách sạn.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-021",
+    "status": "PASS",
+    "changes": {},
+    "reason": "不断 với tiếng xe cho biết âm thanh lặp lại. 不 trong 睡不着 đọc nhẹ, còn 不断 đọc búduàn.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-022",
+    "status": "PASS",
+    "changes": {},
+    "reason": "Chuyến đi cùng bạn cùng phòng là một ký ức đại học cụ thể. 一段 đọc yí duàn.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-023",
+    "status": "PASS",
+    "changes": {},
+    "reason": "亮 miêu tả đèn chiếu sáng, liên hệ việc đọc sách buổi tối.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-024",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "冬天一到，你有什么感觉？",
+      "question_pinyin": "Dōngtiān yí dào, nǐ yǒu shénme gǎnjué?",
+      "question_vi": "Cứ đến mùa đông, bạn thấy thế nào?",
+      "new_context_vi": "Chia sẻ cảm nhận vào mùa đông"
+    },
+    "reason": "Thay phản ứng sau rửa mặt bằng cảm giác da vào mùa đông.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-025",
+    "status": "FIXED",
+    "changes": {
+      "model_zh": "最大的区别在于材料。",
+      "model_pinyin": "Zuì dà de qūbié zàiyú cáiliào.",
+      "model_vi": "Khác biệt lớn nhất nằm ở chất liệu."
+    },
+    "reason": "区别 là danh từ chỉ khác biệt về chất liệu. Rút gọn ý bị lặp trong đáp án.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-026",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Báo giờ người phụ trách đến xưởng"
+    },
+    "reason": "Không có thông tin giao ca trong lời hỏi, tên mới phản ánh đúng mốc ước tính.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-027",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "只有一份纸质文件，开会时每人都要一份，怎么办？",
+      "question_pinyin": "Zhǐ yǒu yí fèn zhǐzhì wénjiàn, kāihuì shí měi rén dōu yào yí fèn, zěnme bàn?",
+      "question_vi": "Chỉ có một bản giấy mà lúc họp mỗi người cần một bản, làm sao đây?"
+    },
+    "reason": "Nêu rõ chỉ có một bản giấy để phù hợp động tác sao chụp thay vì in tệp.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-028",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "标准值是十毫米，实际测得九毫米，结果怎么样？",
+      "question_pinyin": "Biāozhǔn zhí shì shí háomǐ, shíjì cè dé jiǔ háomǐ, jiéguǒ zěnmeyàng?",
+      "question_vi": "Giá trị chuẩn là mười milimét, thực tế đo được chín milimét. Kết quả thế nào?",
+      "model_zh": "测量结果低于标准值。",
+      "model_pinyin": "Cèliáng jiéguǒ dīyú biāozhǔn zhí.",
+      "model_vi": "Kết quả đo thấp hơn giá trị chuẩn."
+    },
+    "reason": "Thêm hai số đo giả định để suy ra quan hệ thấp hơn mà không suy đoán đạt hay trượt.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-029",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hướng dẫn nhân viên mới dự tập huấn",
+      "question_zh": "培训开始前，听到自己的名字要说什么？",
+      "question_pinyin": "Péixùn kāishǐ qián, tīngdào zìjǐ de míngzi yào shuō shénme?",
+      "question_vi": "Trước khi tập huấn, nghe tên mình thì phải nói gì?",
+      "model_zh": "老师点名时，要回答“到”。",
+      "model_pinyin": "Lǎoshī diǎnmíng shí, yào huídá “dào”.",
+      "model_vi": "Khi giáo viên điểm danh, cần đáp “Có mặt”."
+    },
+    "reason": "Chuyển từ điểm danh đếm người sang xác nhận có mặt khi nghe tên.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-030",
+    "status": "PASS",
+    "changes": {},
+    "reason": "招聘网站 là trang phía doanh nghiệp dùng để tuyển người, khác góc nhìn ứng viên.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-031",
+    "status": "FIXED",
+    "changes": {
+      "model_vi": "Vì hôm nay trời nóng bức."
+    },
+    "reason": "Thay bản dịch bám từng chữ bằng cách nói thông dụng về nắng nóng.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-032",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Giải thích việc in hai mặt",
+      "question_zh": "为什么建议大家双面打印？",
+      "question_pinyin": "Wèishénme jiànyì dàjiā shuāngmiàn dǎyìn?",
+      "question_vi": "Vì sao lại khuyên mọi người in hai mặt?",
+      "model_zh": "这样可以节约用纸。",
+      "model_pinyin": "Zhèyàng kěyǐ jiéyuē yòngzhǐ.",
+      "model_vi": "Làm vậy có thể tiết kiệm giấy."
+    },
+    "reason": "Đổi tiết kiệm thời gian thành tiết kiệm giấy in, tránh lặp cách sắp xếp dụng cụ ở bài gốc.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-033",
+    "status": "PASS",
+    "changes": {},
+    "reason": "说明书 chỉ tài liệu cần tìm khi lần đầu tiếp xúc thiết bị.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-034",
+    "status": "PASS",
+    "changes": {},
+    "reason": "应聘 từ phía người đang dự tuyển, thay vị trí biên dịch bằng kiểm tra chất lượng.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-035",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Tìm thiết bị trong văn phòng",
+      "question_zh": "我想把这份报告印出来，应该去哪儿？",
+      "question_pinyin": "Wǒ xiǎng bǎ zhè fèn bàogào yìn chūlai, yīnggāi qù nǎr?",
+      "question_vi": "Tôi muốn in báo cáo này, nên đến đâu?",
+      "model_zh": "走廊尽头有一台打印机。",
+      "model_pinyin": "Zǒuláng jìntóu yǒu yì tái dǎyìnjī.",
+      "model_vi": "Cuối hành lang có một máy in."
+    },
+    "reason": "Thay lỗi máy in giống bài gốc bằng câu hỏi vị trí thiết bị.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-036",
+    "status": "PASS",
+    "changes": {},
+    "reason": "粗心 là nguyên nhân ghi sai số lượng. Giữ đúng phủ định 没有 và yí cì.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-037",
+    "status": "FIXED",
+    "changes": {
+      "question_pinyin": "Zěnyàng cái néng bìmiǎn yòng wán gōngjù jiù zhǎo bu dào?"
+    },
+    "reason": "不 trong bổ ngữ khả năng 找不到 đọc nhẹ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-038",
+    "status": "PASS",
+    "changes": {},
+    "reason": "便于查找和核对 nêu hai lợi ích cụ thể của việc dán mã.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-039",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "培训后的测验你还有几道题没做完？",
+      "question_pinyin": "Péixùn hòu de cèyàn nǐ hái yǒu jǐ dào tí méi zuò wán?",
+      "question_vi": "Trong bài kiểm tra sau tập huấn bạn còn mấy câu chưa làm xong?",
+      "usage_note_vi": "一道试题 là một câu hỏi trong đề kiểm tra, dùng lượng từ 道."
+    },
+    "reason": "Hỏi số câu còn lại thay vì hỏi bước nào, 一道试题 là một câu hỏi trong đề.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-040",
+    "status": "PASS",
+    "changes": {},
+    "reason": "继续干活儿 là tiếp tục làm sau giờ nghỉ. 干 đọc gàn còn 活儿 nhập vần huór.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-041",
+    "status": "FIXED",
+    "changes": {
+      "model_zh": "第一次是下个月的期中考试。",
+      "model_pinyin": "Dì yī cì shì xià ge yuè de qīzhōng kǎoshì.",
+      "model_vi": "Kỳ thi đầu tiên là kỳ thi giữa kỳ vào tháng sau."
+    },
+    "reason": "Làm rõ kỳ thi đầu tiên chứ không mặc định kỳ giữa kỳ là kỳ đầu tiên.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-042",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Nhận xét phần đọc thành tiếng",
+      "question_zh": "你觉得小王刚才读得怎么样？",
+      "question_pinyin": "Nǐ juéde Xiǎo Wáng gāngcái dú de zěnmeyàng?",
+      "question_vi": "Bạn thấy vừa rồi Tiểu Vương đọc thế nào?",
+      "model_zh": "他读得很流利。",
+      "model_pinyin": "Tā dú de hěn liúlì.",
+      "model_vi": "Cậu ấy đọc rất trôi chảy.",
+      "usage_note_vi": "读得很流利 diễn tả đọc trôi chảy. 得 nối động từ với phần nhận xét."
+    },
+    "reason": "Chuyển mức lưu loát từ giao tiếp sang đọc thành tiếng. Đặt 得 ngay sau động từ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-043",
+    "status": "FIXED",
+    "changes": {
+      "model_vi": "Thường gọi là gāokǎo, kỳ thi tuyển sinh đại học."
+    },
+    "reason": "高考 được đưa vào tình huống gọi tên kỳ thi. Giữ dấu thanh trong phần phiên âm.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-044",
+    "status": "FIXED",
+    "changes": {
+      "model_vi": "Tôi tự học bằng giáo trình và các bản ghi âm."
+    },
+    "reason": "Cụ thể hóa phương tiện học 音频 là bản ghi âm trong tiếng Việt.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-045",
+    "status": "PASS",
+    "changes": {},
+    "reason": "晚自习 chỉ buổi tự học buổi tối, khác 自学 nói về phương thức học.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-046",
+    "status": "PASS",
+    "changes": {},
+    "reason": "举例说明 là cách minh họa điểm ngữ pháp bằng ví dụ, 一下 đọc yíxià.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-047",
+    "status": "FIXED",
+    "changes": {
+      "model_vi": "Dành cho toàn thể thầy trò trong trường."
+    },
+    "reason": "Dịch gọn 师生 thành thầy trò, không cần liệt kê các cấp học.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-048",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "你已经开始读研究生了吗？",
+      "question_pinyin": "Nǐ yǐjīng kāishǐ dú yánjiūshēng le ma?",
+      "question_vi": "Bạn đã bắt đầu học sau đại học chưa?",
+      "model_zh": "还没有，我还在读本科。",
+      "model_pinyin": "Hái méiyǒu, wǒ hái zài dú běnkē.",
+      "model_vi": "Chưa, tôi vẫn đang học bậc đại học."
+    },
+    "reason": "Tránh đặt 研究生 và 大学生 thành hai nhóm loại trừ nhau. Dùng câu hỏi có thể trả lời bằng bậc học.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-049",
+    "status": "PASS",
+    "changes": {},
+    "reason": "寒假 gắn với kế hoạch về quê vào kỳ nghỉ đông, phân biệt 暑假.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B08-050",
+    "status": "PASS",
+    "changes": {},
+    "reason": "笔试 nêu đúng phần thi viết diễn ra trước. 还是 đọc háishi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  }
+]

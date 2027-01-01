@@ -1,0 +1,16 @@
+{
+ "native_reviewed": false,
+ "scope": "Presentation-only AI distractor refinements for 10 identified weak questions. The original catalog, source lines, correct option/index, explanations and MP3 remain untouched.",
+ "overrides": [
+  {"pack_id":"ctx_x_protect_team_011","question":1,"evidence":"l05","correct_index":4,"options":["先通知大家再请他自己改时间","让他照旧上班等下个月再调整","只替他找时间没有通知别人","暂时让他离开原来的工作岗位","帮他找合适的时间并通知大家"],"reason":"Wrong options now contrast order, no notice, or no adjustment with the explicit two-step help."},
+  {"pack_id":"ctx_x_healthy_habits_011","question":1,"evidence":"l04–l05","correct_index":4,"options":["只注意午餐早餐习惯没有变","开始吃早餐但不再每天刷牙","开始每天刷牙但仍不吃早餐","改成只吃快餐饭后不刷牙","更注意吃早餐和口腔卫生"],"reason":"Each wrong option contradicts one or both explicit changes; all are concrete lifestyle choices."},
+  {"pack_id":"ctx_x_water_clean_011","question":0,"evidence":"l02","correct_index":0,"options":["桶底有一层黑色的东西","桶底破了需要先倒水","桶里的水太少要加水","桶里的水太热需要换掉","同事把黑布放进桶里"],"reason":"Plausible but unmentioned reasons related to the bucket, rather than unrelated table/customer choices."},
+  {"pack_id":"ctx_x_online_shop_011","question":1,"evidence":"l06","correct_index":4,"options":["先请朋友查一下再决定下单","自己不买却把广告发给别人","先买一件试用并提醒朋友慎重","请店家降价后付款并转发广告","不买，也提醒网友不要随便转发"],"reason":"Require distinguishing not purchasing from cautious purchasing, and forwarding from warning."},
+  {"pack_id":"ctx_x_business_trip_011","question":0,"evidence":"l02–l03","correct_index":1,"options":["火车票没订到只能换车","大雨导致火车时间推迟","会议地点换了交通不便","公司临时决定取消出差","火车开走了他没有赶上"],"reason":"Compare plausible reasons for changing travel plans; booked ticket and delay explicitly contradict alternatives."},
+  {"pack_id":"ctx_x_table_tennis_011","question":1,"evidence":"l03–l05","correct_index":4,"options":["同事原来完全不会打乒乓球","自己连续几次都赢了同事","同事只打了一会儿就离开","同事说自己以前从没练过球","同事打球很厉害，他自己输了"],"reason":"Plausible contrasts focus on the sporting outcome and surprising prior skill, not irrelevant arrivals."},
+  {"pack_id":"ctx_x_haircut_011","question":1,"evidence":"l05–l06","correct_index":1,"options":["听完意见后只给顾客看照片","根据意见再次修改头发","根据意见请顾客自己剪","没有修改头发只向顾客道歉","建议顾客改天再来剪头发"],"reason":"Compare distinct possible customer service responses, retain actual revision as sole correct."},
+  {"pack_id":"ctx_x_work_meeting_011","question":1,"evidence":"l06","correct_index":0,"options":["先试用一周，再决定修改方法","先试用一个月再决定修改","先修改方法不安排试用期","直接正式使用不再谈修改","暂时不试用下周继续讨论"],"reason":"Contrast trial duration, decision order, and no-trial alternatives."},
+  {"pack_id":"ctx_x_machine_layout_011","question":1,"evidence":"l05","correct_index":0,"options":["放回原来的地方","先放在公用桌上","交给下一班工人","放进那个空箱子","统一交给管理人员"],"reason":"All choices are concrete workplace handling practices; only return-to-place is stated."},
+  {"pack_id":"ctx_x_night_camping_011","question":0,"evidence":"l03","correct_index":4,"options":["帐篷旁边","椅子下面","草地边上","背包里面","桌子底下"],"reason":"Nearby campsite locations of equal length, only table underside is source evidence."}
+ ]
+}

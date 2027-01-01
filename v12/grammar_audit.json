@@ -1,0 +1,117 @@
+{
+  "previous": {
+    "mothers": 3,
+    "groups": 15,
+    "focuses": 38
+  },
+  "added": {
+    "mothers": 7,
+    "groups": 14,
+    "focuses": 35
+  },
+  "merged": {
+    "mothers": 10,
+    "groups": 29,
+    "focuses": 73
+  },
+  "prior_units_unchanged": true,
+  "prior_progress_keys_unchanged": true,
+  "new_distinct_listening": 35,
+  "new_distinct_production": 35,
+  "review_status": "ai_reviewed_only",
+  "native_reviewed": false,
+  "source_exact_focus_inventory": true,
+  "mother_details": [
+    {
+      "mother_id": "g_hsk4_2025_p392_02",
+      "source_pattern": "各、各位、各种、任何、此",
+      "group_count": 2,
+      "focus_count": 5,
+      "keys": [
+        "g_hsk4_2025_p392_02:p392_02_1:ge",
+        "g_hsk4_2025_p392_02:p392_02_1:gewei",
+        "g_hsk4_2025_p392_02:p392_02_1:gezhong",
+        "g_hsk4_2025_p392_02:p392_02_2:renhe",
+        "g_hsk4_2025_p392_02:p392_02_2:ci"
+      ]
+    },
+    {
+      "mother_id": "g_hsk4_2025_p392_03",
+      "source_pattern": "打、袋、棵、台、幅",
+      "group_count": 2,
+      "focus_count": 5,
+      "keys": [
+        "g_hsk4_2025_p392_03:p392_03_1:da",
+        "g_hsk4_2025_p392_03:p392_03_1:dai",
+        "g_hsk4_2025_p392_03:p392_03_2:ke",
+        "g_hsk4_2025_p392_03:p392_03_2:tai",
+        "g_hsk4_2025_p392_03:p392_03_2:fu"
+      ]
+    },
+    {
+      "mother_id": "g_hsk4_2025_p392_04",
+      "source_pattern": "脸、手、盒、屋子、桌子",
+      "group_count": 2,
+      "focus_count": 5,
+      "keys": [
+        "g_hsk4_2025_p392_04:p392_04_1:lian",
+        "g_hsk4_2025_p392_04:p392_04_1:shou",
+        "g_hsk4_2025_p392_04:p392_04_2:he",
+        "g_hsk4_2025_p392_04:p392_04_2:wuzi",
+        "g_hsk4_2025_p392_04:p392_04_2:zhuozi"
+      ]
+    },
+    {
+      "mother_id": "g_hsk4_2025_p392_05",
+      "source_pattern": "场、顿、趟",
+      "group_count": 1,
+      "focus_count": 3,
+      "keys": [
+        "g_hsk4_2025_p392_05:p392_05_1:chang",
+        "g_hsk4_2025_p392_05:p392_05_1:dun",
+        "g_hsk4_2025_p392_05:p392_05_1:tang"
+      ]
+    },
+    {
+      "mother_id": "g_hsk4_2025_p392_06",
+      "source_pattern": "十分、更加、稍、稍微、尤其、多么",
+      "group_count": 3,
+      "focus_count": 6,
+      "keys": [
+        "g_hsk4_2025_p392_06:p392_06_1:shifen",
+        "g_hsk4_2025_p392_06:p392_06_1:gengjia",
+        "g_hsk4_2025_p392_06:p392_06_2:shao",
+        "g_hsk4_2025_p392_06:p392_06_2:shaowei",
+        "g_hsk4_2025_p392_06:p392_06_3:youqi",
+        "g_hsk4_2025_p392_06:p392_06_3:duome"
+      ]
+    },
+    {
+      "mother_id": "g_hsk4_2025_p392_07",
+      "source_pattern": "共、全、光、仅、仅仅、至少",
+      "group_count": 2,
+      "focus_count": 6,
+      "keys": [
+        "g_hsk4_2025_p392_07:p392_07_1:gong",
+        "g_hsk4_2025_p392_07:p392_07_1:quan",
+        "g_hsk4_2025_p392_07:p392_07_1:zhishao",
+        "g_hsk4_2025_p392_07:p392_07_2:guang",
+        "g_hsk4_2025_p392_07:p392_07_2:jin",
+        "g_hsk4_2025_p392_07:p392_07_2:jinjin"
+      ]
+    },
+    {
+      "mother_id": "g_hsk4_2025_p392_09",
+      "source_pattern": "重新、往往、偶尔、再次、老",
+      "group_count": 2,
+      "focus_count": 5,
+      "keys": [
+        "g_hsk4_2025_p392_09:p392_09_1:chongxin",
+        "g_hsk4_2025_p392_09:p392_09_1:zaici",
+        "g_hsk4_2025_p392_09:p392_09_2:wangwang",
+        "g_hsk4_2025_p392_09:p392_09_2:ouer",
+        "g_hsk4_2025_p392_09:p392_09_2:lao"
+      ]
+    }
+  ]
+}

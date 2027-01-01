@@ -1,0 +1,544 @@
+[
+  {
+    "item_id": "D02-B13-001",
+    "status": "PASS",
+    "changes": {},
+    "reason": "给我打针 làm rõ bác sĩ là người thực hiện hành động, khác phủ định ở bài gốc.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-002",
+    "status": "PASS",
+    "changes": {},
+    "reason": "Giới hạn nửa tiếng giải thích lời đề nghị ăn nhanh.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-003",
+    "status": "PASS",
+    "changes": {},
+    "reason": "堵车 là lý do ước tính đến muộn, 可能 giữ tính dự đoán.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-004",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "这本词典今天买划算吗？",
+      "question_pinyin": "Zhè běn cídiǎn jīntiān mǎi huásuàn ma?",
+      "question_vi": "Mua cuốn từ điển này hôm nay có lợi không?"
+    },
+    "reason": "件 chỉ một món đồ chứ không phải bộ. Đổi mặt hàng khỏi quần áo sale đã có trong bài gốc.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-005",
+    "status": "PASS",
+    "changes": {},
+    "reason": "母女 nêu rõ giới tính người con và quan hệ với mẹ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-006",
+    "status": "PASS",
+    "changes": {},
+    "reason": "气温比较低 làm căn cứ mang áo khoác, khác 体温.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-007",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hỏi dự định nghề nghiệp",
+      "question_zh": "你毕业以后想做什么工作？",
+      "question_pinyin": "Nǐ bìyè yǐhòu xiǎng zuò shénme gōngzuò?",
+      "question_vi": "Sau khi tốt nghiệp, bạn muốn làm nghề gì?",
+      "model_zh": "我想当导游，带游客参观我的家乡。",
+      "model_pinyin": "Wǒ xiǎng dāng dǎoyóu, dài yóukè cānguān wǒ de jiāxiāng.",
+      "model_vi": "Tôi muốn làm hướng dẫn viên, đưa du khách tham quan quê mình."
+    },
+    "reason": "Đổi từ người dẫn đoàn đi chơi ở bài gốc sang nghề muốn làm sau khi tốt nghiệp.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-008",
+    "status": "FIXED",
+    "changes": {
+      "model_zh": "因为我想把这里的美景拍下来。",
+      "model_pinyin": "Yīnwèi wǒ xiǎng bǎ zhèlǐ de měijǐng pāi xiàlai.",
+      "model_vi": "Vì tôi muốn chụp lại cảnh đẹp ở đây."
+    },
+    "reason": "Lý do chụp ảnh là muốn lưu lại cảnh đẹp, không phải tránh bỏ lỡ cảnh đang nhìn.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-009",
+    "status": "PASS",
+    "changes": {},
+    "reason": "坐地铁出行 nêu phương tiện di chuyển cuối tuần.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-010",
+    "status": "PASS",
+    "changes": {},
+    "reason": "十字路口 làm mốc chỉ đường và phân biệt bên phải.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-011",
+    "status": "PASS",
+    "changes": {},
+    "reason": "Đối lập 西餐 xác định 中餐 là món Trung, ví dụ 饺子 phù hợp.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-012",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Chọn phương tiện dự họp lớp",
+      "question_zh": "去参加同学聚会的人这么多，怎么一起去？",
+      "question_pinyin": "Qù cānjiā tóngxué jùhuì de rén zhème duō, zěnme yìqǐ qù?",
+      "question_vi": "Đông người đi họp lớp thế này, làm sao đi cùng nhau được?"
+    },
+    "reason": "Chuyển sang bài toán di chuyển trong ngày họp lớp để khác đi khu tham quan ở bài gốc.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-013",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hỏi con lấy tiền đâu để mua đồ chơi",
+      "question_vi": "Cậu bé muốn mua đồ chơi dịp sinh nhật, tiền lấy ở đâu ra?",
+      "model_vi": "Em ấy định dùng khoản tiền tiêu vặt đã để dành."
+    },
+    "reason": "Chỉnh tình huống hỏi nguồn tiền và bản dịch Việt tránh lặp từ tiêu.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-014",
+    "status": "PASS",
+    "changes": {},
+    "reason": "打乒乓球 đi đúng với địa điểm trong nhà khi trời mưa.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-015",
+    "status": "PASS",
+    "changes": {},
+    "reason": "母子 là mẹ và con trai trong ảnh, khác cặp mẹ và con gái.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-016",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hỏi việc cần làm khi mới đến khách sạn"
+    },
+    "reason": "Câu hỏi hỏi việc đầu tiên khi đến khách sạn, không hỏi giờ nhận phòng.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-017",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Tìm quầy thanh toán trong siêu thị",
+      "question_zh": "东西都选好了，接下来去哪儿？",
+      "question_pinyin": "Dōngxi dōu xuǎn hǎo le, jiēxiàlái qù nǎr?",
+      "question_vi": "Chọn đồ xong rồi, tiếp theo đi đâu đây?",
+      "model_zh": "去收银台结账吧。",
+      "model_pinyin": "Qù shōuyíntái jiézhàng ba.",
+      "model_vi": "Ra quầy thu ngân thanh toán nhé.",
+      "usage_note_vi": "结账 là thanh toán hóa đơn. 收银台 là quầy thu ngân."
+    },
+    "reason": "Chuyển từ thanh toán ở nhà hàng cùng bài gốc sang hỏi nơi thanh toán trong siêu thị.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-018",
+    "status": "PASS",
+    "changes": {},
+    "reason": "两盒当地的茶叶 mô tả trà làm quà và 这儿 thể hiện âm cuốn lưỡi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-019",
+    "status": "PASS",
+    "changes": {},
+    "reason": "白酒 được dịch đúng rượu trắng chưng cất, tránh nhầm vang trắng.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-020",
+    "status": "PASS",
+    "changes": {},
+    "reason": "游玩半天 trả lời dự định ở công viên và khoảng thời gian.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-021",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hỏi phạm vi sử dụng vé tham quan",
+      "question_zh": "买一张票可以参观几个地方？",
+      "question_pinyin": "Mǎi yì zhāng piào kěyǐ cānguān jǐ ge dìfang?",
+      "question_vi": "Mua một vé có thể tham quan mấy nơi?",
+      "model_zh": "这张票可以用来参观三个景点。",
+      "model_pinyin": "Zhè zhāng piào kěyǐ yòng lái cānguān sān ge jǐngdiǎn.",
+      "model_vi": "Vé này dùng để tham quan ba địa điểm."
+    },
+    "reason": "Chuyển sang đọc vé để phân biệt một điểm tham quan với cả khu, khác tìm cảnh đẹp gần đó như bài gốc.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-022",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Chuẩn bị quà cưới cho bạn",
+      "question_zh": "朋友结婚，你打算送什么？",
+      "question_pinyin": "Péngyou jiéhūn, nǐ dǎsuàn sòng shénme?",
+      "question_vi": "Bạn định tặng gì khi một người bạn kết hôn?",
+      "model_zh": "我准备给他们一个红包。",
+      "model_pinyin": "Wǒ zhǔnbèi gěi tāmen yí ge hóngbāo.",
+      "model_vi": "Tôi định tặng họ một phong bao mừng cưới."
+    },
+    "reason": "Đổi tập tục mừng tuổi đã có ở bài gốc thành lời mừng đám cưới, không quy định bắt buộc.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-023",
+    "status": "PASS",
+    "changes": {},
+    "reason": "换乘 diễn đạt đổi tuyến tàu điện và 下一站 có biến điệu yí.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-024",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Tìm người để hỏi về chuyến xe cuối",
+      "question_vi": "Tôi muốn biết giờ chuyến xe cuối thì nên hỏi ai?"
+    },
+    "reason": "Cần tìm đúng người có thể hỏi, không phải địa điểm. Diễn đạt câu hỏi Việt gọn hơn.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-025",
+    "status": "PASS",
+    "changes": {},
+    "reason": "网购 là cách mua đồ sinh hoạt khi bận công việc.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-026",
+    "status": "FIXED",
+    "changes": {
+      "question_vi": "Nhập thủ công cùng một bộ dữ liệu nhiều lần có vấn đề gì?",
+      "model_pinyin": "Huàichu shì róngyì chūcuò, hái làngfèi shíjiān.",
+      "model_vi": "Cách này có nhược điểm là dễ sai và tốn thời gian.",
+      "usage_note_vi": "坏处 là mặt bất lợi, trái nghĩa với 好处. Trong khẩu ngữ, 处 ở hai từ này thường đọc nhẹ."
+    },
+    "reason": "Sửa cách diễn đạt việc nhập lặp trong tiếng Việt và dùng âm nhẹ ở 处 khi nói tới bất lợi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-027",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Chọn giày cho cuộc họp trang trọng",
+      "question_zh": "参加正式会议，穿什么鞋比较合适？",
+      "question_pinyin": "Cānjiā zhèngshì huìyì, chuān shénme xié bǐjiào héshì?",
+      "question_vi": "Đi họp trang trọng thì đi giày gì cho phù hợp?"
+    },
+    "reason": "Sửa tình huống đúng nội dung họp trang trọng, không tự thêm khách hàng.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-028",
+    "status": "PASS",
+    "changes": {},
+    "reason": "接受安检 đúng với thủ tục vào nhà máy giả định.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-029",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Tìm nơi hỏi thông tin trước chuyến công tác",
+      "question_zh": "去国外参展，想了解签证要求，可以问谁？",
+      "question_pinyin": "Qù guówài cānzhǎn, xiǎng liǎojiě qiānzhèng yāoqiú, kěyǐ wèn shéi?",
+      "question_vi": "Đi dự triển lãm ở nước ngoài, muốn tìm hiểu yêu cầu thị thực thì có thể hỏi ai?",
+      "model_vi": "Có thể hỏi đại sứ quán liên quan trước.",
+      "usage_note_vi": "使馆 trong câu này chỉ đại sứ quán. Lãnh sự quán là 领事馆."
+    },
+    "reason": "Không đánh đồng 使馆 và lãnh sự quán. Dùng câu hỏi tự nhiên về nơi có thể hỏi thông tin.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-030",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "屏幕上显示的是负八度，还可以怎么说？",
+      "question_pinyin": "Píngmù shàng xiǎnshì de shì fù bā dù, hái kěyǐ zěnme shuō?",
+      "question_vi": "Màn hình hiển thị âm tám độ, còn có thể nói cách nào khác?",
+      "model_zh": "可以说零下八度。",
+      "model_pinyin": "Kěyǐ shuō língxià bā dù.",
+      "model_vi": "Có thể nói là tám độ dưới không.",
+      "usage_note_vi": "零下八度 nghĩa là âm tám độ. 零下 đứng trước số chỉ nhiệt độ."
+    },
+    "reason": "Đổi số giả định để tránh lặp lại số ở bài gốc. Bỏ cách dịch mơ hồ ghi âm.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-031",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "把空调温度调低以后，会议室有什么变化？",
+      "question_pinyin": "Bǎ kōngtiáo wēndù tiáodī yǐhòu, huìyìshì yǒu shénme biànhuà?",
+      "question_vi": "Sau khi hạ nhiệt độ cài đặt trên điều hòa, phòng họp có gì thay đổi?"
+    },
+    "reason": "Chỉ rõ đại lượng được chỉnh là nhiệt độ cài đặt trên điều hòa, dùng đúng âm tiáo.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-032",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Giải thích vì sao chưa chấp nhận báo giá"
+    },
+    "reason": "Nội dung nêu lý do chưa chấp nhận báo giá, không so nhiều nhà cung cấp.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-033",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Đọc đầy đủ số đo 25 °C trên phiếu",
+      "question_zh": "这张表上的温度应该怎么读？",
+      "question_pinyin": "Zhè zhāng biǎo shàng de wēndù yīnggāi zěnme dú?",
+      "question_vi": "Nên đọc nhiệt độ trên phiếu này thế nào?",
+      "model_zh": "温度是二十五摄氏度。",
+      "model_pinyin": "Wēndù shì èrshíwǔ shèshìdù.",
+      "model_vi": "Nhiệt độ là hai mươi lăm độ C."
+    },
+    "reason": "Dùng tình huống đọc số ghi trên phiếu để tránh gợi sẵn hai chữ của từ đích và thuật ngữ khó 温标.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-034",
+    "status": "PASS",
+    "changes": {},
+    "reason": "车速 là đại lượng tương ứng với số kilômét mỗi giờ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-035",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hỏi đường vào kho khi giao hàng",
+      "question_zh": "司机找不到仓库的入口，可以问谁？",
+      "question_pinyin": "Sījī zhǎo bu dào cāngkù de rùkǒu, kěyǐ wèn shéi?",
+      "question_vi": "Tài xế không tìm thấy lối vào kho, có thể hỏi ai?",
+      "model_zh": "可以问问路口的交警。",
+      "model_pinyin": "Kěyǐ wènwen lùkǒu de jiāojǐng.",
+      "model_vi": "Có thể hỏi cảnh sát giao thông ở giao lộ."
+    },
+    "reason": "Đổi từ chỉ huy giao thông tại giao lộ ở bài cũ sang hỏi đường khi giao hàng.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-036",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "供应商说下周价格会有什么变化？",
+      "question_pinyin": "Gōngyìngshāng shuō xià zhōu jiàgé huì yǒu shénme biànhuà?",
+      "question_vi": "Nhà cung cấp nói giá tuần tới sẽ thay đổi thế nào?"
+    },
+    "reason": "Hỏi thay đổi dự kiến của tuần tới cho khớp thời gian trong lời đáp.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-037",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "箱子上写着八公斤，还可以怎么说？",
+      "question_pinyin": "Xiāngzi shàng xiězhe bā gōngjīn, hái kěyǐ zěnme shuō?",
+      "question_vi": "Trên thùng ghi tám ký, còn có thể nói thế nào khác?"
+    },
+    "reason": "千克 và 公斤 cùng nghĩa, tránh gợi ý 公斤 sai hoặc kém chuẩn.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-038",
+    "status": "PASS",
+    "changes": {},
+    "reason": "电动车 là phương tiện thay cho xe đạp, không tự suy ra loại xe điện cụ thể.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-039",
+    "status": "PASS",
+    "changes": {},
+    "reason": "多样 trả lời giả định sản phẩm chỉ có một màu.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-040",
+    "status": "PASS",
+    "changes": {},
+    "reason": "景区 dùng đúng khi sắp xếp nơi tham quan cho khách.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-041",
+    "status": "PASS",
+    "changes": {},
+    "reason": "亲近大自然 giải thích động cơ leo núi, đúng kết hợp từ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-042",
+    "status": "PASS",
+    "changes": {},
+    "reason": "有爱心 chỉ lòng nhân ái khi giúp người lạ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-043",
+    "status": "FIXED",
+    "changes": {
+      "usage_note_vi": "活泼 chỉ tính cách hoạt bát, chẳng hạn 一个活泼的孩子 (một đứa trẻ hoạt bát)."
+    },
+    "reason": "Giữ cách đọc nguồn huópō và thay nhận xét nội bộ bằng giải thích thực dụng cho người học.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-044",
+    "status": "PASS",
+    "changes": {},
+    "reason": "气候 nói đặc trưng thời tiết kéo dài quanh năm.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-045",
+    "status": "PASS",
+    "changes": {},
+    "reason": "在操场上 chỉ nơi diễn ra tiết thể dục, phù hợp câu hỏi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-046",
+    "status": "PASS",
+    "changes": {},
+    "reason": "老年 nằm trong 老年人 để chỉ nhóm đối tượng của khóa học.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-047",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "照片中这个男人和小女孩是什么关系？",
+      "question_pinyin": "Zhàopiàn zhōng zhège nánrén hé xiǎo nǚhái shì shénme guānxi?",
+      "question_vi": "Người đàn ông và cô bé trong ảnh có quan hệ gì với nhau?",
+      "model_zh": "他们是父女。",
+      "model_pinyin": "Tāmen shì fùnǚ.",
+      "model_vi": "Họ là hai bố con, người bố và con gái.",
+      "usage_note_vi": "父女 là cha và con gái. 妇女 cũng đọc fùnǚ nhưng nghĩa là phụ nữ."
+    },
+    "reason": "亲戚 thường không dùng để hỏi quan hệ cha con trực tiếp. Đặt câu hỏi quan hệ mở, lưu ý từ đồng âm.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-048",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Kể hoạt động của câu lạc bộ sân khấu",
+      "question_zh": "你们社团最近在忙什么？",
+      "question_pinyin": "Nǐmen shètuán zuìjìn zài máng shénme?",
+      "question_vi": "Gần đây câu lạc bộ của các bạn đang bận làm gì?",
+      "model_zh": "我们正在排练一部话剧。",
+      "model_pinyin": "Wǒmen zhèngzài páiliàn yí bù huàjù.",
+      "model_vi": "Chúng tôi đang tập một vở kịch nói."
+    },
+    "reason": "Đổi sang hoạt động câu lạc bộ khác thông báo nhà hát ở bài gốc.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-049",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "这些学生的家离城市远吗？",
+      "question_pinyin": "Zhèxiē xuésheng de jiā lí chéngshì yuǎn ma?",
+      "model_zh": "挺远的，他们都住在山里的农村。",
+      "model_pinyin": "Tǐng yuǎn de, tāmen dōu zhù zài shān lǐ de nóngcūn.",
+      "model_vi": "Khá xa, các em đều sống ở vùng nông thôn miền núi."
+    },
+    "reason": "Đổi từ 家里 sang 家 sau 的 để diễn đạt khoảng cách tới nhà, tránh suy ra mọi vùng quê đều xa thành phố.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B13-050",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Chọn môn thể thao trên bãi biển",
+      "question_zh": "在沙滩上，大家想一起做什么运动？",
+      "question_pinyin": "Zài shātān shàng, dàjiā xiǎng yìqǐ zuò shénme yùndòng?",
+      "question_vi": "Trên bãi biển, mọi người muốn cùng chơi môn thể thao gì?",
+      "model_zh": "大家想一起打排球。",
+      "model_pinyin": "Dàjiā xiǎng yìqǐ dǎ páiqiú.",
+      "model_vi": "Mọi người muốn cùng chơi bóng chuyền."
+    },
+    "reason": "Đổi từ thi đấu bóng chuyền ở trường đã gặp sang lựa chọn môn thể thao trên bãi biển.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  }
+]

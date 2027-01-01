@@ -1,0 +1,17 @@
+{
+  "groups": 26,
+  "drills": 78,
+  "source_word_ids": 57,
+  "overlap_groups": 7,
+  "overlap_words": 8,
+  "topics": {
+    "work": 9,
+    "daily": 13,
+    "hsk": 4
+  },
+  "TSV_JSON": "PASS (exact)",
+  "negative_fixtures": 7,
+  "native_reviewed": false,
+  "runtime_tested": false,
+  "audio_status": "chờ edge-tts"
+}

@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Chinese Learning OS v0.2 · context_pack",
+  "type": "object",
+  "required": [
+    "pack_id",
+    "topic",
+    "level",
+    "audio_ref",
+    "items",
+    "audit"
+  ],
+  "properties": {
+    "pack_id": {
+      "type": "string",
+      "pattern": "^ctx_[a-z0-9_]+$"
+    },
+    "topic": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "level": {
+      "type": "string",
+      "pattern": "^hsk30_[1-9]$"
+    },
+    "audio_ref": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "line_id",
+          "speaker",
+          "zh",
+          "vi",
+          "tokens",
+          "vocab_ids",
+          "grammar_ids",
+          "phonetic_notes",
+          "sct2_trap_hint"
+        ],
+        "properties": {
+          "line_id": {
+            "type": "string",
+            "pattern": "^ctx_[a-z0-9_]+_l[0-9]+$"
+          },
+          "speaker": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "zh": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "vi": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "tokens": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "t",
+                "p",
+                "v_id"
+              ],
+              "properties": {
+                "t": {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                "p": {
+                  "type": "string"
+                },
+                "v_id": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "pattern": "^v_[a-z0-9_]+_[0-9]{2,}$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "additionalProperties": false
+            },
+            "minItems": 1,
+            "uniqueItems": false
+          },
+          "vocab_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^v_[a-z0-9_]+_[0-9]{2,}$"
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "grammar_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^g_[a-z0-9_]+$"
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "phonetic_notes": {
+            "type": "string"
+          },
+          "sct2_trap_hint": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    },
+    "audit": {
+      "type": "object",
+      "required": [
+        "verified",
+        "native_reviewed"
+      ],
+      "properties": {
+        "verified": {
+          "type": "boolean"
+        },
+        "native_reviewed": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

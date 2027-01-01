@@ -1,0 +1,15 @@
+{
+  "D02_source": 657,
+  "D02_legacy_audio_items": 656,
+  "D02_active": 641,
+  "D02_audio_preserved": 1312,
+  "D05_groups": 52,
+  "D05_active_drills": 153,
+  "D06_groups": 13,
+  "D06_diagnoses": 39,
+  "D06_rewrites": 13,
+  "hold": {
+    "D02": 16,
+    "D05": 3
+  }
+}

@@ -1,0 +1,72 @@
+@business_trip|Công tác: đi đường xa và đổi lịch|p394_31|出差=>công tác~高速=>đường cao tốc~推迟=>hoãn
+L|下周 我 要 到 中国 东部 的 一个 城市 出差 ， 原来 定 在 周一 出发 。|Tuần sau tôi đi công tác ở một thành phố miền đông Trung Quốc, ban đầu định thứ Hai khởi hành.
+L|我 已经 订 好 了 车票 ， 但是 因为 大雨 ， 火车 的 时间 推迟 了 。|Tôi đã đặt vé tàu, nhưng vì mưa lớn, giờ tàu bị hoãn.
+L|同事 建议 改 乘 汽车 ， 从 高速 路 过去 ， 路上 还能 到 加油站 休息 。|Đồng nghiệp đề nghị đổi sang đi ô tô, đi theo đường cao tốc, trên đường còn có thể nghỉ ở trạm xăng.
+L*|从 这里 到 那个 城市 的 距离 大约 两百 公里 ， 开车 需要 三 个 小时 左右 。|Từ đây đến thành phố đó khoảng hai trăm ki-lô-mét, lái xe cần ba tiếng.
+L|我 担心 赶 不 上 下午 的 会议 ， 就 给 对方 打 了 电话 ， 说明 原因 。|Tôi sợ không kịp cuộc họp chiều nên gọi điện cho đối phương, giải thích lý do.
+L|对方 同意 把 会议 改 到 第二 天 ， 这样 我 就 可以 安心 出发 了 。|Đối phương đồng ý chuyển cuộc họp sang ngày thứ hai, vậy tôi có thể yên tâm khởi hành.
+Q|为什么要改变原来的出行方式？|Vì sao cần đổi phương tiện ban đầu?|大雨导致火车时间推迟~汽车已经加满油~公司取消了出差~客户改了城市~火车票太贵|Mưa lớn làm hoãn giờ tàu~Ô tô đã đổ đầy xăng~Công ty hủy công tác~Khách đổi thành phố~Vé tàu quá đắt|Dòng 2–3 nêu mưa lớn khiến giờ tàu bị hoãn nên đồng nghiệp đề nghị đi ô tô.
+Q|最后会议安排如何变化？|Cuối cùng lịch họp thay đổi ra sao?|改到第二天~提前到上午~仍定在当天下午~改为下个月~完全取消|Chuyển sang ngày hôm sau~Sớm lên buổi sáng~Vẫn chiều hôm đó~Chuyển sang tháng sau~Hủy hẳn|Dòng cuối cho biết đối phương đồng ý chuyển họp sang hôm sau.
+@school_exams|Học tập: chuẩn bị kỳ thi và nhập học|p392_13|高考=>kỳ thi đại học~期中=>giữa kỳ~期末=>cuối kỳ
+L|弟弟 今年 要 参加 高考 ， 家长 对 他 的 学习 非常 关心 。|Em trai năm nay thi đại học, phụ huynh rất quan tâm việc học của em.
+L|他 的 上 一 次 期中 考试 成绩 一般 ， 期末 考试 却 进步 了 很 多 。|Kết quả kỳ thi giữa kỳ trước của em bình thường, nhưng kỳ thi cuối kỳ đã tiến bộ nhiều.
+L|老师 帮 他 把 复习 内容 分为 几 组 ， 让 他 每天 好好 完成 功课 。|Thầy giúp em chia nội dung ôn tập thành vài nhóm, yêu cầu làm tốt bài mỗi ngày.
+L|他 不再 猜 答案 ， 而是 认真 想 每 一 道 题 的 解法 。|Em không còn đoán đáp án mà suy nghĩ cẩn thận cách giải từng câu.
+L*|考试 的 时候 ， 千万 不要 因为 紧张 就 写 错 答案 。|Khi thi, tuyệt đối đừng vì căng thẳng mà viết sai đáp án.
+L|如果 成绩 达到 学校 的 要求 ， 他 就 可以 在 九 月 入学 。|Nếu kết quả đạt yêu cầu của trường, em có thể nhập học vào tháng chín.
+Q|弟弟在什么时候有了明显进步？|Em trai tiến bộ rõ rệt khi nào?|期末考试时~第一次期中考试时~入学以后~高考结束以后~老师离开学校时|Kỳ thi cuối kỳ~Kỳ thi giữa kỳ đầu~Sau nhập học~Sau thi đại học~Khi thầy rời trường|Dòng 2 so sánh kết quả giữa kỳ và cuối kỳ.
+Q|老师怎样帮助他复习？|Thầy giúp em ôn tập thế nào?|把内容分组，每天完成任务~让他只复习期末学过的内容~把所有答错的题重新抄一遍~让他先学习新的内容~每天给他做一次完整的考试|Chia nhóm nội dung, làm việc mỗi ngày~Chỉ ôn nội dung đã học cuối kỳ~Chép lại toàn bộ câu làm sai~Học nội dung mới trước~Mỗi ngày làm một đề thi hoàn chỉnh|Dòng 3 cho biết thầy chia nội dung thành nhóm và giao bài hàng ngày.
+@school_new_term|Trường học: hoạt động và nếp sinh hoạt|p392_02|师生=>thầy trò~食堂=>căng tin~各=>mỗi
+L|寒假 结束 后 ， 新 的 一 学期 开始 了 ， 学校 的 师生 都 很 高兴 。|Kết thúc kỳ nghỉ đông, học kỳ mới bắt đầu, thầy trò trong trường đều vui.
+L|第一 天 学校 组织 了 一 次 活动 ， 各 个 班 的 学生 要 介绍 自己 的 想法 。|Ngày đầu trường tổ chức hoạt động, học sinh mỗi lớp phải giới thiệu ý tưởng của mình.
+L*|各 班 都 可以 自己 选择 活动 内容 ， 任何 人 都 有 机会 参加 。|Mỗi lớp đều có thể tự chọn nội dung hoạt động, bất kỳ ai cũng có cơ hội tham gia.
+L|有的 班 选择 运动 ， 有的 班 选择 画画 ， 还有 人 想 参加 普通话 比赛 。|Có lớp chọn thể thao, có lớp chọn vẽ, còn có người muốn thi tiếng phổ thông.
+L|到 了 午餐 时间 ， 食堂 里 的 人 很 多 ， 大家 自觉 排队 。|Đến giờ trưa, căng tin đông người, mọi người tự giác xếp hàng.
+L|老师 说 如果 现在 就 开始 准备 ， 暑假 前 肯定 能 完成 活动 计划 。|Thầy nói nếu bắt đầu chuẩn bị ngay bây giờ, chắc chắn trước kỳ nghỉ hè có thể hoàn thành kế hoạch hoạt động.
+Q|学校让各班怎样选择活动？|Trường cho mỗi lớp chọn hoạt động thế nào?|自己选择内容~所有班必须画画~只有教师参加~等暑假以后再选~按成绩选学生|Tự chọn nội dung~Tất cả phải vẽ~Chỉ giáo viên tham gia~Chờ sau nghỉ hè~Chọn học sinh theo điểm|Dòng 3 nói mỗi lớp tự chọn và bất kỳ ai cũng có thể tham gia.
+Q|大家在食堂做了什么？|Mọi người làm gì ở căng tin?|排队等午餐~按班级介绍活动内容~和老师一起练普通话~一起讨论暑假的计划~自己选择座位直接吃饭|Xếp hàng chờ ăn trưa~Giới thiệu hoạt động theo lớp~Luyện tiếng phổ thông cùng giáo viên~Cùng bàn kế hoạch nghỉ hè~Tự chọn chỗ ngồi ăn ngay|Dòng 5 cho biết mọi người tự giác xếp hàng.
+@language_club|Lớp tiếng Trung: luyện nói vượt qua e ngại|p394_13|普通话=>tiếng phổ thông~礼貌=>lịch sự~内心=>nội tâm
+L|我们 的 普通话 老师 很 幽默 ， 上课 时 经常 讲 笑话 ， 有的 笑话 非常 好笑 。|Giáo viên tiếng phổ thông của chúng tôi rất hài hước, lên lớp thường kể chuyện cười, có chuyện rất buồn cười.
+L|刚 开始 我 怕 生#1647 ， 内心 很 紧张 ， 总 怕 打扰 别人 。|Ban đầu tôi ngại người lạ, trong lòng căng thẳng, luôn sợ làm phiền người khác.
+L|老师 说 跟 别人 说话 时 要 有 礼貌 ， 但是 不用 太 客气 。|Thầy nói trò chuyện với người khác cần lịch sự nhưng không cần quá khách sáo.
+L*|我 以前 连 在 同学 面前 用 汉语 说 一 句 都 不敢 ， 现在 能 讲 两 分钟 了 。|Trước đây tôi ngay cả nói một câu tiếng Trung trước bạn học cũng không dám, giờ đã nói được hai phút.
+L|老师 鼓励 我 ， 说 我 的 表现 真 棒 ， 我 听 了 很 高兴 。|Thầy động viên, nói biểu hiện của tôi thật tuyệt, tôi nghe rất vui.
+L|我 从来 没有 想到 自己 会 这么 喜欢 课堂 活动 ， 从此 更 有 信心 了 。|Tôi chưa bao giờ nghĩ mình sẽ thích hoạt động trên lớp đến vậy, từ đó tự tin hơn.
+Q|为什么说话人以前不敢开口？|Vì sao trước đây người kể không dám mở lời?|怕生，又怕打扰别人~不喜欢老师讲笑话~已经会说得很快~没有机会参加考试~觉得课堂太简单|Ngại người lạ, sợ làm phiền người khác~Không thích thầy kể chuyện~Đã nói rất nhanh~Không được thi~Thấy lớp quá dễ|Dòng 2 nêu căng thẳng, ngại người lạ và sợ làm phiền.
+Q|说话人现在有什么进步？|Hiện người kể tiến bộ gì?|能讲两分钟了~只敢说一个词~已经不去上课~只会讲笑话~完全不需要练习|Đã nói được hai phút~Chỉ dám nói một từ~Không còn đến lớp~Chỉ biết kể chuyện cười~Hoàn toàn không cần luyện|Dòng 4 so sánh trước đây với hiện tại.
+@school_award|Trường học: nhận giải và phản ứng khi thất bại|p394_18|获奖=>đoạt giải~骄傲=>tự hào/kiêu ngạo~可惜=>đáng tiếc
+L|学校 举行 了 汉语 比赛 ， 每 个 班 派 两 个 学生 参加 。|Trường tổ chức cuộc thi tiếng Trung, mỗi lớp cử hai học sinh dự thi.
+L|我 和 一 位 同学 一起 准备 ， 但是 比赛 那 天 我 太 紧张 ， 竟然 忘记 了 一 部分 内容 。|Tôi và một bạn cùng chuẩn bị, nhưng ngày thi tôi quá căng thẳng, không ngờ quên mất một phần nội dung.
+L|结果 同学 获奖 了 ， 得#0583 了 第一 名 ， 我 却 没有 得#0583 到 奖 。|Kết quả bạn đoạt giải nhất, còn tôi không được giải.
+L*|可惜 是 可惜 ， 不过 我 确实 从中 学 到 了 不少 东西 。|Tiếc thì tiếc thật, nhưng tôi quả thực đã học được nhiều điều từ đó.
+L|同学 一点儿 也 不 得意 ， 他 说 获奖 不 值得 骄傲 ， 要 继续 努力 。|Bạn không hề đắc ý, nói đoạt giải không phải lý do để tự mãn, phải tiếp tục cố gắng.
+L|我 对 他 说 祝 他 下次 也 能 有 好 成绩 ， 我们 互相 加油 。|Tôi chúc bạn lần sau cũng có thành tích tốt, chúng tôi động viên nhau.
+Q|说话人比赛时发生了什么？|Người kể gặp chuyện gì trong cuộc thi?|太紧张，忘了一部分内容~迟到没参加~获得了第一名~帮老师发奖~没有准备任何内容|Quá căng thẳng, quên một phần~Đến muộn không thi~Được giải nhất~Giúp trao giải~Không chuẩn bị gì|Dòng 2 mô tả sự việc lúc thi.
+Q|同学获奖以后是什么态度？|Bạn học có thái độ gì sau khi đoạt giải?|没有得意，认为还应努力~觉得自己不用再学习~反对说话人参加~认为自己永远第一~拒绝和同学说话|Không đắc ý, cho rằng vẫn nên cố gắng~Thấy không cần học~Phản đối người kể dự thi~Cho rằng mãi đứng nhất~Từ chối trò chuyện|Dòng 5 nói bạn không đắc ý và muốn tiếp tục nỗ lực.
+@football_fans|Thể thao: theo dõi trận bóng và giữ bình tĩnh|p394_10|球迷=>người hâm mộ~赢=>thắng~气=>giận
+L|我们 一 家 都 是 球迷 ， 上 周末 一起 收听 了 一 场 足球 比赛 。|Cả nhà tôi là người hâm mộ, cuối tuần trước cùng nghe một trận bóng đá.
+L|我 支持 的 队 一 开始 表现 不 好 ， 比赛 过 了 三十 分钟 还是 没有 得#0583 分 。|Đội tôi cổ vũ ban đầu thể hiện không tốt, ba mươi phút trôi qua vẫn chưa ghi bàn.
+L|父亲 急 得 大声 喊 ， 对 队员 的 表现 很 不满 。|Bố sốt ruột hò hét, rất không hài lòng với biểu hiện của các cầu thủ.
+L*|比赛 最后 十 秒 ， 对方 甚至 又 进 了 一个 球 。|Mười giây cuối trận, đối phương thậm chí ghi thêm một bàn.
+L|我们 的 队 没有 赢 ， 父亲 很 生气 ， 心里 的 气 一直 没有 消 。|Đội chúng tôi không thắng, bố rất giận, cơn giận mãi chưa nguôi.
+L|看 比赛 本来 是 为了 放松 ， 输赢 不 应该 影响 我们 的 感情 。|Xem thể thao vốn để thư giãn, thắng thua không nên ảnh hưởng tình cảm của chúng tôi.
+Q|比赛最后十秒发生了什么？|Mười giây cuối đã xảy ra chuyện gì?|对方又进了一个球~说话人的队赢了~父亲关闭了广播~比赛推迟了~队员不再比赛|Đối phương ghi thêm một bàn~Đội người kể thắng~Bố tắt đài~Trận bị hoãn~Cầu thủ ngừng thi đấu|Dòng 4 nói đối phương lại ghi bàn.
+Q|说话人认为看比赛的目的是什么？|Người kể cho rằng mục đích xem thể thao là gì?|为了放松~为了让父亲生气~为了找一份工作~为了参加比赛~为了讨论工资|Để thư giãn~Để làm bố giận~Để tìm việc~Để dự thi~Để bàn lương|Dòng cuối dùng 为了放松, không nên để thắng thua ảnh hưởng tình cảm.
+@table_tennis|Thể thao: tập bóng bàn với đồng nghiệp|p392_09|乒乓球=>bóng bàn~空=>rảnh~厉害=>giỏi
+L|同事 老是 坐 在 办公室 里 ， 下班 以后 也 不 怎么 运动 。|Đồng nghiệp cứ ngồi trong văn phòng, tan làm cũng không vận động mấy.
+L|我 问 他 周末 有没有 空#1439 ， 想 约 他 一起 打 乒乓球 。|Tôi hỏi cuối tuần anh có rảnh không, muốn hẹn chơi bóng bàn cùng.
+L|他 说 自己 很 懒 ， 偶尔 打 一 次 球 就 累 得 不行 。|Anh nói mình lười, thỉnh thoảng đánh bóng một lần đã mệt lả.
+L*|实际上 ， 他 偶尔 也 会 去 运动 ， 只是 没有 人 陪 他 。|Thực ra anh thỉnh thoảng cũng đi tập, chỉ là không có người tập cùng.
+L|那 天 他 打 得 竟然 很 厉害 ， 连 我 都 输 给 了 他 。|Hôm đó anh đánh giỏi bất ngờ, ngay cả tôi cũng thua anh.
+L|后来 我们 约定 每 个 周末 都 一起 打球 ， 既 放松 心情 又 能 锻炼 身体 。|Sau đó chúng tôi hẹn mỗi cuối tuần cùng chơi bóng, vừa thư giãn vừa rèn sức khỏe.
+Q|说话人想约同事做什么？|Người kể muốn hẹn đồng nghiệp làm gì?|打乒乓球~看电视剧~一起加班~去买手机~上普通话课|Chơi bóng bàn~Xem phim bộ~Cùng tăng ca~Đi mua điện thoại~Học tiếng phổ thông|Dòng 2 nêu việc hẹn chơi bóng bàn.
+Q|为什么说话人感到意外？|Vì sao người kể ngạc nhiên?|同事打球很厉害，他自己输了~同事比约定早到很久~同事很快就累了~同事改变了运动计划~同事带来了其他球友|Đồng nghiệp chơi giỏi và mình thua~Đồng nghiệp đến sớm hơn hẹn rất lâu~Đồng nghiệp nhanh chóng mệt~Đồng nghiệp đổi kế hoạch vận động~Đồng nghiệp đưa thêm bạn chơi|Dòng 5 mô tả đồng nghiệp chơi giỏi bất ngờ.
+@zoo_family|Đi chơi: một ngày ở sở thú|p392_06|老虎=>hổ~熊=>gấu~多么=>biết bao
+L|节假日 ， 我 带 儿子 到 城 里 的 动物园 玩 ， 那里 有 老虎 和 熊 。|Ngày nghỉ lễ, tôi đưa con trai đến vườn thú trong thành phố, ở đó có hổ và gấu.
+L|儿子 一 看到 老虎 ， 就 吃惊 地 说 ： “ 啊#1001 ， 它 真 大 ！ ”|Con trai vừa nhìn thấy hổ đã ngạc nhiên thốt lên: “Ồ, nó to biết bao!”
+L|我们 看见 一 只 熊 在 水里 玩 ， 它 的 样子 真 有趣 。|Chúng tôi thấy một con gấu chơi trong nước, dáng vẻ nó thật thú vị.
+L*|这些 动物 多么 有趣 ！|Những con vật này thật thú vị biết bao!
+L|儿子 想 给 动物 拍 图片 ， 我 让 他 安静 ， 不要 吹 口哨 或 大声 喊 。|Con trai muốn chụp ảnh động vật, tôi bảo con yên lặng, không huýt sáo hoặc la lớn.
+L|回家 以后 ， 父子 俩 都 还 记得 今天 看到 的 动物 ， 我们 对 它们 印象 很 深 。|Sau khi về nhà, hai bố con vẫn nhớ những động vật đã thấy hôm nay, chúng tôi có ấn tượng sâu đậm về chúng.
+Q|儿子看到老虎时有什么反应？|Con trai phản ứng thế nào khi thấy hổ?|很吃惊，觉得它很大~表示不喜欢老虎~马上想回家~觉得老虎很小~把图片送给别人|Ngạc nhiên vì nó rất to~Thể hiện không thích~Muốn về ngay~Thấy hổ nhỏ~Tặng ảnh người khác|Dòng 2 ghi lại lời thốt lên của cậu.
+Q|父亲为什么叫孩子安静？|Người bố bảo con yên lặng để làm gì?|不打扰动物~方便孩子自己拍照~让孩子听清动物园的介绍~因为附近有人正在休息~准备带孩子离开动物园|Không làm phiền động vật~Để con tự chụp ảnh thuận tiện~Để con nghe rõ giới thiệu sở thú~Vì có người nghỉ gần đó~Chuẩn bị đưa con rời sở thú|Dòng 5 nói không huýt sáo hoặc la lớn khi ở gần động vật.

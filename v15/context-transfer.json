@@ -1,0 +1,442 @@
+{
+  "ctx_x_factory_orders_011": {
+    "target_id": "v_hsk25_1336",
+    "target": "加快",
+    "pinyin": "jiākuài",
+    "scenario_vi": "Đi bộ ngoài trời",
+    "prompt_vi": "Mưa sắp đến, hãy nói: Chúng ta phải bước nhanh hơn.",
+    "answer_zh": "马上要下雨了，我们得加快脚步。",
+    "check_vi": "加快 + tốc độ hoặc nhịp độ của một hành động.",
+    "native_reviewed": false
+  },
+  "ctx_x_inspection_table_011": {
+    "target_id": "v_hsk25_1845",
+    "target": "严格",
+    "pinyin": "yángé",
+    "scenario_vi": "Thư viện",
+    "prompt_vi": "Nói rằng quy định của thư viện rất nghiêm và không được nói to.",
+    "answer_zh": "图书馆的规定很严格，不能大声说话。",
+    "check_vi": "严格 miêu tả sự nghiêm ngặt của quy định.",
+    "native_reviewed": false
+  },
+  "ctx_x_heat_break_011": {
+    "target_id": "v_hsk25_1916",
+    "target": "暂时",
+    "pinyin": "zànshí",
+    "scenario_vi": "Điện thoại hỏng",
+    "prompt_vi": "Nói rằng điện thoại hỏng nên tạm thời dùng máy cũ.",
+    "answer_zh": "我的手机坏了，暂时用旧手机吧。",
+    "check_vi": "暂时 là tạm thời, không phải mãi mãi.",
+    "native_reviewed": false
+  },
+  "ctx_x_machine_layout_011": {
+    "target_id": "v_hsk25_1384",
+    "target": "节约",
+    "pinyin": "jiéyuē",
+    "scenario_vi": "Vệ sinh cá nhân",
+    "prompt_vi": "Nói rằng tắt vòi nước khi đánh răng có thể tiết kiệm nước.",
+    "answer_zh": "刷牙时关上水龙头，可以节约用水。",
+    "check_vi": "节约用水: tiết kiệm nước trong sinh hoạt.",
+    "native_reviewed": false
+  },
+  "ctx_x_fire_notice_011": {
+    "target_id": "v_hsk25_1575",
+    "target": "千万",
+    "pinyin": "qiānwàn",
+    "scenario_vi": "Đi leo núi",
+    "prompt_vi": "Dặn bạn khi leo núi nhất định đừng đi một mình.",
+    "answer_zh": "爬山的时候千万不要一个人走。",
+    "check_vi": "千万不要 nhấn mạnh lời dặn đừng làm việc gì.",
+    "native_reviewed": false
+  },
+  "ctx_x_salary_discussion_011": {
+    "target_id": "v_hsk25_1671",
+    "target": "适合",
+    "pinyin": "shìhé",
+    "scenario_vi": "Mua giày",
+    "prompt_vi": "Nói rằng đôi giày này phù hợp để đi bộ trong thời gian dài.",
+    "answer_zh": "这双鞋很适合长时间走路。",
+    "check_vi": "适合 + mục đích hoặc hoạt động phù hợp.",
+    "native_reviewed": false
+  },
+  "ctx_x_training_day_011": {
+    "target_id": "v_hsk25_1856",
+    "target": "养成",
+    "pinyin": "yǎngchéng",
+    "scenario_vi": "Buổi sáng ở nhà",
+    "prompt_vi": "Nói rằng bạn muốn hình thành thói quen đọc sách mười phút mỗi sáng.",
+    "answer_zh": "我想养成每天早上读十分钟书的习惯。",
+    "check_vi": "养成…的习惯: hình thành thói quen.",
+    "native_reviewed": false
+  },
+  "ctx_x_shift_clock_011": {
+    "target_id": "v_hsk25_1451",
+    "target": "来得及",
+    "pinyin": "láidejí",
+    "scenario_vi": "Đi xem phim",
+    "prompt_vi": "Nói rằng còn hai mươi phút mới chiếu phim, chúng ta vẫn kịp.",
+    "answer_zh": "离电影开始还有二十分钟，我们来得及。",
+    "check_vi": "来得及 diễn đạt vẫn còn đủ thời gian.",
+    "native_reviewed": false
+  },
+  "ctx_x_doctor_visit_011": {
+    "target_id": "v_hsk25_1731",
+    "target": "提醒",
+    "pinyin": "tíxǐng",
+    "scenario_vi": "Nộp bài tập",
+    "prompt_vi": "Nhờ bạn nhắc mình nộp bài tập tối nay.",
+    "answer_zh": "请提醒我今晚交作业。",
+    "check_vi": "提醒 + người + việc cần nhớ.",
+    "native_reviewed": false
+  },
+  "ctx_x_clinic_help_011": {
+    "target_id": "v_hsk25_1947",
+    "target": "值得",
+    "pinyin": "zhídé",
+    "scenario_vi": "Tham quan",
+    "prompt_vi": "Nói rằng bảo tàng này rất đáng để tham quan.",
+    "answer_zh": "这家博物馆很值得参观。",
+    "check_vi": "值得 + hành động đáng làm.",
+    "native_reviewed": false
+  },
+  "ctx_x_healthy_habits_011": {
+    "target_id": "v_hsk25_1204",
+    "target": "丰富",
+    "pinyin": "fēngfù",
+    "scenario_vi": "Đọc sách",
+    "prompt_vi": "Nói rằng đọc sách có thể làm phong phú cuộc sống của chúng ta.",
+    "answer_zh": "阅读能丰富我们的生活。",
+    "check_vi": "丰富 dùng như động từ: làm phong phú.",
+    "native_reviewed": false
+  },
+  "ctx_x_rented_flat_011": {
+    "target_id": "v_hsk25_1111",
+    "target": "答应",
+    "pinyin": "dāying",
+    "scenario_vi": "Gọi điện cho bạn",
+    "prompt_vi": "Nói rằng anh ấy đã đồng ý gọi điện cho bạn tối nay.",
+    "answer_zh": "他答应今晚给我打电话。",
+    "check_vi": "答应 + việc đồng ý thực hiện.",
+    "native_reviewed": false
+  },
+  "ctx_x_kitchen_cooking_011": {
+    "target_id": "v_hsk25_1206",
+    "target": "否则",
+    "pinyin": "fǒuzé",
+    "scenario_vi": "Đi tàu",
+    "prompt_vi": "Dặn rằng phải xuất phát ngay, nếu không sẽ không kịp tàu.",
+    "answer_zh": "我们得马上出发，否则就赶不上火车了。",
+    "check_vi": "否则 nối hậu quả nếu không làm điều ở vế trước.",
+    "native_reviewed": false
+  },
+  "ctx_x_market_trip_011": {
+    "target_id": "v_hsk25_1806",
+    "target": "相同",
+    "pinyin": "xiāngtóng",
+    "scenario_vi": "Kiểm tra bài tập",
+    "prompt_vi": "Nói rằng đáp án của hai câu hỏi này giống nhau.",
+    "answer_zh": "这两道题的答案相同。",
+    "check_vi": "相同 biểu thị giống nhau.",
+    "native_reviewed": false
+  },
+  "ctx_x_online_shop_011": {
+    "target_id": "v_hsk25_1670",
+    "target": "是否",
+    "pinyin": "shìfǒu",
+    "scenario_vi": "Thi đấu",
+    "prompt_vi": "Nói rằng thầy giáo hỏi bạn có tham gia cuộc thi hay không.",
+    "answer_zh": "老师问我是否参加比赛。",
+    "check_vi": "是否 diễn đạt câu hỏi gián tiếp có hay không.",
+    "native_reviewed": false
+  },
+  "ctx_x_commute_bus_011": {
+    "target_id": "v_hsk25_1070",
+    "target": "差点儿",
+    "pinyin": "chàdiǎnr",
+    "scenario_vi": "Nấu ăn",
+    "prompt_vi": "Nói rằng bạn suýt quên tắt bếp.",
+    "answer_zh": "我差点儿忘了关火。",
+    "check_vi": "差点儿 + việc suýt xảy ra.",
+    "native_reviewed": false
+  },
+  "ctx_x_business_trip_011": {
+    "target_id": "v_hsk25_1756",
+    "target": "推迟",
+    "pinyin": "tuīchí",
+    "scenario_vi": "Cuộc họp",
+    "prompt_vi": "Nói rằng người phụ trách bị ốm nên cuộc họp lùi sang tuần sau.",
+    "answer_zh": "负责人病了，会议推迟到下周。",
+    "check_vi": "推迟到 + thời điểm muộn hơn.",
+    "native_reviewed": false
+  },
+  "ctx_x_school_exams_011": {
+    "target_id": "v_hsk25_1114",
+    "target": "达到",
+    "pinyin": "dádào",
+    "scenario_vi": "Mục tiêu thể thao",
+    "prompt_vi": "Nói rằng cuối cùng bạn đạt mục tiêu chạy năm ki-lô-mét mỗi ngày.",
+    "answer_zh": "我终于达到了每天跑五公里的目标。",
+    "check_vi": "达到 + mục tiêu hoặc tiêu chuẩn.",
+    "native_reviewed": false
+  },
+  "ctx_x_school_new_term_011": {
+    "target_id": "v_hsk25_1613",
+    "target": "任何",
+    "pinyin": "rènhé",
+    "scenario_vi": "Giúp bạn từ xa",
+    "prompt_vi": "Dặn rằng có bất kỳ vấn đề nào thì cũng có thể gọi điện cho bạn.",
+    "answer_zh": "你有任何问题，都可以给我打电话。",
+    "check_vi": "任何…都 biểu thị không loại trừ trường hợp nào.",
+    "native_reviewed": false
+  },
+  "ctx_x_language_club_011": {
+    "target_id": "v_hsk25_1265",
+    "target": "鼓励",
+    "pinyin": "gǔlì",
+    "scenario_vi": "Tập thể thao",
+    "prompt_vi": "Nói rằng huấn luyện viên khuyến khích bạn thử lại một lần nữa.",
+    "answer_zh": "教练鼓励我再试一次。",
+    "check_vi": "鼓励 + người + việc nên làm.",
+    "native_reviewed": false
+  },
+  "ctx_x_school_award_011": {
+    "target_id": "v_hsk25_1429",
+    "target": "可惜",
+    "pinyin": "kěxī",
+    "scenario_vi": "Ăn tối bên ngoài",
+    "prompt_vi": "Nói rằng nhà hàng này hôm nay không mở cửa, thật tiếc.",
+    "answer_zh": "这家饭店今天不开门，真可惜。",
+    "check_vi": "真可惜 diễn đạt cảm giác tiếc nuối.",
+    "native_reviewed": false
+  },
+  "ctx_x_football_fans_011": {
+    "target_id": "v_hsk25_1645",
+    "target": "甚至",
+    "pinyin": "shènzhì",
+    "scenario_vi": "Ngày làm việc bận rộn",
+    "prompt_vi": "Nói rằng bạn quá bận, đến mức thậm chí quên ăn trưa.",
+    "answer_zh": "我太忙了，甚至忘了吃午饭。",
+    "check_vi": "甚至 bổ sung tình huống vượt mức thường thấy.",
+    "native_reviewed": false
+  },
+  "ctx_x_table_tennis_011": {
+    "target_id": "v_hsk25_1660",
+    "target": "实际上",
+    "pinyin": "shíjìshàng",
+    "scenario_vi": "Dùng máy mới",
+    "prompt_vi": "Nói rằng máy này trông có vẻ khó dùng nhưng thực ra rất đơn giản.",
+    "answer_zh": "这台机器看起来很难用，实际上很简单。",
+    "check_vi": "实际上 đối chiếu vẻ ngoài với thực tế.",
+    "native_reviewed": false
+  },
+  "ctx_x_zoo_family_011": {
+    "target_id": "v_hsk25_1873",
+    "target": "印象",
+    "pinyin": "yìnxiàng",
+    "scenario_vi": "Gặp đồng nghiệp mới",
+    "prompt_vi": "Nói rằng đồng nghiệp mới để lại cho bạn ấn tượng rất tốt.",
+    "answer_zh": "新同事给我留下了很好的印象。",
+    "check_vi": "给…留下…印象: để lại ấn tượng cho ai.",
+    "native_reviewed": false
+  },
+  "ctx_x_dating_evening_011": {
+    "target_id": "v_hsk25_1301",
+    "target": "互相",
+    "pinyin": "hùxiāng",
+    "scenario_vi": "Hàng xóm",
+    "prompt_vi": "Nói rằng hàng xóm nên giúp đỡ lẫn nhau.",
+    "answer_zh": "邻居之间应该互相帮助。",
+    "check_vi": "互相 đứng trước động từ, diễn tả làm cho nhau.",
+    "native_reviewed": false
+  },
+  "ctx_x_family_homecoming_011": {
+    "target_id": "v_hsk25_1784",
+    "target": "无论",
+    "pinyin": "wúlùn",
+    "scenario_vi": "Tự học",
+    "prompt_vi": "Nói rằng dù bận đến đâu, bạn vẫn kiên trì đọc tiếng Trung mỗi ngày.",
+    "answer_zh": "无论多忙，我都坚持每天读中文。",
+    "check_vi": "无论…都: dù điều kiện nào thì kết quả vẫn giữ nguyên.",
+    "native_reviewed": false
+  },
+  "ctx_x_film_radio_011": {
+    "target_id": "v_hsk25_1728",
+    "target": "提到",
+    "pinyin": "tídào",
+    "scenario_vi": "Cuộc họp",
+    "prompt_vi": "Nói rằng anh ấy đã nhắc đến kế hoạch mới trong cuộc họp.",
+    "answer_zh": "他在会议上提到了新的计划。",
+    "check_vi": "提到 + nội dung được nhắc đến.",
+    "native_reviewed": false
+  },
+  "ctx_x_haircut_011": {
+    "target_id": "v_hsk25_1792",
+    "target": "细心",
+    "pinyin": "xìxīn",
+    "scenario_vi": "Điền hồ sơ",
+    "prompt_vi": "Dặn rằng khi điền biểu mẫu cần cẩn thận.",
+    "answer_zh": "填写表格时要细心。",
+    "check_vi": "细心 nói về sự cẩn thận, chú ý chi tiết.",
+    "native_reviewed": false
+  },
+  "ctx_x_legal_advice_011": {
+    "target_id": "v_hsk25_1416",
+    "target": "拒绝",
+    "pinyin": "jùjué",
+    "scenario_vi": "Lời mời đi chơi",
+    "prompt_vi": "Nói rằng ngày mai bạn phải thi, nên đã từ chối lời mời của anh ấy.",
+    "answer_zh": "我明天要考试，所以拒绝了他的邀请。",
+    "check_vi": "拒绝 + lời mời hoặc đề nghị.",
+    "native_reviewed": false
+  },
+  "ctx_x_lost_wallet_011": {
+    "target_id": "v_hsk25_1582",
+    "target": "巧",
+    "pinyin": "qiǎo",
+    "scenario_vi": "Gặp bạn tại sân bay",
+    "prompt_vi": "Nói rằng thật trùng hợp, bạn gặp bạn học cũ ở sân bay.",
+    "answer_zh": "真巧，我在机场遇到了老同学。",
+    "check_vi": "真巧 dùng khi tình cờ gặp hoặc xảy ra việc trùng hợp.",
+    "native_reviewed": false
+  },
+  "ctx_x_park_weather_011": {
+    "target_id": "v_hsk25_1389",
+    "target": "尽管",
+    "pinyin": "jǐnguǎn",
+    "scenario_vi": "Mua sách",
+    "prompt_vi": "Nói rằng mặc dù cuốn sách hơi đắt, bạn vẫn mua.",
+    "answer_zh": "尽管这本书有点儿贵，我还是买了。",
+    "check_vi": "尽管…还是 nêu nhượng bộ với kết quả không đổi.",
+    "native_reviewed": false
+  },
+  "ctx_x_night_camping_011": {
+    "target_id": "v_hsk25_1398",
+    "target": "经历",
+    "pinyin": "jīnglì",
+    "scenario_vi": "Thi đấu",
+    "prompt_vi": "Nói rằng lần thi đấu đó là một trải nghiệm khó quên của bạn.",
+    "answer_zh": "那次比赛是我难忘的经历。",
+    "check_vi": "经历 dùng như danh từ: trải nghiệm đã qua.",
+    "native_reviewed": false
+  },
+  "ctx_x_work_meeting_011": {
+    "target_id": "v_hsk25_1569",
+    "target": "起到",
+    "pinyin": "qǐdào",
+    "scenario_vi": "Nhắc uống nước",
+    "prompt_vi": "Nói rằng chiếc đồng hồ báo này có tác dụng nhắc bạn uống nước.",
+    "answer_zh": "这个闹钟能起到提醒我喝水的作用。",
+    "check_vi": "起到…作用: phát huy tác dụng gì.",
+    "native_reviewed": false
+  },
+  "ctx_x_water_clean_011": {
+    "target_id": "v_hsk25_1351",
+    "target": "减少",
+    "pinyin": "jiǎnshǎo",
+    "scenario_vi": "Trước khi đi ngủ",
+    "prompt_vi": "Nói rằng trước khi ngủ bạn muốn giảm thời gian sử dụng điện thoại.",
+    "answer_zh": "睡觉前，我想减少使用手机的时间。",
+    "check_vi": "减少 + lượng hoặc thời gian cần giảm.",
+    "native_reviewed": false
+  },
+  "ctx_x_skin_health_011": {
+    "target_id": "v_hsk25_1798",
+    "target": "羡慕",
+    "pinyin": "xiànmù",
+    "scenario_vi": "Học ngoại ngữ",
+    "prompt_vi": "Nói rằng bạn rất ngưỡng mộ việc người kia nói tiếng Trung lưu loát.",
+    "answer_zh": "我真羡慕你能说一口流利的汉语。",
+    "check_vi": "羡慕 + người hoặc khả năng đáng ngưỡng mộ.",
+    "native_reviewed": false
+  },
+  "ctx_x_online_course_011": {
+    "target_id": "v_hsk25_1804",
+    "target": "相反",
+    "pinyin": "xiāngfǎn",
+    "scenario_vi": "Sở thích của em trai",
+    "prompt_vi": "Nói rằng bạn tưởng em trai thích náo nhiệt, trái lại em ấy thích yên tĩnh.",
+    "answer_zh": "我以为弟弟喜欢热闹，恰恰相反，他喜欢安静。",
+    "check_vi": "相反 diễn đạt điều ngược với suy nghĩ ban đầu.",
+    "native_reviewed": false
+  },
+  "ctx_x_embassy_form_011": {
+    "target_id": "v_hsk25_1912",
+    "target": "允许",
+    "pinyin": "yǔnxǔ",
+    "scenario_vi": "Phòng triển lãm",
+    "prompt_vi": "Nói rằng phòng triển lãm này không cho phép chụp ảnh.",
+    "answer_zh": "这个展厅不允许拍照。",
+    "check_vi": "允许 + hành động được phép thực hiện.",
+    "native_reviewed": false
+  },
+  "ctx_x_museum_history_011": {
+    "target_id": "v_hsk25_1062",
+    "target": "参观",
+    "pinyin": "cānguān",
+    "scenario_vi": "Công việc",
+    "prompt_vi": "Nói rằng ngày mai chúng ta sẽ tham quan một nhà máy mới.",
+    "answer_zh": "明天我们要参观一家新工厂。",
+    "check_vi": "参观 + địa điểm tham quan.",
+    "native_reviewed": false
+  },
+  "ctx_x_late_evening_011": {
+    "target_id": "v_hsk25_1118",
+    "target": "打扰",
+    "pinyin": "dǎrǎo",
+    "scenario_vi": "Hỏi đồng nghiệp",
+    "prompt_vi": "Xin lỗi vì làm phiền một chút và nói bạn có một câu hỏi.",
+    "answer_zh": "不好意思，打扰你一下，我有个问题。",
+    "check_vi": "打扰你一下 là cách mở lời lịch sự.",
+    "native_reviewed": false
+  },
+  "ctx_x_careful_choices_011": {
+    "target_id": "v_hsk25_1956",
+    "target": "至少",
+    "pinyin": "zhìshǎo",
+    "scenario_vi": "Ôn từ mới",
+    "prompt_vi": "Nói rằng bạn ôn ít nhất mười từ mới mỗi ngày.",
+    "answer_zh": "我每天至少复习十个生词。",
+    "check_vi": "至少 + số lượng tối thiểu.",
+    "native_reviewed": false
+  },
+  "ctx_x_radio_episode_011": {
+    "target_id": "v_hsk25_1419",
+    "target": "开玩笑",
+    "pinyin": "kāiwánxiào",
+    "scenario_vi": "Nói chuyện với đồng nghiệp",
+    "prompt_vi": "Dặn một người đừng giận, anh ấy chỉ đang nói đùa.",
+    "answer_zh": "别生气，他只是在开玩笑。",
+    "check_vi": "开玩笑: nói đùa, không phải nói nghiêm túc.",
+    "native_reviewed": false
+  },
+  "ctx_x_factory_stock_011": {
+    "target_id": "v_hsk25_1087",
+    "target": "重新",
+    "pinyin": "chóngxīn",
+    "scenario_vi": "Điền địa chỉ",
+    "prompt_vi": "Nói rằng địa chỉ đã viết sai, hãy điền lại.",
+    "answer_zh": "地址写错了，请重新填写。",
+    "check_vi": "重新 + động từ: thực hiện lại từ đầu.",
+    "native_reviewed": false
+  },
+  "ctx_x_town_tour_011": {
+    "target_id": "v_hsk25_1508",
+    "target": "免费",
+    "pinyin": "miǎnfèi",
+    "scenario_vi": "Phòng trưng bày",
+    "prompt_vi": "Nói rằng triển lãm này có thể tham quan miễn phí.",
+    "answer_zh": "这个展览可以免费参观。",
+    "check_vi": "免费 + hành động không phải trả phí.",
+    "native_reviewed": false
+  },
+  "ctx_x_protect_team_011": {
+    "target_id": "v_hsk25_1729",
+    "target": "提供",
+    "pinyin": "tígōng",
+    "scenario_vi": "Dùng bữa",
+    "prompt_vi": "Nói rằng nhà hàng này cung cấp nước nóng cho khách.",
+    "answer_zh": "这家饭店为客人提供热水。",
+    "check_vi": "为 + người + 提供 + thứ được cung cấp.",
+    "native_reviewed": false
+  }
+}

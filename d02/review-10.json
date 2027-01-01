@@ -1,0 +1,474 @@
+[
+  {
+    "item_id": "D02-B10-001",
+    "status": "PASS",
+    "changes": {},
+    "reason": "全身都 diễn đạt cơn đau khắp người sau leo núi, khác ra mồ hôi khi tập.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-002",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hỏi nhạc cụ em gái biết chơi",
+      "usage_note_vi": "Trong 弹钢琴 (chơi đàn piano), 弹 đọc là tán."
+    },
+    "reason": "Câu hỏi hỏi kỹ năng chứ không hỏi sở thích. Làm rõ cách đọc 弹 khi chơi đàn.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-003",
+    "status": "PASS",
+    "changes": {},
+    "reason": "Thời trang dùng 流行 đúng với xu hướng trong năm.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-004",
+    "status": "FIXED",
+    "changes": {
+      "question_vi": "Bạn định làm gì trong mấy ngày nghỉ này?"
+    },
+    "reason": "Sửa câu hỏi Việt để diễn đạt cách tận hưởng kỳ nghỉ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-005",
+    "status": "PASS",
+    "changes": {},
+    "reason": "刚刚降落 trả lời được câu hỏi máy bay đã đến hay chưa.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-006",
+    "status": "PASS",
+    "changes": {},
+    "reason": "真巧 diễn tả tình cờ ở cùng khu nhà, không phải sự khéo léo.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-007",
+    "status": "PASS",
+    "changes": {},
+    "reason": "中国功夫 chỉ võ thuật, mở rộng nghĩa so với kỹ năng nấu ăn.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-008",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Ghi lại kỷ niệm du lịch",
+      "question_zh": "旅行的时候，你怎么记录每天的经历？",
+      "question_pinyin": "Lǚxíng de shíhou, nǐ zěnme jìlù měitiān de jīnglì?",
+      "question_vi": "Khi đi du lịch, bạn ghi lại trải nghiệm mỗi ngày bằng cách nào?",
+      "model_zh": "我每天都写一篇日记。",
+      "model_pinyin": "Wǒ měitiān dōu xiě yì piān rìjì.",
+      "model_vi": "Ngày nào tôi cũng viết một bài nhật ký."
+    },
+    "reason": "Đổi tình huống viết trước khi ngủ vốn trùng bài gốc sang ghi lại chuyến đi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-009",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Trang trí thiệp sinh nhật",
+      "question_zh": "你在生日卡上画了什么？",
+      "question_pinyin": "Nǐ zài shēngrìkǎ shàng huà le shénme?",
+      "question_vi": "Bạn đã vẽ gì lên thiệp sinh nhật?",
+      "model_zh": "我画了三颗星星。",
+      "model_pinyin": "Wǒ huà le sān kē xīngxing.",
+      "model_vi": "Tôi vẽ ba ngôi sao."
+    },
+    "reason": "Đổi sang hình ngôi sao trên thiệp để tách khỏi ngắm sao buổi tối ở bài cũ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-010",
+    "status": "PASS",
+    "changes": {},
+    "reason": "看大夫 dùng dàifu đúng nghĩa đi khám, 哪儿 đọc liền.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-011",
+    "status": "PASS",
+    "changes": {},
+    "reason": "支 là lượng từ cho đội bóng, trọng tâm là ủng hộ đội quê nhà.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-012",
+    "status": "PASS",
+    "changes": {},
+    "reason": "Câu phủ định ngắn rồi nêu mốc đối diện ngân hàng.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-013",
+    "status": "PASS",
+    "changes": {},
+    "reason": "脾气很好 giải thích tại sao dễ hòa hợp với hàng xóm.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-014",
+    "status": "PASS",
+    "changes": {},
+    "reason": "性格比较安静 dẫn tới sở thích đọc một mình, câu đáp không cần lặp lựa chọn.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-015",
+    "status": "PASS",
+    "changes": {},
+    "reason": "一片小树林 gợi nơi có bóng râm để trả lời câu hỏi bên hồ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-016",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Báo số cây lớp đã trồng",
+      "question_zh": "今天你们班在学校种了多少树？",
+      "question_pinyin": "Jīntiān nǐmen bān zài xuéxiào zhòng le duōshao shù?",
+      "question_vi": "Hôm nay lớp bạn trồng bao nhiêu cây ở trường?"
+    },
+    "reason": "Đổi từ cây trong sân nhà sang trồng cây ở trường. Để người học tự chọn lượng từ 棵.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-017",
+    "status": "PASS",
+    "changes": {},
+    "reason": "剧院 là địa điểm xem biểu diễn, 在 trả lời câu hỏi nơi chốn.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-018",
+    "status": "FIXED",
+    "changes": {
+      "question_vi": "Bạn cảm thấy thế nào khi nhận món quà do một người bạn tự tay làm?",
+      "usage_note_vi": "我很感动 nghĩa là tôi rất cảm động. 令人感动 diễn tả điều làm người khác cảm động."
+    },
+    "reason": "Phân biệt người tặng quà với người được hỏi trong bản dịch Việt.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-019",
+    "status": "PASS",
+    "changes": {},
+    "reason": "还是 giữ sắc thái vẫn còn khó chịu sau khi xuống xe.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-020",
+    "status": "FIXED",
+    "changes": {
+      "model_vi": "Đó là cháu trai bên nội của tôi, con của con trai tôi.",
+      "usage_note_vi": "孙子 là cháu trai bên nội. 外孙 là cháu trai bên ngoại."
+    },
+    "reason": "Làm rõ quan hệ bên nội và sắp xếp từ tiếng Việt tự nhiên hơn.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-021",
+    "status": "PASS",
+    "changes": {},
+    "reason": "不太甜 và 有点酸 cùng chỉ mức độ nhẹ, đúng vị quýt.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-022",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Ngại biểu diễn trước đám đông"
+    },
+    "reason": "Sửa mô tả ngại nói thành ngại hát đúng động tác trong câu hỏi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-023",
+    "status": "FIXED",
+    "changes": {
+      "question_pinyin": "Nǐ zěnme bú jìxù bān dōngxi le?",
+      "model_vi": "Tôi chẳng còn sức nữa, muốn nghỉ một lát.",
+      "usage_note_vi": "没力气了 là không còn sức nữa. 力气 chỉ sức lực."
+    },
+    "reason": "不 trước 继 thanh bốn phải đọc bú. Làm rõ sắc thái cạn sức.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-024",
+    "status": "PASS",
+    "changes": {},
+    "reason": "两双袜子 đúng số đôi tất cần mua và âm nhẹ zi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-025",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hỏi nơi ở của ông bà nội",
+      "question_vi": "Ông bà nội bạn sống trong thành phố à?",
+      "model_vi": "Không, ông bà sống trong một ngôi làng nhỏ."
+    },
+    "reason": "Câu hỏi về nơi cư trú của ông bà nội, không hỏi quê quán.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-026",
+    "status": "FIXED",
+    "changes": {
+      "model_zh": "是厂里的广播，正在通知大家开会。",
+      "model_pinyin": "Shì chǎng lǐ de guǎngbō, zhèngzài tōngzhī dàjiā kāihuì.",
+      "model_vi": "Đó là tiếng loa của nhà máy đang thông báo cho mọi người đi họp."
+    },
+    "reason": "Làm rõ âm thanh phát qua loa và thông báo về cuộc họp.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-027",
+    "status": "PASS",
+    "changes": {},
+    "reason": "相互沟通 khớp yêu cầu phối hợp giữa hai nhóm.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-028",
+    "status": "PASS",
+    "changes": {},
+    "reason": "Phân loại 食品 dẫn tới việc kiểm hạn sử dụng trên nhãn.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-029",
+    "status": "FIXED",
+    "changes": {
+      "question_vi": "Nhân viên mới vào tòa nhà văn phòng bằng lối nào?",
+      "model_vi": "Đi theo lối vào bên trái.",
+      "usage_note_vi": "入口 là lối vào. Lối ra là 出口."
+    },
+    "reason": "Dùng cặp từ chỉ lối đi và bỏ diễn giải về nhập khẩu dễ gây nhầm.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-030",
+    "status": "PASS",
+    "changes": {},
+    "reason": "暂停十分钟 chỉ thời gian ngừng ngắn để đối chiếu dữ liệu.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-031",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "你漏写了一项数据，主管怎么说？",
+      "question_pinyin": "Nǐ lòu xiě le yí xiàng shùjù, zhǔguǎn zěnme shuō?",
+      "question_vi": "Bạn ghi sót một mục dữ liệu, quản lý nói gì?"
+    },
+    "reason": "Nêu rõ bỏ sót một mục trong bản ghi, tránh dịch thành ghi thiếu cả biên bản.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-032",
+    "status": "FIXED",
+    "changes": {
+      "model_zh": "明天上午，客户将要来厂参观。",
+      "model_pinyin": "Míngtiān shàngwǔ, kèhù jiāngyào lái chǎng cānguān.",
+      "model_vi": "Sáng mai khách hàng sẽ đến tham quan nhà máy."
+    },
+    "reason": "Đưa thời gian lên đầu câu thông báo, giữ 将要 trước hành động sắp xảy ra.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-033",
+    "status": "PASS",
+    "changes": {},
+    "reason": "上门服务 giải thích vì sao không cần tự mang máy đi sửa.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-034",
+    "status": "PASS",
+    "changes": {},
+    "reason": "外壳 đọc wàiké khi chỉ vỏ mẫu, 塑料做的 nêu chất liệu.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-035",
+    "status": "PASS",
+    "changes": {},
+    "reason": "Ngữ cảnh tấm biển trên cửa khác nghĩa nhãn hiệu trong bài gốc.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-036",
+    "status": "PASS",
+    "changes": {},
+    "reason": "Có hai tấm làm mốc nên 比较厚 dịch là dày hơn đúng ý.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-037",
+    "status": "FIXED",
+    "changes": {
+      "model_vi": "Bạn có thể hỏi bác thợ họ Vương.",
+      "usage_note_vi": "Có thể gọi người thợ một cách kính trọng bằng họ kèm 师傅, như 王师傅."
+    },
+    "reason": "Dịch 师傅 theo cách gọi người thợ, không ngụ ý là giáo viên hoặc bắt buộc lâu năm.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-038",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Nêu lý do xử lý nước thải"
+    },
+    "reason": "Mô tả đúng nội dung xử lý nước thải, không phải phân loại rác.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-039",
+    "status": "PASS",
+    "changes": {},
+    "reason": "有效的身份证件 là giấy tờ tùy thân còn hiệu lực trong tình huống giả định.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-040",
+    "status": "FIXED",
+    "changes": {
+      "model_zh": "先减掉十件，再核对订单。",
+      "model_pinyin": "Xiān jiǎndiào shí jiàn, zài héduì dìngdān.",
+      "model_vi": "Giảm đi mười chiếc rồi đối chiếu lại đơn hàng.",
+      "usage_note_vi": "减掉十件 là giảm đi mười chiếc. 减到十件 là giảm còn mười chiếc."
+    },
+    "reason": "Giảm đi mười khác giảm còn mười. Nhấn mạnh phần chênh lệch trong lời đáp.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-041",
+    "status": "PASS",
+    "changes": {},
+    "reason": "有着 miêu tả nét hấp dẫn của phong cảnh theo lối trang trọng.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-042",
+    "status": "PASS",
+    "changes": {},
+    "reason": "不论…都… bác bỏ giới hạn chỉ học lúc rảnh. 尽量 đọc jǐnliàng.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-043",
+    "status": "PASS",
+    "changes": {},
+    "reason": "友好 miêu tả bầu không khí buổi giao lưu, 气氛 đọc qìfēn.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-044",
+    "status": "PASS",
+    "changes": {},
+    "reason": "增进友谊 nêu lợi ích giao lưu, khác 友好 là tính từ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-045",
+    "status": "PASS",
+    "changes": {},
+    "reason": "Mục đích sử dụng vé thể hiện đúng động từ trang trọng 观看.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-046",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "这个省在全国的哪个地区？",
+      "question_pinyin": "Zhège shěng zài quánguó de nǎge dìqū?",
+      "question_vi": "Tỉnh này nằm ở vùng nào của đất nước?"
+    },
+    "reason": "Nêu rõ mốc là lãnh thổ một nước thay cho hướng không rõ trên bản đồ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-047",
+    "status": "PASS",
+    "changes": {},
+    "reason": "街道两边 dùng nhà cũ làm đặc điểm trong ảnh thay cho hàng quán ở bài gốc.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-048",
+    "status": "PASS",
+    "changes": {},
+    "reason": "内容丰富 đi với minh họa nghe nói ngoài ngữ pháp, đủ căn cứ diễn giải.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-049",
+    "status": "PASS",
+    "changes": {},
+    "reason": "作者 gắn với tên trên bìa, 一般 thể hiện thông lệ thay vì khẳng định tuyệt đối.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B10-050",
+    "status": "PASS",
+    "changes": {},
+    "reason": "污染海洋 giải thích nguyên nhân tránh vứt nhựa xuống biển.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  }
+]

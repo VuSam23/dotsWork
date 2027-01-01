@@ -1,0 +1,22 @@
+@lostbag|Đối thoại ga tàu: tìm lại ba lô|dialogue|g_hsk4_2025_p392_12
+L|A|您 好 ， 我 乘坐 动车 的 时候 把 背包 忘 在 座位 上 了 ， 现在 不 知道 怎么办 。|Xin chào, lúc đi tàu cao tốc tôi để quên ba lô trên ghế, giờ không biết làm sao.
+L|B|您 是 今天 上午 走 的 吗 ？ 请 告诉 我 动车 的 时间 和 座位 号码 。|Quý vị đi sáng nay phải không? Xin cho biết thời gian tàu và số ghế.
+L|A|是 的 ， 上午 九 点 的 车 。 背包 里 装 着 一 本 厚 词典 、 钥匙 和 我 的 眼镜 。|Đúng, chuyến chín giờ sáng. Trong ba lô có một cuốn từ điển dày, chìa khóa và kính của tôi.
+L|B*|也许 其他 乘客 已经 发现 了 ， 或者 交 给 工作 人员 了 ， 我 帮 您 查找 一下 。|Có lẽ hành khách khác đã phát hiện hoặc giao cho nhân viên; tôi sẽ giúp quý vị tìm.
+L|A|谢谢 ， 请 给 我 发 短信 。 如果 找到 ， 能 把 背包 寄 到 我 的 地址 吗 ？|Cảm ơn. Xin gửi tin nhắn cho tôi. Nếu tìm thấy, có thể gửi ba lô đến địa chỉ của tôi không?
+L|B|当然 ， 找到 之后 我们 会 及时 联系 您 ， 请 不必 太 担心 。|Tất nhiên, tìm được sẽ liên hệ quý vị kịp thời; xin đừng quá lo.
+Q|旅客把什么忘在座位上了？|Khách để quên thứ gì trên ghế?|一件外套~一个背包~一张身份证|Một áo khoác~Một ba lô~Một căn cước|1|Khách nói để quên 背包.
+Q|工作人员答应怎样通知旅客？|Nhân viên hứa thông báo thế nào?|找到以后及时联系~让旅客自己回火车上找~已经把背包寄走了|Tìm được sẽ liên hệ kịp thời~Để khách tự quay lại tàu~Đã gửi ba lô đi rồi|0|Lượt lời cuối hứa sẽ liên hệ sau khi tìm được.
+R|也许~其他 乘客~已经 发现 了|也许其他乘客已经发现了。|Có lẽ hành khách khác đã phát hiện nó.
+S|Bạn để quên đồ trên tàu; mô tả vật, thời gian và ghế, yêu cầu tìm, thông báo và gửi trả nếu được.|背包=>ba lô~座位号码=>số ghế~查找=>tìm kiếm~也许=>có lẽ|您好，我上午乘坐动车的时候把背包忘在座位上了。那个背包里有一本很厚的词典、一副眼镜和我的钥匙。我记得动车和座位的号码，也许其他乘客已经交给工作人员了。能不能帮我查找一下？如果找到了，请给我发短信。我可以提供自己的地址，谢谢您。|Xin chào, sáng nay tôi đi tàu và để quên ba lô trên ghế. Trong túi có từ điển dày, một cặp kính và chìa khóa. Tôi nhớ chuyến tàu và số ghế; có thể hành khách khác đã giao nhân viên. Quý vị giúp tôi tìm được không? Nếu thấy xin nhắn tin. Tôi có thể cung cấp địa chỉ, xin cảm ơn.
+@repair|Đối thoại trong nhà: nhờ sửa cửa sổ|dialogue|g_hsk4_2025_p393_20
+L|A|师傅 ， 我们 客厅 里 的 窗户 坏 了 ， 现在 推 也 推 不 动 。|Bác thợ ơi, cửa sổ trong phòng khách của chúng tôi hỏng rồi, bây giờ đẩy thế nào cũng không động.
+L|B|我 看 一下 。 这 扇 窗户 比较 重 ， 平常 是 怎么 使用 的 ？|Tôi xem một chút. Cửa này khá nặng, thường mọi người sử dụng thế nào?
+L|A*|昨天 风 很 大 ， 后来 窗户 就 打 不 开 了 ， 我 自己 修不了 。|Hôm qua gió thổi rất mạnh, sau đó không mở được, tự tôi sửa không nổi.
+L|B|您 先 把 窗户 旁边 的 镜子 和 毛巾 收拾 好 ， 我 需要 仔细 检查 。|Quý vị thu dọn gương và khăn bên cửa sổ trước, tôi cần kiểm tra kỹ.
+L|A|好 的 ， 如果 需要 换 新 的 东西 ， 请 先 告诉 我 价钱 和 费用 。|Được, nếu cần thay thứ mới, hãy báo tôi giá và chi phí trước.
+L|B|没有 问题 。 我 会 先 说明 情况 ， 等 您 同意 之后 再 开始 修理 。|Không có vấn đề gì. Tôi sẽ giải thích tình hình, đợi quý vị đồng ý mới sửa.
+Q|窗户是从什么时候开始打不开的？|Cửa sổ bắt đầu không mở được từ khi nào?|昨天刮风以后~师傅来了以后~上个月换窗户以前|Sau đợt gió hôm qua~Sau khi thợ tới~Trước khi thay cửa tháng trước|0|Khách kể sau khi gió mạnh hôm qua thì không mở được.
+Q|师傅准备怎样开始修理？|Bác thợ định bắt đầu sửa thế nào?|不问价格，马上换窗户~先说明情况，得到同意再修~先把客人的镜子换掉|Không hỏi giá, thay ngay~Giải thích tình hình, được đồng ý rồi sửa~Thay gương của khách trước|1|Lượt cuối nói rõ phải đợi đồng ý.
+R|自己~修不了~我|我自己修不了。|Tự tôi không sửa nổi.
+S|Đóng vai khách nhờ sửa vật dụng trong nhà: mô tả hỏng hóc, thời điểm, việc dọn đồ và yêu cầu báo giá trước.|窗户=>cửa sổ~修不了=>không sửa nổi~收拾=>thu dọn~价钱和费用=>giá và chi phí|师傅您好，我们客厅的窗户昨天坏了。昨天风很大，后来窗户就打不开了。我自己修不了，所以希望您帮忙看看。我已经准备把窗户旁边的东西收拾好，方便您仔细检查。如果需要更换什么东西，请先向我说明价钱和费用，等我同意之后再开始修理。|Chào bác thợ, cửa sổ phòng khách hỏng hôm qua. Gió hôm qua rất lớn, sau cửa không mở được. Tự tôi không sửa nổi, nên nhờ bác xem giúp. Tôi đã chuẩn bị dọn đồ bên cửa sổ để tiện kiểm tra kỹ. Nếu cần thay gì, hãy cho tôi biết giá và phí rồi được tôi đồng ý mới bắt đầu sửa.

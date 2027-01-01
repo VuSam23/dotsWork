@@ -1,0 +1,2204 @@
+{
+  "baseline_packs": 33,
+  "new_packs": 44,
+  "total_packs": 77,
+  "baseline_hsk4_ids": 567,
+  "new_hsk4_ids": 433,
+  "total_hsk4_ids": 1000,
+  "remaining_ids": [],
+  "min_new_coverage": 0.9504950495049505,
+  "mean_weighted_new_coverage": 0.9788609798557573,
+  "new_questions": 88,
+  "new_lines": 264,
+  "question_choices": 5,
+  "coverage_method": "Exact contextual ID, manually segmented lexical/grammatical units in passage body only; no arbitrary character fallback; punctuation excluded; grammar suffix IDs 感 性 者 之 count as contextual morphemes, not standalone lexical words.",
+  "quality": "AI-authored, not native-reviewed; pinyin labels contextual citation readings, not acoustic verification.",
+  "packs": [
+    {
+      "pack_id": "ctx_x_factory_orders_011",
+      "topic": "Xưởng: xử lý đơn hàng tăng đột biến",
+      "coverage": 0.961038961038961,
+      "lexical_tokens": 77,
+      "matched_tokens": 74,
+      "new_ids": [
+        "v_hsk25_1006",
+        "v_hsk25_1023",
+        "v_hsk25_1051",
+        "v_hsk25_1072",
+        "v_hsk25_1126",
+        "v_hsk25_1234",
+        "v_hsk25_1246",
+        "v_hsk25_1263",
+        "v_hsk25_1315",
+        "v_hsk25_1319",
+        "v_hsk25_1336",
+        "v_hsk25_1599",
+        "v_hsk25_1747",
+        "v_hsk25_1801",
+        "v_hsk25_1815",
+        "v_hsk25_1996"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1006",
+        "v_hsk25_1023",
+        "v_hsk25_1051",
+        "v_hsk25_1061",
+        "v_hsk25_1072",
+        "v_hsk25_1126",
+        "v_hsk25_1216",
+        "v_hsk25_1234",
+        "v_hsk25_1246",
+        "v_hsk25_1256",
+        "v_hsk25_1260",
+        "v_hsk25_1263",
+        "v_hsk25_1266",
+        "v_hsk25_1315",
+        "v_hsk25_1319",
+        "v_hsk25_1334",
+        "v_hsk25_1336",
+        "v_hsk25_1599",
+        "v_hsk25_1606",
+        "v_hsk25_1692",
+        "v_hsk25_1704",
+        "v_hsk25_1747",
+        "v_hsk25_1801",
+        "v_hsk25_1815",
+        "v_hsk25_1996",
+        "v_jihua_01",
+        "v_renwu_01"
+      ],
+      "oov": [
+        {
+          "t": "订单",
+          "p": "dìngdān"
+        },
+        {
+          "t": "设备",
+          "p": "shèbèi"
+        },
+        {
+          "t": "设备",
+          "p": "shèbèi"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_inspection_table_011",
+      "topic": "Xưởng: kiểm tra kích thước và mẫu lỗi",
+      "coverage": 0.9775280898876404,
+      "lexical_tokens": 89,
+      "matched_tokens": 87,
+      "new_ids": [
+        "v_hsk25_1070",
+        "v_hsk25_1074",
+        "v_hsk25_1105",
+        "v_hsk25_1106",
+        "v_hsk25_1152",
+        "v_hsk25_1218",
+        "v_hsk25_1469",
+        "v_hsk25_1472",
+        "v_hsk25_1548",
+        "v_hsk25_1694",
+        "v_hsk25_1752",
+        "v_hsk25_1771",
+        "v_hsk25_1791",
+        "v_hsk25_1845",
+        "v_hsk25_1976",
+        "v_hsk25_1987"
+      ],
+      "hsk4_ids": [
+        "v_biaozhun_01",
+        "v_hege_01",
+        "v_hsk25_1006",
+        "v_hsk25_1070",
+        "v_hsk25_1074",
+        "v_hsk25_1105",
+        "v_hsk25_1106",
+        "v_hsk25_1110",
+        "v_hsk25_1152",
+        "v_hsk25_1218",
+        "v_hsk25_1266",
+        "v_hsk25_1469",
+        "v_hsk25_1472",
+        "v_hsk25_1548",
+        "v_hsk25_1612",
+        "v_hsk25_1630",
+        "v_hsk25_1670",
+        "v_hsk25_1694",
+        "v_hsk25_1752",
+        "v_hsk25_1771",
+        "v_hsk25_1791",
+        "v_hsk25_1845",
+        "v_hsk25_1976",
+        "v_hsk25_1987"
+      ],
+      "oov": [
+        {
+          "t": "以",
+          "p": "yǐ"
+        },
+        {
+          "t": "厘米",
+          "p": "límǐ"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_heat_break_011",
+      "topic": "Xưởng: làm việc khi nhiệt độ cao",
+      "coverage": 0.987012987012987,
+      "lexical_tokens": 77,
+      "matched_tokens": 76,
+      "new_ids": [
+        "v_hsk25_1090",
+        "v_hsk25_1095",
+        "v_hsk25_1226",
+        "v_hsk25_1239",
+        "v_hsk25_1339",
+        "v_hsk25_1437",
+        "v_hsk25_1471",
+        "v_hsk25_1598",
+        "v_hsk25_1641",
+        "v_hsk25_1739",
+        "v_hsk25_1742",
+        "v_hsk25_1775",
+        "v_hsk25_1813"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1015",
+        "v_hsk25_1072",
+        "v_hsk25_1090",
+        "v_hsk25_1095",
+        "v_hsk25_1216",
+        "v_hsk25_1226",
+        "v_hsk25_1239",
+        "v_hsk25_1288",
+        "v_hsk25_1339",
+        "v_hsk25_1437",
+        "v_hsk25_1471",
+        "v_hsk25_1598",
+        "v_hsk25_1641",
+        "v_hsk25_1739",
+        "v_hsk25_1742",
+        "v_hsk25_1747",
+        "v_hsk25_1775",
+        "v_hsk25_1813",
+        "v_hsk25_1888",
+        "v_hsk25_1900",
+        "v_hsk25_1916"
+      ],
+      "oov": [
+        {
+          "t": "晕",
+          "p": "yūn"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_machine_layout_011",
+      "topic": "Xưởng: sắp xếp dụng cụ và bảng hướng dẫn",
+      "coverage": 0.99,
+      "lexical_tokens": 100,
+      "matched_tokens": 99,
+      "new_ids": [
+        "v_hsk25_1031",
+        "v_hsk25_1248",
+        "v_hsk25_1258",
+        "v_hsk25_1268",
+        "v_hsk25_1291",
+        "v_hsk25_1318",
+        "v_hsk25_1384",
+        "v_hsk25_1436",
+        "v_hsk25_1538",
+        "v_hsk25_1543",
+        "v_hsk25_1593",
+        "v_hsk25_1615",
+        "v_hsk25_1698",
+        "v_hsk25_1709",
+        "v_hsk25_1713",
+        "v_hsk25_1992"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1006",
+        "v_hsk25_1031",
+        "v_hsk25_1248",
+        "v_hsk25_1256",
+        "v_hsk25_1258",
+        "v_hsk25_1268",
+        "v_hsk25_1273",
+        "v_hsk25_1291",
+        "v_hsk25_1318",
+        "v_hsk25_1384",
+        "v_hsk25_1436",
+        "v_hsk25_1538",
+        "v_hsk25_1543",
+        "v_hsk25_1593",
+        "v_hsk25_1612",
+        "v_hsk25_1615",
+        "v_hsk25_1668",
+        "v_hsk25_1698",
+        "v_hsk25_1709",
+        "v_hsk25_1713",
+        "v_hsk25_1752",
+        "v_hsk25_1900",
+        "v_hsk25_1992"
+      ],
+      "oov": [
+        {
+          "t": "墙",
+          "p": "qiáng"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_fire_notice_011",
+      "topic": "Xưởng: nhận biết nguy cơ hỏa hoạn",
+      "coverage": 0.9864864864864865,
+      "lexical_tokens": 74,
+      "matched_tokens": 73,
+      "new_ids": [
+        "v_hsk25_1157",
+        "v_hsk25_1287",
+        "v_hsk25_1303",
+        "v_hsk25_1314",
+        "v_hsk25_1575",
+        "v_hsk25_1611",
+        "v_hsk25_1772",
+        "v_hsk25_1776",
+        "v_hsk25_1843",
+        "v_hsk25_1903",
+        "v_hsk25_1924",
+        "v_hsk25_1925"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1089",
+        "v_hsk25_1157",
+        "v_hsk25_1216",
+        "v_hsk25_1256",
+        "v_hsk25_1287",
+        "v_hsk25_1298",
+        "v_hsk25_1303",
+        "v_hsk25_1314",
+        "v_hsk25_1575",
+        "v_hsk25_1611",
+        "v_hsk25_1686",
+        "v_hsk25_1700",
+        "v_hsk25_1713",
+        "v_hsk25_1772",
+        "v_hsk25_1776",
+        "v_hsk25_1843",
+        "v_hsk25_1903",
+        "v_hsk25_1924",
+        "v_hsk25_1925",
+        "v_qingkuang_01"
+      ],
+      "oov": [
+        {
+          "t": "仓库",
+          "p": "cāngkù"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_salary_discussion_011",
+      "topic": "Công việc: tiền lương và lựa chọn ca làm",
+      "coverage": 1.0,
+      "lexical_tokens": 88,
+      "matched_tokens": 88,
+      "new_ids": [
+        "v_hsk25_1054",
+        "v_hsk25_1058",
+        "v_hsk25_1117",
+        "v_hsk25_1257",
+        "v_hsk25_1338",
+        "v_hsk25_1380",
+        "v_hsk25_1420",
+        "v_hsk25_1664",
+        "v_hsk25_1684",
+        "v_hsk25_1821",
+        "v_hsk25_1863",
+        "v_hsk25_1929",
+        "v_hsk25_1973",
+        "v_hsk25_1988"
+      ],
+      "hsk4_ids": [
+        "v_anpai_01",
+        "v_hsk25_1054",
+        "v_hsk25_1058",
+        "v_hsk25_1072",
+        "v_hsk25_1117",
+        "v_hsk25_1257",
+        "v_hsk25_1338",
+        "v_hsk25_1340",
+        "v_hsk25_1380",
+        "v_hsk25_1420",
+        "v_hsk25_1422",
+        "v_hsk25_1664",
+        "v_hsk25_1671",
+        "v_hsk25_1684",
+        "v_hsk25_1821",
+        "v_hsk25_1863",
+        "v_hsk25_1929",
+        "v_hsk25_1973",
+        "v_hsk25_1988"
+      ],
+      "oov": []
+    },
+    {
+      "pack_id": "ctx_x_training_day_011",
+      "topic": "Công việc: hướng dẫn nhân viên mới",
+      "coverage": 0.9896907216494846,
+      "lexical_tokens": 97,
+      "matched_tokens": 96,
+      "new_ids": [
+        "v_hsk25_1041",
+        "v_hsk25_1112",
+        "v_hsk25_1323",
+        "v_hsk25_1374",
+        "v_hsk25_1376",
+        "v_hsk25_1431",
+        "v_hsk25_1433",
+        "v_hsk25_1568",
+        "v_hsk25_1618",
+        "v_hsk25_1675",
+        "v_hsk25_1748",
+        "v_hsk25_1856",
+        "v_hsk25_1892",
+        "v_hsk25_1944",
+        "v_hsk25_1961"
+      ],
+      "hsk4_ids": [
+        "v_anpai_01",
+        "v_hsk25_1006",
+        "v_hsk25_1041",
+        "v_hsk25_1054",
+        "v_hsk25_1112",
+        "v_hsk25_1132",
+        "v_hsk25_1140",
+        "v_hsk25_1194",
+        "v_hsk25_1246",
+        "v_hsk25_1256",
+        "v_hsk25_1319",
+        "v_hsk25_1323",
+        "v_hsk25_1374",
+        "v_hsk25_1376",
+        "v_hsk25_1431",
+        "v_hsk25_1433",
+        "v_hsk25_1568",
+        "v_hsk25_1618",
+        "v_hsk25_1673",
+        "v_hsk25_1675",
+        "v_hsk25_1698",
+        "v_hsk25_1727",
+        "v_hsk25_1748",
+        "v_hsk25_1856",
+        "v_hsk25_1892",
+        "v_hsk25_1943",
+        "v_hsk25_1944",
+        "v_hsk25_1961",
+        "v_renwu_01"
+      ],
+      "oov": [
+        {
+          "t": "手套",
+          "p": "shǒutào"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_shift_clock_011",
+      "topic": "Công việc: bàn giao ca và thời gian biểu",
+      "coverage": 0.9891304347826086,
+      "lexical_tokens": 92,
+      "matched_tokens": 91,
+      "new_ids": [
+        "v_hsk25_1035",
+        "v_hsk25_1086",
+        "v_hsk25_1158",
+        "v_hsk25_1451",
+        "v_hsk25_1473",
+        "v_hsk25_1531",
+        "v_hsk25_1578",
+        "v_hsk25_1651",
+        "v_hsk25_1659",
+        "v_hsk25_1807",
+        "v_hsk25_1810",
+        "v_hsk25_1867",
+        "v_hsk25_1936",
+        "v_hsk25_1977"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1015",
+        "v_hsk25_1035",
+        "v_hsk25_1039",
+        "v_hsk25_1072",
+        "v_hsk25_1086",
+        "v_hsk25_1158",
+        "v_hsk25_1260",
+        "v_hsk25_1382",
+        "v_hsk25_1451",
+        "v_hsk25_1473",
+        "v_hsk25_1531",
+        "v_hsk25_1578",
+        "v_hsk25_1651",
+        "v_hsk25_1659",
+        "v_hsk25_1807",
+        "v_hsk25_1810",
+        "v_hsk25_1867",
+        "v_hsk25_1936",
+        "v_hsk25_1977",
+        "v_qingkuang_01"
+      ],
+      "oov": [
+        {
+          "t": "确认",
+          "p": "quèrèn"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_doctor_visit_011",
+      "topic": "Phòng khám: kể triệu chứng và lời dặn",
+      "coverage": 0.961038961038961,
+      "lexical_tokens": 77,
+      "matched_tokens": 74,
+      "new_ids": [
+        "v_hsk25_1027",
+        "v_hsk25_1045",
+        "v_hsk25_1122",
+        "v_hsk25_1125",
+        "v_hsk25_1171",
+        "v_hsk25_1300",
+        "v_hsk25_1427",
+        "v_hsk25_1549",
+        "v_hsk25_1634",
+        "v_hsk25_1820",
+        "v_hsk25_1827"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1027",
+        "v_hsk25_1045",
+        "v_hsk25_1122",
+        "v_hsk25_1125",
+        "v_hsk25_1171",
+        "v_hsk25_1291",
+        "v_hsk25_1300",
+        "v_hsk25_1427",
+        "v_hsk25_1471",
+        "v_hsk25_1549",
+        "v_hsk25_1634",
+        "v_hsk25_1731",
+        "v_hsk25_1820",
+        "v_hsk25_1827",
+        "v_hsk25_1859",
+        "v_hsk25_1924"
+      ],
+      "oov": [
+        {
+          "t": "夜里",
+          "p": "yèlǐ"
+        },
+        {
+          "t": "嗓子",
+          "p": "sǎngzi"
+        },
+        {
+          "t": "发热",
+          "p": "fārè"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_clinic_help_011",
+      "topic": "Phòng khám: sơ cứu và sự giúp đỡ",
+      "coverage": 0.9770114942528736,
+      "lexical_tokens": 87,
+      "matched_tokens": 85,
+      "new_ids": [
+        "v_hsk25_1003",
+        "v_hsk25_1225",
+        "v_hsk25_1468",
+        "v_hsk25_1487",
+        "v_hsk25_1516",
+        "v_hsk25_1524",
+        "v_hsk25_1638",
+        "v_hsk25_1648",
+        "v_hsk25_1818",
+        "v_hsk25_1904",
+        "v_hsk25_1947"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1003",
+        "v_hsk25_1014",
+        "v_hsk25_1035",
+        "v_hsk25_1039",
+        "v_hsk25_1225",
+        "v_hsk25_1233",
+        "v_hsk25_1354",
+        "v_hsk25_1468",
+        "v_hsk25_1487",
+        "v_hsk25_1515",
+        "v_hsk25_1516",
+        "v_hsk25_1524",
+        "v_hsk25_1638",
+        "v_hsk25_1648",
+        "v_hsk25_1739",
+        "v_hsk25_1818",
+        "v_hsk25_1904",
+        "v_hsk25_1944",
+        "v_hsk25_1947",
+        "v_hsk25_1992"
+      ],
+      "oov": [
+        {
+          "t": "摔倒",
+          "p": "shuāidǎo"
+        },
+        {
+          "t": "他人",
+          "p": "tārén"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_healthy_habits_011",
+      "topic": "Sức khỏe: thói quen ăn uống và vệ sinh",
+      "coverage": 0.9595959595959596,
+      "lexical_tokens": 99,
+      "matched_tokens": 95,
+      "new_ids": [
+        "v_hsk25_1009",
+        "v_hsk25_1059",
+        "v_hsk25_1182",
+        "v_hsk25_1204",
+        "v_hsk25_1290",
+        "v_hsk25_1304",
+        "v_hsk25_1442",
+        "v_hsk25_1479",
+        "v_hsk25_1647",
+        "v_hsk25_1663",
+        "v_hsk25_1774",
+        "v_hsk25_1785",
+        "v_hsk25_1841",
+        "v_hsk25_1918",
+        "v_hsk25_1954"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1009",
+        "v_hsk25_1039",
+        "v_hsk25_1054",
+        "v_hsk25_1059",
+        "v_hsk25_1182",
+        "v_hsk25_1204",
+        "v_hsk25_1219",
+        "v_hsk25_1290",
+        "v_hsk25_1304",
+        "v_hsk25_1442",
+        "v_hsk25_1479",
+        "v_hsk25_1618",
+        "v_hsk25_1647",
+        "v_hsk25_1663",
+        "v_hsk25_1764",
+        "v_hsk25_1774",
+        "v_hsk25_1785",
+        "v_hsk25_1841",
+        "v_hsk25_1900",
+        "v_hsk25_1918",
+        "v_hsk25_1954"
+      ],
+      "oov": [
+        {
+          "t": "饮食",
+          "p": "yǐnshí"
+        },
+        {
+          "t": "精神",
+          "p": "jīngshen"
+        },
+        {
+          "t": "早晚",
+          "p": "zǎowǎn"
+        },
+        {
+          "t": "刷牙",
+          "p": "shuāyá"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_rented_flat_011",
+      "topic": "Thuê nhà: trao đổi với chủ nhà",
+      "coverage": 0.9504950495049505,
+      "lexical_tokens": 101,
+      "matched_tokens": 96,
+      "new_ids": [
+        "v_hsk25_1044",
+        "v_hsk25_1066",
+        "v_hsk25_1111",
+        "v_hsk25_1195",
+        "v_hsk25_1199",
+        "v_hsk25_1274",
+        "v_hsk25_1474",
+        "v_hsk25_1480",
+        "v_hsk25_1632",
+        "v_hsk25_1677",
+        "v_hsk25_1963",
+        "v_hsk25_1986"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1044",
+        "v_hsk25_1066",
+        "v_hsk25_1095",
+        "v_hsk25_1111",
+        "v_hsk25_1195",
+        "v_hsk25_1199",
+        "v_hsk25_1263",
+        "v_hsk25_1274",
+        "v_hsk25_1367",
+        "v_hsk25_1389",
+        "v_hsk25_1473",
+        "v_hsk25_1474",
+        "v_hsk25_1480",
+        "v_hsk25_1606",
+        "v_hsk25_1632",
+        "v_hsk25_1671",
+        "v_hsk25_1677",
+        "v_hsk25_1835",
+        "v_hsk25_1963",
+        "v_hsk25_1986"
+      ],
+      "oov": [
+        {
+          "t": "上下班",
+          "p": "shàngxiàbān"
+        },
+        {
+          "t": "扇",
+          "p": "shàn"
+        },
+        {
+          "t": "另一",
+          "p": "lìngyī"
+        },
+        {
+          "t": "签",
+          "p": "qiān"
+        },
+        {
+          "t": "合同",
+          "p": "hétong"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_kitchen_cooking_011",
+      "topic": "Nấu ăn: chuẩn bị bữa cơm",
+      "coverage": 0.9764705882352941,
+      "lexical_tokens": 85,
+      "matched_tokens": 83,
+      "new_ids": [
+        "v_hsk25_1026",
+        "v_hsk25_1094",
+        "v_hsk25_1135",
+        "v_hsk25_1139",
+        "v_hsk25_1251",
+        "v_hsk25_1430",
+        "v_hsk25_1441",
+        "v_hsk25_1541",
+        "v_hsk25_1574",
+        "v_hsk25_1957"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1026",
+        "v_hsk25_1094",
+        "v_hsk25_1135",
+        "v_hsk25_1139",
+        "v_hsk25_1206",
+        "v_hsk25_1251",
+        "v_hsk25_1314",
+        "v_hsk25_1430",
+        "v_hsk25_1441",
+        "v_hsk25_1541",
+        "v_hsk25_1574",
+        "v_hsk25_1688",
+        "v_hsk25_1698",
+        "v_hsk25_1772",
+        "v_hsk25_1785",
+        "v_hsk25_1789",
+        "v_hsk25_1885",
+        "v_hsk25_1957"
+      ],
+      "oov": [
+        {
+          "t": "青菜",
+          "p": "qīngcài"
+        },
+        {
+          "t": "锅",
+          "p": "guō"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_market_trip_011",
+      "topic": "Chợ cuối tuần: mua đồ và mặc cả",
+      "coverage": 1.0,
+      "lexical_tokens": 90,
+      "matched_tokens": 90,
+      "new_ids": [
+        "v_hsk25_1068",
+        "v_hsk25_1276",
+        "v_hsk25_1277",
+        "v_hsk25_1379",
+        "v_hsk25_1633",
+        "v_hsk25_1650",
+        "v_hsk25_1806",
+        "v_hsk25_1812",
+        "v_hsk25_1908"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1047",
+        "v_hsk25_1068",
+        "v_hsk25_1248",
+        "v_hsk25_1268",
+        "v_hsk25_1276",
+        "v_hsk25_1277",
+        "v_hsk25_1346",
+        "v_hsk25_1379",
+        "v_hsk25_1480",
+        "v_hsk25_1633",
+        "v_hsk25_1650",
+        "v_hsk25_1806",
+        "v_hsk25_1812",
+        "v_hsk25_1908",
+        "v_hsk25_1992"
+      ],
+      "oov": []
+    },
+    {
+      "pack_id": "ctx_x_online_shop_011",
+      "topic": "Mua hàng qua mạng: kiểm chứng quảng cáo",
+      "coverage": 0.967741935483871,
+      "lexical_tokens": 93,
+      "matched_tokens": 90,
+      "new_ids": [
+        "v_hsk25_1345",
+        "v_hsk25_1523",
+        "v_hsk25_1542",
+        "v_hsk25_1561",
+        "v_hsk25_1600",
+        "v_hsk25_1753",
+        "v_hsk25_1762",
+        "v_hsk25_1765",
+        "v_hsk25_1768",
+        "v_hsk25_1769",
+        "v_hsk25_1971"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1035",
+        "v_hsk25_1149",
+        "v_hsk25_1276",
+        "v_hsk25_1345",
+        "v_hsk25_1346",
+        "v_hsk25_1523",
+        "v_hsk25_1542",
+        "v_hsk25_1561",
+        "v_hsk25_1600",
+        "v_hsk25_1606",
+        "v_hsk25_1630",
+        "v_hsk25_1670",
+        "v_hsk25_1709",
+        "v_hsk25_1731",
+        "v_hsk25_1753",
+        "v_hsk25_1762",
+        "v_hsk25_1765",
+        "v_hsk25_1768",
+        "v_hsk25_1769",
+        "v_hsk25_1806",
+        "v_hsk25_1823",
+        "v_hsk25_1971",
+        "v_hsk25_1988"
+      ],
+      "oov": [
+        {
+          "t": "买家",
+          "p": "mǎijiā"
+        },
+        {
+          "t": "付款",
+          "p": "fùkuǎn"
+        },
+        {
+          "t": "可靠",
+          "p": "kěkào"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_commute_bus_011",
+      "topic": "Đi làm: suýt lỡ chuyến xe",
+      "coverage": 0.9761904761904762,
+      "lexical_tokens": 84,
+      "matched_tokens": 82,
+      "new_ids": [
+        "v_hsk25_1020",
+        "v_hsk25_1085",
+        "v_hsk25_1109",
+        "v_hsk25_1228",
+        "v_hsk25_1409",
+        "v_hsk25_1685",
+        "v_hsk25_1933"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1020",
+        "v_hsk25_1070",
+        "v_hsk25_1085",
+        "v_hsk25_1109",
+        "v_hsk25_1228",
+        "v_hsk25_1231",
+        "v_hsk25_1252",
+        "v_hsk25_1409",
+        "v_hsk25_1436",
+        "v_hsk25_1685",
+        "v_hsk25_1731",
+        "v_hsk25_1823",
+        "v_hsk25_1933"
+      ],
+      "oov": [
+        {
+          "t": "位子",
+          "p": "wèizi"
+        },
+        {
+          "t": "不然",
+          "p": "bùrán"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_business_trip_011",
+      "topic": "Công tác: đi đường xa và đổi lịch",
+      "coverage": 0.979381443298969,
+      "lexical_tokens": 97,
+      "matched_tokens": 95,
+      "new_ids": [
+        "v_hsk25_1078",
+        "v_hsk25_1088",
+        "v_hsk25_1163",
+        "v_hsk25_1164",
+        "v_hsk25_1165",
+        "v_hsk25_1222",
+        "v_hsk25_1238",
+        "v_hsk25_1343",
+        "v_hsk25_1417",
+        "v_hsk25_1756",
+        "v_hsk25_1902",
+        "v_hsk25_1990"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1078",
+        "v_hsk25_1088",
+        "v_hsk25_1129",
+        "v_hsk25_1163",
+        "v_hsk25_1164",
+        "v_hsk25_1165",
+        "v_hsk25_1174",
+        "v_hsk25_1218",
+        "v_hsk25_1222",
+        "v_hsk25_1238",
+        "v_hsk25_1254",
+        "v_hsk25_1343",
+        "v_hsk25_1354",
+        "v_hsk25_1417",
+        "v_hsk25_1700",
+        "v_hsk25_1756",
+        "v_hsk25_1900",
+        "v_hsk25_1902",
+        "v_hsk25_1990"
+      ],
+      "oov": [
+        {
+          "t": "车票",
+          "p": "chēpiào"
+        },
+        {
+          "t": "安心",
+          "p": "ānxīn"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_school_exams_011",
+      "topic": "Học tập: chuẩn bị kỳ thi và nhập học",
+      "coverage": 0.9759036144578314,
+      "lexical_tokens": 83,
+      "matched_tokens": 81,
+      "new_ids": [
+        "v_hsk25_1060",
+        "v_hsk25_1113",
+        "v_hsk25_1114",
+        "v_hsk25_1202",
+        "v_hsk25_1237",
+        "v_hsk25_1253",
+        "v_hsk25_1344",
+        "v_hsk25_1565",
+        "v_hsk25_1566",
+        "v_hsk25_1624"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1060",
+        "v_hsk25_1113",
+        "v_hsk25_1114",
+        "v_hsk25_1140",
+        "v_hsk25_1183",
+        "v_hsk25_1202",
+        "v_hsk25_1237",
+        "v_hsk25_1253",
+        "v_hsk25_1291",
+        "v_hsk25_1344",
+        "v_hsk25_1391",
+        "v_hsk25_1529",
+        "v_hsk25_1565",
+        "v_hsk25_1566",
+        "v_hsk25_1575",
+        "v_hsk25_1606",
+        "v_hsk25_1624",
+        "v_hsk25_1987"
+      ],
+      "oov": [
+        {
+          "t": "进步",
+          "p": "jìnbù"
+        },
+        {
+          "t": "解法",
+          "p": "jiěfǎ"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_school_new_term_011",
+      "topic": "Trường học: hoạt động và nếp sinh hoạt",
+      "coverage": 0.9666666666666667,
+      "lexical_tokens": 90,
+      "matched_tokens": 87,
+      "new_ids": [
+        "v_hsk25_1244",
+        "v_hsk25_1285",
+        "v_hsk25_1435",
+        "v_hsk25_1545",
+        "v_hsk25_1563",
+        "v_hsk25_1613",
+        "v_hsk25_1655",
+        "v_hsk25_1662",
+        "v_hsk25_1690",
+        "v_hsk25_1809"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1244",
+        "v_hsk25_1285",
+        "v_hsk25_1312",
+        "v_hsk25_1435",
+        "v_hsk25_1529",
+        "v_hsk25_1545",
+        "v_hsk25_1563",
+        "v_hsk25_1613",
+        "v_hsk25_1655",
+        "v_hsk25_1662",
+        "v_hsk25_1690",
+        "v_hsk25_1785",
+        "v_hsk25_1809",
+        "v_jihua_01"
+      ],
+      "oov": [
+        {
+          "t": "组织",
+          "p": "zǔzhī"
+        },
+        {
+          "t": "画画",
+          "p": "huàhuà"
+        },
+        {
+          "t": "自觉",
+          "p": "zìjué"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_language_club_011",
+      "topic": "Lớp tiếng Trung: luyện nói vượt qua e ngại",
+      "coverage": 0.9887640449438202,
+      "lexical_tokens": 89,
+      "matched_tokens": 88,
+      "new_ids": [
+        "v_hsk25_1013",
+        "v_hsk25_1102",
+        "v_hsk25_1103",
+        "v_hsk25_1118",
+        "v_hsk25_1292",
+        "v_hsk25_1432",
+        "v_hsk25_1462",
+        "v_hsk25_1530",
+        "v_hsk25_1817",
+        "v_hsk25_1882"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1013",
+        "v_hsk25_1036",
+        "v_hsk25_1102",
+        "v_hsk25_1103",
+        "v_hsk25_1118",
+        "v_hsk25_1223",
+        "v_hsk25_1265",
+        "v_hsk25_1292",
+        "v_hsk25_1312",
+        "v_hsk25_1391",
+        "v_hsk25_1432",
+        "v_hsk25_1433",
+        "v_hsk25_1462",
+        "v_hsk25_1469",
+        "v_hsk25_1530",
+        "v_hsk25_1563",
+        "v_hsk25_1647",
+        "v_hsk25_1817",
+        "v_hsk25_1824",
+        "v_hsk25_1882"
+      ],
+      "oov": [
+        {
+          "t": "想到",
+          "p": "xiǎngdào"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_school_award_011",
+      "topic": "Trường học: nhận giải và phản ứng khi thất bại",
+      "coverage": 0.989010989010989,
+      "lexical_tokens": 91,
+      "matched_tokens": 90,
+      "new_ids": [
+        "v_hsk25_1104",
+        "v_hsk25_1145",
+        "v_hsk25_1317",
+        "v_hsk25_1342",
+        "v_hsk25_1359",
+        "v_hsk25_1368",
+        "v_hsk25_1404",
+        "v_hsk25_1429",
+        "v_hsk25_1607",
+        "v_hsk25_1965"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1047",
+        "v_hsk25_1052",
+        "v_hsk25_1104",
+        "v_hsk25_1145",
+        "v_hsk25_1301",
+        "v_hsk25_1317",
+        "v_hsk25_1342",
+        "v_hsk25_1359",
+        "v_hsk25_1368",
+        "v_hsk25_1382",
+        "v_hsk25_1391",
+        "v_hsk25_1404",
+        "v_hsk25_1412",
+        "v_hsk25_1429",
+        "v_hsk25_1529",
+        "v_hsk25_1606",
+        "v_hsk25_1607",
+        "v_hsk25_1947",
+        "v_hsk25_1965",
+        "v_jixu_01"
+      ],
+      "oov": [
+        {
+          "t": "派",
+          "p": "pài"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_football_fans_011",
+      "topic": "Thể thao: theo dõi trận bóng và giữ bình tĩnh",
+      "coverage": 0.9642857142857143,
+      "lexical_tokens": 84,
+      "matched_tokens": 81,
+      "new_ids": [
+        "v_hsk25_1056",
+        "v_hsk25_1173",
+        "v_hsk25_1198",
+        "v_hsk25_1229",
+        "v_hsk25_1511",
+        "v_hsk25_1570",
+        "v_hsk25_1592",
+        "v_hsk25_1645",
+        "v_hsk25_1680",
+        "v_hsk25_1874"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1025",
+        "v_hsk25_1036",
+        "v_hsk25_1056",
+        "v_hsk25_1073",
+        "v_hsk25_1173",
+        "v_hsk25_1174",
+        "v_hsk25_1177",
+        "v_hsk25_1198",
+        "v_hsk25_1212",
+        "v_hsk25_1229",
+        "v_hsk25_1287",
+        "v_hsk25_1511",
+        "v_hsk25_1570",
+        "v_hsk25_1592",
+        "v_hsk25_1645",
+        "v_hsk25_1680",
+        "v_hsk25_1874",
+        "v_hsk25_1939"
+      ],
+      "oov": [
+        {
+          "t": "大声",
+          "p": "dàshēng"
+        },
+        {
+          "t": "消",
+          "p": "xiāo"
+        },
+        {
+          "t": "输赢",
+          "p": "shūyíng"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_table_tennis_011",
+      "topic": "Thể thao: tập bóng bàn với đồng nghiệp",
+      "coverage": 0.975609756097561,
+      "lexical_tokens": 82,
+      "matched_tokens": 80,
+      "new_ids": [
+        "v_hsk25_1439",
+        "v_hsk25_1452",
+        "v_hsk25_1458",
+        "v_hsk25_1464",
+        "v_hsk25_1556",
+        "v_hsk25_1660",
+        "v_hsk25_1906"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1198",
+        "v_hsk25_1327",
+        "v_hsk25_1404",
+        "v_hsk25_1439",
+        "v_hsk25_1452",
+        "v_hsk25_1458",
+        "v_hsk25_1464",
+        "v_hsk25_1469",
+        "v_hsk25_1541",
+        "v_hsk25_1549",
+        "v_hsk25_1556",
+        "v_hsk25_1660",
+        "v_hsk25_1687",
+        "v_hsk25_1821",
+        "v_hsk25_1906"
+      ],
+      "oov": [
+        {
+          "t": "约定",
+          "p": "yuēdìng"
+        },
+        {
+          "t": "打球",
+          "p": "dǎqiú"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_zoo_family_011",
+      "topic": "Đi chơi: một ngày ở sở thú",
+      "coverage": 0.9753086419753086,
+      "lexical_tokens": 81,
+      "matched_tokens": 79,
+      "new_ids": [
+        "v_hsk25_1001",
+        "v_hsk25_1077",
+        "v_hsk25_1084",
+        "v_hsk25_1097",
+        "v_hsk25_1180",
+        "v_hsk25_1217",
+        "v_hsk25_1383",
+        "v_hsk25_1455",
+        "v_hsk25_1642",
+        "v_hsk25_1833",
+        "v_hsk25_1857",
+        "v_hsk25_1873",
+        "v_hsk25_1891"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1001",
+        "v_hsk25_1077",
+        "v_hsk25_1084",
+        "v_hsk25_1097",
+        "v_hsk25_1180",
+        "v_hsk25_1217",
+        "v_hsk25_1287",
+        "v_hsk25_1383",
+        "v_hsk25_1455",
+        "v_hsk25_1468",
+        "v_hsk25_1542",
+        "v_hsk25_1642",
+        "v_hsk25_1753",
+        "v_hsk25_1833",
+        "v_hsk25_1857",
+        "v_hsk25_1873",
+        "v_hsk25_1891"
+      ],
+      "oov": [
+        {
+          "t": "口哨",
+          "p": "kǒushào"
+        },
+        {
+          "t": "大声",
+          "p": "dàshēng"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_dating_evening_011",
+      "topic": "Đời sống: lời hẹn và món quà",
+      "coverage": 0.9777777777777777,
+      "lexical_tokens": 90,
+      "matched_tokens": 88,
+      "new_ids": [
+        "v_hsk25_1002",
+        "v_hsk25_1016",
+        "v_hsk25_1142",
+        "v_hsk25_1205",
+        "v_hsk25_1454",
+        "v_hsk25_1500",
+        "v_hsk25_1763",
+        "v_hsk25_1907"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1002",
+        "v_hsk25_1016",
+        "v_hsk25_1142",
+        "v_hsk25_1205",
+        "v_hsk25_1301",
+        "v_hsk25_1327",
+        "v_hsk25_1454",
+        "v_hsk25_1461",
+        "v_hsk25_1500",
+        "v_hsk25_1626",
+        "v_hsk25_1763",
+        "v_hsk25_1863",
+        "v_hsk25_1907"
+      ],
+      "oov": [
+        {
+          "t": "今晚",
+          "p": "jīnwǎn"
+        },
+        {
+          "t": "售货",
+          "p": "shòuhuò"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_family_homecoming_011",
+      "topic": "Gia đình: về quê và gặp người thân",
+      "coverage": 0.9905660377358491,
+      "lexical_tokens": 106,
+      "matched_tokens": 105,
+      "new_ids": [
+        "v_hsk25_1048",
+        "v_hsk25_1341",
+        "v_hsk25_1413",
+        "v_hsk25_1457",
+        "v_hsk25_1477",
+        "v_hsk25_1609",
+        "v_hsk25_1616",
+        "v_hsk25_1719",
+        "v_hsk25_1788",
+        "v_hsk25_1819",
+        "v_hsk25_1832"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1048",
+        "v_hsk25_1077",
+        "v_hsk25_1093",
+        "v_hsk25_1198",
+        "v_hsk25_1217",
+        "v_hsk25_1341",
+        "v_hsk25_1383",
+        "v_hsk25_1413",
+        "v_hsk25_1434",
+        "v_hsk25_1457",
+        "v_hsk25_1477",
+        "v_hsk25_1557",
+        "v_hsk25_1609",
+        "v_hsk25_1616",
+        "v_hsk25_1657",
+        "v_hsk25_1719",
+        "v_hsk25_1784",
+        "v_hsk25_1788",
+        "v_hsk25_1812",
+        "v_hsk25_1819",
+        "v_hsk25_1832"
+      ],
+      "oov": [
+        {
+          "t": "平静",
+          "p": "píngjìng"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_film_radio_011",
+      "topic": "Giải trí: phim truyền hình và chương trình phát thanh",
+      "coverage": 0.99,
+      "lexical_tokens": 100,
+      "matched_tokens": 99,
+      "new_ids": [
+        "v_hsk25_1160",
+        "v_hsk25_1230",
+        "v_hsk25_1562",
+        "v_hsk25_1610",
+        "v_hsk25_1695",
+        "v_hsk25_1728",
+        "v_hsk25_1738",
+        "v_hsk25_1783"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1025",
+        "v_hsk25_1050",
+        "v_hsk25_1160",
+        "v_hsk25_1183",
+        "v_hsk25_1219",
+        "v_hsk25_1229",
+        "v_hsk25_1230",
+        "v_hsk25_1340",
+        "v_hsk25_1420",
+        "v_hsk25_1529",
+        "v_hsk25_1562",
+        "v_hsk25_1568",
+        "v_hsk25_1610",
+        "v_hsk25_1680",
+        "v_hsk25_1695",
+        "v_hsk25_1719",
+        "v_hsk25_1728",
+        "v_hsk25_1738",
+        "v_hsk25_1769",
+        "v_hsk25_1783",
+        "v_hsk25_1854",
+        "v_hsk25_1971"
+      ],
+      "oov": [
+        {
+          "t": "想到",
+          "p": "xiǎngdào"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_haircut_011",
+      "topic": "Dịch vụ: cắt tóc và góp ý lịch sự",
+      "coverage": 0.9789473684210527,
+      "lexical_tokens": 95,
+      "matched_tokens": 93,
+      "new_ids": [
+        "v_hsk25_1460",
+        "v_hsk25_1527",
+        "v_hsk25_1539",
+        "v_hsk25_1604",
+        "v_hsk25_1792",
+        "v_hsk25_1951"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1218",
+        "v_hsk25_1266",
+        "v_hsk25_1460",
+        "v_hsk25_1527",
+        "v_hsk25_1539",
+        "v_hsk25_1604",
+        "v_hsk25_1618",
+        "v_hsk25_1753",
+        "v_hsk25_1792",
+        "v_hsk25_1816",
+        "v_hsk25_1857",
+        "v_hsk25_1933",
+        "v_hsk25_1951"
+      ],
+      "oov": [
+        {
+          "t": "店员",
+          "p": "diànyuán"
+        },
+        {
+          "t": "客户",
+          "p": "kèhù"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_legal_advice_011",
+      "topic": "Công việc: trao đổi hợp đồng và pháp luật",
+      "coverage": 0.967391304347826,
+      "lexical_tokens": 92,
+      "matched_tokens": 89,
+      "new_ids": [
+        "v_hsk25_1141",
+        "v_hsk25_1176",
+        "v_hsk25_1188",
+        "v_hsk25_1190",
+        "v_hsk25_1191",
+        "v_hsk25_1416",
+        "v_hsk25_1491",
+        "v_hsk25_1492",
+        "v_hsk25_1494",
+        "v_hsk25_1649",
+        "v_hsk25_1699",
+        "v_hsk25_1726",
+        "v_hsk25_1897"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1006",
+        "v_hsk25_1141",
+        "v_hsk25_1174",
+        "v_hsk25_1176",
+        "v_hsk25_1188",
+        "v_hsk25_1190",
+        "v_hsk25_1191",
+        "v_hsk25_1203",
+        "v_hsk25_1208",
+        "v_hsk25_1209",
+        "v_hsk25_1416",
+        "v_hsk25_1491",
+        "v_hsk25_1492",
+        "v_hsk25_1494",
+        "v_hsk25_1529",
+        "v_hsk25_1649",
+        "v_hsk25_1699",
+        "v_hsk25_1700",
+        "v_hsk25_1709",
+        "v_hsk25_1726",
+        "v_hsk25_1897",
+        "v_hsk25_1936",
+        "v_jiaoliu_01"
+      ],
+      "oov": [
+        {
+          "t": "合同",
+          "p": "hétong"
+        },
+        {
+          "t": "签名",
+          "p": "qiānmíng"
+        },
+        {
+          "t": "合同",
+          "p": "hétong"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_lost_wallet_011",
+      "topic": "Đường phố: mất ví và tìm hỗ trợ",
+      "coverage": 0.9595959595959596,
+      "lexical_tokens": 99,
+      "matched_tokens": 95,
+      "new_ids": [
+        "v_hsk25_1161",
+        "v_hsk25_1400",
+        "v_hsk25_1407",
+        "v_hsk25_1582"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1035",
+        "v_hsk25_1084",
+        "v_hsk25_1161",
+        "v_hsk25_1233",
+        "v_hsk25_1266",
+        "v_hsk25_1298",
+        "v_hsk25_1367",
+        "v_hsk25_1400",
+        "v_hsk25_1407",
+        "v_hsk25_1523",
+        "v_hsk25_1582",
+        "v_hsk25_1643",
+        "v_hsk25_1933",
+        "v_hsk25_1976"
+      ],
+      "oov": [
+        {
+          "t": "钱包",
+          "p": "qiánbāo"
+        },
+        {
+          "t": "钱包",
+          "p": "qiánbāo"
+        },
+        {
+          "t": "钱包",
+          "p": "qiánbāo"
+        },
+        {
+          "t": "钱包",
+          "p": "qiánbāo"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_park_weather_011",
+      "topic": "Thiên nhiên: đi rừng và thời tiết",
+      "coverage": 0.9801980198019802,
+      "lexical_tokens": 101,
+      "matched_tokens": 99,
+      "new_ids": [
+        "v_hsk25_1571",
+        "v_hsk25_1628",
+        "v_hsk25_1716",
+        "v_hsk25_1754",
+        "v_hsk25_1780",
+        "v_hsk25_1787",
+        "v_hsk25_1853",
+        "v_hsk25_1864",
+        "v_hsk25_1911",
+        "v_hsk25_1949",
+        "v_hsk25_1981"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1191",
+        "v_hsk25_1205",
+        "v_hsk25_1227",
+        "v_hsk25_1341",
+        "v_hsk25_1389",
+        "v_hsk25_1437",
+        "v_hsk25_1448",
+        "v_hsk25_1485",
+        "v_hsk25_1555",
+        "v_hsk25_1571",
+        "v_hsk25_1628",
+        "v_hsk25_1716",
+        "v_hsk25_1731",
+        "v_hsk25_1754",
+        "v_hsk25_1780",
+        "v_hsk25_1787",
+        "v_hsk25_1853",
+        "v_hsk25_1864",
+        "v_hsk25_1911",
+        "v_hsk25_1949",
+        "v_hsk25_1981"
+      ],
+      "oov": [
+        {
+          "t": "顺着",
+          "p": "shùnzhe"
+        },
+        {
+          "t": "湿",
+          "p": "shī"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_night_camping_011",
+      "topic": "Ngoài trời: đêm cắm trại",
+      "coverage": 0.9651162790697675,
+      "lexical_tokens": 86,
+      "matched_tokens": 83,
+      "new_ids": [
+        "v_hsk25_1154",
+        "v_hsk25_1362",
+        "v_hsk25_1482",
+        "v_hsk25_1496",
+        "v_hsk25_1505",
+        "v_hsk25_1619",
+        "v_hsk25_1721",
+        "v_hsk25_1758",
+        "v_hsk25_1826",
+        "v_hsk25_1862",
+        "v_hsk25_1994"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1097",
+        "v_hsk25_1154",
+        "v_hsk25_1161",
+        "v_hsk25_1227",
+        "v_hsk25_1362",
+        "v_hsk25_1398",
+        "v_hsk25_1482",
+        "v_hsk25_1496",
+        "v_hsk25_1499",
+        "v_hsk25_1505",
+        "v_hsk25_1619",
+        "v_hsk25_1721",
+        "v_hsk25_1758",
+        "v_hsk25_1761",
+        "v_hsk25_1763",
+        "v_hsk25_1775",
+        "v_hsk25_1826",
+        "v_hsk25_1862",
+        "v_hsk25_1888",
+        "v_hsk25_1994"
+      ],
+      "oov": [
+        {
+          "t": "阵",
+          "p": "zhèn"
+        },
+        {
+          "t": "同伴",
+          "p": "tóngbàn"
+        },
+        {
+          "t": "夜里",
+          "p": "yèlǐ"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_work_meeting_011",
+      "topic": "Công việc: họp đề xuất cải tiến",
+      "coverage": 0.9797979797979798,
+      "lexical_tokens": 99,
+      "matched_tokens": 97,
+      "new_ids": [
+        "v_hsk25_1049",
+        "v_hsk25_1181",
+        "v_hsk25_1192",
+        "v_hsk25_1466",
+        "v_hsk25_1475",
+        "v_hsk25_1518",
+        "v_hsk25_1569",
+        "v_hsk25_1605",
+        "v_hsk25_1637",
+        "v_hsk25_1942"
+      ],
+      "hsk4_ids": [
+        "v_biaozhun_01",
+        "v_hsk25_1033",
+        "v_hsk25_1035",
+        "v_hsk25_1049",
+        "v_hsk25_1176",
+        "v_hsk25_1181",
+        "v_hsk25_1192",
+        "v_hsk25_1216",
+        "v_hsk25_1218",
+        "v_hsk25_1244",
+        "v_hsk25_1256",
+        "v_hsk25_1323",
+        "v_hsk25_1354",
+        "v_hsk25_1466",
+        "v_hsk25_1475",
+        "v_hsk25_1518",
+        "v_hsk25_1531",
+        "v_hsk25_1568",
+        "v_hsk25_1569",
+        "v_hsk25_1604",
+        "v_hsk25_1605",
+        "v_hsk25_1637",
+        "v_hsk25_1723",
+        "v_hsk25_1727",
+        "v_hsk25_1801",
+        "v_hsk25_1806",
+        "v_hsk25_1809",
+        "v_hsk25_1815",
+        "v_hsk25_1840",
+        "v_hsk25_1845",
+        "v_hsk25_1861",
+        "v_hsk25_1939",
+        "v_hsk25_1942",
+        "v_hsk25_1988",
+        "v_hsk25_1999",
+        "v_jixu_01"
+      ],
+      "oov": [
+        {
+          "t": "明确",
+          "p": "míngquè"
+        },
+        {
+          "t": "试用",
+          "p": "shìyòng"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_water_clean_011",
+      "topic": "Xưởng: dọn dẹp cuối ca",
+      "coverage": 0.9891304347826086,
+      "lexical_tokens": 92,
+      "matched_tokens": 91,
+      "new_ids": [
+        "v_hsk25_1124",
+        "v_hsk25_1153",
+        "v_hsk25_1447",
+        "v_hsk25_1586",
+        "v_hsk25_1749",
+        "v_hsk25_1865",
+        "v_hsk25_1928"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1059",
+        "v_hsk25_1095",
+        "v_hsk25_1124",
+        "v_hsk25_1139",
+        "v_hsk25_1153",
+        "v_hsk25_1161",
+        "v_hsk25_1351",
+        "v_hsk25_1437",
+        "v_hsk25_1447",
+        "v_hsk25_1448",
+        "v_hsk25_1480",
+        "v_hsk25_1485",
+        "v_hsk25_1586",
+        "v_hsk25_1670",
+        "v_hsk25_1749",
+        "v_hsk25_1773",
+        "v_hsk25_1774",
+        "v_hsk25_1865",
+        "v_hsk25_1928",
+        "v_hsk25_1992"
+      ],
+      "oov": [
+        {
+          "t": "布",
+          "p": "bù"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_skin_health_011",
+      "topic": "Sức khỏe: phân biệt kích ứng da",
+      "coverage": 0.9791666666666666,
+      "lexical_tokens": 96,
+      "matched_tokens": 94,
+      "new_ids": [
+        "v_hsk25_1486",
+        "v_hsk25_1551",
+        "v_hsk25_1594",
+        "v_hsk25_1725",
+        "v_hsk25_1798",
+        "v_hsk25_1872"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1043",
+        "v_hsk25_1354",
+        "v_hsk25_1486",
+        "v_hsk25_1551",
+        "v_hsk25_1594",
+        "v_hsk25_1616",
+        "v_hsk25_1630",
+        "v_hsk25_1668",
+        "v_hsk25_1671",
+        "v_hsk25_1713",
+        "v_hsk25_1725",
+        "v_hsk25_1742",
+        "v_hsk25_1753",
+        "v_hsk25_1773",
+        "v_hsk25_1798",
+        "v_hsk25_1803",
+        "v_hsk25_1872",
+        "v_hsk25_1943"
+      ],
+      "oov": [
+        {
+          "t": "洗脸",
+          "p": "xǐliǎn"
+        },
+        {
+          "t": "浓",
+          "p": "nóng"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_online_course_011",
+      "topic": "Học tập: chọn lớp trực tuyến hay trực tiếp",
+      "coverage": 0.967032967032967,
+      "lexical_tokens": 91,
+      "matched_tokens": 88,
+      "new_ids": [
+        "v_hsk25_1757",
+        "v_hsk25_1799",
+        "v_hsk25_1800",
+        "v_hsk25_1804",
+        "v_hsk25_1880",
+        "v_hsk25_1968"
+      ],
+      "hsk4_ids": [
+        "v_anpai_01",
+        "v_hsk25_1018",
+        "v_hsk25_1193",
+        "v_hsk25_1202",
+        "v_hsk25_1431",
+        "v_hsk25_1440",
+        "v_hsk25_1480",
+        "v_hsk25_1606",
+        "v_hsk25_1757",
+        "v_hsk25_1799",
+        "v_hsk25_1800",
+        "v_hsk25_1804",
+        "v_hsk25_1809",
+        "v_hsk25_1880",
+        "v_hsk25_1897",
+        "v_hsk25_1933",
+        "v_hsk25_1968",
+        "v_hsk25_1988",
+        "v_jiaoliu_01"
+      ],
+      "oov": [
+        {
+          "t": "听课",
+          "p": "tīngkè"
+        },
+        {
+          "t": "则",
+          "p": "zé"
+        },
+        {
+          "t": "面对面",
+          "p": "miànduìmiàn"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_embassy_form_011",
+      "topic": "Thủ tục: làm giấy tờ tại cơ quan lãnh sự",
+      "coverage": 0.968421052631579,
+      "lexical_tokens": 95,
+      "matched_tokens": 92,
+      "new_ids": [
+        "v_hsk25_1099",
+        "v_hsk25_1280",
+        "v_hsk25_1667",
+        "v_hsk25_1829",
+        "v_hsk25_1910",
+        "v_hsk25_1912",
+        "v_hsk25_1931"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1033",
+        "v_hsk25_1099",
+        "v_hsk25_1279",
+        "v_hsk25_1280",
+        "v_hsk25_1367",
+        "v_hsk25_1490",
+        "v_hsk25_1595",
+        "v_hsk25_1612",
+        "v_hsk25_1613",
+        "v_hsk25_1643",
+        "v_hsk25_1667",
+        "v_hsk25_1735",
+        "v_hsk25_1810",
+        "v_hsk25_1829",
+        "v_hsk25_1910",
+        "v_hsk25_1912",
+        "v_hsk25_1931",
+        "v_hsk25_1941"
+      ],
+      "oov": [
+        {
+          "t": "签名",
+          "p": "qiānmíng"
+        },
+        {
+          "t": "替",
+          "p": "tì"
+        },
+        {
+          "t": "签名",
+          "p": "qiānmíng"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_museum_history_011",
+      "topic": "Văn hóa: đi bảo tàng và nghe giới thiệu",
+      "coverage": 0.98989898989899,
+      "lexical_tokens": 99,
+      "matched_tokens": 98,
+      "new_ids": [
+        "v_hsk25_1544",
+        "v_hsk25_1635",
+        "v_hsk25_1672",
+        "v_hsk25_1842",
+        "v_hsk25_1879",
+        "v_hsk25_1926",
+        "v_hsk25_1938",
+        "v_hsk25_1945"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1062",
+        "v_hsk25_1482",
+        "v_hsk25_1544",
+        "v_hsk25_1568",
+        "v_hsk25_1612",
+        "v_hsk25_1635",
+        "v_hsk25_1642",
+        "v_hsk25_1672",
+        "v_hsk25_1700",
+        "v_hsk25_1753",
+        "v_hsk25_1836",
+        "v_hsk25_1842",
+        "v_hsk25_1873",
+        "v_hsk25_1879",
+        "v_hsk25_1900",
+        "v_hsk25_1926",
+        "v_hsk25_1938",
+        "v_hsk25_1945"
+      ],
+      "oov": [
+        {
+          "t": "博物馆",
+          "p": "bówùguǎn"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_late_evening_011",
+      "topic": "Sinh hoạt: gọi cửa và chăm sóc giấc ngủ",
+      "coverage": 0.9887640449438202,
+      "lexical_tokens": 89,
+      "matched_tokens": 88,
+      "new_ids": [
+        "v_hsk25_1445",
+        "v_hsk25_1580",
+        "v_hsk25_1703",
+        "v_hsk25_1724",
+        "v_hsk25_1808"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1039",
+        "v_hsk25_1118",
+        "v_hsk25_1226",
+        "v_hsk25_1298",
+        "v_hsk25_1334",
+        "v_hsk25_1445",
+        "v_hsk25_1494",
+        "v_hsk25_1580",
+        "v_hsk25_1703",
+        "v_hsk25_1724",
+        "v_hsk25_1808",
+        "v_hsk25_1844",
+        "v_hsk25_1900"
+      ],
+      "oov": [
+        {
+          "t": "门铃",
+          "p": "ménlíng"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_careful_choices_011",
+      "topic": "Chi tiêu: giới hạn và so sánh giá trị",
+      "coverage": 0.98,
+      "lexical_tokens": 100,
+      "matched_tokens": 98,
+      "new_ids": [
+        "v_hsk25_1390",
+        "v_hsk25_1708",
+        "v_hsk25_1915",
+        "v_hsk25_1946",
+        "v_hsk25_1956"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1039",
+        "v_hsk25_1043",
+        "v_hsk25_1053",
+        "v_hsk25_1196",
+        "v_hsk25_1257",
+        "v_hsk25_1274",
+        "v_hsk25_1346",
+        "v_hsk25_1347",
+        "v_hsk25_1367",
+        "v_hsk25_1390",
+        "v_hsk25_1435",
+        "v_hsk25_1482",
+        "v_hsk25_1562",
+        "v_hsk25_1673",
+        "v_hsk25_1708",
+        "v_hsk25_1714",
+        "v_hsk25_1777",
+        "v_hsk25_1879",
+        "v_hsk25_1915",
+        "v_hsk25_1946",
+        "v_hsk25_1956"
+      ],
+      "oov": [
+        {
+          "t": "推荐",
+          "p": "tuījiàn"
+        },
+        {
+          "t": "功能",
+          "p": "gōngnéng"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_radio_episode_011",
+      "topic": "Học qua đài: nghe và trao đổi lại",
+      "coverage": 0.9560439560439561,
+      "lexical_tokens": 91,
+      "matched_tokens": 87,
+      "new_ids": [
+        "v_hsk25_1187",
+        "v_hsk25_1378",
+        "v_hsk25_1419",
+        "v_hsk25_1534",
+        "v_hsk25_1564"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1158",
+        "v_hsk25_1187",
+        "v_hsk25_1354",
+        "v_hsk25_1378",
+        "v_hsk25_1419",
+        "v_hsk25_1534",
+        "v_hsk25_1564",
+        "v_hsk25_1680",
+        "v_hsk25_1738"
+      ],
+      "oov": [
+        {
+          "t": "跟读",
+          "p": "gēndú"
+        },
+        {
+          "t": "跟着",
+          "p": "gēnzhe"
+        },
+        {
+          "t": "学会",
+          "p": "xuéhuì"
+        },
+        {
+          "t": "就算",
+          "p": "jiùsuàn"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_factory_stock_011",
+      "topic": "Xưởng: quản lý vật tư thiếu hụt",
+      "coverage": 1.0,
+      "lexical_tokens": 104,
+      "matched_tokens": 104,
+      "new_ids": [
+        "v_hsk25_1272",
+        "v_hsk25_1513",
+        "v_hsk25_1603",
+        "v_hsk25_1691",
+        "v_hsk25_1839",
+        "v_hsk25_1975"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1023",
+        "v_hsk25_1033",
+        "v_hsk25_1061",
+        "v_hsk25_1087",
+        "v_hsk25_1110",
+        "v_hsk25_1272",
+        "v_hsk25_1382",
+        "v_hsk25_1387",
+        "v_hsk25_1480",
+        "v_hsk25_1481",
+        "v_hsk25_1513",
+        "v_hsk25_1603",
+        "v_hsk25_1651",
+        "v_hsk25_1658",
+        "v_hsk25_1691",
+        "v_hsk25_1692",
+        "v_hsk25_1748",
+        "v_hsk25_1792",
+        "v_hsk25_1815",
+        "v_hsk25_1839",
+        "v_hsk25_1902",
+        "v_hsk25_1933",
+        "v_hsk25_1975",
+        "v_hsk25_1987"
+      ],
+      "oov": []
+    },
+    {
+      "pack_id": "ctx_x_town_tour_011",
+      "topic": "Đời sống: hướng dẫn đường và lịch sử quê",
+      "coverage": 0.9895833333333334,
+      "lexical_tokens": 96,
+      "matched_tokens": 95,
+      "new_ids": [
+        "v_hsk25_1311",
+        "v_hsk25_1493",
+        "v_hsk25_1622",
+        "v_hsk25_1623",
+        "v_hsk25_1743",
+        "v_hsk25_1781",
+        "v_hsk25_1894",
+        "v_hsk25_1970",
+        "v_hsk25_1980"
+      ],
+      "hsk4_ids": [
+        "v_hsk25_1077",
+        "v_hsk25_1252",
+        "v_hsk25_1311",
+        "v_hsk25_1341",
+        "v_hsk25_1493",
+        "v_hsk25_1508",
+        "v_hsk25_1622",
+        "v_hsk25_1623",
+        "v_hsk25_1626",
+        "v_hsk25_1743",
+        "v_hsk25_1781",
+        "v_hsk25_1830",
+        "v_hsk25_1864",
+        "v_hsk25_1894",
+        "v_hsk25_1921",
+        "v_hsk25_1970",
+        "v_hsk25_1980"
+      ],
+      "oov": [
+        {
+          "t": "路线",
+          "p": "lùxiàn"
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_x_protect_team_011",
+      "topic": "Công việc: an toàn và tính khả thi của đề xuất",
+      "coverage": 1.0,
+      "lexical_tokens": 93,
+      "matched_tokens": 93,
+      "new_ids": [
+        "v_hsk25_1224",
+        "v_hsk25_1646",
+        "v_hsk25_1828"
+      ],
+      "hsk4_ids": [
+        "v_anpai_01",
+        "v_hsk25_1079",
+        "v_hsk25_1216",
+        "v_hsk25_1219",
+        "v_hsk25_1224",
+        "v_hsk25_1233",
+        "v_hsk25_1422",
+        "v_hsk25_1646",
+        "v_hsk25_1727",
+        "v_hsk25_1729",
+        "v_hsk25_1828",
+        "v_hsk25_1938",
+        "v_jihua_01",
+        "v_qingkuang_01",
+        "v_renwu_01"
+      ],
+      "oov": []
+    }
+  ]
+}

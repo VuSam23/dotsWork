@@ -1,0 +1,434 @@
+[
+  {
+    "id": "v10_pair_1",
+    "options": [
+      "安排",
+      "整理"
+    ],
+    "vocab_ids": [
+      "v_anpai_01",
+      "v_zhengli_01"
+    ],
+    "prompt_zh": "这些文件太乱了，请先___一下。",
+    "answer_zh": "整理",
+    "reason_vi": "Hồ sơ lộn xộn cần phân loại, chỉnh lý; 安排 dùng sắp xếp nhiệm vụ, lịch trình.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_2",
+    "options": [
+      "及时",
+      "按时"
+    ],
+    "vocab_ids": [
+      "v_anshi_01",
+      "v_jishi_01"
+    ],
+    "prompt_zh": "火警发生后，他___通知了同事。",
+    "answer_zh": "及时",
+    "reason_vi": "Phản ứng kịp lúc khi có sự cố, không phải theo giờ đã hẹn.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_3",
+    "options": [
+      "按时",
+      "及时"
+    ],
+    "vocab_ids": [
+      "v_anshi_01",
+      "v_jishi_01"
+    ],
+    "prompt_zh": "火车每天八点___出发。",
+    "answer_zh": "按时",
+    "reason_vi": "Khởi hành theo thời điểm cố định, đúng giờ.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_4",
+    "options": [
+      "责任",
+      "负责"
+    ],
+    "vocab_ids": [
+      "v_fuze_01",
+      "v_hsk25_1920"
+    ],
+    "prompt_zh": "这项检查由小王___。",
+    "answer_zh": "负责",
+    "reason_vi": "负责 là động từ phụ trách; 责任 là danh từ trách nhiệm.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_5",
+    "options": [
+      "降低",
+      "减少"
+    ],
+    "vocab_ids": [
+      "v_hsk25_1363",
+      "v_hsk25_1351"
+    ],
+    "prompt_zh": "我们应该___不必要的开支。",
+    "answer_zh": "减少",
+    "reason_vi": "减少 dùng giảm bớt lượng hoặc khoản chi tiêu; 降低 nhấn mức độ.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_6",
+    "options": [
+      "报考",
+      "报名"
+    ],
+    "vocab_ids": [
+      "v_hsk25_1018",
+      "v_hsk25_1017"
+    ],
+    "prompt_zh": "我想参加周末的摄影活动，怎么___？",
+    "answer_zh": "报名",
+    "reason_vi": "报名 là đăng ký tham gia hoạt động; 报考 thường đăng ký thi/tuyển sinh.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_8",
+    "options": [
+      "保护",
+      "保证"
+    ],
+    "vocab_ids": [
+      "v_hsk25_1015",
+      "v_hsk25_1014"
+    ],
+    "prompt_zh": "经理向顾客___，明天一定把货送到。",
+    "answer_zh": "保证",
+    "reason_vi": "保证 có thể dẫn lời cam kết; 保护 không mang nghĩa cam kết.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_9",
+    "options": [
+      "不必",
+      "不得不"
+    ],
+    "vocab_ids": [
+      "v_hsk25_1043",
+      "v_hsk25_1051"
+    ],
+    "prompt_zh": "任务还没完成，我今天___加班。",
+    "answer_zh": "不得不",
+    "reason_vi": "Hoàn cảnh buộc làm thêm giờ; 不必 nghĩa không cần.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_10",
+    "options": [
+      "不得不",
+      "不必"
+    ],
+    "vocab_ids": [
+      "v_hsk25_1043",
+      "v_hsk25_1051"
+    ],
+    "prompt_zh": "车票我已经买好了，你___再买。",
+    "answer_zh": "不必",
+    "reason_vi": "Không cần mua lại vì đã có vé; 不得不 nghĩa buộc phải.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_11",
+    "options": [
+      "适合",
+      "合适"
+    ],
+    "vocab_ids": [
+      "v_hsk25_1671",
+      "v_hsk25_0668"
+    ],
+    "prompt_zh": "这本书很___刚开始学中文的人。",
+    "answer_zh": "适合",
+    "reason_vi": "适合 có thể đi trực tiếp với đối tượng phù hợp (người học).",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_12",
+    "options": [
+      "合适",
+      "适合"
+    ],
+    "vocab_ids": [
+      "v_hsk25_1671",
+      "v_hsk25_0668"
+    ],
+    "prompt_zh": "这件衣服大小很___。",
+    "answer_zh": "合适",
+    "reason_vi": "合适 là tính từ, mô tả kích cỡ vừa và phù hợp.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_18",
+    "options": [
+      "经验",
+      "经历"
+    ],
+    "vocab_ids": [
+      "v_hsk25_1398",
+      "v_hsk25_1399"
+    ],
+    "prompt_zh": "他在工作中积累了不少___。",
+    "answer_zh": "经验",
+    "reason_vi": "经验 là kinh nghiệm tích lũy, 经历 là sự kiện từng trải qua.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_20",
+    "options": [
+      "了解",
+      "理解"
+    ],
+    "vocab_ids": [
+      "v_hsk25_1461",
+      "v_hsk25_0757"
+    ],
+    "prompt_zh": "我___错了你的意思，对不起。",
+    "answer_zh": "理解",
+    "reason_vi": "理解错了 nghĩa hiểu nhầm; 了解 chủ yếu nắm thông tin, không phải cách diễn đạt này.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_21",
+    "options": [
+      "招聘",
+      "应聘"
+    ],
+    "vocab_ids": [
+      "v_hsk25_1923",
+      "v_hsk25_1876"
+    ],
+    "prompt_zh": "这家公司正在___技术人员。",
+    "answer_zh": "招聘",
+    "reason_vi": "Công ty tuyển người: 招聘; người đi xin việc: 应聘.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_22",
+    "options": [
+      "应聘",
+      "招聘"
+    ],
+    "vocab_ids": [
+      "v_hsk25_1923",
+      "v_hsk25_1876"
+    ],
+    "prompt_zh": "他准备明天去公司___这个职位。",
+    "answer_zh": "应聘",
+    "reason_vi": "Ứng viên đi ứng tuyển: 应聘, không phải bên tuyển dụng.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_23",
+    "options": [
+      "费用",
+      "价格"
+    ],
+    "vocab_ids": [
+      "v_hsk25_1200",
+      "v_hsk25_1346"
+    ],
+    "prompt_zh": "除了房租，搬家还有运输___。",
+    "answer_zh": "费用",
+    "reason_vi": "费用 là khoản chi phí; 价格 là giá niêm yết một sản phẩm/dịch vụ.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_24",
+    "options": [
+      "质量",
+      "数量"
+    ],
+    "vocab_ids": [
+      "v_hsk25_1692",
+      "v_zhiliang_01"
+    ],
+    "prompt_zh": "件数已经够了，但有几件损坏了，___不合格。",
+    "answer_zh": "质量",
+    "reason_vi": "Không đạt chuẩn là chất lượng, không phải số lượng.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_25",
+    "options": [
+      "准时",
+      "提前"
+    ],
+    "vocab_ids": [
+      "v_hsk25_1977",
+      "v_hsk25_1730"
+    ],
+    "prompt_zh": "为了不误车，我___半小时到车站。",
+    "answer_zh": "提前",
+    "reason_vi": "Đến sớm hơn thời điểm dự kiến: 提前; 准时 là đúng giờ.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_26",
+    "options": [
+      "已经",
+      "仍然"
+    ],
+    "vocab_ids": [
+      "v_hsk25_1617",
+      "v_hsk25_0472"
+    ],
+    "prompt_zh": "虽然下雨，比赛___继续。",
+    "answer_zh": "仍然",
+    "reason_vi": "Trạng thái vẫn tiếp diễn dù trời mưa: 仍然.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_27",
+    "options": [
+      "偶尔",
+      "从来"
+    ],
+    "vocab_ids": [
+      "v_hsk25_1541",
+      "v_hsk25_1103"
+    ],
+    "prompt_zh": "我平时走路上班，___也坐公交车。",
+    "answer_zh": "偶尔",
+    "reason_vi": "偶尔 là thỉnh thoảng; 从来 diễn tả kinh nghiệm/thói quen trước nay.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_28",
+    "options": [
+      "简单",
+      "详细"
+    ],
+    "vocab_ids": [
+      "v_hsk25_1807",
+      "v_hsk25_0699"
+    ],
+    "prompt_zh": "这份报告还不够___，需要补上具体数据。",
+    "answer_zh": "详细",
+    "reason_vi": "Cần thêm chi tiết dữ liệu: 详细; 简单 là đơn giản.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_29",
+    "options": [
+      "成功",
+      "成绩"
+    ],
+    "vocab_ids": [
+      "v_hsk25_1079",
+      "v_hsk25_0559"
+    ],
+    "prompt_zh": "这次考试他的___比上次好。",
+    "answer_zh": "成绩",
+    "reason_vi": "Kết quả kỳ thi là 成绩; 成功 là thành công.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_30",
+    "options": [
+      "信心",
+      "耐心"
+    ],
+    "vocab_ids": [
+      "v_hsk25_1521",
+      "v_hsk25_1824"
+    ],
+    "prompt_zh": "孩子还不会写字，老师要有___，慢慢教。",
+    "answer_zh": "耐心",
+    "reason_vi": "耐心 là kiên nhẫn; 信心 là sự tự tin.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_31",
+    "options": [
+      "重视",
+      "重要"
+    ],
+    "vocab_ids": [
+      "v_hsk25_1962",
+      "v_hsk25_0985"
+    ],
+    "prompt_zh": "学校非常___学生的安全。",
+    "answer_zh": "重视",
+    "reason_vi": "重视 là động từ coi trọng; 重要 là tính từ quan trọng.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_34",
+    "options": [
+      "标准",
+      "合格"
+    ],
+    "vocab_ids": [
+      "v_hege_01",
+      "v_biaozhun_01"
+    ],
+    "prompt_zh": "按照新的___检查每件商品。",
+    "answer_zh": "标准",
+    "reason_vi": "标准 là tiêu chuẩn làm căn cứ, 合格 là đạt chuẩn.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_35",
+    "options": [
+      "提供",
+      "提高"
+    ],
+    "vocab_ids": [
+      "v_hsk25_1729",
+      "v_hsk25_0852"
+    ],
+    "prompt_zh": "为了___服务质量，公司安排了培训。",
+    "answer_zh": "提高",
+    "reason_vi": "提高 làm mức/ chất lượng tăng lên; 提供 là cung cấp.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  },
+  {
+    "id": "v10_pair_36",
+    "options": [
+      "解释",
+      "解决"
+    ],
+    "vocab_ids": [
+      "v_hsk25_0713",
+      "v_hsk25_1386"
+    ],
+    "prompt_zh": "请___一下你昨天为什么没有来。",
+    "answer_zh": "解释",
+    "reason_vi": "解释 giải thích lý do; 解决 là giải quyết vấn đề.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false
+  }
+]

@@ -1,0 +1,1804 @@
+{
+  "scope": "94 HSK4 records independently re-reviewed by AI, no native verification; 3 original HSK3 preserved. Four distinct Chinese sentences (wrong/right/listening/production) checked mechanically per HSK4 item. Direct linguistic review is AI only.",
+  "total": 94,
+  "targeted_review_count": 23,
+  "lesson_audit": [
+    {
+      "id": "g_jishi_ye_01",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [
+        "vn_trap",
+        "contrast_pair.why_vi"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p392_01",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p392_02",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_needs_targeted_review",
+      "native_verified": false,
+      "corrected_fields": [
+        "formula",
+        "when_to_use"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": "Nhóm danh từ chỉ định có nhiều cách dùng cụ thể; độ phủ từng nghĩa phụ thuộc bài mở rộng."
+    },
+    {
+      "id": "g_hsk4_2025_p392_03",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p392_04",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p392_05",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p392_06",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [
+        "formula",
+        "when_to_use"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p392_07",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p392_08",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_needs_targeted_review",
+      "native_verified": false,
+      "corrected_fields": [
+        "contrast_pair"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": "HSK liệt kê cả phó từ riêng và dạng có nhiều phân tích; 将要 ở góc nhìn quá khứ có thể đúng ngữ cảnh; cần người duyệt phân biệt tất cả nghĩa thời."
+    },
+    {
+      "id": "g_hsk4_2025_p392_09",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p392_10",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p392_11",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [
+        "contrast_pair"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p392_12",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p392_13",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_needs_targeted_review",
+      "native_verified": false,
+      "corrected_fields": [
+        "formula",
+        "vn_trap"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": "Nhóm 13 mục có số hiệu homograph trong nguồn, chưa tách theo mục từ chính thức; cần giảng riêng nghĩa 才4、就5、并1、还4."
+    },
+    {
+      "id": "g_hsk4_2025_p392_14",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_needs_targeted_review",
+      "native_verified": false,
+      "corrected_fields": [
+        "formula",
+        "vn_trap"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": "等1/由1 có thể phân tích khác theo ngữ cảnh; cần đối chiếu phân loại chi tiết."
+    },
+    {
+      "id": "g_hsk4_2025_p392_15",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_needs_targeted_review",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": "将、由2、叫、让 phân loại đa chức năng; cần đối chiếu cách phân loại giới từ/cấu trúc bị động."
+    },
+    {
+      "id": "g_hsk4_2025_p392_16",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p392_17",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p392_18",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p392_19",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_needs_targeted_review",
+      "native_verified": false,
+      "corrected_fields": [
+        "contrast_pair"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": "而/与 có nhiều cách nối khác nhau; cần duyệt cụ thể theo ngữ cảnh."
+    },
+    {
+      "id": "g_hsk4_2025_p392_20",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_needs_targeted_review",
+      "native_verified": false,
+      "corrected_fields": [
+        "vn_trap"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": "Nhóm 13 liên từ bao quát nhưng chưa đủ bài tập tách từng liên từ và số hiệu đa nghĩa."
+    },
+    {
+      "id": "g_hsk4_2025_p392_21",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_needs_targeted_review",
+      "native_verified": false,
+      "corrected_fields": [
+        "when_to_use"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": "就是 có nhiều chức năng cú pháp, ví dụ hiện chỉ minh họa một số cách dùng; cần đối chiếu đúng số hiệu trong nguồn."
+    },
+    {
+      "id": "g_hsk4_2025_p392_22",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p392_23",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_needs_targeted_review",
+      "native_verified": false,
+      "corrected_fields": [
+        "contrast_pair"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": "Cặp đối chiếu đều có thể đúng, khác phạm vi bổ nghĩa; label ngữ cảnh cần hiển thị rõ."
+    },
+    {
+      "id": "g_hsk4_2025_p392_24",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_needs_targeted_review",
+      "native_verified": false,
+      "corrected_fields": [
+        "contrast_pair"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": "Thành ngữ biến thể có thể gặp; dùng cụm chuẩn thông dụng, không phủ định mọi biến thể."
+    },
+    {
+      "id": "g_hsk4_2025_p392_25",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_needs_targeted_review",
+      "native_verified": false,
+      "corrected_fields": [
+        "contrast_pair"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": "Thành ngữ biến thể có thể gặp; dùng cụm chuẩn thông dụng."
+    },
+    {
+      "id": "g_hsk4_2025_p392_26",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_needs_targeted_review",
+      "native_verified": false,
+      "corrected_fields": [
+        "contrast_pair"
+      ],
+      "listening_replaced": true,
+      "production_corrected": true,
+      "four_distinct_zh": true,
+      "needs_review": "Thành ngữ biến thể có thể gặp; dùng cụm chuẩn thông dụng."
+    },
+    {
+      "id": "g_hsk4_2025_p392_27",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p392_28",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p392_29",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [
+        "when_to_use"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p392_30",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p392_31",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [
+        "contrast_pair"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_01",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_02",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_03",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_needs_targeted_review",
+      "native_verified": false,
+      "corrected_fields": [
+        "formula",
+        "vn_trap"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": "够…的 có sắc thái khẩu ngữ; điều kiện dùng với VP cần thêm ngữ cảnh."
+    },
+    {
+      "id": "g_hsk4_2025_p393_04",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": true,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_05",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_06",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_07",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [
+        "formula",
+        "vn_trap"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_08",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_09",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_10",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_needs_targeted_review",
+      "native_verified": false,
+      "corrected_fields": [
+        "contrast_pair"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": "Cặp đối chiếu đều đúng ngữ pháp, khác nghĩa theo ngữ cảnh."
+    },
+    {
+      "id": "g_hsk4_2025_p393_11",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_12",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_13",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_14",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [
+        "vn_trap"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_15",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [
+        "contrast_pair"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_16",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [
+        "contrast_pair"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_17",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [
+        "vn_trap"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_18",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [
+        "when_to_use"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_19",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [
+        "formula",
+        "vn_trap"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_20",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": true,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_21",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_22",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_23",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [
+        "formula",
+        "when_to_use"
+      ],
+      "listening_replaced": true,
+      "production_corrected": true,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_24",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [
+        "vn_trap"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_25",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [
+        "formula",
+        "vn_trap"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_26",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_27",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [
+        "vn_trap"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_28",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_needs_targeted_review",
+      "native_verified": false,
+      "corrected_fields": [
+        "when_to_use"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": "Cấu trúc 表扬/批评 + NP + VP có thể phân tích theo nhiều trường phái ngữ pháp; ví dụ dùng ngữ cảnh rõ."
+    },
+    {
+      "id": "g_hsk4_2025_p393_29",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p393_30",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p394_01",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p394_02",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p394_03",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [
+        "vn_trap"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p394_04",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p394_05",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p394_06",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_needs_targeted_review",
+      "native_verified": false,
+      "corrected_fields": [
+        "contrast_pair"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": "Câu đầu có thể chấp nhận, khác tính quy ước đối xứng của mẫu."
+    },
+    {
+      "id": "g_hsk4_2025_p394_07",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [
+        "when_to_use"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p394_08",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p394_09",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [
+        "contrast_pair"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p394_10",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [
+        "contrast_pair"
+      ],
+      "listening_replaced": true,
+      "production_corrected": true,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p394_11",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p394_12",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_needs_targeted_review",
+      "native_verified": false,
+      "corrected_fields": [
+        "contrast_pair"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": "并且 có thể nối các thông tin không đối lập trực tiếp; lỗi phụ thuộc ý định truyền đạt."
+    },
+    {
+      "id": "g_hsk4_2025_p394_13",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p394_14",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [
+        "contrast_pair"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p394_15",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p394_16",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_needs_targeted_review",
+      "native_verified": false,
+      "corrected_fields": [
+        "contrast_pair"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": "Hai từ nối khác quan hệ; câu đầu có thể hợp nếu nguyên nhân thực sự dẫn đến hệ quả."
+    },
+    {
+      "id": "g_hsk4_2025_p394_17",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p394_18",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p394_19",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [
+        "contrast_pair"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p394_20",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p394_21",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_needs_targeted_review",
+      "native_verified": false,
+      "corrected_fields": [
+        "contrast_pair"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": "Câu đầu đúng ngữ pháp, không thực hiện chức năng hai nhánh khác nhau."
+    },
+    {
+      "id": "g_hsk4_2025_p394_22",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p394_23",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p394_24",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_needs_targeted_review",
+      "native_verified": false,
+      "corrected_fields": [
+        "contrast_pair"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": "Cả hai câu đúng ngữ pháp; khác tiền đề giả định hay sự thật."
+    },
+    {
+      "id": "g_hsk4_2025_p394_25",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [
+        "formula",
+        "vn_trap"
+      ],
+      "listening_replaced": true,
+      "production_corrected": true,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p394_26",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p394_27",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p394_28",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_needs_targeted_review",
+      "native_verified": false,
+      "corrected_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair"
+      ],
+      "listening_replaced": true,
+      "production_corrected": true,
+      "four_distinct_zh": true,
+      "needs_review": "Phân loại câu rút gọn và ranh giới ngữ dụng cần đối chiếu bản ngữ/giáo viên."
+    },
+    {
+      "id": "g_hsk4_2025_p394_29",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p394_30",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_needs_targeted_review",
+      "native_verified": false,
+      "corrected_fields": [
+        "formula",
+        "vn_trap"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": "Độ tự nhiên của số + 来 phụ thuộc loại số và khu vực; không bác bỏ tuyệt đối."
+    },
+    {
+      "id": "g_hsk4_2025_p394_31",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_provisional",
+      "native_verified": false,
+      "corrected_fields": [],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": null
+    },
+    {
+      "id": "g_hsk4_2025_p394_32",
+      "checked_fields": [
+        "formula",
+        "when_to_use",
+        "vn_trap",
+        "contrast_pair",
+        "listening",
+        "production"
+      ],
+      "review_status": "AI_reviewed_needs_targeted_review",
+      "native_verified": false,
+      "corrected_fields": [
+        "contrast_pair"
+      ],
+      "listening_replaced": true,
+      "production_corrected": false,
+      "four_distinct_zh": true,
+      "needs_review": "Đối chiếu sai nghĩa tỷ lệ, không phải phân số 3/1 sai cú pháp."
+    }
+  ]
+}

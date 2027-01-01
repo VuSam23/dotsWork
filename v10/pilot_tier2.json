@@ -1,0 +1,506 @@
+{
+  "v_anpai_01": {
+    "collocations": [
+      {
+        "zh": "安排工作",
+        "pinyin": "ānpái gōngzuò",
+        "vi": "sắp xếp công việc"
+      },
+      {
+        "zh": "时间安排",
+        "pinyin": "shíjiān ānpái",
+        "vi": "sự sắp xếp thời gian"
+      }
+    ],
+    "vn_trap": "Tránh nhầm với 整理 (zhěnglǐ = dọn dẹp, chỉnh lý đồ vật/tài liệu); 安排 dùng cho công việc, lịch trình, nhân sự.",
+    "confusable_ids": [
+      "v_zhengli_01"
+    ],
+    "register": "neutral",
+    "confusing_pairs": [
+      {
+        "target_id": "v_zhengli_01",
+        "target_word": "整理",
+        "distinction_note": "安排 là chủ động bố trí người, việc, lịch. 整理 là chỉnh lý tài liệu/đồ đạc."
+      }
+    ],
+    "contrast_vi": "安排 là chủ động bố trí người, việc, lịch. 整理 là chỉnh lý tài liệu/đồ đạc.",
+    "polyphone_vi": null,
+    "han_viet_trap": "Âm Hán Việt “an bài” không mang nghĩa số phận sắp đặt thụ động trong nghĩa thường dùng hiện nay của 安排.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": []
+  },
+  "v_anshi_01": {
+    "collocations": [
+      {
+        "zh": "按时完成",
+        "pinyin": "ànshí wánchéng",
+        "vi": "hoàn thành đúng hạn"
+      },
+      {
+        "zh": "按时到达",
+        "pinyin": "ànshí dàodá",
+        "vi": "đến đúng giờ"
+      }
+    ],
+    "vn_trap": "Khác 及时: đúng hạn, không nhất thiết là xử lý kịp thời khi có vấn đề.",
+    "confusable_ids": [
+      "v_jishi_01"
+    ],
+    "register": "neutral",
+    "confusing_pairs": [
+      {
+        "target_id": "v_jishi_01",
+        "target_word": "及时",
+        "distinction_note": "按时 đúng thời điểm đã định; 及时 kịp lúc trước khi vấn đề nghiêm trọng."
+      }
+    ],
+    "contrast_vi": "按时 đúng thời điểm đã định; 及时 kịp lúc trước khi vấn đề nghiêm trọng.",
+    "polyphone_vi": null,
+    "han_viet_trap": null,
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": []
+  },
+  "v_anzhao_01": {
+    "collocations": [
+      {
+        "zh": "按照规定",
+        "pinyin": "ànzhào guīdìng",
+        "vi": "theo quy định"
+      },
+      {
+        "zh": "按照要求",
+        "pinyin": "ànzhào yāoqiú",
+        "vi": "theo yêu cầu"
+      }
+    ],
+    "vn_trap": "Đứng trước căn cứ, không dùng như động từ làm theo đứng độc lập.",
+    "confusable_ids": [
+      "v_hsk25_0645"
+    ],
+    "register": "neutral",
+    "confusing_pairs": [
+      {
+        "target_id": "v_hsk25_0645",
+        "target_word": "根据",
+        "distinction_note": "按照 nói làm theo quy định/cách thức; 根据 nói dựa trên căn cứ, dữ liệu để quyết định."
+      }
+    ],
+    "contrast_vi": "按照 nói làm theo quy định/cách thức; 根据 nói dựa trên căn cứ, dữ liệu để quyết định.",
+    "polyphone_vi": null,
+    "han_viet_trap": null,
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": []
+  },
+  "v_biaozhun_01": {
+    "collocations": [
+      {
+        "zh": "质量标准",
+        "pinyin": "zhìliàng biāozhǔn",
+        "vi": "tiêu chuẩn chất lượng"
+      },
+      {
+        "zh": "达到标准",
+        "pinyin": "dádào biāozhǔn",
+        "vi": "đạt tiêu chuẩn"
+      }
+    ],
+    "vn_trap": "标准 là tiêu chí, không phải hành động kiểm tra.",
+    "confusable_ids": [
+      "v_guiding_01"
+    ],
+    "register": "neutral",
+    "confusing_pairs": [
+      {
+        "target_id": "v_guiding_01",
+        "target_word": "规定",
+        "distinction_note": "标准 là mức/tiêu chí cần đạt; 规定 là quy định phải tuân thủ."
+      }
+    ],
+    "contrast_vi": "标准 là mức/tiêu chí cần đạt; 规定 là quy định phải tuân thủ.",
+    "polyphone_vi": null,
+    "han_viet_trap": null,
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": []
+  },
+  "v_fuze_01": {
+    "collocations": [
+      {
+        "zh": "负责检查",
+        "pinyin": "fùzé jiǎnchá",
+        "vi": "phụ trách kiểm tra"
+      },
+      {
+        "zh": "对工作负责",
+        "pinyin": "duì gōngzuò fùzé",
+        "vi": "chịu trách nhiệm với công việc"
+      }
+    ],
+    "vn_trap": "Không dịch ngược mọi trường hợp 'có trách nhiệm' thành 负责 + người; dùng 对…负责 khi nói chịu trách nhiệm đối với.",
+    "confusable_ids": [
+      "v_hsk25_1920"
+    ],
+    "register": "neutral",
+    "confusing_pairs": [
+      {
+        "target_id": "v_hsk25_1920",
+        "target_word": "责任",
+        "distinction_note": "负责 là động từ/tính từ: phụ trách, có trách nhiệm; 责任 là danh từ chỉ trách nhiệm."
+      }
+    ],
+    "contrast_vi": "负责 là động từ/tính từ: phụ trách, có trách nhiệm; 责任 là danh từ chỉ trách nhiệm.",
+    "polyphone_vi": null,
+    "han_viet_trap": null,
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": []
+  },
+  "v_gongtong_01": {
+    "collocations": [
+      {
+        "zh": "共同努力",
+        "pinyin": "gòngtóng nǔlì",
+        "vi": "cùng nỗ lực"
+      },
+      {
+        "zh": "共同目标",
+        "pinyin": "gòngtóng mùbiāo",
+        "vi": "mục tiêu chung"
+      }
+    ],
+    "vn_trap": "Hán Việt cộng đồng không đồng nghĩa danh từ 'cộng đồng' tiếng Việt; thường nói 社区 hoặc 群体.",
+    "confusable_ids": [
+      "v_hsk25_0473"
+    ],
+    "register": "neutral",
+    "confusing_pairs": [
+      {
+        "target_id": "v_hsk25_0473",
+        "target_word": "一起",
+        "distinction_note": "共同 nhấn lợi ích/nhiệm vụ chung; 一起 nhấn cùng làm/cùng ở một chỗ."
+      }
+    ],
+    "contrast_vi": "共同 nhấn lợi ích/nhiệm vụ chung; 一起 nhấn cùng làm/cùng ở một chỗ.",
+    "polyphone_vi": null,
+    "han_viet_trap": "“Cộng đồng” tiếng Việt là nhóm người, tiếng Trung 共同 không dùng làm danh từ chỉ cộng đồng.",
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": []
+  },
+  "v_guiding_01": {
+    "collocations": [
+      {
+        "zh": "公司规定",
+        "pinyin": "gōngsī guīdìng",
+        "vi": "quy định công ty"
+      },
+      {
+        "zh": "遵守规定",
+        "pinyin": "zūnshǒu guīdìng",
+        "vi": "tuân thủ quy định"
+      }
+    ],
+    "vn_trap": "遵守规定 là tuân thủ quy định, không phải 遵守规则 trong mọi trường hợp (cả hai có phạm vi dùng khác nhau).",
+    "confusable_ids": [],
+    "register": "neutral",
+    "confusing_pairs": [
+      {
+        "target_id": null,
+        "target_word": "规则",
+        "distinction_note": "规定 là yêu cầu do tổ chức/người có thẩm quyền đặt ra; 规则 là hệ quy tắc cho hoạt động hoặc trò chơi."
+      }
+    ],
+    "contrast_vi": "规定 là yêu cầu do tổ chức/người có thẩm quyền đặt ra; 规则 là hệ quy tắc cho hoạt động hoặc trò chơi.",
+    "polyphone_vi": null,
+    "han_viet_trap": null,
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": []
+  },
+  "v_hege_01": {
+    "collocations": [
+      {
+        "zh": "产品合格",
+        "pinyin": "chǎnpǐn hégé",
+        "vi": "sản phẩm đạt chuẩn"
+      },
+      {
+        "zh": "考试合格",
+        "pinyin": "kǎoshì hégé",
+        "vi": "thi đạt yêu cầu"
+      }
+    ],
+    "vn_trap": "Không nhầm 合适 (phù hợp) với 合格 (đạt tiêu chí).",
+    "confusable_ids": [
+      "v_hsk25_0668"
+    ],
+    "register": "neutral",
+    "confusing_pairs": [
+      {
+        "target_id": "v_hsk25_0668",
+        "target_word": "合适",
+        "distinction_note": "合格 là qua tiêu chí kiểm tra; 合适 là thích hợp, vừa vặn với nhu cầu."
+      }
+    ],
+    "contrast_vi": "合格 là qua tiêu chí kiểm tra; 合适 là thích hợp, vừa vặn với nhu cầu.",
+    "polyphone_vi": null,
+    "han_viet_trap": null,
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": []
+  },
+  "v_jishi_01": {
+    "collocations": [
+      {
+        "zh": "及时处理",
+        "pinyin": "jíshí chǔlǐ",
+        "vi": "xử lý kịp thời"
+      },
+      {
+        "zh": "及时通知",
+        "pinyin": "jíshí tōngzhī",
+        "vi": "thông báo kịp thời"
+      }
+    ],
+    "vn_trap": "Khác 按时: phản ứng đúng lúc trước khi quá muộn.",
+    "confusable_ids": [
+      "v_anshi_01"
+    ],
+    "register": "neutral",
+    "confusing_pairs": [
+      {
+        "target_id": "v_anshi_01",
+        "target_word": "按时",
+        "distinction_note": "及时 phản ứng đủ sớm; 按时 theo đúng giờ/đúng hạn đã định."
+      }
+    ],
+    "contrast_vi": "及时 phản ứng đủ sớm; 按时 theo đúng giờ/đúng hạn đã định.",
+    "polyphone_vi": null,
+    "han_viet_trap": null,
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": []
+  },
+  "v_jihua_01": {
+    "collocations": [
+      {
+        "zh": "工作计划",
+        "pinyin": "gōngzuò jìhuà",
+        "vi": "kế hoạch làm việc"
+      },
+      {
+        "zh": "制定计划",
+        "pinyin": "zhìdìng jìhuà",
+        "vi": "lập kế hoạch"
+      }
+    ],
+    "vn_trap": "Khi là động từ có thể nói 计划做某事; không phải luôn cần 要.",
+    "confusable_ids": [
+      "v_hsk25_0572"
+    ],
+    "register": "neutral",
+    "confusing_pairs": [
+      {
+        "target_id": "v_hsk25_0572",
+        "target_word": "打算",
+        "distinction_note": "计划 nhấn phương án có tổ chức; 打算 là ý định, có thể chưa chi tiết."
+      }
+    ],
+    "contrast_vi": "计划 nhấn phương án có tổ chức; 打算 là ý định, có thể chưa chi tiết.",
+    "polyphone_vi": null,
+    "han_viet_trap": null,
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": []
+  },
+  "v_jixu_01": {
+    "collocations": [
+      {
+        "zh": "继续工作",
+        "pinyin": "jìxù gōngzuò",
+        "vi": "tiếp tục làm việc"
+      },
+      {
+        "zh": "继续学习",
+        "pinyin": "jìxù xuéxí",
+        "vi": "tiếp tục học"
+      }
+    ],
+    "vn_trap": "Đứng trước động từ/cụm động từ: 继续工作, không cần thêm 再 trong mọi câu.",
+    "confusable_ids": [],
+    "register": "neutral",
+    "confusing_pairs": [
+      {
+        "target_id": null,
+        "target_word": "连续",
+        "distinction_note": "继续 nhấn làm tiếp sau một mốc; 连续 nhấn chuỗi không gián đoạn."
+      }
+    ],
+    "contrast_vi": "继续 nhấn làm tiếp sau một mốc; 连续 nhấn chuỗi không gián đoạn.",
+    "polyphone_vi": null,
+    "han_viet_trap": null,
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": []
+  },
+  "v_jiaoliu_01": {
+    "collocations": [
+      {
+        "zh": "交流经验",
+        "pinyin": "jiāoliú jīngyàn",
+        "vi": "trao đổi kinh nghiệm"
+      },
+      {
+        "zh": "互相交流",
+        "pinyin": "hùxiāng jiāoliú",
+        "vi": "trao đổi với nhau"
+      }
+    ],
+    "vn_trap": "Không nhầm 交流 với 交换 (đổi vật, đổi vị trí hoặc trao đổi cụ thể).",
+    "confusable_ids": [],
+    "register": "neutral",
+    "confusing_pairs": [
+      {
+        "target_id": null,
+        "target_word": "交换",
+        "distinction_note": "交流 là giao lưu ý tưởng, kinh nghiệm; 交换 nhấn hai bên đổi vật hoặc thông tin cụ thể."
+      }
+    ],
+    "contrast_vi": "交流 là giao lưu ý tưởng, kinh nghiệm; 交换 nhấn hai bên đổi vật hoặc thông tin cụ thể.",
+    "polyphone_vi": null,
+    "han_viet_trap": null,
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": []
+  },
+  "v_qingkuang_01": {
+    "collocations": [
+      {
+        "zh": "了解情况",
+        "pinyin": "liǎojiě qíngkuàng",
+        "vi": "tìm hiểu tình hình"
+      },
+      {
+        "zh": "实际情况",
+        "pinyin": "shíjì qíngkuàng",
+        "vi": "tình hình thực tế"
+      }
+    ],
+    "vn_trap": "Không phải 情况 trong mọi trường hợp đều là tình huống bất ngờ.",
+    "confusable_ids": [],
+    "register": "neutral",
+    "confusing_pairs": [
+      {
+        "target_id": null,
+        "target_word": "状态",
+        "distinction_note": "情况 bao gồm hoàn cảnh, diễn biến sự việc; 状态 nhấn trạng thái hiện tại của người/vật."
+      }
+    ],
+    "contrast_vi": "情况 bao gồm hoàn cảnh, diễn biến sự việc; 状态 nhấn trạng thái hiện tại của người/vật.",
+    "polyphone_vi": null,
+    "han_viet_trap": null,
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": []
+  },
+  "v_renwu_01": {
+    "collocations": [
+      {
+        "zh": "完成任务",
+        "pinyin": "wánchéng rènwu",
+        "vi": "hoàn thành nhiệm vụ"
+      },
+      {
+        "zh": "接受任务",
+        "pinyin": "jiēshòu rènwu",
+        "vi": "nhận nhiệm vụ"
+      }
+    ],
+    "vn_trap": "Phân biệt 工作 (công việc nói chung) và 任务 (việc cụ thể được giao).",
+    "confusable_ids": [
+      "v_hsk25_0063"
+    ],
+    "register": "neutral",
+    "confusing_pairs": [
+      {
+        "target_id": "v_hsk25_0063",
+        "target_word": "工作",
+        "distinction_note": "任务 là nhiệm vụ cụ thể được giao; 工作 có thể là nghề nghiệp, hoạt động làm việc nói chung."
+      }
+    ],
+    "contrast_vi": "任务 là nhiệm vụ cụ thể được giao; 工作 có thể là nghề nghiệp, hoạt động làm việc nói chung.",
+    "polyphone_vi": null,
+    "han_viet_trap": null,
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": []
+  },
+  "v_zhengli_01": {
+    "collocations": [
+      {
+        "zh": "整理文件",
+        "pinyin": "zhěnglǐ wénjiàn",
+        "vi": "sắp xếp lại tài liệu"
+      },
+      {
+        "zh": "整理房间",
+        "pinyin": "zhěnglǐ fángjiān",
+        "vi": "dọn dẹp phòng"
+      }
+    ],
+    "vn_trap": "Dùng 整理 khi thu xếp đồ vật hoặc tài liệu cho gọn. Dùng 安排 khi bố trí lịch làm việc.",
+    "confusable_ids": [
+      "v_anpai_01"
+    ],
+    "register": "neutral",
+    "confusing_pairs": [
+      {
+        "target_id": "v_anpai_01",
+        "target_word": "安排",
+        "distinction_note": "整理 sắp xếp cho vật/tài liệu gọn gàng; 安排 bố trí công việc, người và lịch."
+      }
+    ],
+    "contrast_vi": "整理 sắp xếp cho vật/tài liệu gọn gàng; 安排 bố trí công việc, người và lịch.",
+    "polyphone_vi": null,
+    "han_viet_trap": null,
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": []
+  },
+  "v_zhiliang_01": {
+    "collocations": [
+      {
+        "zh": "产品质量",
+        "pinyin": "chǎnpǐn zhìliàng",
+        "vi": "chất lượng sản phẩm"
+      },
+      {
+        "zh": "提高质量",
+        "pinyin": "tígāo zhìliàng",
+        "vi": "nâng cao chất lượng"
+      }
+    ],
+    "vn_trap": "Không nhầm 数量 là số lượng.",
+    "confusable_ids": [
+      "v_hsk25_1692"
+    ],
+    "register": "neutral",
+    "confusing_pairs": [
+      {
+        "target_id": "v_hsk25_1692",
+        "target_word": "数量",
+        "distinction_note": "质量 là mức tốt/xấu; 数量 là bao nhiêu món, bao nhiêu đơn vị."
+      }
+    ],
+    "contrast_vi": "质量 là mức tốt/xấu; 数量 là bao nhiêu món, bao nhiêu đơn vị.",
+    "polyphone_vi": null,
+    "han_viet_trap": null,
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": []
+  }
+}

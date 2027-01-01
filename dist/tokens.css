@@ -1,0 +1,163 @@
+@font-face{font-family:"Noto Serif SC";src:url(fonts/zh-big.ttf) format("truetype");font-weight:200 900;font-display:swap}
+/* =========================================================
+   HANZI LAB — DESIGN TOKENS & v1.4.3 UI POLISH
+   Optimized for deep reading (390x844 & 1280x800, Light/Dark)
+   ========================================================= */
+
+:root {
+  /* 1. Surfaces & Borders (Light: Warm Paper) */
+  --bg-ground: #F8F7F4;
+  --bg-card: #FFFFFF;
+  --bg-subtle: #F2F0EA;
+  --border: #E4E1DA;
+
+  /* 2. Text Hierarchy */
+  --text-primary: #1B1F24;
+  --text-secondary: #5A626E;
+  --text-muted: #848C98;
+
+  /* 3. Primary Action */
+  --btn-primary-bg: #1E242B;
+  --btn-primary-text: #FFFFFF;
+
+  /* 4. Semantic Color 1 — Trọng tâm cần nhớ (Ink Indigo) */
+  --focus-text: #2C4A6E;
+  --focus-bg: #EFF4F9;
+  --focus-border: #C5D5E6;
+
+  /* 5. Semantic Color 2 — Lưu ý / Bẫy dịch (Warm Amber) */
+  --warn-text: #9A5B13;
+  --warn-bg: #FDF6EC;
+  --warn-border: #EAD1AE;
+
+  /* 6. Semantic Color 3 — Đúng / Sai (Sage Green & Terracotta Red) */
+  --ok-text: #1F6E4A;
+  --ok-bg: #EDF7F2;
+  --ok-border: #A7D7BE;
+
+  --err-text: #B43C3C;
+  --err-bg: #FDF1F1;
+  --err-border: #E7B8B8;
+
+  /* 7. Typography Scale (Hanzi / Pinyin / Vietnamese) */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-hanzi: 'Noto Serif SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', serif;
+
+  --size-hanzi-modal: 1.75rem;   /* 28px */
+  --size-hanzi-vocab: 1.25rem;   /* 20px */
+  --size-hanzi-read: 1.125rem;   /* 18px */
+  --lh-hanzi-read: 2.05;
+
+  --size-pinyin: 0.8125rem;      /* 13px */
+  --size-pinyin-sm: 0.6875rem;   /* 11px */
+
+  --size-vi-body: 0.9375rem;     /* 15px */
+  --size-vi-note: 0.8125rem;     /* 13px */
+
+  /* 8. Spacing & Radius */
+  --space-section: 20px;
+  --space-card: 16px;
+  --space-item: 10px;
+  --radius-card: 16px;
+  --radius-item: 12px;
+  --radius-btn: 10px;
+}
+
+html.dark,
+[data-theme="dark"] {
+  --bg-ground: #121417;
+  --bg-card: #1B1E23;
+  --bg-subtle: #23272E;
+  --border: #2D323B;
+
+  --text-primary: #E8EAED;
+  --text-secondary: #A1A8B3;
+  --text-muted: #767E8A;
+
+  --btn-primary-bg: #E8EAED;
+  --btn-primary-text: #121417;
+
+  --focus-text: #84B0E3;
+  --focus-bg: #1B2634;
+  --focus-border: #2E425B;
+
+  --warn-text: #E5A952;
+  --warn-bg: #292014;
+  --warn-border: #4D3A1F;
+
+  --ok-text: #5CC492;
+  --ok-bg: #13261D;
+  --ok-border: #254D3A;
+
+  --err-text: #E57373;
+  --err-bg: #2B1717;
+  --err-border: #542929;
+}
+
+/* =========================================================
+   SEMANTIC BLOCKS & STATES
+   ========================================================= */
+
+.box-focus {
+  background-color: var(--focus-bg);
+  border: 1px solid var(--focus-border);
+  border-radius: var(--radius-item);
+  padding: 14px;
+  color: var(--text-primary);
+}
+.box-focus__title {
+  color: var(--focus-text);
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.box-warn {
+  background-color: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  border-radius: var(--radius-item);
+  padding: 14px;
+  color: var(--text-primary);
+}
+.box-warn__title {
+  color: var(--warn-text);
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.state-correct {
+  background-color: var(--ok-bg);
+  border: 2px solid var(--ok-border);
+  border-radius: var(--radius-item);
+  color: var(--text-primary);
+}
+.state-correct__badge,
+.state-correct__feedback {
+  color: var(--ok-text);
+  font-weight: 600;
+}
+.state-correct__label {
+  background-color: var(--ok-text);
+  color: #FFFFFF;
+}
+
+.state-wrong {
+  background-color: var(--err-bg);
+  border: 1px solid var(--err-border);
+  border-radius: var(--radius-item);
+  color: var(--text-primary);
+}
+.state-wrong__badge,
+.state-wrong__feedback {
+  color: var(--err-text);
+  font-weight: 600;
+}
+.state-wrong__label {
+  background-color: var(--err-text);
+  color: #FFFFFF;
+}

@@ -1,0 +1,514 @@
+{
+  "shipment_008:1": {
+    "options_zh": [
+      "确定检查要求和交货时间。",
+      "先确定下午的交货时间，暂时不检查质量。",
+      "调查不合格的原因，再改变检查标准。"
+    ],
+    "options_vi": [
+      "Thống nhất yêu cầu kiểm tra và hạn giao hàng.",
+      "Chốt giờ giao chiều trước, tạm không kiểm tra chất lượng.",
+      "Điều tra lý do hàng không đạt rồi đổi tiêu chuẩn kiểm tra."
+    ]
+  },
+  "shipment_008:2": {
+    "options_zh": [
+      "把不合格的商品重新检查完",
+      "完成准备",
+      "向顾客确认送货地点"
+    ],
+    "options_vi": [
+      "Kiểm tra lại xong hàng không đạt",
+      "Chuẩn bị xong",
+      "Xác nhận địa điểm giao với khách"
+    ]
+  },
+  "train_008:1": {
+    "question_zh": "旅客最后如何选票，原因是什么？",
+    "question_vi": "Cuối cùng khách chọn vé thế nào, vì sao?",
+    "options_zh": [
+      "选择下午第二趟，因为换乘时间更长。",
+      "选择下午两点的第一趟，因为不用换乘。",
+      "选择下午两点的第一趟，因为来得及参加会议。"
+    ],
+    "options_vi": [
+      "Chọn chuyến thứ hai chiều vì thời gian chuyển tàu dài hơn.",
+      "Chọn chuyến đầu hai giờ chiều vì không cần chuyển tàu.",
+      "Chọn chuyến đầu hai giờ chiều vì đến kịp cuộc họp."
+    ]
+  },
+  "online_008:1": {
+    "options_zh": [
+      "收到的鞋子大小和网页说明不符合。",
+      "快递送来的时间太晚，影响了使用。",
+      "收到的鞋子颜色与网页说明不一致。"
+    ],
+    "options_vi": [
+      "Kích cỡ giày nhận được không đúng mô tả trên web.",
+      "Hàng giao đến quá muộn, ảnh hưởng đến sử dụng.",
+      "Màu giày nhận được không giống mô tả trên web."
+    ]
+  },
+  "online_008:2": {
+    "options_zh": [
+      "先收到新鞋，再寄回原来的鞋",
+      "把收到的鞋寄回来",
+      "先穿几天，确定不合适再换"
+    ],
+    "options_vi": [
+      "Nhận đôi mới trước rồi gửi trả đôi cũ",
+      "Gửi lại đôi giày đã nhận",
+      "Đi thử vài ngày, thấy không phù hợp mới đổi"
+    ]
+  },
+  "interview_008:1": {
+    "options_zh": [
+      "能用汉语交流，但还不能翻译文件。",
+      "能翻译简单的文件，但用汉语交流有困难。",
+      "能用汉语交流，也能翻译简单的文件。"
+    ],
+    "options_vi": [
+      "Giao tiếp tiếng Trung nhưng chưa dịch được tài liệu.",
+      "Dịch văn bản đơn giản nhưng giao tiếp tiếng Trung khó khăn.",
+      "Giao tiếp tiếng Trung và dịch tài liệu đơn giản."
+    ]
+  },
+  "exam_008:1": {
+    "options_zh": [
+      "先集中提高听力，再考虑语法。",
+      "整理常见错误，每天阅读并总结，坚持按计划学习。",
+      "主要背新词，暂时不用整理错误。"
+    ],
+    "options_vi": [
+      "Tập trung cải thiện nghe trước rồi mới tính ngữ pháp.",
+      "Tổng hợp lỗi, đọc và tóm tắt mỗi ngày, học theo kế hoạch.",
+      "Chủ yếu học thuộc từ mới, tạm chưa tổng hợp lỗi."
+    ]
+  },
+  "meal_008:1": {
+    "options_zh": [
+      "介绍美食、少放盐、点果汁并询问支付方式。",
+      "介绍美食、少放辣椒、点酸奶并询问支付方式。",
+      "介绍美食、少放盐、点汽水并要求立即结账。"
+    ],
+    "options_vi": [
+      "Giới thiệu món ngon, bớt muối, gọi nước ép và hỏi cách thanh toán.",
+      "Giới thiệu món ngon, bớt ớt, gọi sữa chua và hỏi cách thanh toán.",
+      "Giới thiệu món ngon, bớt muối, gọi nước có ga và yêu cầu trả tiền ngay."
+    ]
+  },
+  "environment_008:1": {
+    "options_zh": [
+      "在公园介绍环保知识，这次不安排打扫。",
+      "先在小区打扫道路，再到公园活动。",
+      "一起打扫公园，并提醒游客注意环保。"
+    ],
+    "options_vi": [
+      "Giới thiệu kiến thức môi trường trong công viên, lần này không dọn dẹp.",
+      "Dọn đường trong khu dân cư trước rồi sinh hoạt ở công viên.",
+      "Cùng dọn công viên và nhắc du khách bảo vệ môi trường."
+    ]
+  },
+  "budget_008:1": {
+    "options_zh": [
+      "先减少购物次数，暂时不整理其他费用。",
+      "整理每天的费用，讨论可以减少哪些费用。",
+      "购物时主要比较价格，只买最低价的商品。"
+    ],
+    "options_vi": [
+      "Giảm số lần mua sắm trước, tạm không tổng hợp khoản phí khác.",
+      "Tổng hợp chi phí hằng ngày, bàn khoản nào giảm được.",
+      "Chủ yếu so sánh giá, chỉ mua hàng giá thấp nhất."
+    ]
+  },
+  "budget_008:2": {
+    "options_zh": [
+      "商品的价格和质量",
+      "商品的价格和牌子",
+      "商品的质量和数量"
+    ],
+    "options_vi": [
+      "Giá và chất lượng hàng",
+      "Giá và nhãn hiệu hàng",
+      "Chất lượng và số lượng hàng"
+    ]
+  },
+  "weekend_008:2": {
+    "options_zh": [
+      "帽子和水",
+      "雨伞",
+      "手机"
+    ],
+    "options_vi": [
+      "Mũ và nước",
+      "Ô che mưa",
+      "Điện thoại"
+    ]
+  },
+  "deadline_008:2": {
+    "options_zh": [
+      "只在开会前报告最终进度",
+      "先自己处理问题，第二天再说明",
+      "及时说明情况，不要等到最后才报告"
+    ],
+    "options_vi": [
+      "Chỉ báo cáo tiến độ cuối trước họp",
+      "Tự xử lý trước, ngày sau mới báo",
+      "Báo tình hình kịp thời, không chờ đến cuối mới nói"
+    ]
+  },
+  "airport_010:1": {
+    "options_zh": [
+      "在安检口",
+      "在大厅",
+      "在出口外的服务台"
+    ],
+    "options_vi": [
+      "Tại cửa kiểm tra an ninh",
+      "Trong sảnh",
+      "Tại quầy hỗ trợ bên ngoài lối ra"
+    ]
+  },
+  "airport_010:2": {
+    "question_zh": "关于新的登机时间，哪项正确？",
+    "question_vi": "Điều nào đúng về giờ lên máy bay mới?",
+    "options_zh": [
+      "下午四点登机",
+      "下午两点登机",
+      "下午四点是起飞时间，不是登机时间"
+    ],
+    "options_vi": [
+      "Lên máy bay lúc bốn giờ chiều",
+      "Lên máy bay lúc hai giờ chiều",
+      "Bốn giờ chiều là giờ cất cánh, không phải lên máy bay"
+    ]
+  },
+  "sports_010:1": {
+    "options_zh": [
+      "不要害怕输",
+      "先练好动作再上场",
+      "先安排各个队员的位置"
+    ],
+    "options_vi": [
+      "Đừng sợ thua",
+      "Luyện động tác thật tốt trước khi ra sân",
+      "Sắp vị trí từng đội viên trước"
+    ]
+  },
+  "sports_010:2": {
+    "options_zh": [
+      "更关注个人表现，希望下次当队长",
+      "有了信心，也更喜欢运动",
+      "想先休息一段时间，再决定是否参赛"
+    ],
+    "options_vi": [
+      "Quan tâm phần thể hiện cá nhân hơn, muốn lần sau làm đội trưởng",
+      "Có tự tin và yêu vận động hơn",
+      "Muốn nghỉ một thời gian rồi mới quyết định thi tiếp"
+    ]
+  },
+  "cooking_010:2": {
+    "options_zh": [
+      "有点酸，也有点咸",
+      "有点苦，但是很香",
+      "有点酸，但很香、不咸"
+    ],
+    "options_vi": [
+      "Hơi chua, cũng hơi mặn",
+      "Hơi đắng nhưng rất thơm",
+      "Hơi chua nhưng thơm và không mặn"
+    ]
+  },
+  "theater_010:1": {
+    "options_zh": [
+      "京剧、话剧、演唱和作品参观",
+      "京剧、话剧、电影放映和作品参观",
+      "演员讲座、歌舞表演和画展"
+    ],
+    "options_vi": [
+      "Kinh kịch, kịch nói, ca hát và xem tác phẩm",
+      "Kinh kịch, kịch nói, chiếu phim và xem tác phẩm",
+      "Buổi nói chuyện diễn viên, ca múa và triển lãm tranh"
+    ]
+  },
+  "theater_010:2": {
+    "options_zh": [
+      "先在大厅交参观费用",
+      "可以免费参观",
+      "购买当天演出门票后才能参观"
+    ],
+    "options_vi": [
+      "Trả phí xem tại sảnh trước",
+      "Có thể tham quan miễn phí",
+      "Mua vé biểu diễn hôm đó rồi mới được xem"
+    ]
+  },
+  "traffic_010:1": {
+    "options_zh": [
+      "对面的站",
+      "原来的车站",
+      "前方下一个十字路口的车站"
+    ],
+    "options_vi": [
+      "Trạm đối diện",
+      "Trạm ban đầu",
+      "Trạm ở ngã tư kế tiếp phía trước"
+    ]
+  },
+  "traffic_010:2": {
+    "options_zh": [
+      "按原来的车速通过，离开路口再减速",
+      "降低车速，远离危险地方",
+      "先到原停车场等道路修好"
+    ],
+    "options_vi": [
+      "Đi qua với tốc độ cũ, rời giao lộ rồi giảm tốc",
+      "Giảm tốc, tránh nơi nguy hiểm",
+      "Vào bãi đỗ cũ đợi sửa xong đường"
+    ]
+  },
+  "childhood_010:1": {
+    "options_zh": [
+      "父母",
+      "祖父母",
+      "其他亲戚"
+    ],
+    "options_vi": [
+      "Bố mẹ",
+      "Ông bà nội",
+      "Những họ hàng khác"
+    ]
+  },
+  "childhood_010:2": {
+    "options_zh": [
+      "自己回老家看望爷爷奶奶",
+      "和亲戚去外地度假",
+      "和父母一起回老家"
+    ],
+    "options_vi": [
+      "Một mình về quê thăm ông bà",
+      "Đi nghỉ ở nơi khác cùng họ hàng",
+      "Cùng bố mẹ về quê"
+    ]
+  },
+  "coldweather_010:2": {
+    "options_zh": [
+      "早晨出行的人",
+      "老年人",
+      "所有外出的人"
+    ],
+    "options_vi": [
+      "Người đi lại buổi sáng",
+      "Người cao tuổi",
+      "Tất cả người ra ngoài"
+    ]
+  },
+  "officeit_010:1": {
+    "options_zh": [
+      "工作人员没有来上班",
+      "打印机坏了",
+      "打印机可以用，但文件还没准备好"
+    ],
+    "options_vi": [
+      "Nhân viên không đi làm",
+      "Máy in hỏng",
+      "Máy in dùng được nhưng tài liệu chưa chuẩn bị xong"
+    ]
+  },
+  "officeit_010:2": {
+    "options_zh": [
+      "等打印机修好后把纸质文件交给大家",
+      "请大家到办公室用电脑查看文件",
+      "先通过互联网发送"
+    ],
+    "options_vi": [
+      "Đợi sửa máy in rồi giao tài liệu giấy",
+      "Mời mọi người đến văn phòng dùng máy tính xem tài liệu",
+      "Gửi qua Internet trước"
+    ]
+  },
+  "vacation_010:2": {
+    "options_zh": [
+      "旅馆离下一站比较远，需要提前过去",
+      "开始下雨了",
+      "第二天要很早出门，想提前休息"
+    ],
+    "options_vi": [
+      "Nhà nghỉ cách điểm tiếp khá xa nên phải đi trước",
+      "Trời bắt đầu mưa",
+      "Ngày sau phải xuất phát rất sớm nên muốn nghỉ trước"
+    ]
+  },
+  "friend_010:1": {
+    "options_zh": [
+      "想解释误会、向朋友道歉",
+      "想解释自己的意见，但要求朋友先道歉",
+      "想告诉朋友自己暂时不愿意见面"
+    ],
+    "options_vi": [
+      "Muốn giải thích hiểu lầm và xin lỗi",
+      "Muốn giải thích ý kiến của mình nhưng yêu cầu bạn xin lỗi trước",
+      "Muốn báo với bạn tạm thời chưa muốn gặp"
+    ]
+  },
+  "friend_010:2": {
+    "options_zh": [
+      "认为朋友的意见完全错误",
+      "认为意见是对的，只是当时没听进去",
+      "只同意朋友意见中的一部分，其他仍不认同"
+    ],
+    "options_vi": [
+      "Nghĩ ý kiến bạn hoàn toàn sai",
+      "Nghĩ ý kiến đúng, chỉ là lúc ấy chưa lắng nghe",
+      "Chỉ đồng ý một phần, phần còn lại vẫn không tán thành"
+    ]
+  },
+  "family_010:2": {
+    "options_zh": [
+      "只愿意继续弹琴，没有主动邀请客人",
+      "和母亲商量下次去作者家",
+      "笑着邀请他们以后再来"
+    ],
+    "options_vi": [
+      "Chỉ muốn tiếp tục chơi đàn, không chủ động mời khách",
+      "Cùng mẹ bàn lần sau đến nhà tác giả",
+      "Cười và mời họ lần sau đến nữa"
+    ]
+  },
+  "fitness_010:1": {
+    "options_zh": [
+      "注意动作，别抬太重的东西",
+      "增加抬东西的重量，尽快提高力气",
+      "每次先测量体重，再安排训练动作"
+    ],
+    "options_vi": [
+      "Chú ý động tác, đừng nâng quá nặng",
+      "Tăng trọng lượng khi nâng để mau khỏe hơn",
+      "Mỗi lần đo cân nặng trước rồi sắp động tác tập"
+    ]
+  },
+  "fitness_010:2": {
+    "options_zh": [
+      "稍微休息一会儿，然后继续锻炼",
+      "选择休息，没有继续锻炼",
+      "把抬重物换成别的动作，继续练习"
+    ],
+    "options_vi": [
+      "Nghỉ một chút rồi tập tiếp",
+      "Chọn nghỉ, không tập tiếp",
+      "Đổi nâng vật nặng sang động tác khác và tập tiếp"
+    ]
+  },
+  "sale_010:2": {
+    "options_zh": [
+      "先把商品留在柜台，换好零钱再回来付款",
+      "只能使用银行卡，不能扫码",
+      "可以扫码支付"
+    ],
+    "options_vi": [
+      "Để hàng ở quầy, đổi tiền lẻ rồi quay lại thanh toán",
+      "Chỉ có thể dùng thẻ ngân hàng, không thể quét mã",
+      "Có thể quét mã thanh toán"
+    ]
+  },
+  "goals_010:2": {
+    "options_zh": [
+      "只要有耐心，实际行动不重要",
+      "耐心和实际行动",
+      "只要增加学习时间，不需要考虑其他办法"
+    ],
+    "options_vi": [
+      "Chỉ cần kiên nhẫn, hành động không quan trọng",
+      "Kiên nhẫn và hành động thực tế",
+      "Chỉ cần tăng thời gian học, không cần tính biện pháp khác"
+    ]
+  },
+  "market_010:1": {
+    "options_zh": [
+      "商品质量和管理",
+      "低价竞争和商品销售数量",
+      "扩大公司规模和增加收入"
+    ],
+    "options_vi": [
+      "Chất lượng hàng và quản lý",
+      "Cạnh tranh giá thấp và số lượng bán",
+      "Mở rộng công ty và tăng thu nhập"
+    ]
+  },
+  "market_010:2": {
+    "options_zh": [
+      "进一步降低商品价格",
+      "加强技术学习",
+      "先扩大公司规模，再考虑学习"
+    ],
+    "options_vi": [
+      "Tiếp tục giảm giá hàng",
+      "Tăng cường học kỹ thuật",
+      "Mở rộng quy mô công ty trước rồi mới học"
+    ]
+  },
+  "lostbag_010:1": {
+    "question_zh": "旅客主要要查找的是什么包？",
+    "question_vi": "Chiếc túi chính mà khách cần tìm là gì?",
+    "options_zh": [
+      "一个手提包",
+      "一个背包",
+      "一个行李箱"
+    ],
+    "options_vi": [
+      "Một túi xách tay",
+      "Một ba lô",
+      "Một va-li"
+    ],
+    "explanation_vi": "Khách nói trực tiếp bỏ quên ba lô trên ghế; kính và từ điển là đồ bên trong."
+  },
+  "lostbag_010:2": {
+    "options_zh": [
+      "找到以后及时联系旅客",
+      "找到后不再通知，直接寄到地址",
+      "请旅客每天打电话来查询"
+    ],
+    "options_vi": [
+      "Tìm được sẽ liên hệ khách kịp thời",
+      "Tìm được không cần báo, gửi thẳng đến địa chỉ",
+      "Yêu cầu khách gọi điện hỏi mỗi ngày"
+    ]
+  },
+  "repair_010:1": {
+    "options_zh": [
+      "昨天刮风以后",
+      "前天晚上刮风的时候",
+      "今天早上第一次开窗时"
+    ],
+    "options_vi": [
+      "Sau lúc gió thổi hôm qua",
+      "Khi gió thổi tối hôm kia",
+      "Khi mở cửa lần đầu sáng nay"
+    ]
+  },
+  "repair_010:2": {
+    "options_zh": [
+      "先换窗户，再告诉客人费用",
+      "先说明情况，得到同意再修",
+      "检查后直接修理，修好再说价钱"
+    ],
+    "options_vi": [
+      "Thay cửa trước rồi báo chi phí",
+      "Giải thích tình hình, được đồng ý mới sửa",
+      "Kiểm tra rồi sửa ngay, xong mới nói giá"
+    ]
+  },
+  "goals_010:1": {
+    "options_zh": [
+      "报考教育专业，将来从事教育工作",
+      "继续研究写作，成为作家",
+      "从事翻译工作"
+    ],
+    "options_vi": [
+      "Dự tuyển ngành giáo dục, sau này làm giáo dục",
+      "Tiếp tục nghiên cứu viết lách để làm nhà văn",
+      "Làm công việc phiên dịch"
+    ],
+    "explanation_vi": "Tác giả từng muốn làm nhà văn, nhưng sau này thích công việc giáo dục và muốn dự tuyển chuyên ngành giáo dục."
+  }
+}

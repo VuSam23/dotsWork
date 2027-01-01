@@ -1,0 +1,373 @@
+{
+  "schema": "hanzi-lab-D05-D02-overlap-audit-v1",
+  "snapshot_commit": "5283163772008c7a15f2aefe2051f9d85996c661",
+  "main_commit": "c7fa6e347d734b9cdacbf6e6a1535175bfe32e60",
+  "scope": "D02 full 657 source IDs only; includes HOLD, flag is provenance not duplication; does not replace pinned source batch fields",
+  "native_reviewed": false,
+  "rows": [
+    {
+      "pair_id": "D05-B01-001",
+      "hanzi_group": "及时;按时;提前",
+      "old_overlap": "none",
+      "updated_overlap": "none",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B01-002",
+      "hanzi_group": "适合;适应",
+      "old_overlap": "yes:D02-B02-029",
+      "updated_overlap": "yes:D02-B02-029",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B01-003",
+      "hanzi_group": "保证;保护",
+      "old_overlap": "none",
+      "updated_overlap": "none",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B01-004",
+      "hanzi_group": "办理;办事",
+      "old_overlap": "none",
+      "updated_overlap": "yes:D02-B12-036;yes:D02-B11-027",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B01-005",
+      "hanzi_group": "报考;报名",
+      "old_overlap": "none",
+      "updated_overlap": "none",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B01-006",
+      "hanzi_group": "表示;表现;表扬",
+      "old_overlap": "none",
+      "updated_overlap": "yes:D02-B12-031",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B01-007",
+      "hanzi_group": "出现;产生",
+      "old_overlap": "yes:D02-B01-028;yes:D02-B01-049",
+      "updated_overlap": "yes:D02-B01-028;yes:D02-B01-049",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B01-008",
+      "hanzi_group": "道歉;抱歉",
+      "old_overlap": "yes:D02-B02-014",
+      "updated_overlap": "yes:D02-B02-014",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B01-009",
+      "hanzi_group": "调查;查找;查看",
+      "old_overlap": "yes:D02-B04-020",
+      "updated_overlap": "yes:D02-B04-020",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B01-010",
+      "hanzi_group": "联系;交流",
+      "old_overlap": "none",
+      "updated_overlap": "none",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B01-011",
+      "hanzi_group": "对方;对面",
+      "old_overlap": "none",
+      "updated_overlap": "yes:D02-B10-012",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B01-012",
+      "hanzi_group": "购买;购物",
+      "old_overlap": "none",
+      "updated_overlap": "none",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B01-013",
+      "hanzi_group": "符合;合格",
+      "old_overlap": "none",
+      "updated_overlap": "none",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B01-014",
+      "hanzi_group": "感动;感人",
+      "old_overlap": "none",
+      "updated_overlap": "yes:D02-B10-018;yes:D02-B12-043",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B01-015",
+      "hanzi_group": "减轻;减少;降低",
+      "old_overlap": "none",
+      "updated_overlap": "yes:D02-B11-031;yes:D02-B11-028",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B01-016",
+      "hanzi_group": "经历;经验",
+      "old_overlap": "none",
+      "updated_overlap": "none",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B01-017",
+      "hanzi_group": "来得及;来不及",
+      "old_overlap": "none",
+      "updated_overlap": "yes:D02-B06-036",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B01-018",
+      "hanzi_group": "普遍;普通",
+      "old_overlap": "none",
+      "updated_overlap": "yes:D02-B12-032",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B01-019",
+      "hanzi_group": "申请;应聘",
+      "old_overlap": "none",
+      "updated_overlap": "yes:D02-B08-034",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B01-020",
+      "hanzi_group": "提供;提出;提到",
+      "old_overlap": "none",
+      "updated_overlap": "yes:D02-B08-014",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B01-021",
+      "hanzi_group": "质量;数量",
+      "old_overlap": "none",
+      "updated_overlap": "none",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B01-022",
+      "hanzi_group": "支持;支付",
+      "old_overlap": "none",
+      "updated_overlap": "none",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B01-023",
+      "hanzi_group": "证件;证明",
+      "old_overlap": "yes:D02-B01-041",
+      "updated_overlap": "yes:D02-B10-039;yes:D02-B01-041",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B01-024",
+      "hanzi_group": "亮;凉",
+      "old_overlap": "none",
+      "updated_overlap": "yes:D02-B08-023",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B01-025",
+      "hanzi_group": "赶;敢",
+      "old_overlap": "yes:D02-B03-002",
+      "updated_overlap": "yes:D02-B03-002",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B01-026",
+      "hanzi_group": "订;定",
+      "old_overlap": "yes:D02-B01-026",
+      "updated_overlap": "yes:D02-B05-030;yes:D02-B01-026",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-001",
+      "hanzi_group": "不必;不得不",
+      "old_overlap": "yes:D02-B03-009",
+      "updated_overlap": "yes:D02-B03-009",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-002",
+      "hanzi_group": "不管;尽管",
+      "old_overlap": "none",
+      "updated_overlap": "none",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-003",
+      "hanzi_group": "不过;否则",
+      "old_overlap": "none",
+      "updated_overlap": "none",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-004",
+      "hanzi_group": "不断;重新",
+      "old_overlap": "none",
+      "updated_overlap": "yes:D02-B08-021",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-005",
+      "hanzi_group": "方式;方面",
+      "old_overlap": "none",
+      "updated_overlap": "none",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-006",
+      "hanzi_group": "规定;标准",
+      "old_overlap": "yes:D02-B01-040",
+      "updated_overlap": "yes:D02-B01-040",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-007",
+      "hanzi_group": "负责;负责人",
+      "old_overlap": "none",
+      "updated_overlap": "none",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-008",
+      "hanzi_group": "结果;效果",
+      "old_overlap": "none",
+      "updated_overlap": "none",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-009",
+      "hanzi_group": "失败;失望",
+      "old_overlap": "yes:D02-B03-039;yes:D02-B03-011",
+      "updated_overlap": "yes:D02-B03-039;yes:D02-B03-011",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-010",
+      "hanzi_group": "接受;拒绝",
+      "old_overlap": "yes:D02-B01-014;yes:D02-B03-004",
+      "updated_overlap": "yes:D02-B01-014;yes:D02-B03-004",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-011",
+      "hanzi_group": "禁止;允许",
+      "old_overlap": "yes:D02-B03-012",
+      "updated_overlap": "yes:D02-B09-034;yes:D02-B03-012",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-012",
+      "hanzi_group": "继续;停止;暂停",
+      "old_overlap": "none",
+      "updated_overlap": "yes:D02-B10-030",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-013",
+      "hanzi_group": "顺利;顺序;顺便",
+      "old_overlap": "none",
+      "updated_overlap": "yes:D02-B06-021",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-014",
+      "hanzi_group": "随便;仔细",
+      "old_overlap": "none",
+      "updated_overlap": "yes:D02-B07-008",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-015",
+      "hanzi_group": "任务;责任",
+      "old_overlap": "none",
+      "updated_overlap": "yes:D02-B05-015",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-016",
+      "hanzi_group": "计划;建议",
+      "old_overlap": "none",
+      "updated_overlap": "none",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-017",
+      "hanzi_group": "增加;增长",
+      "old_overlap": "none",
+      "updated_overlap": "yes:D02-B06-049",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-018",
+      "hanzi_group": "目标;目的;目的地",
+      "old_overlap": "yes:D02-B01-033;yes:D02-B04-033",
+      "updated_overlap": "yes:D02-B01-033;yes:D02-B04-033;yes:D02-B11-019",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-019",
+      "hanzi_group": "目前;将来",
+      "old_overlap": "none",
+      "updated_overlap": "yes:D02-B05-035",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-020",
+      "hanzi_group": "观众;听众",
+      "old_overlap": "none",
+      "updated_overlap": "yes:D02-B05-019",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-021",
+      "hanzi_group": "回复;回忆",
+      "old_overlap": "none",
+      "updated_overlap": "yes:D02-B08-022",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-022",
+      "hanzi_group": "同样;同时",
+      "old_overlap": "none",
+      "updated_overlap": "none",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-023",
+      "hanzi_group": "收入;收费",
+      "old_overlap": "none",
+      "updated_overlap": "yes:D02-B11-035",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-024",
+      "hanzi_group": "流利;流行",
+      "old_overlap": "none",
+      "updated_overlap": "yes:D02-B08-042;yes:D02-B10-003",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-025",
+      "hanzi_group": "省;剩",
+      "old_overlap": "none",
+      "updated_overlap": "yes:D02-B08-005",
+      "native_reviewed": false
+    },
+    {
+      "pair_id": "D05-B02-026",
+      "hanzi_group": "气候;气温",
+      "old_overlap": "none",
+      "updated_overlap": "yes:D02-B13-044;yes:D02-B13-006",
+      "native_reviewed": false
+    }
+  ]
+}

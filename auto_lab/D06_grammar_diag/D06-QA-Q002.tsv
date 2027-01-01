@@ -1,0 +1,2 @@
+queue_id	ref_id	grammar_id	source_pattern	field	before	after	reference_zh	rationale_vi	native_reviewer	native_reviewed
+Q-002	D06-BURU-03	g_hsk4_2025_p394_01	A不如B（+形容词）	wrong_gloss_vi	Cách phối hợp 很 trong mẫu so sánh này không tự nhiên.	Cách dùng phó từ chỉ mức độ tuyệt đối ngay trước tính từ trong mẫu so sánh này không tự nhiên.	很	Chỉ diễn đạt bằng tiếng Việt: phó từ 很 chỉ mức độ tuyệt đối trong ngữ cảnh này; không khẳng định mọi phó từ mức độ đều bị cấm trong các mẫu so sánh. Giữ nguyên câu và phần giải thích gốc.		false

@@ -1,0 +1,270 @@
+{
+  "sct2": {
+    "type": "object",
+    "properties": {
+      "schema_version": {
+        "const": "0.9.0"
+      },
+      "compatibility": {
+        "const": "unverified_target_importer"
+      },
+      "native_reviewed": {
+        "const": false
+      },
+      "source_pack_id": {
+        "type": "string"
+      },
+      "vocab_master": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "id",
+            "hanzi",
+            "pinyin",
+            "meaning_vi",
+            "hanzi_ids"
+          ]
+        }
+      },
+      "hanzi_base": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "id",
+            "char"
+          ]
+        }
+      },
+      "grammar_master": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "id",
+            "pattern",
+            "tier2"
+          ]
+        }
+      },
+      "translation_exercises": {
+        "type": "array",
+        "minItems": 6,
+        "maxItems": 10,
+        "items": {
+          "type": "object",
+          "required": [
+            "id",
+            "prompt_vi",
+            "reference_zh",
+            "tokens",
+            "vocab_ids",
+            "grammar_ids",
+            "sct2_trap_hint"
+          ],
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "prompt_vi": {
+              "type": "string",
+              "minLength": 1
+            },
+            "reference_zh": {
+              "type": "string",
+              "minLength": 1
+            },
+            "tokens": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "t",
+                  "p",
+                  "v_id"
+                ],
+                "properties": {
+                  "t": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "p": {
+                    "type": "string"
+                  },
+                  "v_id": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                }
+              }
+            },
+            "vocab_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "grammar_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "sct2_trap_hint": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      },
+      "grammar_exercises": {
+        "type": "object"
+      }
+    },
+    "required": [
+      "schema_version",
+      "compatibility",
+      "native_reviewed",
+      "source_pack_id",
+      "vocab_master",
+      "hanzi_base",
+      "grammar_master",
+      "translation_exercises",
+      "grammar_exercises"
+    ]
+  },
+  "listening4": {
+    "type": "object",
+    "properties": {
+      "schema_version": {
+        "const": "0.9.0"
+      },
+      "compatibility": {
+        "const": "unverified_target_importer"
+      },
+      "native_reviewed": {
+        "const": false
+      },
+      "pack_id": {
+        "type": "string"
+      },
+      "topic": {
+        "type": "string"
+      },
+      "steps": {
+        "const": [
+          "blind_listening",
+          "show_hanzi",
+          "split_tokens",
+          "shadowing"
+        ]
+      },
+      "audio": {
+        "type": "object",
+        "required": [
+          "kind",
+          "native_audio",
+          "audio_ref",
+          "timestamps"
+        ],
+        "properties": {
+          "kind": {
+            "const": "tts"
+          },
+          "native_audio": {
+            "const": false
+          },
+          "audio_ref": {
+            "type": "null"
+          },
+          "timestamps": {
+            "type": "null"
+          }
+        }
+      },
+      "items": {
+        "type": "array",
+        "minItems": 6,
+        "maxItems": 10,
+        "items": {
+          "type": "object",
+          "required": [
+            "line_id",
+            "speaker",
+            "zh",
+            "vi",
+            "tokens",
+            "phonetic_notes",
+            "timestamps",
+            "audio_ref"
+          ],
+          "properties": {
+            "line_id": {
+              "type": "string"
+            },
+            "speaker": {
+              "type": "string"
+            },
+            "zh": {
+              "type": "string",
+              "minLength": 1
+            },
+            "vi": {
+              "type": "string",
+              "minLength": 1
+            },
+            "tokens": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "t",
+                  "p",
+                  "v_id"
+                ],
+                "properties": {
+                  "t": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "p": {
+                    "type": "string"
+                  },
+                  "v_id": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                }
+              }
+            },
+            "phonetic_notes": {
+              "type": "string"
+            },
+            "timestamps": {
+              "type": "null"
+            },
+            "audio_ref": {
+              "type": "null"
+            }
+          }
+        }
+      }
+    },
+    "required": [
+      "schema_version",
+      "compatibility",
+      "native_reviewed",
+      "pack_id",
+      "topic",
+      "steps",
+      "audio",
+      "items"
+    ]
+  },
+  "status": "provisional; target schemas unavailable; no attempted real import"
+}

@@ -1,0 +1,553 @@
+[
+  {
+    "item_id": "D02-B06-001",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Nhờ bạn giúp chuyển nhà",
+      "question_zh": "明天下班后能帮我搬家吗？",
+      "question_pinyin": "Míngtiān xiàbān hòu néng bāng wǒ bānjiā ma?",
+      "question_vi": "Mai tan làm bạn có thể giúp tôi chuyển nhà không?"
+    },
+    "reason": "Chuyển từ hẹn chơi thể thao sang nhờ giúp chuyển nhà. 有空 vẫn đọc kòng.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-002",
+    "status": "PASS",
+    "changes": {},
+    "reason": "再说 bổ sung lý do giá cao, phân biệt với nghĩa bàn sau. 不 đổi thanh trước 换.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-003",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Giúp trông bé khi bé buồn ngủ"
+    },
+    "reason": "Đổi tiêu đề cho đúng hành động bế bé khi buồn ngủ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-004",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Chờ tàu đến muộn",
+      "question_zh": "你怎么还在看手机？",
+      "question_pinyin": "Nǐ zěnme hái zài kàn shǒujī?",
+      "question_vi": "Sao bạn vẫn xem điện thoại thế?",
+      "model_zh": "我想查查火车究竟为什么晚点了。",
+      "model_pinyin": "Wǒ xiǎng chácha huǒchē jiūjìng wèishénme wǎndiǎn le.",
+      "model_vi": "Tôi muốn tra xem rốt cuộc vì sao tàu đến muộn."
+    },
+    "reason": "Tiêu đề nói túi, câu hỏi lại nói chìa khóa. Đổi sang tìm nguyên nhân trễ tàu, tránh lặp thất lạc của bài gốc. 查查 là động từ đơn lặp lại để nói xem thử. Âm thứ hai đọc nhẹ, cùng cách ghi như 看看 và 试试.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-005",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "你还记得我们一起上学的日子吗？",
+      "question_pinyin": "Nǐ hái jìde wǒmen yìqǐ shàngxué de rìzi ma?",
+      "question_vi": "Bạn còn nhớ những ngày chúng mình cùng đi học không?"
+    },
+    "reason": "Đổi sang kỷ niệm thời đi học để tách khỏi chuyến đi trong bài gốc.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-006",
+    "status": "PASS",
+    "changes": {},
+    "reason": "躺在沙发上 miêu tả tư thế và vị trí tại nhà. 一下 đọc yíxià.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-007",
+    "status": "PASS",
+    "changes": {},
+    "reason": "聚会 là động từ trong kế hoạch gặp bạn cũ, khác lời mời sinh nhật.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-008",
+    "status": "FIXED",
+    "changes": {
+      "question_vi": "Vừa rồi khuân đồ xong, bạn thấy khó chịu ở đâu?",
+      "model_zh": "我的腰有点痛。",
+      "model_pinyin": "Wǒ de yāo yǒudiǎn tòng.",
+      "model_vi": "Tôi hơi đau thắt lưng."
+    },
+    "reason": "Đổi chỗ đau để tránh lặp lại cánh tay trong bài. Sửa trật tự thời gian tiếng Việt.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-009",
+    "status": "PASS",
+    "changes": {},
+    "reason": "接着 nối bước thái rau sau khi rửa, 下一步 đọc xià yí bù.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-010",
+    "status": "PASS",
+    "changes": {},
+    "reason": "激动 diễn tả sự xúc động khi trúng tuyển, không dịch máy móc thành kích động.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-011",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hỏi đối tượng của đợt khám sức khỏe",
+      "usage_note_vi": "女性员工 là nhân viên nữ, cách gọi tương đối trang trọng trong thông báo."
+    },
+    "reason": "只面向女性员工 giữ giới hạn đối tượng. Rút gọn ghi chú để hợp lời thông báo.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-012",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Đến rạp sau giờ chiếu",
+      "question_zh": "你怎么没看懂这个故事？",
+      "question_pinyin": "Nǐ zěnme méi kàndǒng zhè ge gùshi?",
+      "question_vi": "Sao bạn lại không hiểu câu chuyện này?",
+      "model_zh": "我来晚了，错过了电影的开头。",
+      "model_pinyin": "Wǒ lái wǎn le, cuòguò le diànyǐng de kāitóu.",
+      "model_vi": "Tôi đến muộn nên bỏ lỡ phần đầu phim."
+    },
+    "reason": "Thay việc lỡ xe bằng bỏ lỡ phần đầu phim. 错过 khác 差点儿错过 ở bài gốc.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-013",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "爬山太累了，你能帮我拿一下包吗？",
+      "question_pinyin": "Páshān tài lèi le, nǐ néng bāng wǒ ná yíxià bāo ma?",
+      "question_vi": "Leo núi mệt quá, bạn cầm túi hộ tôi một lát được không?",
+      "new_context_vi": "Nhờ bạn mang túi khi leo núi"
+    },
+    "reason": "Bỏ chữ đích khỏi câu hỏi để nghe và phản xạ bằng động từ 背 bēi. Giữ biến điệu ở 一会儿.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-014",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hỏi cách uống nước dừa",
+      "question_zh": "你怎么喝椰子里的水？",
+      "question_pinyin": "Nǐ zěnme hē yēzi lǐ de shuǐ?",
+      "question_vi": "Bạn uống nước trong quả dừa bằng cách nào?",
+      "model_zh": "我用吸管把水吸出来。",
+      "model_pinyin": "Wǒ yòng xīguǎn bǎ shuǐ xī chūlai.",
+      "model_vi": "Tôi dùng ống hút để hút nước ra.",
+      "usage_note_vi": "吸 là hút. 吸管 là ống hút, còn 吸出来 là hút ra ngoài."
+    },
+    "reason": "Tập nghĩa hút chất lỏng thay vì lặp lại hít thở trên núi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-015",
+    "status": "PASS",
+    "changes": {},
+    "reason": "收货地址 trả lời cụ thể thông tin cần thiết khi giao hàng.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-016",
+    "status": "PASS",
+    "changes": {},
+    "reason": "收拾客厅 đúng ngữ cảnh đón khách. 拾 là âm nhẹ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-017",
+    "status": "PASS",
+    "changes": {},
+    "reason": "周围 chỉ phạm vi quanh nhà. Có nhiều siêu thị giải thích vì sao tiện.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-018",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Trò chuyện về nội dung phim",
+      "question_zh": "这部电影讲的是友情吗？",
+      "question_pinyin": "Zhè bù diànyǐng jiǎng de shì yǒuqíng ma?",
+      "question_vi": "Bộ phim này nói về tình bạn à?",
+      "model_zh": "不是，讲的是两个人的爱情故事。",
+      "model_pinyin": "Bú shì, jiǎng de shì liǎng ge rén de àiqíng gùshi.",
+      "model_vi": "Không, phim kể chuyện tình của hai người."
+    },
+    "reason": "Thay quan điểm tình cảm vốn lặp 互相理解 bằng cách xác định chủ đề phim.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-019",
+    "status": "FIXED",
+    "changes": {
+      "question_vi": "Nếu một người bạn có ý kiến khác bạn, bạn sẽ làm gì?"
+    },
+    "reason": "Nêu rõ một người bạn để khớp đại từ 他 trong câu trả lời.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-020",
+    "status": "PASS",
+    "changes": {},
+    "reason": "庆祝小李毕业 diễn đạt đúng mục đích tích cực của bữa ăn.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-021",
+    "status": "PASS",
+    "changes": {},
+    "reason": "顺便 gắn với việc ghé mua sữa trên đường về, giữ 一瓶 đọc yì píng.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-022",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "要是你的自行车坏了，你会怎么办？",
+      "question_pinyin": "Yàoshi nǐ de zìxíngchē huài le, nǐ huì zěnme bàn?",
+      "question_vi": "Nếu xe đạp của bạn bị hỏng, bạn sẽ làm gì?",
+      "new_context_vi": "Xử lý khi xe đạp hỏng"
+    },
+    "reason": "Đổi câu hỏi giả định về chủ xe để đại từ 我 nhất quán với người đưa xe đi sửa.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-023",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Giải thích lý do muốn đi dạo",
+      "question_zh": "你怎么突然想出去走走？",
+      "question_pinyin": "Nǐ zěnme tūrán xiǎng chūqu zǒuzou?",
+      "question_vi": "Sao bạn bỗng muốn ra ngoài đi dạo?",
+      "model_zh": "一个人在家太无聊了。",
+      "model_pinyin": "Yí ge rén zài jiā tài wúliáo le.",
+      "model_vi": "Ở nhà một mình chán quá."
+    },
+    "reason": "Đổi nhận xét phim sang cảm giác ở nhà, phân biệt người thấy chán với sự vật nhàm chán.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-024",
+    "status": "FIXED",
+    "changes": {
+      "question_pinyin": "Nǐ shì bu shì yǒuyì bǎ wǒ de zhǐ nòng shī le?",
+      "question_vi": "Bạn cố tình làm ướt giấy của tôi à?"
+    },
+    "reason": "不 trong câu hỏi chính phản 是不是 thường đọc nhẹ. Giữ bú shì ở câu trả lời phủ định.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-025",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "你为什么走路去上班，不开车？",
+      "question_pinyin": "Nǐ wèishénme zǒulù qù shàngbān, bù kāichē?",
+      "question_vi": "Sao bạn đi bộ đi làm mà không lái xe?",
+      "model_zh": "少开车对环境有好处。",
+      "model_pinyin": "Shǎo kāichē duì huánjìng yǒu hǎochù.",
+      "model_vi": "Hạn chế lái xe có lợi cho môi trường.",
+      "usage_note_vi": "对…有好处 là có lợi cho ai hoặc điều gì."
+    },
+    "reason": "Chuyển sang lợi ích của việc đi bộ đối với môi trường, tránh lặp 对身体有好处.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-026",
+    "status": "PASS",
+    "changes": {},
+    "reason": "Trật tự A 不如 B 方便 thể hiện đúng ghi tay kém tiện hơn ghi điện tử.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-027",
+    "status": "PASS",
+    "changes": {},
+    "reason": "空桶 là xô rỗng, phân biệt kōng trong câu này và kòng trong 有空.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-028",
+    "status": "PASS",
+    "changes": {},
+    "reason": "准时到 là lời cam kết đến đúng giờ giao ca. 放心 phù hợp với lời trấn an.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-029",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "演习中，你看到办公室冒烟，会怎么报告？",
+      "question_pinyin": "Yǎnxí zhōng, nǐ kàndào bàngōngshì màoyān, huì zěnme bàogào?",
+      "question_vi": "Trong buổi diễn tập, nếu thấy văn phòng bốc khói, bạn sẽ báo thế nào?",
+      "model_zh": "我会说：“办公室可能着火了！”",
+      "model_pinyin": "Wǒ huì shuō: “Bàngōngshì kěnéng zháohuǒ le!”",
+      "model_vi": "Tôi sẽ nói “Văn phòng có thể đang cháy!”"
+    },
+    "reason": "Thay kho bốc khói đã có bằng diễn tập ở văn phòng, giữ 可能 để không suy diễn từ khói thành cháy chắc chắn.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-030",
+    "status": "PASS",
+    "changes": {},
+    "reason": "教师 là giáo viên trường nghề, không đánh đồng mọi người hướng dẫn với giáo viên.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-031",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Chuẩn bị họp trực tuyến",
+      "question_zh": "大家怎么检查电脑有没有声音？",
+      "question_pinyin": "Dàjiā zěnme jiǎnchá diànnǎo yǒu méiyǒu shēngyīn?",
+      "question_vi": "Mọi người kiểm tra xem máy tính có tiếng hay không bằng cách nào?",
+      "model_zh": "可以先播放一段录音。",
+      "model_pinyin": "Kěyǐ xiān bōfàng yí duàn lùyīn.",
+      "model_vi": "Có thể phát thử một đoạn ghi âm trước.",
+      "usage_note_vi": "播放录音 là phát bản ghi âm. 录音 cũng có thể làm động từ với nghĩa ghi âm."
+    },
+    "reason": "Thay chiếu video thao tác bằng phát bản ghi âm, tránh lặp nguyên hoạt động bài gốc.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-032",
+    "status": "PASS",
+    "changes": {},
+    "reason": "出勤人数 cho biết số người có mặt, không nhầm với tổng biên chế.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-033",
+    "status": "PASS",
+    "changes": {},
+    "reason": "例如 đưa ra một ví dụ dán sai nhãn, phù hợp hỏi về lỗi đóng gói thường gặp.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-034",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hỏi tốc độ máy đóng gói",
+      "question_zh": "这台包装机现在运行得快吗？",
+      "question_pinyin": "Zhè tái bāozhuāngjī xiànzài yùnxíng de kuài ma?",
+      "question_vi": "Máy đóng gói này hiện chạy có nhanh không?",
+      "model_zh": "很快，它正在高速运转。",
+      "model_pinyin": "Hěn kuài, tā zhèngzài gāosù yùnzhuǎn.",
+      "model_vi": "Nhanh lắm, máy đang chạy ở tốc độ cao.",
+      "usage_note_vi": "高速运转 là vận hành với tốc độ cao. Trong 走高速, 高速 lại chỉ đường cao tốc."
+    },
+    "reason": "Đổi từ lộ trình sang tốc độ máy để chuyển nghĩa 高速 sang sản xuất.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-035",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "这根电线直径三毫米，那根两毫米，哪根更细？",
+      "question_pinyin": "Zhè gēn diànxiàn zhíjìng sān háomǐ, nà gēn liǎng háomǐ, nǎ gēn gèng xì?",
+      "question_vi": "Dây điện này có đường kính ba milimét, dây kia hai milimét. Dây nào mảnh hơn?",
+      "model_zh": "那根更细，这根比较粗。",
+      "model_pinyin": "Nà gēn gèng xì, zhè gēn bǐjiào cū.",
+      "model_vi": "Dây kia mảnh hơn, dây này to hơn."
+    },
+    "reason": "Tránh lộ chữ đích và đưa dữ kiện đủ để so sánh, không đòi nhìn vật mẫu ngoài màn hình.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-036",
+    "status": "PASS",
+    "changes": {},
+    "reason": "来得及 diễn đạt còn đủ thời gian để nộp kết quả, khác với đã hoàn thành.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-037",
+    "status": "PASS",
+    "changes": {},
+    "reason": "缺少一种材料 trả lời cụ thể nguyên nhân chậm sản xuất. 一种 đọc yì zhǒng.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-038",
+    "status": "PASS",
+    "changes": {},
+    "reason": "穿过小孔 gắn 细 với đường kính dây trong thao tác thực tế.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-039",
+    "status": "PASS",
+    "changes": {},
+    "reason": "大大减少 bổ nghĩa cho mức giảm thời gian tìm dụng cụ, tương ứng giảm đáng kể.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-040",
+    "status": "FIXED",
+    "changes": {
+      "model_zh": "有，那时候我周末在餐厅打工。",
+      "model_pinyin": "Yǒu, nà shíhou wǒ zhōumò zài cāntīng dǎgōng.",
+      "model_vi": "Có, hồi đó cuối tuần tôi làm thêm ở nhà hàng."
+    },
+    "reason": "Làm rõ kinh nghiệm thời sinh viên trong quá khứ ở câu đáp.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-041",
+    "status": "FIXED",
+    "changes": {
+      "model_zh": "有，成绩优秀的学生能拿到奖学金。",
+      "model_pinyin": "Yǒu, chéngjì yōuxiù de xuéshēng néng nádào jiǎngxuéjīn.",
+      "model_vi": "Có, học sinh có thành tích xuất sắc có thể nhận học bổng.",
+      "usage_note_vi": "拿到奖学金 là nhận được học bổng. 申请奖学金 mới chỉ là nộp đơn xin."
+    },
+    "reason": "Thay thủ tục xin học bổng bằng phần thưởng thực tế để khớp câu hỏi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-042",
+    "status": "PASS",
+    "changes": {},
+    "reason": "主要用于记录 nêu chính xác công dụng phần mềm theo lối giới thiệu.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-043",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "今年夏天学校放假后，你打算去哪儿玩？",
+      "question_pinyin": "Jīnnián xiàtiān xuéxiào fàngjià hòu, nǐ dǎsuàn qù nǎr wán?",
+      "question_vi": "Hè năm nay khi trường cho nghỉ, bạn định đi đâu chơi?"
+    },
+    "reason": "Bỏ 暑假 trong câu hỏi. Gợi đủ thời điểm để tự chọn từ ở đáp án.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-044",
+    "status": "PASS",
+    "changes": {},
+    "reason": "只有文字 loại trừ cả hình và tiếng, phù hợp với câu hỏi có hai thành phần.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-045",
+    "status": "FIXED",
+    "changes": {
+      "question_pinyin": "Zài bàomíng zhīqián nǐ zuì guānxīn nǎ xiàng fèiyòng?",
+      "model_vi": "Tôi quan tâm nhất đến học phí của một học kỳ."
+    },
+    "reason": "Dùng cách đọc đầy đủ fèiyòng trong câu hỏi và bổ sung giới từ ở bản dịch.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-046",
+    "status": "PASS",
+    "changes": {},
+    "reason": "还没完成功课 giải thích vì sao chưa ra chơi, bảo toàn phủ định.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-047",
+    "status": "FIXED",
+    "changes": {
+      "question_vi": "Điều quan trọng nhất bạn học được sau khi đọc bài này là gì?"
+    },
+    "reason": "Chuyển cách nói thu hoạch sang cách hỏi tự nhiên hơn trong tiếng Việt.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-048",
+    "status": "FIXED",
+    "changes": {
+      "model_vi": "Nhiều độc giả thấy câu chuyện trong sách rất thú vị."
+    },
+    "reason": "Bỏ đại từ sở hữu cứng nhắc, giữ rõ chủ thể nhận xét là độc giả.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-049",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Nhận xét số liệu bán hàng giả định",
+      "question_zh": "去年卖了三百件，今年卖了四百件，销量有什么变化？",
+      "question_pinyin": "Qùnián mài le sānbǎi jiàn, jīnnián mài le sìbǎi jiàn, xiāoliàng yǒu shénme biànhuà?",
+      "question_vi": "Năm ngoái bán được 300 sản phẩm, năm nay bán được 400. Lượng bán thay đổi thế nào?",
+      "model_zh": "今年的销量有所增长。",
+      "model_pinyin": "Jīnnián de xiāoliàng yǒusuǒ zēngzhǎng.",
+      "model_vi": "Lượng bán năm nay đã tăng lên."
+    },
+    "reason": "Không có bảng đi kèm nên đưa số liệu giả định vào câu hỏi để người học tự suy ra chiều tăng.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B06-050",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Nhận xét thái độ sau khi giải bài",
+      "question_zh": "小李做出了那道难题，表情怎么样？",
+      "question_pinyin": "Xiǎo Lǐ zuòchū le nà dào nántí, biǎoqíng zěnmeyàng?",
+      "question_vi": "Tiểu Lý giải được bài khó ấy, vẻ mặt cậu ấy thế nào?",
+      "model_zh": "他得意地笑了。",
+      "model_pinyin": "Tā déyì de xiào le.",
+      "model_vi": "Cậu ấy mỉm cười đắc ý."
+    },
+    "reason": "Thay nhận giải bằng giải được bài khó, diễn đạt thái độ đắc ý qua nét mặt.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  }
+]

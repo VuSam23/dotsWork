@@ -1,0 +1,100 @@
+1301 Các bạn học giúp đỡ lẫn nhau.
+1302 Trường có một buổi diễn kịch nói.
+1303 Tôi nghi ngờ lời anh ấy nói.
+1304 Ăn quá nhiều đường có hại cho cơ thể.
+1305 Mọi người cần coi trọng việc bảo vệ môi trường.
+1306 Chuyển sang tàu điện ngầm ở ga tiếp theo.
+1307 Hãy trả lời thư điện tử của tôi.
+1308 Tôi đã viết thư hồi âm cho anh ấy.
+1309 Anh ấy nhớ lại những chuyện thời thơ ấu.
+1310 Tôi là hội viên của cửa hàng này.
+1311 Bà nội đã tám mươi tuổi, vẫn sống rất khỏe mạnh.
+1312 Trường có nhiều hoạt động ngoại khóa.
+1313 Cô bé là một đứa trẻ hoạt bát.
+1314 Mùa đông rất lạnh, chúng ta phải nhóm lửa.
+1315 Cửa hàng vừa nhập hàng mới.
+1316 Anh ấy đã giành được giải nhất.
+1317 Tác phẩm của anh ấy đã đoạt giải.
+1318 Có thể thu thập rất nhiều thông tin trên mạng.
+1319 Đây là nội dung cơ bản mà tôi học.
+1320 Tiếng Trung của anh ấy nhìn chung rất tốt. || Câu gốc dùng 基本上 với 很好 hơi gượng; hiểu theo nghĩa nhìn chung.
+1321 Nền tảng tiếng Trung của anh ấy rất tốt.
+1322 Nghe tin này, anh ấy rất xúc động.
+1323 Anh ấy tích cực tham gia nhiều hoạt động khác nhau.
+1324 Việc học cần tích lũy dần dần.
+1325 Vấn đề đã được giải quyết kịp thời.
+1326 Dù trời mưa, tôi vẫn đi chạy bộ.
+1327 Anh ấy vừa thông minh vừa chăm chỉ.
+1328 Tôi đã gửi quà cho mẹ.
+1329 Chúng tôi dự định đi du lịch vào tháng sau.
+1330 Đã đến rồi thì cùng ăn cơm nhé.
+1331 Kỹ thuật sửa xe của anh ấy rất tốt.
+1332 Nghỉ một lát, rồi tiếp tục làm việc.
+1333 Phóng viên hỏi bác sĩ vài câu hỏi.
+1334 Hôm nay anh ấy phải tăng ca đến chín giờ.
+1335 Căn phòng này không có đồ đạc.
+1336 Hãy đẩy nhanh tiến độ công việc.
+1337 Nhà trường đã tăng cường quản lý an toàn.
+1338 Anh ấy đã gia nhập đội bóng của trường.
+1339 Thêm đường vào, sữa sẽ ngon hơn.
+1340 Đây là một gia đình hạnh phúc.
+1341 Quê tôi ở miền nam.
+1342 Trước trận đấu, mọi người cổ vũ lẫn nhau.
+1343 Có thể đỗ xe ở trạm xăng phía trước.
+1344 Phụ huynh thường tham gia các hoạt động của trường.
+1345 Trong hai chiếc cốc này có một chiếc là hàng giả.
+1346 Sản phẩm này có giá rất rẻ.
+1347 Trái cây ở đây có giá rất rẻ.
+1348 Vào ngày nghỉ, chúng tôi đi xem phim.
+1349 Mười trừ bốn còn sáu.
+1350 Vận động có thể giảm bớt căng thẳng.
+1351 Vận động nhiều có thể giảm nguy cơ mắc bệnh.
+1352 Anh ấy đến phòng tập thể dục ba lần mỗi tuần.
+1353 Khu dân cư này có phòng tập thể dục.
+1354 Tôi khuyên bạn đi ngủ sớm một chút.
+1355 Nước của con sông này rất sạch.
+1356 Anh ấy sắp đến Trung Quốc du học.
+1357 Sau này tôi muốn làm bác sĩ.
+1358 Tàu hỏa sắp khởi hành rồi.
+1359 Anh ấy giành giải trong cuộc thi.
+1360 Công ty đã thưởng cho anh ấy một khoản tiền.
+1361 Anh ấy nhận được học bổng của trường đại học.
+1362 Nhiệt độ không khí giảm nhiều.
+1363 Cần giảm thời gian sử dụng điện thoại.
+1364 Hàng hóa trong cửa hàng này đã giảm giá.
+1365 Máy bay đã hạ cánh an toàn.
+1366 Ngày mai nhiệt độ sẽ giảm.
+1367 Hãy nộp bài tập cho thầy cô.
+1368 Anh ấy hơi kiêu ngạo, không thích nghe góp ý.
+1369 Cảnh sát giao thông điều tiết giao thông ở giao lộ.
+1370 Chúng ta nên trao đổi với học sinh nhiều hơn.
+1371 Anh ấy sống ở vùng ngoại ô thành phố.
+1372 Giao thông ở đây rất thuận tiện.
+1373 Huấn luyện viên dạy chúng tôi bơi.
+1374 Cô ấy là giáo viên trung học.
+1375 Giáo sư này giảng bài rất thú vị.
+1376 Phương pháp giảng dạy của anh ấy rất tốt.
+1377 Bố mẹ rất coi trọng việc giáo dục con cái.
+1378 Loại trà này được gọi là trà xanh.
+1379 Con phố này rất sạch.
+1380 Anh ấy đã nhận công việc này.
+1381 Rửa tay trước, tiếp đó ăn cơm.
+1382 Kết quả cuộc thi khiến mọi người rất vui.
+1383 Vào dịp lễ, mọi người thích đi chơi xa.
+1384 Chúng ta cần tiết kiệm nước.
+1385 Ăn xong, chúng tôi sẽ thanh toán.
+1386 Thầy cô đã giải thích nghĩa của từ này.
+1387 Từ nay về sau tôi sẽ cố gắng hơn nữa.
+1388 Anh ấy hoàn thành chỉ trong một giờ.
+1389 Mặc dù rất mệt, anh ấy vẫn đến.
+1390 Đây chỉ mới là khởi đầu.
+1391 Anh ấy rất căng thẳng trước kỳ thi.
+1392 Hãy vào phòng học để lên lớp.
+1393 Trận đấu đang diễn ra.
+1394 Cấm nói chuyện trong thư viện.
+1395 Buổi biểu diễn này vô cùng đặc sắc.
+1396 Kinh tế của đất nước này phát triển rất nhanh.
+1397 Anh ấy rất thích xem kinh kịch.
+1398 Anh ấy đã trải qua nhiều công việc.
+1399 Thầy cô có nhiều kinh nghiệm giảng dạy.
+1400 Cảnh sát điều tiết giao thông ở giao lộ.

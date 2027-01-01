@@ -1,0 +1,65 @@
+ctx_x_factory_orders_011 96.1 16
+ctx_x_inspection_table_011 97.75 16
+ctx_x_heat_break_011 98.7 13
+ctx_x_machine_layout_011 99.0 16
+ctx_x_fire_notice_011 98.65 12
+ctx_x_salary_discussion_011 100.0 14
+ctx_x_training_day_011 98.97 15
+ctx_x_shift_clock_011 98.91 14
+ctx_x_doctor_visit_011 96.1 11
+ctx_x_clinic_help_011 97.7 11
+ctx_x_healthy_habits_011 95.96 15
+ctx_x_rented_flat_011 95.05 12
+ctx_x_kitchen_cooking_011 97.65 10
+ctx_x_market_trip_011 100.0 9
+ctx_x_online_shop_011 96.77 11
+ctx_x_commute_bus_011 97.62 7
+ctx_x_business_trip_011 97.94 12
+ctx_x_school_exams_011 97.59 10
+ctx_x_school_new_term_011 96.67 10
+ctx_x_language_club_011 98.88 10
+ctx_x_school_award_011 98.9 10
+ctx_x_football_fans_011 96.43 10
+ctx_x_table_tennis_011 97.56 7
+ctx_x_zoo_family_011 97.53 13
+ctx_x_dating_evening_011 97.78 8
+ctx_x_family_homecoming_011 99.06 11
+ctx_x_film_radio_011 99.0 8
+ctx_x_haircut_011 97.89 6
+ctx_x_legal_advice_011 96.74 13
+ctx_x_lost_wallet_011 95.96 4
+ctx_x_park_weather_011 98.02 11
+ctx_x_night_camping_011 96.51 11
+ctx_x_work_meeting_011 97.98 10
+ctx_x_water_clean_011 98.91 7
+ctx_x_skin_health_011 97.92 6
+ctx_x_online_course_011 96.7 6
+ctx_x_embassy_form_011 96.84 7
+ctx_x_museum_history_011 98.99 8
+ctx_x_late_evening_011 98.88 5
+ctx_x_careful_choices_011 98.0 5
+ctx_x_radio_episode_011 95.6 5
+ctx_x_factory_stock_011 100.0 6
+ctx_x_town_tour_011 98.96 9
+ctx_x_protect_team_011 100.0 3
+TOTAL 44 1000 MISSING []
+PASS append-only overlay: 77 486 154 1000 98.22 95.05
+PASS 77 old+new packs, 1944 line/stage renders; 88 5-choice questions, all correct & wrong routes, 77 drafts after switching and rehydration; unchanged in-memory FSRS, 0 logs. Source IDs and legacy content identical.
+PASS v1.0 regression: HSK4 cards, 94 grammar IDs, context packs, FSRS real review and export/import
+Passed 2000 entries + 1096 Hanzi + local review and restore
+PASS, all grammar and workplace items, 4 modes, 110 clips, 7 legacy checks, isolated progress
+PASS browser-style UMD + async classic boot, actual catalog+app initialization, old custom cap and due retained, record/save, simulated quota failure leaves prior persisted bytes intact with export warning
+PASS: all 22 actual card audio routes, both 重 contexts, 32 distinct tone labels, 13 integrated example corrections, fee note, source/IDs preserved, no real records.
+PASS grammar v1.1: 3 mother IDs; 15 micro units; 38 unique focused listening/production pairs; exact focus rotation both modes; correct 从 slots and 来得及 formula; old mother records preserved; self-grades independent and duplicate-protected; mother successful grade hook does not create extra FSRS logs; micro progress roundtrip
+PASS 30 authenticated-by-test days: 60 distinct introduced, both skills, no logs before grade. 30 view-only days: 60 distinct seen, zero records/logs. Timer 27:10 including 2:10 overrun; 1m paused excluded. All 33 drafts persisted; 46 probes {"correct":27,"incorrect":9,"review":3,"variant":7}, exact feedback and alternatives.
+PASS official UMD ts-fsrs 6.0.1/FSRS-7, retention=.90, 60 default, presets+custom, strict legacy+new backups, due preservation, actual compact logs, full imported revlog untouched, malformed rejected, both skills, cap+leech/release, exact due math
+FINAL distractor QA: 39 option sets refined, answer keys unchanged
+PASS 77 old+new packs, 1944 line/stage renders; 88 5-choice questions, all correct & wrong routes, 77 drafts after switching and rehydration; unchanged in-memory FSRS, 0 logs. Source IDs and legacy content identical.
+PASS v1.0 regression: HSK4 cards, 94 grammar IDs, context packs, FSRS real review and export/import
+Passed 2000 entries + 1096 Hanzi + local review and restore
+PASS, all grammar and workplace items, 4 modes, 110 clips, 7 legacy checks, isolated progress
+PASS browser-style UMD + async classic boot, actual catalog+app initialization, old custom cap and due retained, record/save, simulated quota failure leaves prior persisted bytes intact with export warning
+PASS: all 22 actual card audio routes, both 重 contexts, 32 distinct tone labels, 13 integrated example corrections, fee note, source/IDs preserved, no real records.
+PASS grammar v1.1: 3 mother IDs; 15 micro units; 38 unique focused listening/production pairs; exact focus rotation both modes; correct 从 slots and 来得及 formula; old mother records preserved; self-grades independent and duplicate-protected; mother successful grade hook does not create extra FSRS logs; micro progress roundtrip
+PASS 30 authenticated-by-test days: 60 distinct introduced, both skills, no logs before grade. 30 view-only days: 60 distinct seen, zero records/logs. Timer 27:10 including 2:10 overrun; 1m paused excluded. All 33 drafts persisted; 46 probes {"correct":27,"incorrect":9,"review":3,"variant":7}, exact feedback and alternatives.
+PASS official UMD ts-fsrs 6.0.1/FSRS-7, retention=.90, 60 default, presets+custom, strict legacy+new backups, due preservation, actual compact logs, full imported revlog untouched, malformed rejected, both skills, cap+leech/release, exact due math

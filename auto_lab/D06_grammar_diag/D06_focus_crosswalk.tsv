@@ -1,0 +1,95 @@
+grammar_id	hsk30_level	source_pattern	d03_lookup_ids	official_detail	context_target_count	focus_gap	D06_group	D06_relation	native_reviewer	native_reviewed
+g_jishi_ye_01	4	即使……也……	333	让步复句	1	false		not_in_D06		false
+g_hsk4_2025_p392_01	4	敢	245	能愿动词	0	true		not_in_D06		false
+g_hsk4_2025_p392_02	4	各、各位、各种、任何、此	246	指示代词	3	false		not_in_D06		false
+g_hsk4_2025_p392_03	4	打、袋、棵、台、幅	247	名量词	0	true		not_in_D06		false
+g_hsk4_2025_p392_04	4	脸、手、盒、屋子、桌子	248	名量词	0	true		not_in_D06		false
+g_hsk4_2025_p392_05	4	场、顿、趟	249	动量词	0	true		not_in_D06		false
+g_hsk4_2025_p392_06	4	十分、更加、稍、稍微、尤其、多么	250	程度副词	3	false		not_in_D06		false
+g_hsk4_2025_p392_07	4	共、全、光、仅、仅仅、至少	251	范围副词	3	false		not_in_D06		false
+g_hsk4_2025_p392_08	4	按时、从来、赶紧、赶快、已、忽然、将、将要、从、本来	252	时间副词	0	true		not_in_D06		false
+g_hsk4_2025_p392_09	4	重新、往往、偶尔、再次、老	253	频率副词	1	false		not_in_D06		false
+g_hsk4_2025_p392_10	4	故意、互相、相互	254	方式副词	0	true		not_in_D06		false
+g_hsk4_2025_p392_11	4	却	255	关联副词	0	true		not_in_D06		false
+g_hsk4_2025_p392_12	4	也许、恐怕	256	情态副词	1	false		not_in_D06		false
+g_hsk4_2025_p392_13	4	才、就、并、还、竟然、究竟、正好、到底、难道、千万、确实、只好、差（一）点儿	257	语气副词	5	false		not_in_D06		false
+g_hsk4_2025_p392_14	4	自、当、由、随着、等	258	引出时间、处所	1	false		not_in_D06		false
+g_hsk4_2025_p392_15	4	将、由、叫、让	259	引出施事、受事	1	false		not_in_D06		false
+g_hsk4_2025_p392_16	4	由于	260	引出原因	1	false		not_in_D06		false
+g_hsk4_2025_p392_17	4	对于、与	261	引出对象	2	false		not_in_D06		false
+g_hsk4_2025_p392_18	4	作为、按、按照	262	引出凭借、依据	1	false		not_in_D06		false
+g_hsk4_2025_p392_19	4	并、而、与	263	连接词或词组	0	true		not_in_D06		false
+g_hsk4_2025_p392_20	4	此外、而、既然、甚至、不过、并且、不光、不仅、另外、要是、因此、由于、加上	264;265	连接分句或句子;连接分句或句子	1	false		not_in_D06		false
+g_hsk4_2025_p392_21	4	等、者、之、就是	266	其他助词	2	false		not_in_D06		false
+g_hsk4_2025_p392_22	4	啊、嗯	267		1	false		not_in_D06		false
+g_hsk4_2025_p392_23	4	数词 + 形容词 + 量词	268		0	true		not_in_D06		false
+g_hsk4_2025_p392_24	4	一A一B	269	四字格	0	true		not_in_D06		false
+g_hsk4_2025_p392_25	4	无A无B	270	四字格	0	true		not_in_D06		false
+g_hsk4_2025_p392_26	4	有A有B	271	四字格	0	true		not_in_D06		false
+g_hsk4_2025_p392_27	4	来得及/来不及	272	其他	1	false		not_in_D06		false
+g_hsk4_2025_p392_28	4	有的是	273	其他	0	true		not_in_D06		false
+g_hsk4_2025_p392_29	4	说不定	274	其他	0	true		not_in_D06		false
+g_hsk4_2025_p392_30	4	不怎么	275	其他	0	true		not_in_D06		false
+g_hsk4_2025_p392_31	4	就是说/这就是说	276	其他	0	true		not_in_D06		false
+g_hsk4_2025_p393_01	4	一 + 量词 + 比 + 一 + 量词	277		0	true		not_in_D06		false
+g_hsk4_2025_p393_02	4	在……方面	278		1	false		not_in_D06		false
+g_hsk4_2025_p393_03	4	够……的	279		0	true		not_in_D06		false
+g_hsk4_2025_p393_04	4	拿……来说	280		0	true		not_in_D06		false
+g_hsk4_2025_p393_05	4	再也不/没……	281		0	true		not_in_D06		false
+g_hsk4_2025_p393_06	4	怎么都/也 + 不/没……	282		0	true		not_in_D06		false
+g_hsk4_2025_p393_07	4	为了……而……	283		0	true		not_in_D06		false
+g_hsk4_2025_p393_08	4	动词 + 一X是一X	284		0	true		not_in_D06		false
+g_hsk4_2025_p393_09	4	（没）有什么（好）X的	285		0	true		not_in_D06		false
+g_hsk4_2025_p393_10	4	X是X，Y是Y	286		0	true		not_in_D06		false
+g_hsk4_2025_p393_11	4	X也得X，不X也得X	287		0	true		not_in_D06		false
+g_hsk4_2025_p393_12	4	X就是了	288		0	true		not_in_D06		false
+g_hsk4_2025_p393_13	4	还X呢	289		0	true		not_in_D06		false
+g_hsk4_2025_p393_14	4	你X你的吧	290		0	true		not_in_D06		false
+g_hsk4_2025_p393_15	4	让/叫你X你就X	291		0	true		not_in_D06		false
+g_hsk4_2025_p393_16	4	说什么/怎么（着）也得X	292		0	true		not_in_D06		false
+g_hsk4_2025_p393_17	4	X就X（点儿）吧	293		0	true		not_in_D06		false
+g_hsk4_2025_p393_18	4	X是X	294		0	true		not_in_D06		false
+g_hsk4_2025_p393_19	4	形容词/心理动词 + 死了/厉害	295	程度补语2	1	false		not_in_D06		false
+g_hsk4_2025_p393_20	4	动词 + 得/不 + 了	296	可能补语2	1	false		not_in_D06		false
+g_hsk4_2025_p393_21	4	难道……吗？	297	反问句2	1	false		not_in_D06		false
+g_hsk4_2025_p393_22	4	由疑问代词构成的反问句	298	反问句2	0	true		not_in_D06		false
+g_hsk4_2025_p393_23	4	把 + O + V（+一/了）+ V	299	“把”字句2	0	true	BA	direct_HSK4_proposal		false
+g_hsk4_2025_p393_24	4	把 + O + V + 了	300	“把”字句2	0	true	BA	direct_HSK4_proposal		false
+g_hsk4_2025_p393_25	4	把 + O + V + 动量/时量补语	301	“把”字句2	0	true	BA	direct_HSK4_proposal		false
+g_hsk4_2025_p393_26	4	把 + O + 状语 + V	302	“把”字句2	0	true	BA	direct_HSK4_proposal		false
+g_hsk4_2025_p393_27	4	叫/让 + 宾语 + V	303	被动句2	0	true	BEI	bridge_passive_rang_literal_bei		false
+g_hsk4_2025_p393_28	4	表扬/批评 + 人 + V + O	304	兼语句2	0	true	JIANYU	direct_HSK4_proposal		false
+g_hsk4_2025_p393_29	4	收/选 + 人 + 做/当/为 + 身份	305	兼语句2	0	true	JIANYU	direct_HSK4_proposal		false
+g_hsk4_2025_p393_30	4	使/让 + 人称代词 + VP	306	兼语句2	0	true	JIANYU	direct_HSK4_proposal		false
+g_hsk4_2025_p394_01	4	A不如B（+形容词）	307	比较句3	1	false	BURU	direct_HSK4_proposal		false
+g_hsk4_2025_p394_02	4	跟……相比	308	比较句3	2	false		not_in_D06		false
+g_hsk4_2025_p394_03	4	双重否定	309	双重否定句	0	true	DOUBLE_NEG	direct_HSK4_proposal		false
+g_hsk4_2025_p394_04	4	不是……，而是……	310	并列复句	2	false		not_in_D06		false
+g_hsk4_2025_p394_05	4	既……，又/也……	311	并列复句	3	false		not_in_D06		false
+g_hsk4_2025_p394_06	4	一方面……，另一方面……	312	并列复句	2	false		not_in_D06		false
+g_hsk4_2025_p394_07	4	首先……，其次……	313	承接复句	2	false		not_in_D06		false
+g_hsk4_2025_p394_08	4	首先……，然后……	314	承接复句	1	false		not_in_D06		false
+g_hsk4_2025_p394_09	4	……，于是……	315	承接复句	2	false		not_in_D06		false
+g_hsk4_2025_p394_10	4	……，甚至……	316	递进复句	1	false		not_in_D06		false
+g_hsk4_2025_p394_11	4	不仅/不光……，还/而且……	317	递进复句	4	false		not_in_D06		false
+g_hsk4_2025_p394_12	4	……，并且……	318	递进复句	0	true		not_in_D06		false
+g_hsk4_2025_p394_13	4	连……也/都……，……更……	319	递进复句	2	false		not_in_D06		false
+g_hsk4_2025_p394_14	4	不是……，就是……	320	选择复句	0	true		not_in_D06		false
+g_hsk4_2025_p394_15	4	尽管……，但是/可是……	321	转折复句	4	false		not_in_D06		false
+g_hsk4_2025_p394_16	4	……，然而……	322	转折复句	2	false		not_in_D06		false
+g_hsk4_2025_p394_17	4	……，不过……	323	转折复句	0	true		not_in_D06		false
+g_hsk4_2025_p394_18	4	X是X，就是/不过……	324	转折复句	2	false		not_in_D06		false
+g_hsk4_2025_p394_19	4	……，否则……	325	假设复句	2	false		not_in_D06		false
+g_hsk4_2025_p394_20	4	要是……，就……	326	假设复句	3	false		not_in_D06		false
+g_hsk4_2025_p394_21	4	要是……，（就）……，否则……	327	假设复句	0	true		not_in_D06		false
+g_hsk4_2025_p394_22	4	不管……，都/也……	328	条件复句	0	true		not_in_D06		false
+g_hsk4_2025_p394_23	4	无论……，都/也……	329	条件复句	2	false		not_in_D06		false
+g_hsk4_2025_p394_24	4	既然……，就……	330	因果复句	2	false		not_in_D06		false
+g_hsk4_2025_p394_25	4	（由于）……，因此……	331	因果复句	1	false		not_in_D06		false
+g_hsk4_2025_p394_26	4	……，好……	332	目的复句	0	true		not_in_D06		false
+g_hsk4_2025_p394_27	4	就是……，也……	334	让步复句	0	true		not_in_D06		false
+g_hsk4_2025_p394_28	4	无标记紧缩复句	335	紧缩复句	0	true		not_in_D06		false
+g_hsk4_2025_p394_29	4	不……也……	336	紧缩复句	0	true		not_in_D06		false
+g_hsk4_2025_p394_30	4	数词 + 来 + 量词	337		0	true		not_in_D06		false
+g_hsk4_2025_p394_31	4	大约、左右、前后	338		1	false		not_in_D06		false
+g_hsk4_2025_p394_32	4	小数、分数、百分数、倍数	339		1	false		not_in_D06		false

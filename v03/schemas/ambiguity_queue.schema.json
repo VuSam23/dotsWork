@@ -1,0 +1,215 @@
+{
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "source_id",
+      "homograph",
+      "pos",
+      "hanzi",
+      "hsk_number",
+      "pinyin",
+      "normalized_pinyin",
+      "reasons",
+      "hanzii",
+      "candidates",
+      "other_readings"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "source_id": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 2000
+      },
+      "homograph": {
+        "anyOf": [
+          {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 9000000000000
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "pos": {
+        "type": "string"
+      },
+      "hanzi": {
+        "type": "string",
+        "minLength": 1
+      },
+      "hsk_number": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 2000
+      },
+      "pinyin": {
+        "type": "string",
+        "minLength": 1
+      },
+      "normalized_pinyin": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "minItems": 1
+      },
+      "reasons": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "minItems": 1
+      },
+      "hanzii": {
+        "type": "string",
+        "minLength": 1
+      },
+      "candidates": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "pinyin",
+            "traditional",
+            "han_viet",
+            "en",
+            "vi",
+            "cc_line",
+            "cv_lines"
+          ],
+          "properties": {
+            "pinyin": {
+              "type": "string",
+              "minLength": 1
+            },
+            "traditional": {
+              "type": "string",
+              "minLength": 1
+            },
+            "han_viet": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "en": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 0
+            },
+            "vi": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 0
+            },
+            "cc_line": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9000000000000
+            },
+            "cv_lines": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 9000000000000
+              },
+              "minItems": 0
+            }
+          },
+          "additionalProperties": false
+        },
+        "minItems": 0
+      },
+      "other_readings": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "pinyin",
+            "traditional",
+            "han_viet",
+            "en",
+            "vi",
+            "cc_line",
+            "cv_lines"
+          ],
+          "properties": {
+            "pinyin": {
+              "type": "string",
+              "minLength": 1
+            },
+            "traditional": {
+              "type": "string",
+              "minLength": 1
+            },
+            "han_viet": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "en": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 0
+            },
+            "vi": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 0
+            },
+            "cc_line": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9000000000000
+            },
+            "cv_lines": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 9000000000000
+              },
+              "minItems": 0
+            }
+          },
+          "additionalProperties": false
+        },
+        "minItems": 0
+      }
+    },
+    "additionalProperties": false
+  },
+  "minItems": 0,
+  "title": "Chinese Learning OS v0.3 · ambiguity_queue",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

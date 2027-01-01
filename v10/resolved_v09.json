@@ -1,0 +1,22 @@
+[
+  {
+    "id": "v_hsk25_1363",
+    "notes": "Ví dụ cũ 要降低手机的使用时间 hơi gượng, nên ưu tiên 减少手机的使用时间 hoặc 降低手机使用频率; nghĩa từ đúng. Gắn cờ để sửa câu. Nghĩa gốc giữ nguyên; chưa được người bản ngữ duyệt."
+  },
+  {
+    "id": "v_hsk25_1771",
+    "tier2_source_flags": [
+      "Ví dụ nguồn minh họa cách đọc wèi không phải wéi của mục này",
+      " cần sửa ví dụ."
+    ],
+    "resolution": "Ví dụ thay thế được hiển thị, bản nguồn giữ nguyên."
+  },
+  {
+    "id": "v_hsk25_1951",
+    "tier2_source_flags": [
+      "Ví dụ nguồn 指着地图告诉路 diễn đạt thiếu tự nhiên",
+      " nên đổi thành 指着地图给我指路/告诉我怎么走."
+    ],
+    "resolution": "Ví dụ thay thế được hiển thị, bản nguồn giữ nguyên."
+  }
+]

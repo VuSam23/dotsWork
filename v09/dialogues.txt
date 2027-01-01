@@ -1,0 +1,108 @@
+@shipment|Kho hàng: tiến độ giao hàng|g_hsk4_2025_p394_07
+A|*|今天 的 任务 很 多 。 首先 检查 商品 的 质量 ， 其次 检查 数量 。|Hôm nay nhiều nhiệm vụ. Trước hết kiểm tra chất lượng hàng hóa, tiếp đó xác nhận số lượng.|首先…其次 dùng khi liệt kê hai việc theo thứ tự.
+B||我们 已经 按照 标准 检查 了 ， 还 有 两 件 商品 不 合格 。|Chúng tôi đã kiểm tra theo tiêu chuẩn, còn hai mặt hàng không đạt yêu cầu.|不 bổ nghĩa cho 合格.
+A||请 联系 负责人 ， 及时 说明 情况 ， 别 让 顾客 等 太 久 。|Hãy liên hệ người phụ trách, báo tình hình kịp thời, đừng để khách đợi lâu.|让 + người + hành động: để ai làm gì.
+B||我 现在 就 打电话 ， 并且 把 检查 的 结果 发 给 他 。|Tôi sẽ gọi điện ngay, đồng thời gửi kết quả kiểm tra cho anh ấy.|就 nhấn mạnh thực hiện ngay.
+A||另外 ， 下午 三 点 以前 要 完成 准备 ， 否则 赶不上 今天 的 车 。|Ngoài ra, phải chuẩn bị xong trước ba giờ chiều, nếu không sẽ lỡ chuyến xe hôm nay.|否则 nêu hậu quả nếu không đáp ứng yêu cầu.
+B||没有 问题 。 我 会 提前 准备 好 需要 的 材料 。|Không có vấn đề gì. Tôi sẽ chuẩn bị trước nguyên liệu cần dùng.|准备好: 好 bổ ngữ kết quả.
+A||大家 互相 帮助 ， 遇到 问题 要 及时 交流 。|Mọi người giúp đỡ lẫn nhau; gặp vấn đề thì trao đổi kịp thời.|互相 phải đứng trước động từ.
+B||好 的 ， 我们 保证 按时 完成 任务 。|Được, chúng tôi bảo đảm hoàn thành nhiệm vụ đúng hạn.|按时 đứng trước động từ.
+@clinic|Đi khám: thay đổi lịch khám và chăm sóc sức khỏe|g_hsk4_2025_p394_19
+A||您 好 ， 最近 我 感觉 很 难受 ， 头痛 、 咳嗽 ， 还 有 一点儿 发烧 。|Xin chào, gần đây tôi cảm thấy rất khó chịu, đau đầu, ho và hơi sốt.|感觉 + tính từ chỉ cảm nhận.
+B||请 先 在 门口 填写 表格 ， 医生 会 查看 您 的 体检 结果 。|Xin hãy điền biểu mẫu ở cửa trước, bác sĩ sẽ xem kết quả khám sức khỏe của quý vị.|填写 + biểu mẫu; 查看 + kết quả.
+A||我 之前 安排 了 体检 ， 今天 还 能 参加 吗 ？|Trước đây tôi đã sắp xếp lịch khám sức khỏe, hôm nay còn có thể tham gia không?|还 đặt trước động từ thể hiện việc vẫn còn có thể làm.
+B||恐怕 不行 。 您 的 体温 高于 正常 水平 ， 最好 先 看病 。|E là không được. Thân nhiệt của quý vị cao hơn mức bình thường, tốt nhất nên khám bệnh trước.|高于 nêu đối tượng bị so sánh.
+A||那 我 可以 取消 原来 的 安排 ， 重新 选择 日期 吗 ？|Vậy tôi có thể hủy lịch cũ, chọn lại ngày khám không?|重新 đứng trước công việc được làm lại.
+B|*|可以 。 这 次 先 休息 ， 否则 身体 情况 可能 更加 严重 。|Được. Lần này trước tiên hãy nghỉ ngơi, nếu không tình trạng sức khỏe có thể nghiêm trọng hơn.|否则 đưa ra hậu quả cần tránh.
+A||我 知道 了 。 以后 我 会 重视 健康 ， 增加 锻炼 的 时间 。|Tôi hiểu rồi. Sau này tôi sẽ chú trọng sức khỏe, tăng thời gian rèn luyện thể chất.|增加 kết hợp danh từ chỉ lượng.
+B||请 留下 联系 方式 ， 负责人 会 给 您 回复 。|Xin để lại cách liên hệ, người phụ trách sẽ trả lời quý vị.|联系方式 gồm 联系 và 方式.
+@train|Đi tàu: mua vé và nối chuyến|g_hsk4_2025_p394_24
+A||请问 去 南京 的 动车 票 还 能 购买 吗 ？|Xin hỏi còn có thể mua vé tàu cao tốc đi Nam Kinh không?|还 + 能: vẫn còn khả năng.
+B||下午 有 两 趟 。 您 打算 什么 时候 出发 ？|Buổi chiều có hai chuyến. Quý vị định khởi hành lúc nào?|趟 lượng từ cho chuyến đi.
+A||我 必须 提前 到 会议 地点 ， 因此 想 选择 速度 更 快 的 动车 。|Tôi phải đến địa điểm họp trước giờ, vì vậy muốn chọn chuyến tàu cao tốc nhanh hơn.|因此 nối nguyên nhân đã nêu với kết quả.
+B||第 一 趟 车 两 点 出发 ， 不过 您 得 在 上海 换乘 。|Chuyến đầu tiên khởi hành lúc hai giờ, nhưng quý vị phải chuyển tàu ở Thượng Hải.|得 (děi) ở đây mang nghĩa phải.
+A||换乘 时间 恐怕 不够 ， 来不及 怎么办 ？|E là thời gian chuyển tàu không đủ; nếu không kịp thì làm thế nào?|来不及: không kịp thực hiện việc gì.
+B||您 有 四 十 分钟 ， 正常 情况 下 可以 顺利 换乘 。|Quý vị có bốn mươi phút; trong điều kiện bình thường có thể chuyển tàu thuận lợi.|正常情况 + 下: trong điều kiện bình thường.
+A|*|既然 可以 赶上 会议 ， 我 就 买 这 趟 车 的 票 吧 。|Đã có thể đến kịp cuộc họp, vậy tôi mua vé chuyến này nhé.|既然 nêu điều kiện đã xác định; 就 nêu quyết định tương ứng.
+B||好 的 。 请 准备 好 身份证 ， 可以 用 手机 支付 。|Được. Xin chuẩn bị sẵn căn cước, có thể thanh toán bằng điện thoại.|支付 diễn đạt thanh toán.
+@rental|Thuê nhà: xem phòng và cân nhắc chi phí|g_hsk4_2025_p394_06
+A||听说 您 有 一 个 房间 出租 ， 我 想 看 一下 。|Nghe nói quý vị có một phòng cho thuê, tôi muốn xem qua.|一下 làm lời đề nghị nhẹ hơn.
+B||可以 。 房间 在 二 楼 ， 家具 都 有 ， 阳光 也 很 好 。|Được. Phòng ở tầng hai, đủ đồ đạc, ánh sáng mặt trời cũng rất tốt.|也 nối một điểm cùng loại.
+A||这里 的 交通 怎么样 ？ 我 在 市区 上班 。|Giao thông ở đây thế nào? Tôi làm việc ở nội thành.|市区 là khu nội thành, khác 郊区.
+B||目前 附近 有 地铁 站 ， 不过 早晨 往往 比较 堵车 。|Hiện nay gần đây có ga tàu điện ngầm, nhưng buổi sáng thường khá tắc đường.|往往 diễn đạt xu hướng thường xảy ra.
+A|*|我 一方面 需要 交通 方便 ， 另一方面 又 希望 房租 低 一点儿 。|Một mặt tôi cần giao thông thuận tiện, mặt khác lại hy vọng tiền thuê thấp một chút.|一方面…另一方面 nêu hai mặt cùng cân nhắc.
+B||这个 房间 每 月 两 千 元 ， 水 电 费用 另外 支付 。|Phòng này mỗi tháng hai nghìn tệ, chi phí điện nước thanh toán riêng.|另外 đứng trước hành động để chỉ phần riêng.
+A||跟 我 现在 的 房间 相比 ， 这里 更 适合 我 。|So với phòng hiện tại của tôi, nơi đây hợp với tôi hơn.|跟…相比 xác lập đối tượng so sánh.
+B||您 可以 再 考虑 一下 ， 明天 给 我 回复 就 行 。|Quý vị có thể cân nhắc thêm, ngày mai trả lời tôi là được.|就行 chỉ điều kiện đủ.
+@online|Mua sắm trực tuyến: kiểm tra đơn và đổi hàng|g_hsk4_2025_p394_04
+A||我 上 个 星期 通过 网页 购买 了 一 双 鞋 ， 今天 才 收到 快递 。|Tuần trước tôi mua một đôi giày qua trang web, hôm nay mới nhận được hàng chuyển phát.|才 nhấn mạnh thời điểm muộn hơn mong đợi.
+B||请 提供 商品 的 号码 ， 我 马上 查看 情况 。|Xin cung cấp mã sản phẩm, tôi sẽ xem xét tình hình ngay.|提供 + thông tin: cung cấp.
+A|*|问题 不 是 快递 来 晚 了 ， 而 是 鞋 的 大小 不 符合 说明 。|Vấn đề không phải hàng chuyển phát đến muộn, mà là kích cỡ giày không đúng như hướng dẫn.|不是…而是 dùng để sửa một cách hiểu sai.
+B||非常 抱歉 ， 请 检查 您 购物 时 选择 的 大小 。|Thành thật xin lỗi, quý vị hãy kiểm tra kích cỡ đã chọn khi mua.|购物 + 时: khi mua sắm.
+A||我 按照 说明 购买 ， 结果 商品 的 大小 却 不 一样 。|Tôi mua theo hướng dẫn, kết quả là kích cỡ sản phẩm lại khác.|却 diễn đạt kết quả trái dự đoán.
+B||我们 会 调查 这 件 事 ， 并且 及时 给 您 回复 。|Chúng tôi sẽ xem xét việc này và trả lời quý vị kịp thời.|并且 nối thêm hành động cùng chủ ngữ.
+A||可以 帮 我 换 一 双 吗 ？ 这 双 鞋 我 还 没有 穿 过 。|Có thể đổi cho tôi một đôi khác không? Đôi này tôi chưa đi bao giờ.|没有 + V + 过 phủ định kinh nghiệm.
+B||当然 可以 。 请 把 商品 寄 回来 ， 我们 会 重新 安排 。|Tất nhiên được. Hãy gửi hàng trở lại, chúng tôi sẽ sắp xếp lại việc đổi.|把 đưa đối tượng chịu tác động lên trước động từ.
+@interview|Phỏng vấn tuyển dụng: nói về năng lực|g_hsk4_2025_p394_11
+A||您 好 ， 欢迎 来 参加 公司 的 招聘 面试 。 请 介绍 一下 自己 。|Xin chào, chào mừng đến tham dự phỏng vấn tuyển dụng của công ty. Hãy giới thiệu bản thân.|一下 làm lời yêu cầu nhẹ nhàng.
+B||我 去年 大学 毕业 ， 专业 是 汉语 ， 目前 想 应聘 翻译 工作 。|Tôi tốt nghiệp đại học năm ngoái, chuyên ngành tiếng Trung; hiện muốn ứng tuyển công việc phiên dịch.|应聘 đi với công việc được ứng tuyển.
+A||您 在 翻译 方面 有 哪些 实际 的 工作 经验 ？|Quý vị có những kinh nghiệm làm việc thực tế nào về phiên dịch?|在…方面 giới hạn phương diện.
+B|*|我 不仅 能 用 汉语 交流 ， 还 能 翻译 简单 的 文件 。|Tôi không chỉ có thể giao tiếp bằng tiếng Trung mà còn có thể dịch tài liệu đơn giản.|不仅…还 diễn đạt năng lực bổ sung.
+A||我们 的 工作 有时 需要 加班 ， 对 这 种 工作 方式 您 能 适应 吗 ？|Công việc đôi lúc cần tăng ca, quý vị có thể thích nghi với cách làm việc này không?|适应 đi với điều kiện/môi trường.
+B||可以 。 我 希望 积累 更 多 工作 经验 ， 提高 自己 的 能力 。|Được. Tôi hy vọng tích lũy thêm kinh nghiệm làm việc, nâng cao năng lực bản thân.|积累 dùng cho quá trình tích lũy dần.
+A||好 的 ， 我们 会 按照 公司 的 规定 进行 选择 。|Được, chúng tôi sẽ lựa chọn theo quy định của công ty.|按照 nêu căn cứ thực hiện.
+B||感谢 您 给 我 这 次 机会 ， 我 等 您 的 消息 。|Cảm ơn quý vị đã cho tôi cơ hội lần này, tôi sẽ đợi tin của quý vị.|次 lượng từ đếm lần.
+@exam|Ôn thi: sắp xếp kế hoạch học|g_jishi_ye_01
+A||下 个 星期 就 要 考试 了 ， 你 目前 的 复习 计划 进行 得 怎么样 ？|Tuần sau đã thi rồi, kế hoạch ôn tập hiện tại của bạn tiến hành thế nào?|得 nối động từ với bổ ngữ cách thức.
+B||我 的 听力 水平 提高 了 ， 不过 语法 方面 还是 有点儿 困难 。|Trình độ nghe của tôi đã tăng lên, nhưng về ngữ pháp vẫn hơi khó.|不过 chuyển sang điểm hạn chế.
+A||你 可以 把 常见 的 错误 整理 到 笔记本 上 。|Bạn có thể tổng hợp các lỗi thường gặp vào sổ ghi chép.|把 đưa lỗi cần được xử lý lên trước động từ.
+B||这个 方法 效果 不错 。 我 也 想 提高 阅读 速度 和 能力 。|Phương pháp này có hiệu quả khá tốt. Tôi cũng muốn nâng tốc độ và khả năng đọc.|提高 kết hợp 速度、水平、能力.
+A||试 着 每 天 阅读 一 篇 文章 ， 然后 总结 主要 内容 。|Hãy thử đọc một bài mỗi ngày, sau đó tóm tắt nội dung chính.|然后 nối hành động sau.
+B|*|即使 工作 很 忙 ， 我 也 会 坚持 学习 。|Dù công việc rất bận, tôi vẫn sẽ kiên trì học.|即使 đưa giả định bất lợi; 也 giữ kết quả không đổi.
+A||希望 你 考试 顺利 ， 别 给 自己 太 大 的 压力 。|Mong bạn thi thuận lợi, đừng gây áp lực quá lớn cho bản thân.|别 phủ định mang sắc thái khuyên can.
+B||谢谢 你 的 鼓励 。 我 会 按照 计划 努力 复习 。|Cảm ơn lời động viên của bạn. Tôi sẽ cố gắng ôn theo kế hoạch.|按照 + kế hoạch chỉ căn cứ làm việc.
+@meal|Ăn ngoài: gọi món và thanh toán|g_hsk4_2025_p394_05
+A||您 好 ， 今天 我们 三 个 人 吃 饭 。 请 介绍 一下 这里 的 美食 。|Xin chào, hôm nay chúng tôi có ba người ăn. Hãy giới thiệu các món ngon ở đây.|一下 giúp lời đề nghị nhẹ nhàng.
+B|*|这 道 菜 既 新鲜 又 好吃 ， 很 受 顾客 欢迎 。|Món này vừa tươi vừa ngon, rất được khách ưa chuộng.|既…又 cho biết hai đặc điểm đồng thời.
+A||我 很 重视 健康 ， 也 不 太 能 吃 辣 。 这 道 菜 可以 少 放 一点儿 盐 吗 ？|Tôi rất coi trọng sức khỏe và không ăn cay được lắm. Món này có thể cho ít muối hơn chút không?|少 + động từ chỉ giảm lượng.
+B||当然 可以 。 此外 ， 我们 有 果汁 和 酸奶 ， 味道 很 好 ， 价格 也 不 高 。|Tất nhiên được. Ngoài ra có nước ép và sữa chua, hương vị ngon, giá cũng không cao.|此外 bổ sung thông tin.
+A||那 就 来 三 瓶 果汁 。 米饭 也 来 三 碗 。|Vậy lấy ba chai nước ép nhé. Cơm cũng cho ba bát.|瓶、碗 là lượng từ cho đồ ăn uống.
+B||好 的 。 您 还 需要 其他 食品 吗 ？ 我们 的 汤 味道 很 鲜 。|Được. Quý vị còn cần thức ăn gì khác không? Canh của chúng tôi có vị rất ngọt thanh.|还 biểu thị nhu cầu thêm.
+A||够 了 。 请问 这里 的 支付 方式 有 哪些 ？|Đủ rồi. Xin hỏi ở đây có những cách thanh toán nào?|哪些 hỏi danh sách cách thức.
+B||可以 用 手机 支付 ， 也 可以 用 现金 。 您 吃 完 后 结账 就 行 。|Có thể thanh toán bằng điện thoại hoặc tiền mặt. Quý vị ăn xong thanh toán là được.|吃完 chứa bổ ngữ kết quả 完.
+@environment|Khu dân cư: hoạt động bảo vệ môi trường|g_hsk4_2025_p394_25
+A||这个 周末 小区 有 一 次 环保 活动 ， 你 愿意 参加 吗 ？|Cuối tuần này khu dân cư có một hoạt động bảo vệ môi trường, bạn muốn tham gia không?|次 đếm số lần hoạt động.
+B||当然 愿意 。 我们 负责 哪些 任务 ？|Tất nhiên là muốn. Chúng ta phụ trách những nhiệm vụ nào?|哪些 hỏi danh sách nhiệm vụ.
+A|*|由于 公园 里 的 垃圾 太 多 ， 因此 大家 要 共同 打扫 。|Do trong công viên có quá nhiều rác, nên mọi người cần cùng nhau dọn sạch.|由于…因此 diễn đạt nguyên nhân và kết quả.
+B||我 建议 先 准备 几 个 大 袋子 ， 方便 大家 打扫 。|Tôi đề xuất chuẩn bị vài túi lớn trước, để mọi người tiện dọn dẹp.|建议 nêu đề xuất.
+A||好 主意 。 还 可以 提醒 游客 不要 浪费 水 ， 重视 环保 。|Ý hay. Còn có thể nhắc du khách không lãng phí nước, chú trọng bảo vệ môi trường.|还 bổ sung hành động.
+B||我 希望 通过 这 次 活动 ， 让 更 多 人 重视 环境 。|Tôi hy vọng thông qua hoạt động này, nhiều người hơn sẽ coi trọng môi trường.|通过… nêu phương thức đạt mục đích.
+A||对 。 保护 环境 是 每 个 人 的 责任 ， 需要 大家 互相 支持 。|Đúng vậy. Bảo vệ môi trường là trách nhiệm của mỗi người, cần mọi người ủng hộ lẫn nhau.|互相 đứng trước động từ chỉ tác động qua lại.
+B||那 我们 星期 六 上午 按时 到 公园 见面 吧 。|Vậy sáng thứ bảy chúng ta gặp nhau ở công viên đúng giờ nhé.|按时 bổ nghĩa cho hành động.
+@budget|Gia đình: cân đối thu nhập và chi tiêu|g_hsk4_2025_p394_02
+A||这个 月 的 家庭 费用 又 增加 了 ， 尤其 是 房租 。|Chi phí gia đình tháng này lại tăng, đặc biệt là tiền thuê nhà.|尤其 nhấn mạnh phần nổi bật.
+B|*|跟 上 个 月 相比 ， 我们 在 交通 方面 的 费用 也 增加 了 。|So với tháng trước, chi phí đi lại của chúng ta cũng đã tăng.|跟…相比 đặt mốc so sánh.
+A||我们 的 收入 没有 增加 ， 不 能 再 这样 浪费 了 。|Thu nhập của chúng ta không tăng, không thể tiếp tục lãng phí như thế nữa.|不能再…了 diễn đạt cần chấm dứt một tình trạng.
+B||我 建议 先 整理 每 天 的 费用 ， 然后 讨论 减少 哪些 费用 。|Tôi đề xuất tổng hợp chi phí mỗi ngày trước, rồi bàn xem giảm những khoản nào.|先…然后 diễn đạt thứ tự thực hiện.
+A||购物 的 时候 ， 不仅 要 注意 价格 ， 还 要 考虑 商品 的 质量 。|Khi mua sắm, không chỉ chú ý giá mà còn phải quan tâm chất lượng sản phẩm.|不仅…还 nối hai tiêu chí.
+B||是 啊 。 有时 便宜 的 东西 并 不 适合 我们 。|Đúng rồi. Đôi khi đồ rẻ thực ra không phù hợp với chúng ta.|并不 tăng sắc thái phủ định/đính chính.
+A||这样 可以 减轻 家庭 的 压力 ， 也 可以 积累 一些 钱 。|Như vậy có thể giảm áp lực cho gia đình, cũng có thể tích lũy một ít tiền.|减轻 thường đi với 压力.
+B||好 ， 从 今天 开始 吧 。 我们 互相 提醒 。|Được, bắt đầu từ hôm nay nhé. Chúng ta nhắc nhở lẫn nhau.|从 + mốc thời gian chỉ điểm bắt đầu.
+@weekend|Cuối tuần: điều chỉnh kế hoạch du lịch vì thời tiết|g_hsk4_2025_p394_20
+A||周末 我们 计划 去 郊区 旅行 ， 目的地 和 时间 都 安排 好 了 吗 ？|Cuối tuần chúng ta dự định đi chơi ở ngoại ô; địa điểm đến và thời gian đã sắp xếp xong chưa?|好 bổ ngữ kết quả sau 安排.
+B||我 带 了 帽子 和 水 ， 不过 天气 可能 会 变化 。|Tôi đã mang mũ và nước, nhưng thời tiết có thể thay đổi.|不过 chuyển sang thông tin cần lưu tâm.
+A||我 查看 了 天气 情况 ， 下午 恐怕 会 降温 ， 还 会 下雨 。|Tôi đã xem tình hình thời tiết; buổi chiều e là sẽ trở lạnh và còn mưa.|恐怕 nêu dự đoán có phần lo ngại.
+B|*|要是 下雨 ， 我们 就 取消 原来 的 旅行 计划 ， 去 电影院 吧 。|Nếu trời mưa, chúng ta hủy kế hoạch đi chơi ban đầu và đi rạp phim nhé.|要是…就 nêu giả định và phương án.
+A||好 啊 。 我们 也 可以 顺便 去 附近 的 商店 购物 。|Hay đấy. Chúng ta cũng có thể tiện thể mua sắm ở cửa hàng gần đó.|顺便 nêu hành động tiện thực hiện thêm.
+B||出门 前 别 忘 了 带 雨伞 ， 注意 安全 。|Trước khi ra ngoài đừng quên mang ô, chú ý an toàn.|前 đặt sau hành động để chỉ trước thời điểm đó.
+A||我们 提前 商量 好 ， 出发 的 时候 就 不 会 太 紧张 。|Chúng ta bàn trước cho ổn, lúc xuất phát sẽ không quá lo lắng.|好 chỉ kết quả bàn bạc.
+B||不管 去 哪里 ， 只要 大家 一起 玩 就 很 愉快 。|Bất kể đi đâu, chỉ cần mọi người chơi cùng nhau thì rất vui.|不管 đưa ra các khả năng không ảnh hưởng kết quả.
+@deadline|Công sở: trao đổi khi công việc chậm tiến độ|g_hsk4_2025_p394_15
+A||今天 的 任务 只 完成 了 一 部分 ， 请 解释 一下 实际 情况 。|Nhiệm vụ hôm nay mới xong một phần, hãy giải thích tình hình thực tế.|一部分 diễn đạt phần của tổng thể.
+B||下午 那 台 电脑 忽然 坏 了 ， 因此 只好 重新 安排 任务 。|Chiều nay chiếc máy tính đột nhiên hỏng, vì vậy đành sắp xếp lại nhiệm vụ.|只好 diễn đạt phương án buộc phải chọn.
+A||那么 明天 的 会议 会 不 会 受到 影响 ？|Vậy cuộc họp ngày mai có bị ảnh hưởng không?|会不会 hỏi về khả năng xảy ra.
+B|*|尽管 时间 不够 ， 但是 我们 还是 能 按时 完成 。|Mặc dù thời gian không đủ, nhưng chúng tôi vẫn có thể hoàn thành đúng hạn.|尽管…但是 đưa ra nhượng bộ thực tế.
+A||我 希望 大家 及时 说明 情况 ， 不要 到 最后 才 告诉 我 。|Tôi hy vọng mọi người báo tình hình kịp thời, đừng đợi đến phút cuối mới báo tôi.|才 nhấn mạnh thời điểm muộn.
+B||抱歉 ， 以后 我 会 及时 和 负责人 交流 ， 共同 解决 问题 。|Xin lỗi, sau này tôi sẽ trao đổi kịp thời với người phụ trách, cùng nhau giải quyết vấn đề.|及时 đứng trước hành động.
+A||别 担心 ， 我们 共同 想 办法 ， 先 解决 最 重要 的 问题 。|Đừng lo, chúng ta cùng nghĩ cách, trước tiên giải quyết vấn đề quan trọng nhất.|最 đứng trước tính từ để chỉ mức cao nhất.
+B||谢谢 您 的 理解 ， 我 现在 就 联系 负责人 。|Cảm ơn sự thấu hiểu của quý vị, tôi sẽ liên hệ người phụ trách ngay.|现在就 nhấn mạnh làm ngay lúc này.

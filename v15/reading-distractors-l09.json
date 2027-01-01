@@ -1,0 +1,285 @@
+{
+  "native_reviewed": false,
+  "overrides": [
+    {
+      "pack_id": "ctx_x_factory_orders_011",
+      "question": 0,
+      "evidence": "l01–l03",
+      "correct_index": 3,
+      "options": [
+        "订单数量减少了",
+        "设备数量不够了",
+        "交货时间推迟了",
+        "订单数量增加了",
+        "准备材料太慢了"
+      ],
+      "reason": "Phân biệt tăng đơn, thời điểm giao, thiết bị và chuẩn bị."
+    },
+    {
+      "pack_id": "ctx_x_inspection_table_011",
+      "question": 0,
+      "evidence": "l02",
+      "correct_index": 3,
+      "options": [
+        "超过规定长度的商品",
+        "低于规定长度的商品",
+        "刚记录完数字的商品",
+        "尺寸符合标准的商品",
+        "还没有测量的商品"
+      ],
+      "reason": "Kích thước dưới hoặc trên chuẩn đều không được giao; ghi số không đồng nghĩa đạt."
+    },
+    {
+      "pack_id": "ctx_x_salary_discussion_011",
+      "question": 1,
+      "evidence": "l01–l02",
+      "correct_index": 4,
+      "options": [
+        "每月的收入减少了",
+        "上班的路更近了",
+        "每天工作时间短了",
+        "每月收入没有变化",
+        "每月能多赚一些钱"
+      ],
+      "reason": "Thu nhập tháng tăng; các thay đổi khác không được nêu."
+    },
+    {
+      "pack_id": "ctx_x_doctor_visit_011",
+      "question": 1,
+      "evidence": "l04–l06",
+      "correct_index": 3,
+      "options": [
+        "现在就要去打针",
+        "不用休息只喝水",
+        "明天必须再检查",
+        "多喝水，好好休息",
+        "多喝水继续工作"
+      ],
+      "reason": "Theo lời bác sĩ trong bài; phân biệt điều kiện tái khám với không cần tiêm. Không phải tư vấn y tế."
+    },
+    {
+      "pack_id": "ctx_x_clinic_help_011",
+      "question": 1,
+      "evidence": "l04–l05",
+      "correct_index": 3,
+      "options": [
+        "很感谢他，但认为这样做太麻烦",
+        "觉得他应该先送少年回到家里",
+        "很感谢他，但不想学习他的做法",
+        "很感动，认为他的爱心值得学习",
+        "感谢他的帮助，但觉得他来晚了"
+      ],
+      "reason": "Đối chiếu cảm xúc người mẹ, không nhầm với lời cảm ơn của viện trưởng."
+    },
+    {
+      "pack_id": "ctx_x_rented_flat_011",
+      "question": 1,
+      "evidence": "l04–l06",
+      "correct_index": 2,
+      "options": [
+        "请房东修好第一间厕所",
+        "过两天再看另一间房子",
+        "过几天来签租房合同",
+        "当天签第一间的合同",
+        "先搬进去再签租房合同"
+      ],
+      "reason": "Phân biệt phòng thứ hai và thời điểm ký sau hai ngày."
+    },
+    {
+      "pack_id": "ctx_x_online_shop_011",
+      "question": 0,
+      "evidence": "l02–l03",
+      "correct_index": 4,
+      "options": [
+        "买家拍的图片看不清",
+        "广告没写商品的价格",
+        "照片都是店家自己拍的",
+        "商品价格高于平时",
+        "图片跟别家完全相同"
+      ],
+      "reason": "Hình ảnh trùng cửa hàng khác là phát hiện; không đánh đồng với giá thấp."
+    },
+    {
+      "pack_id": "ctx_x_commute_bus_011",
+      "question": 1,
+      "evidence": "l04–l05",
+      "correct_index": 3,
+      "options": [
+        "没赶上车，要等下辆",
+        "上了车，却没有座位",
+        "上了车，发现坐错了",
+        "坐上了，还有空位子",
+        "没赶上车，只能走路"
+      ],
+      "reason": "Phân biệt kịp xe, có chỗ ngồi và trình tự nhắn tin."
+    },
+    {
+      "pack_id": "ctx_x_language_club_011",
+      "question": 0,
+      "evidence": "l02–l04",
+      "correct_index": 4,
+      "options": [
+        "嫌别人说得太慢了",
+        "怕老师不讲笑话",
+        "怕同学们不愿交流",
+        "觉得自己不必练习",
+        "怕生，又怕打扰别人"
+      ],
+      "reason": "Phân biệt sợ người lạ, sợ làm phiền với suy đoán khác."
+    },
+    {
+      "pack_id": "ctx_x_school_award_011",
+      "question": 0,
+      "evidence": "l02–l03",
+      "correct_index": 4,
+      "options": [
+        "顺利讲完，但没能获奖",
+        "太放松，把内容全讲完",
+        "没准备好，就没去比赛",
+        "顺利讲完，得了第一名",
+        "太紧张，忘了一部分内容"
+      ],
+      "reason": "Đối chiếu quên một phần và không được giải."
+    },
+    {
+      "pack_id": "ctx_x_school_award_011",
+      "question": 1,
+      "evidence": "l05–l06",
+      "correct_index": 2,
+      "options": [
+        "获奖以后就不必再努力",
+        "觉得自己永远是第一名",
+        "没有得意，认为还应努力",
+        "很得意，不想继续努力",
+        "认为自己已经学得很好"
+      ],
+      "reason": "Không kiêu và vẫn tiếp tục cố gắng."
+    },
+    {
+      "pack_id": "ctx_x_football_fans_011",
+      "question": 0,
+      "evidence": "l01–l04",
+      "correct_index": 4,
+      "options": [
+        "自己的队进了一球",
+        "双方都没有再进球",
+        "对方的进球被取消",
+        "自己的队首次得分",
+        "对方又进了一个球"
+      ],
+      "reason": "Đối phương ghi thêm bàn trong 10 giây cuối, không nhầm đội."
+    },
+    {
+      "pack_id": "ctx_x_zoo_family_011",
+      "question": 0,
+      "evidence": "l01–l03",
+      "correct_index": 0,
+      "options": [
+        "很吃惊，觉得它很大",
+        "有些害怕，想回家",
+        "觉得老虎没有特点",
+        "很高兴，觉得它很小",
+        "觉得老虎玩水有趣"
+      ],
+      "reason": "Con gấu chơi trong nước, hổ gây ngạc nhiên vì lớn."
+    },
+    {
+      "pack_id": "ctx_x_film_radio_011",
+      "question": 1,
+      "evidence": "l04–l06",
+      "correct_index": 2,
+      "options": [
+        "男演员长得特别帅",
+        "听众谈论故事的方式",
+        "人物对家人的感情",
+        "人物的生活用品",
+        "电视剧的播放时间"
+      ],
+      "reason": "Phân biệt vẻ ngoài diễn viên, bình luận chương trình và tình cảm gia đình."
+    },
+    {
+      "pack_id": "ctx_x_lost_wallet_011",
+      "question": 1,
+      "evidence": "l05–l06",
+      "correct_index": 0,
+      "options": [
+        "让他说出钱包里的东西并检查",
+        "只请他说出丢钱包的时间和地点",
+        "请他找出以前拍的钱包照片",
+        "让他联系银行去确认账户的余额",
+        "请找到钱包的顾客帮忙确认身份"
+      ],
+      "reason": "Cảnh sát kiểm tra đồ trong ví; không hỏi ảnh hoặc bên thứ ba."
+    },
+    {
+      "pack_id": "ctx_x_skin_health_011",
+      "question": 0,
+      "evidence": "l01–l03",
+      "correct_index": 4,
+      "options": [
+        "洗脸时闻到商品的味道后开始咳嗽",
+        "换了洗脸商品以后眼睛开始疼",
+        "发现旧商品的味道比以前更浓",
+        "使用以前的商品以后开始头痛",
+        "使用新的商品以后皮肤不舒服"
+      ],
+      "reason": "Theo bài là da khó chịu sau dùng sản phẩm; không phải tư vấn y tế."
+    },
+    {
+      "pack_id": "ctx_x_skin_health_011",
+      "question": 1,
+      "evidence": "l04–l05",
+      "correct_index": 3,
+      "options": [
+        "先看看商品广告再用",
+        "换味道更浓的商品用",
+        "先购买另一种新商品",
+        "先停止使用这个商品",
+        "继续用几天看看效果"
+      ],
+      "reason": "Theo bài là dừng dùng trước và tái khám có điều kiện; phương án sai không phải lời khuyên."
+    },
+    {
+      "pack_id": "ctx_x_museum_history_011",
+      "question": 0,
+      "evidence": "l02–l03",
+      "correct_index": 4,
+      "options": [
+        "说明商店营业时间",
+        "写出商品的价格",
+        "介绍商店的地址",
+        "记录来店的客人",
+        "说明商店的名字"
+      ],
+      "reason": "Cùng bối cảnh biển hiệu nhưng mục đích là ghi tên cửa hàng."
+    },
+    {
+      "pack_id": "ctx_x_museum_history_011",
+      "question": 1,
+      "evidence": "l05",
+      "correct_index": 4,
+      "options": [
+        "只能通过介绍牌了解物品",
+        "请工作人员把物品带回家",
+        "先参加活动才可以看图片",
+        "只能看物品，不能问工作人员",
+        "看图片或请工作人员介绍"
+      ],
+      "reason": "Hai cách xem ảnh hoặc hỏi nhân viên, không có quy định bắt buộc."
+    },
+    {
+      "pack_id": "ctx_x_late_evening_011",
+      "question": 1,
+      "evidence": "l03–l06",
+      "correct_index": 2,
+      "options": [
+        "愿意借东西，但不愿再见他",
+        "不介意邻居晚上来打扰",
+        "不讨厌，但希望别太晚打扰",
+        "不想借东西，希望邻居搬走",
+        "希望每天晚上去找邻居"
+      ],
+      "reason": "Không ghét hàng xóm, chỉ mong đừng phiền quá muộn."
+    }
+  ]
+}

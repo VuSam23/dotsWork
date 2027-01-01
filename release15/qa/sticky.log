@@ -1,0 +1,4 @@
+PASS old Tra Hanzii natural scroll center 390 844 light {'hit': True, 'y': 684.0413818359375, 'height': 46, 'viewport': 844, 'target': '<a class="btn lookup" href="https://hanzii.net/search/word/%E4%BB%BB%E5%8A%A1?hl'}
+PASS old Tra Hanzii natural scroll center 390 844 dark {'hit': True, 'y': 685.5440063476562, 'height': 46, 'viewport': 844, 'target': '<a class="btn lookup" href="https://hanzii.net/search/word/%E4%BB%BB%E5%8A%A1?hl'}
+PASS old Tra Hanzii natural scroll center 1280 800 light {'hit': True, 'y': 577.8982543945312, 'height': 46, 'viewport': 800, 'target': '<a class="btn lookup" href="https://hanzii.net/search/word/%E4%BB%BB%E5%8A%A1?hl'}
+PASS old Tra Hanzii natural scroll center 1280 800 dark {'hit': True, 'y': 578.5777587890625, 'height': 46, 'viewport': 800, 'target': '<a class="btn lookup" href="https://hanzii.net/search/word/%E4%BB%BB%E5%8A%A1?hl'}

@@ -1,0 +1,547 @@
+{
+  "v_hsk25_1517": {
+    "collocations": [
+      {
+        "zh": "达到目标",
+        "pinyin": "dádào mùbiāo",
+        "vi": "đạt mục tiêu"
+      },
+      {
+        "zh": "学习目标",
+        "pinyin": "xuéxí mùbiāo",
+        "vi": "mục tiêu học tập"
+      }
+    ],
+    "vn_trap": "Khi nói đạt mục tiêu trừu tượng, dùng 达到目标 hoặc 实现目标; 到了某个地方 diễn tả tới địa điểm, không thay được hai cụm trên.",
+    "contrast_vi": "目标 nhấn đích hoặc chỉ tiêu cụ thể; 目的 nhấn lý do/ý định làm việc.",
+    "polyphone_vi": null,
+    "confusable_ids": [
+      "v_hsk25_1518"
+    ],
+    "confusing_pairs": [
+      {
+        "target_id": "v_hsk25_1518",
+        "target_word": "目的",
+        "distinction_note": "目标 nhấn đích hoặc chỉ tiêu cụ thể; 目的 nhấn lý do/ý định làm việc."
+      }
+    ],
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": []
+  },
+  "v_hsk25_1526": {
+    "collocations": [
+      {
+        "zh": "终生难忘",
+        "pinyin": "zhōngshēng nánwàng",
+        "vi": "cả đời khó quên"
+      },
+      {
+        "zh": "难忘的经历",
+        "pinyin": "nánwàng de jīnglì",
+        "vi": "trải nghiệm khó quên"
+      }
+    ],
+    "vn_trap": "难忘 thường làm định ngữ hoặc đứng trong 令人难忘 để đánh giá một kỷ niệm đáng nhớ; 忘不了 còn dùng cho người, sự việc hoặc điều không thể quên vì nhiều lý do. Đừng dùng 难忘 thay cho lời nhắc “đừng quên mang đồ” (别忘了带…).",
+    "contrast_vi": "难忘 mang tính đánh giá ký ức; 忘记 là hành động quên.",
+    "polyphone_vi": null,
+    "confusable_ids": [
+      "v_hsk25_0874"
+    ],
+    "confusing_pairs": [
+      {
+        "target_id": "v_hsk25_0874",
+        "target_word": "忘记",
+        "distinction_note": "难忘 mang tính đánh giá ký ức; 忘记 là hành động quên."
+      }
+    ],
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": []
+  },
+  "v_hsk25_1534": {
+    "collocations": [
+      {
+        "zh": "嗯，我明白了",
+        "pinyin": "ǹg, wǒ míngbai le",
+        "vi": "ừ, tôi hiểu rồi"
+      },
+      {
+        "zh": "嗯，可以",
+        "pinyin": "ǹg, kěyǐ",
+        "vi": "ừ, được"
+      }
+    ],
+    "vn_trap": "嗯 là thán từ đáp lời, ngữ điệu thay đổi tùy xác nhận/chần chừ/hỏi lại; không đọc cố định như từ vựng nhiều âm tiết.",
+    "contrast_vi": "嗯 là tiếng đáp ngắn trong khẩu ngữ; 是的 xác nhận bằng một cụm từ đầy đủ.",
+    "polyphone_vi": "HSK ghi ǹg; thực tế có nhiều ngữ điệu và cách ghi âm, không suy ra mọi lần nói đều thanh 4.",
+    "confusable_ids": [],
+    "confusing_pairs": [
+      {
+        "target_id": null,
+        "target_word": "是的",
+        "distinction_note": "嗯 là tiếng đáp ngắn và ngữ điệu quyết định sắc thái xác nhận, chần chừ, hỏi lại; 是的 là cụm khẳng định rõ ràng hơn."
+      }
+    ],
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": [
+      "Kiểm định phát âm thán từ ǹg bằng nguồn âm thanh",
+      "ngữ điệu phụ thuộc ngữ cảnh"
+    ]
+  },
+  "v_hsk25_1538": {
+    "collocations": [
+      {
+        "zh": "弄明白",
+        "pinyin": "nòng míngbai",
+        "vi": "tìm cho ra lẽ; làm rõ để hiểu"
+      },
+      {
+        "zh": "弄坏东西",
+        "pinyin": "nònghuài dōngxi",
+        "vi": "làm hỏng đồ"
+      }
+    ],
+    "vn_trap": "弄 khẩu ngữ dùng rộng nhưng cần bổ ngữ để rõ kết quả như 弄懂、弄坏; không dùng thay mọi động từ chính xác trong văn viết.",
+    "contrast_vi": "做 là làm trung tính; 弄 hay dùng xử lý hoặc gây một kết quả trong khẩu ngữ.",
+    "polyphone_vi": "弄 nòng khi làm/xử lý; lòng trong 弄堂 (ngõ hẻm, cách dùng khu vực), không phải nghĩa HSK này.",
+    "confusable_ids": [
+      "v_hsk25_0299"
+    ],
+    "confusing_pairs": [
+      {
+        "target_id": "v_hsk25_0299",
+        "target_word": "做",
+        "distinction_note": "做 là làm trung tính; 弄 hay dùng xử lý hoặc gây một kết quả trong khẩu ngữ."
+      }
+    ],
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": [
+      "Nghĩa Việt gốc trống; xác minh bổ sung mục từ nòng"
+    ]
+  },
+  "v_hsk25_1564": {
+    "collocations": [
+      {
+        "zh": "一期杂志",
+        "pinyin": "yì qī zázhì",
+        "vi": "một số tạp chí"
+      },
+      {
+        "zh": "第一期培训",
+        "pinyin": "dì yī qī péixùn",
+        "vi": "đợt đào tạo thứ nhất"
+      }
+    ],
+    "vn_trap": "Để nói “một số tạp chí” theo nghĩa một kỳ phát hành, dùng 一期杂志; 一本杂志 là một cuốn tạp chí, không nhất thiết mang nghĩa số/kỳ phát hành.",
+    "contrast_vi": "次 đếm số lần xảy ra; 期 là kỳ/đợt/số phát hành.",
+    "polyphone_vi": null,
+    "confusable_ids": [
+      "v_hsk25_0323"
+    ],
+    "confusing_pairs": [
+      {
+        "target_id": "v_hsk25_0323",
+        "target_word": "次",
+        "distinction_note": "次 đếm số lần xảy ra; 期 là kỳ/đợt/số phát hành."
+      }
+    ],
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": [
+      "Nghĩa Việt gốc trống; xác minh mục từ qī và cách đếm khóa học"
+    ]
+  },
+  "v_hsk25_1601": {
+    "collocations": [
+      {
+        "zh": "全球市场",
+        "pinyin": "quánqiú shìchǎng",
+        "vi": "thị trường toàn cầu"
+      },
+      {
+        "zh": "全球变暖",
+        "pinyin": "quánqiú biànnuǎn",
+        "vi": "nóng lên toàn cầu"
+      }
+    ],
+    "vn_trap": "全球市场 là thị trường toàn cầu; muốn nói “khắp nơi trên thế giới” có thể dùng 全球各地 hoặc 世界各地. 全球 nhấn phạm vi toàn cầu, không dùng chỉ một quốc gia.",
+    "contrast_vi": "世界 danh từ thế giới; 全球 nhấn phạm vi toàn thế giới trong tổ hợp.",
+    "polyphone_vi": null,
+    "confusable_ids": [
+      "v_hsk25_0835"
+    ],
+    "confusing_pairs": [
+      {
+        "target_id": "v_hsk25_0835",
+        "target_word": "世界",
+        "distinction_note": "世界 danh từ thế giới; 全球 nhấn phạm vi toàn thế giới trong tổ hợp."
+      }
+    ],
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": []
+  },
+  "v_hsk25_1719": {
+    "collocations": [
+      {
+        "zh": "谈工作",
+        "pinyin": "tán gōngzuò",
+        "vi": "nói chuyện công việc"
+      },
+      {
+        "zh": "谈条件",
+        "pinyin": "tán tiáojiàn",
+        "vi": "bàn điều kiện"
+      }
+    ],
+    "vn_trap": "谈 đứng trước nội dung được nói/bàn (谈工作、谈条件); không phải mọi cuộc trò chuyện phiếm đều dùng 谈, thường dùng 聊天.",
+    "contrast_vi": "聊天 thiên trò chuyện thân mật; 谈 có thể bàn vấn đề nghiêm túc/thương lượng.",
+    "polyphone_vi": null,
+    "confusable_ids": [],
+    "confusing_pairs": [
+      {
+        "target_id": null,
+        "target_word": "聊天",
+        "distinction_note": "聊天 thiên trò chuyện thân mật; 谈 có thể bàn vấn đề nghiêm túc/thương lượng."
+      }
+    ],
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": [
+      "Nghĩa Việt gốc trống; kiểm chứng động từ tán"
+    ]
+  },
+  "v_hsk25_1771": {
+    "collocations": [
+      {
+        "zh": "分为两类",
+        "pinyin": "fēnwéi liǎng lèi",
+        "vi": "chia thành hai loại"
+      },
+      {
+        "zh": "以人为本",
+        "pinyin": "yǐ rén wéi běn",
+        "vi": "lấy con người làm gốc"
+      }
+    ],
+    "vn_trap": "为 đọc wéi trong ý là, làm thành, coi là; “vì, phục vụ cho” thường đọc wèi.",
+    "contrast_vi": "Trong cấu trúc A 为 B hoặc 以 A 为 B, 为 (wéi) có thể mang nghĩa “là/coi là”; 为了 (wèile) nêu mục đích.",
+    "polyphone_vi": "为 wéi (trở thành/coi là) khác 为 wèi (vì, cho); ví dụ nguyên bản 他是为大家服务的医生 là wèi.",
+    "confusable_ids": [
+      "v_hsk25_0876",
+      "v_hsk25_0875"
+    ],
+    "confusing_pairs": [
+      {
+        "target_id": "v_hsk25_0876",
+        "target_word": "为了",
+        "distinction_note": "Trong cấu trúc A 为 B hoặc 以 A 为 B, 为 (wéi) có thể mang nghĩa “là/coi là”; 为了 (wèile) nêu mục đích."
+      },
+      {
+        "target_id": "v_hsk25_0875",
+        "target_word": "为",
+        "distinction_note": "为 (wéi) là, trở thành/coi là; 为 (wèi) vì, cho, thay cho ai. Một chữ nhưng hai cách đọc và hai mục nguồn khác nhau."
+      }
+    ],
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": [
+      "Ví dụ nguồn minh họa cách đọc wèi không phải wéi của mục này",
+      " cần sửa ví dụ."
+    ]
+  },
+  "v_hsk25_1776": {
+    "collocations": [
+      {
+        "zh": "闻到烟味",
+        "pinyin": "wéndào yānwèi",
+        "vi": "ngửi thấy mùi khói"
+      },
+      {
+        "zh": "闻一闻花香",
+        "pinyin": "wén yi wén huāxiāng",
+        "vi": "ngửi thử hương hoa"
+      }
+    ],
+    "vn_trap": "闻 trong bài này chủ yếu là ngửi; muốn nói “nghe nói/nghe tin” trong khẩu ngữ dùng 听说. Nghe thấy ai nói thường dùng 听见某人说话, không dùng 闻见.",
+    "contrast_vi": "闻 là cảm nhận bằng mũi; 听 bằng tai.",
+    "polyphone_vi": null,
+    "confusable_ids": [
+      "v_hsk25_0209",
+      "v_hsk25_0857"
+    ],
+    "confusing_pairs": [
+      {
+        "target_id": "v_hsk25_0209",
+        "target_word": "听",
+        "distinction_note": "闻 là cảm nhận bằng mũi; 听 bằng tai."
+      },
+      {
+        "target_id": "v_hsk25_0857",
+        "target_word": "听说",
+        "distinction_note": "闻 trong bài này chủ yếu là ngửi; muốn nói “nghe nói/nghe tin” trong khẩu ngữ dùng 听说. Nghe thấy ai nói thường dùng 听见某人说话, không dùng 闻见."
+      }
+    ],
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": [
+      "Nguồn ghép chưa xác nhận mục này."
+    ]
+  },
+  "v_hsk25_1832": {
+    "collocations": [
+      {
+        "zh": "兄弟俩",
+        "pinyin": "xiōngdì liǎ",
+        "vi": "hai anh em trai"
+      },
+      {
+        "zh": "亲兄弟",
+        "pinyin": "qīn xiōngdì",
+        "vi": "anh em trai ruột"
+      }
+    ],
+    "vn_trap": "兄弟 có thể gọi đồng đội/bạn nam thân thiết, không luôn suy ra cùng huyết thống.",
+    "contrast_vi": "弟弟 là em trai cụ thể; 兄弟 có thể chỉ cả nhóm anh em trai.",
+    "polyphone_vi": "Mục HSK ghi xiōngdì (anh em trai). Cách đọc xiōngdi với âm cuối nhẹ cũng gặp khi chỉ em trai hoặc xưng hô thân mật; không áp thanh nhẹ vào ví dụ 兄弟俩 của mục này.",
+    "confusable_ids": [
+      "v_hsk25_0032"
+    ],
+    "confusing_pairs": [
+      {
+        "target_id": "v_hsk25_0032",
+        "target_word": "弟弟",
+        "distinction_note": "弟弟 là em trai cụ thể; 兄弟 có thể chỉ cả nhóm anh em trai."
+      }
+    ],
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": [
+      "Cần đối chiếu thanh nhẹ xiōngdi theo từ điển phát âm độc lập trước khi mở rộng nghĩa/xưng hô."
+    ]
+  },
+  "v_hsk25_1836": {
+    "collocations": [
+      {
+        "zh": "许多机会",
+        "pinyin": "xǔduō jīhuì",
+        "vi": "nhiều cơ hội"
+      },
+      {
+        "zh": "许多人",
+        "pinyin": "xǔduō rén",
+        "vi": "nhiều người"
+      }
+    ],
+    "vn_trap": "许多 vốn đã chỉ số lượng nhiều; tránh dịch từng chữ thành “许 cho phép”.",
+    "contrast_vi": "很多 phổ biến trong khẩu ngữ; 许多 trung tính, thường gặp hơn trong văn viết, cả hai đều chỉ số lượng nhiều.",
+    "polyphone_vi": null,
+    "confusable_ids": [],
+    "confusing_pairs": [
+      {
+        "target_id": null,
+        "target_word": "很多",
+        "distinction_note": "很多 phổ biến trong khẩu ngữ; 许多 trung tính, thường gặp hơn trong văn viết, cả hai đều chỉ số lượng nhiều."
+      }
+    ],
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": []
+  },
+  "v_hsk25_1904": {
+    "collocations": [
+      {
+        "zh": "医院院长",
+        "pinyin": "yīyuàn yuànzhǎng",
+        "vi": "giám đốc bệnh viện"
+      },
+      {
+        "zh": "担任院长",
+        "pinyin": "dānrèn yuànzhǎng",
+        "vi": "đảm nhiệm chức viện trưởng"
+      }
+    ],
+    "vn_trap": "院长 thường là người đứng đầu bệnh viện, học viện, tòa án hoặc đơn vị tương tự tùy tên cơ quan; không cứ tên cơ sở có chữ 院 là gọi người đứng đầu 院长, cũng không dịch luôn thành hiệu trưởng.",
+    "contrast_vi": "校长 đứng đầu trường; 院长 thường đứng đầu học viện/khoa/bệnh viện.",
+    "polyphone_vi": null,
+    "confusable_ids": [
+      "v_hsk25_0900"
+    ],
+    "confusing_pairs": [
+      {
+        "target_id": "v_hsk25_0900",
+        "target_word": "校长",
+        "distinction_note": "校长 đứng đầu trường; 院长 thường đứng đầu học viện/khoa/bệnh viện."
+      }
+    ],
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": []
+  },
+  "v_hsk25_1908": {
+    "collocations": [
+      {
+        "zh": "中秋月饼",
+        "pinyin": "Zhōngqiū yuèbing",
+        "vi": "bánh trung thu"
+      },
+      {
+        "zh": "一块月饼",
+        "pinyin": "yí kuài yuèbing",
+        "vi": "một miếng/chiếc bánh trung thu"
+      }
+    ],
+    "vn_trap": "月饼 không phải mọi loại bánh tròn mà là loại bánh truyền thống dịp Trung thu.",
+    "contrast_vi": "蛋糕 là bánh bông lan/bánh kem hoặc loại bánh kiểu cake; không phải tên chung mọi loại bánh ngọt. 月饼 là bánh trung thu.",
+    "polyphone_vi": null,
+    "confusable_ids": [
+      "v_hsk25_0580"
+    ],
+    "confusing_pairs": [
+      {
+        "target_id": "v_hsk25_0580",
+        "target_word": "蛋糕",
+        "distinction_note": "蛋糕 là bánh bông lan/bánh kem hoặc loại bánh kiểu cake; không phải tên chung mọi loại bánh ngọt. 月饼 là bánh trung thu."
+      }
+    ],
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": [
+      "Nguồn ghép chưa xác nhận mục này."
+    ]
+  },
+  "v_hsk25_1924": {
+    "collocations": [
+      {
+        "zh": "着凉",
+        "pinyin": "zháoliáng",
+        "vi": "bị nhiễm lạnh"
+      },
+      {
+        "zh": "着急",
+        "pinyin": "zháojí",
+        "vi": "sốt ruột"
+      }
+    ],
+    "vn_trap": "着 trong 着凉/着急 đọc zháo, không đọc thanh nhẹ như 看着.",
+    "contrast_vi": "睡着 (shuìzháo) là ngủ thiếp đi/ngủ được; 着 (zhe) trong 站着 chỉ trạng thái đang đứng.",
+    "polyphone_vi": "着 nhiều âm: zháo trong 着凉、着火; zhe trợ từ trạng thái (站着); zhuó trong 着手.",
+    "confusable_ids": [
+      "v_hsk25_0490"
+    ],
+    "confusing_pairs": [
+      {
+        "target_id": null,
+        "target_word": "站着",
+        "distinction_note": "睡着 (shuìzháo) là ngủ được; 着 zhe trong 站着 chỉ trạng thái đang đứng."
+      },
+      {
+        "target_id": "v_hsk25_0490",
+        "target_word": "着",
+        "distinction_note": "睡着 (shuìzháo) là ngủ thiếp đi/ngủ được; 着 (zhe) trong 站着 chỉ trạng thái đang đứng."
+      }
+    ],
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": [
+      "Nguồn ghép chưa xác nhận mục này",
+      " cần đối chiếu cách đọc bổ ngữ riêng."
+    ]
+  },
+  "v_hsk25_1925": {
+    "collocations": [
+      {
+        "zh": "厨房着火",
+        "pinyin": "chúfáng zháohuǒ",
+        "vi": "nhà bếp bắt lửa"
+      },
+      {
+        "zh": "着火现场",
+        "pinyin": "zháohuǒ xiànchǎng",
+        "vi": "hiện trường cháy"
+      }
+    ],
+    "vn_trap": "着火 là sự việc bốc cháy; “phóng hỏa” là 放火, có chủ ý hoặc hành động châm lửa.",
+    "contrast_vi": "火灾 là danh từ chỉ vụ hỏa hoạn; 着火 là động từ chỉ bắt lửa hoặc đang cháy.",
+    "polyphone_vi": "着 trong 着火 đọc zháo, không đọc zhe.",
+    "confusable_ids": [],
+    "confusing_pairs": [
+      {
+        "target_id": null,
+        "target_word": "火灾",
+        "distinction_note": "火灾 là danh từ chỉ vụ hỏa hoạn; 着火 là động từ chỉ bắt lửa hoặc đang cháy."
+      }
+    ],
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": []
+  },
+  "v_hsk25_1965": {
+    "collocations": [
+      {
+        "zh": "祝你成功",
+        "pinyin": "zhù nǐ chénggōng",
+        "vi": "chúc bạn thành công"
+      },
+      {
+        "zh": "祝妈妈生日快乐",
+        "pinyin": "zhù māma shēngrì kuàilè",
+        "vi": "chúc mẹ sinh nhật vui vẻ"
+      }
+    ],
+    "vn_trap": "祝 dùng cho lời chúc điều mong muốn, không mặc nhiên là chúc mừng việc đã thành công.",
+    "contrast_vi": "祝贺 thường chúc mừng thành tựu hoặc dịp đáng mừng; 祝 thường mong điều tốt sẽ đến.",
+    "polyphone_vi": null,
+    "confusable_ids": [
+      "v_hsk25_1966"
+    ],
+    "confusing_pairs": [
+      {
+        "target_id": "v_hsk25_1966",
+        "target_word": "祝贺",
+        "distinction_note": "祝贺 thường chúc mừng thành tựu hoặc dịp đáng mừng; 祝 thường mong điều tốt sẽ đến."
+      }
+    ],
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": [
+      "Nguồn ghép chưa xác nhận mục này."
+    ]
+  },
+  "v_hsk25_1972": {
+    "collocations": [
+      {
+        "zh": "在上海转机",
+        "pinyin": "zài Shànghǎi zhuǎnjī",
+        "vi": "quá cảnh đổi máy bay tại Thượng Hải"
+      },
+      {
+        "zh": "转机时间",
+        "pinyin": "zhuǎnjī shíjiān",
+        "vi": "thời gian chuyển chuyến bay"
+      }
+    ],
+    "vn_trap": "Mục 转机1 (động từ) nói đổi chuyến bay; 事情出现转机 là nghĩa danh từ chuyển biến tốt.",
+    "contrast_vi": "换乘 dùng khi đổi phương tiện nói chung; 转机 (đổi chuyến bay) chuyên dùng trong hành trình hàng không. Tránh nhầm với nghĩa danh từ 转机 “cơ hội chuyển biến tốt” như 出现转机.",
+    "polyphone_vi": null,
+    "confusable_ids": [
+      "v_hsk25_1306"
+    ],
+    "confusing_pairs": [
+      {
+        "target_id": "v_hsk25_1306",
+        "target_word": "换乘",
+        "distinction_note": "换乘 dùng đổi phương tiện nói chung; 转机 đặc chỉ chuyển chuyến bay."
+      }
+    ],
+    "review_status": "ai_reviewed",
+    "native_reviewed": false,
+    "needs_review": [
+      "Nguồn gộp hai nghĩa chuyển biến tốt và chuyển chuyến bay",
+      " giữ đúng mục 转机1 khi học."
+    ]
+  }
+}

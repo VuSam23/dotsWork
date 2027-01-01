@@ -1,0 +1,54 @@
+[
+  {
+    "N": 21,
+    "days": 30,
+    "pause": true,
+    "alternating": false,
+    "started": 21,
+    "count": 236,
+    "peakDue": 14,
+    "peak": 17,
+    "maxLate": 5,
+    "paused": 5,
+    "backlog": 0
+  },
+  {
+    "N": 21,
+    "days": 30,
+    "pause": false,
+    "alternating": true,
+    "started": 21,
+    "count": 252,
+    "peakDue": 20,
+    "peak": 24,
+    "maxLate": 0,
+    "paused": 42,
+    "backlog": 0
+  },
+  {
+    "N": 100,
+    "days": 60,
+    "pause": true,
+    "alternating": false,
+    "started": 100,
+    "count": 1235,
+    "peakDue": 50,
+    "peak": 35,
+    "maxLate": 5,
+    "paused": 16,
+    "backlog": 0
+  },
+  {
+    "N": 1728,
+    "days": 365,
+    "pause": true,
+    "alternating": false,
+    "started": 519,
+    "count": 11309,
+    "peakDue": 50,
+    "peak": 35,
+    "maxLate": 5,
+    "paused": 167,
+    "backlog": 5
+  }
+]

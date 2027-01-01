@@ -1,0 +1,72 @@
+@factory_orders|Xưởng: xử lý đơn hàng tăng đột biến|p392_18|大量=>số lượng lớn~加快=>đẩy nhanh~按=>theo
+L|这个 月 ， 厂 里 接到 了 大量 订单 ， 货 的 数量 比 上 个 月 多 了 一 倍 。|Tháng này, xưởng nhận rất nhiều đơn hàng, số lượng hàng tăng gấp đôi tháng trước.
+L|现有 的 设备 基本 够 用 ， 但是 工人 不得不 加班 。|Thiết bị hiện có về cơ bản đủ dùng, nhưng công nhân buộc phải tăng ca.
+L|负责人 估计 下周 才 能 完成 全部 任务 ， 顾客 却 希望 我们 加快 速度 。|Người phụ trách ước tính tuần sau mới hoàn thành toàn bộ nhiệm vụ, nhưng khách hàng mong chúng tôi đẩy nhanh tốc độ.
+L*|作为 负责人 ， 他 要求 大家 按 计划 工作 。|Với vai trò người phụ trách, anh ấy yêu cầu mọi người làm việc theo kế hoạch.
+L|各个 小组 同时 开始 准备 ， 需要 的 材料 已经 放 在 桌子 上 。|Các nhóm đồng thời bắt đầu chuẩn bị, vật liệu cần thiết đã được đặt trên bàn.
+L|为了 加快 工作 速度 ， 大家 先 检查 设备 ， 再 开始 干活儿 。|Để đẩy nhanh tiến độ công việc, mọi người kiểm tra thiết bị trước rồi bắt đầu làm việc.
+Q|工厂为什么需要加班？|Vì sao xưởng cần tăng ca?|订单数量增加了~设备全部坏了~工人都请假了~客户取消订单了~商品已经卖完了|Số lượng đơn tăng~Tất cả thiết bị hỏng~Công nhân đều xin nghỉ~Khách hủy đơn~Sản phẩm đã bán hết|Dòng 1 cho biết lượng hàng tăng gấp đôi; dòng 2 nói thiết bị vẫn đủ dùng.
+Q|各小组在干活儿之前要做什么？|Các nhóm cần làm gì trước khi bắt đầu làm việc?|检查设备~领取新的材料~清点完成的货~调整工作时间~通知顾客来取货|Kiểm tra thiết bị~Nhận vật liệu mới~Đếm hàng đã hoàn thành~Điều chỉnh giờ làm~Báo khách đến lấy hàng|Dòng cuối nêu rõ 先检查设备，再开始干活儿.
+@inspection_table|Xưởng: kiểm tra kích thước và mẫu lỗi|p394_13|低于=>thấp hơn~严格=>nghiêm ngặt~准确=>chính xác
+L|检查 人员 按 图 检查 商品 ， 先 量 每 件 商品 有 多 长 。|Nhân viên kiểm tra dựa theo bản vẽ kiểm tra sản phẩm, trước hết đo chiều dài từng sản phẩm.
+L|我们 以 十 厘米 为#1771 标准 ， 低于 标准 或 超过 标准 的 商品 都 不能 送 给 顾客 。|Chúng tôi lấy mười xăng-ti-mét làm tiêu chuẩn; sản phẩm thấp hơn hoặc vượt tiêu chuẩn đều không được xuất hàng.
+L|他 把 粗 的 和 细 的 商品 分开 ， 再 把 数字 记 下来 。|Anh ấy tách sản phẩm thô và mảnh ra, rồi ghi lại các con số.
+L|有 个 同事 太 粗心 ， 差点儿 把 不 合格 的 商品 放 进 合格 的 那 一 组 。|Một đồng nghiệp quá bất cẩn, suýt đặt sản phẩm không đạt vào chỗ hàng tốt.
+L*|这里 的 检查 很 严格 ， 连 一 点 小 错误 都 要 改 正 。|Việc kiểm tra ở đây rất nghiêm ngặt, ngay cả một lỗi nhỏ cũng phải sửa.
+L|只有 数字 准确 ， 我们 才 能 判断 商品 是否 合格 。|Chỉ khi số liệu chính xác chúng ta mới có thể phán đoán sản phẩm có đạt chuẩn hay không.
+Q|哪种商品可以发货？|Loại sản phẩm nào có thể xuất hàng?|尺寸符合标准的商品~长度低于标准的商品~长度超过标准的商品~没有检查过的商品~粗心放错的商品|Sản phẩm có kích thước đạt chuẩn~Sản phẩm ngắn hơn chuẩn~Sản phẩm dài hơn chuẩn~Sản phẩm chưa kiểm tra~Sản phẩm bị xếp nhầm|Dòng 2 nói không giao hàng nằm ngoài tiêu chuẩn.
+Q|检验员为什么要记录数字？|Vì sao nhân viên phải ghi lại số liệu?|为了准确判断是否合格~为了计算工人的工资~为了比较不同顾客的需求~为了安排下次发货的时间~为了统计当天完成的商品数量|Để phán đoán chính xác có đạt chuẩn không~Để tính lương công nhân~Để so sánh nhu cầu khách~Để sắp xếp giờ giao đợt sau~Để thống kê số hàng làm xong trong ngày|Dòng 6 giải thích mục đích của số liệu chính xác.
+@heat_break|Xưởng: làm việc khi nhiệt độ cao|p392_20|高温=>nhiệt độ cao~温度=>nhiệt độ~停止=>dừng lại
+L|夏天 厂 里 的 温度 很 高 ， 今天 又 出现 了 高温 天气 。|Nhiệt độ xưởng vào mùa hè rất cao, hôm nay lại có thời tiết nóng bức.
+L|有 个 小伙子 说 头 有点儿 晕 ， 身 上 全 是 汗 。|Một anh thanh niên nói đầu hơi choáng, cả người đầy mồ hôi.
+L|同事 赶紧 让 他 停止 工作 ， 到 凉 一点儿 的 地方 休息 。|Đồng nghiệp vội bảo anh dừng công việc, tới nơi mát hơn nghỉ ngơi.
+L*|由于 空气 不 太 好 ， 加上 温度 太 高 ， 大家 决定 暂时 停 下来 。|Vì không khí không tốt lắm, cộng thêm nhiệt độ quá cao, mọi người quyết định tạm dừng.
+L|负责人 打开 门 和 窗 ， 同时 给 大家 准备 可以 喝 的 水 。|Người phụ trách mở cửa ra vào và cửa sổ, đồng thời chuẩn bị nước uống cho mọi người.
+L|只有 保证 安全 以后 ， 大家 才 可以 回到 原来 工作 的 地方 。|Chỉ sau khi bảo đảm an toàn mọi người mới có thể quay lại nơi làm việc.
+Q|小伙子觉得头晕以后，同事先让他做什么？|Khi anh thanh niên thấy choáng, đồng nghiệp trước hết bảo anh làm gì?|停止工作，去休息~先去打开门和窗~先给负责人说明情况~先喝水，再回到原来的地方~先检查自己的工作是否完成|Dừng làm và nghỉ ngơi~Trước hết mở cửa~Trước hết báo tình hình~Uống nước rồi về chỗ cũ~Trước hết kiểm tra xong việc chưa|Dòng 3 yêu cầu ngừng làm việc và nghỉ ở nơi mát.
+Q|大家什么时候可以回去工作？|Khi nào mọi người có thể trở lại làm việc?|确认安全以后~客户来之前~当天晚上~喝完水马上~温度达到最高时|Sau khi xác nhận an toàn~Trước khi khách tới~Tối hôm đó~Ngay sau khi uống xong~Khi nhiệt độ cao nhất|Dòng cuối nêu điều kiện bảo đảm an toàn, không ấn định thời gian.
+@machine_layout|Xưởng: sắp xếp dụng cụ và bảng hướng dẫn|p392_07|顺序=>thứ tự~便于=>thuận tiện cho~所有=>tất cả
+L|新 的 工作 区 有 三 排 桌子 ， 每 排 桌子 上 都 有 一 个 空#1436 箱子 。|Khu làm việc mới có ba dãy bàn, trên mỗi dãy có một chiếc thùng rỗng.
+L|管理人员 把 要 用 的 东西 按 使用 顺序 放 好 ， 便于 工人 获取 需要 的 东西 。|Nhân viên quản lý xếp dụng cụ theo thứ tự sử dụng để công nhân thuận tiện lấy dụng cụ cần thiết.
+L|墙 上 挂 着 一 张 图 ， 图 中 各种 东西 放 在 哪里 都 画 得 很 清楚 。|Trên tường treo một sơ đồ, vị trí của các loại dụng cụ trong đó đều được đánh dấu rất rõ.
+L*|这里 共 有 三十 件 要 用 的 东西 ， 所有 工人 都 必须 好好 使用 。|Ở đây có tổng cộng ba mươi dụng cụ, tất cả công nhân phải sử dụng cẩn thận.
+L|用 完 后 要 放 回 原来 的 地方 ， 不 可以 随便 扔 在 地上 。|Dùng xong phải đặt về chỗ cũ, không được tùy tiện vứt xuống đất.
+L|这样 的 做法 可以 节约 时间 ， 而且 工人 不 容易 弄 丢 东西 。|Cách làm này giúp tiết kiệm thời gian và công nhân khó làm mất đồ hơn.
+Q|墙上的图有什么用？|Sơ đồ trên tường có tác dụng gì?|帮助找到工具的位置~说明各种工具的价格~说明三排桌子的大小~记录工人每天的使用时间~显示工具的总数量|Giúp tìm vị trí dụng cụ~Cho biết giá từng dụng cụ~Cho biết kích thước ba dãy bàn~Ghi thời gian sử dụng mỗi ngày~Hiển thị tổng số dụng cụ|Dòng 3 nói hình vẽ thể hiện dụng cụ đặt ở đâu.
+Q|用完工具应该怎么做？|Dùng xong dụng cụ nên làm gì?|放回原来的地方~放在地上~送给同事~扔进垃圾桶~带回家|Đặt về chỗ cũ~Đặt xuống đất~Tặng đồng nghiệp~Vứt vào thùng rác~Mang về nhà|Dòng 5 yêu cầu đặt về đúng vị trí ban đầu.
+@fire_notice|Xưởng: nhận biết nguy cơ hỏa hoạn|p392_13|着火=>bắt lửa~千万=>tuyệt đối phải chú ý~远离=>tránh xa
+L|昨天下午 ， 仓库 里 忽然 闻 到 了 烟 味 ， 大家 怀疑 有 东西 着火 了 。|Chiều qua, trong kho bỗng ngửi thấy mùi khói, mọi người nghi có đồ vật bắt lửa.
+L|一 位 工人 发现 地上 的 纸 着#1924 了 ， 马上 喊 大家 离开 。|Một nhân viên phát hiện giấy trên đất bắt lửa, lập tức hô mọi người rời đi.
+L*|遇到 这种 情况 千万 不要 回去 拿 东西 ， 要 远离 火 。|Gặp tình huống này tuyệt đối không quay lại lấy đồ, hãy tránh xa lửa.
+L|大家 从 最近 的 安全 出口 离开 ， 到 外面 等 。|Mọi người rời qua lối thoát an toàn gần nhất, chờ bên ngoài.
+L|一 位 工人 点名 ， 知道 人数 后 向 负责人 说明 情况 。|Một công nhân điểm danh, biết số người rồi báo tình hình cho người phụ trách.
+L|最后 ， 所有 人 都 安全 地 出来 了 ， 没有 人 受伤 。|Cuối cùng, mọi người đều ra ngoài an toàn, không ai bị thương.
+Q|闻到烟味以后，员工发现了什么？|Sau khi ngửi thấy khói, nhân viên phát hiện gì?|地上的纸着了~桌上的水倒了~门口的灯坏了~客户正在等货~设备发出了音乐|Giấy trên đất bắt lửa~Nước trên bàn đổ~Đèn cửa hỏng~Khách đang chờ hàng~Thiết bị phát nhạc|Dòng 2 nói tờ giấy trên đất bắt lửa.
+Q|工人到外面以后做了什么？|Công nhân làm gì khi ra ngoài?|点名并报告人数~检查大家的工作是否完成~请负责人进去看仓库~记录离开仓库的时间~给其他小组安排工作|Điểm danh và báo số người~Kiểm tra công việc xong chưa~Nhờ người phụ trách vào xem kho~Ghi giờ rời kho~Sắp xếp việc cho nhóm khác|Dòng 5 nói điểm danh, biết số người rồi báo tình hình.
+@salary_discussion|Công việc: tiền lương và lựa chọn ca làm|p394_01|工资=>tiền lương~赚=>kiếm tiền~不如=>không bằng
+L|我 以前 在 一家 小 公司 打工 ， 虽然 工资 不 高 ， 但是 离 家 很 近 。|Trước đây tôi làm thuê tại công ty nhỏ, dù lương không cao nhưng gần nhà.
+L|后来 我 加入 了 这 家 厂 ， 每 个 月 可以 多 赚 一些 钱 。|Sau đó tôi vào xưởng này, mỗi tháng có thể kiếm thêm một ít tiền.
+L|晚上 上班 的 工资 比 白天 高 ， 但 我 实在 受不了 整个 夜晚 都 不 睡觉 。|Lương ca đêm cao hơn ca ngày, nhưng tôi thực sự không chịu nổi việc thức cả đêm.
+L*|虽然 晚上 上班 的 工资 高 ， 但是 不如 白天 上班 适合 我 。|Dù ca đêm lương cao nhưng không phù hợp với tôi bằng ca ngày.
+L|我 的 看法 是 ， 工作 不光 是 为了 钱 ， 也 要 考虑 身体 和 家庭 。|Quan điểm của tôi là làm việc không chỉ vì tiền, cũng phải cân nhắc sức khỏe và gia đình.
+L|我 最终 接受 了 白天 上班 的 安排 ， 心情 也 好 多 了 。|Cuối cùng tôi chấp nhận lịch ca ngày và tâm trạng cũng tốt hơn nhiều.
+Q|说话人最后为什么选白班？|Vì sao người kể chọn ca ngày sau cùng?|身体和生活更适合白班~白班每个月能赚更多钱~公司不再安排夜班~白班不用干任何活儿~白班工作的地方离家更近|Ca ngày hợp với sức khỏe và cuộc sống hơn~Ca ngày kiếm nhiều tiền hơn~Công ty không còn ca đêm~Ca ngày không phải làm gì~Chỗ làm ca ngày gần nhà hơn|Dòng 3–5 nói ca đêm khó chịu dù lương cao; sức khỏe và gia đình quan trọng.
+Q|他加入新工厂后有什么变化？|Sau khi vào xưởng mới có thay đổi gì?|每月能多赚一些钱~工资完全没有变化~马上停止工作~每天回家更早~不需要上班|Mỗi tháng kiếm thêm tiền~Lương không thay đổi~Dừng việc ngay~Mỗi ngày về nhà sớm hơn~Không cần đi làm|Dòng 2 nêu rõ có thể kiếm nhiều tiền hơn.
+@training_day|Công việc: hướng dẫn nhân viên mới|p394_11|知识=>kiến thức~重点=>trọng điểm~养成=>hình thành
+L|这个 星期 公司 给 新 工人 安排 了 一 门 课程 ， 主要 介绍 日常 工作 的 基本 知识 。|Tuần này công ty sắp xếp một khóa học cho nhân viên mới, chủ yếu giới thiệu kiến thức cơ bản trong công việc thường ngày.
+L|教师 先 播放 一段 视频 ， 再 按 顺序 介绍 各个 工作 任务 的 重点 。|Giáo viên phát một đoạn video trước, rồi giới thiệu theo thứ tự các trọng điểm của công việc.
+L|课堂 上 大家 积极 提出 问题 ， 其中 一个 工人 问 到 为什么 要 戴 手套 。|Trên lớp, mọi người tích cực đặt câu hỏi, trong đó một nhân viên hỏi vì sao phải đeo găng tay.
+L*|这样 的 教学 不光 能 帮助 大家 学习 知识 ， 还 能 让 大家 养成 好 习惯 。|Cách giảng dạy như vậy không chỉ giúp mọi người nắm kiến thức mà còn giúp hình thành thói quen tốt.
+L|下课 之前 ， 老师 要求 每 个 人 完成 一 道 试题 ， 答 对 以后 才 能 离开 。|Trước khi tan lớp, giáo viên yêu cầu mỗi người làm một câu kiểm tra, trả lời đúng mới được rời đi.
+L|大家 觉得 这种 学习 方式 很 有效 ， 希望 以后 还有 同样 的 课程 。|Mọi người thấy cách học này rất hiệu quả, mong sau này còn có khóa tương tự.
+Q|教师最先让大家接触什么内容？|Giáo viên cho mọi người tiếp xúc nội dung gì đầu tiên?|一段视频~一道试题~各项工作的详细顺序~一份关于工作习惯的表~其他员工提出的问题|Một đoạn video~Một câu kiểm tra~Thứ tự chi tiết công việc~Bảng về thói quen làm việc~Các câu hỏi do công nhân khác nêu|Dòng 2 cho biết giáo viên phát video trước rồi giảng giải.
+Q|下课前员工必须做到什么？|Trước khi tan lớp nhân viên phải làm được gì?|答对一道试题~完成一段自己的教学视频~介绍三种工作习惯~向老师提出一个问题~把整门课程的重点写下来|Trả lời đúng một câu kiểm tra~Hoàn thành video giảng dạy của mình~Giới thiệu ba thói quen công việc~Đặt một câu hỏi cho giáo viên~Viết lại mọi trọng điểm của khóa học|Dòng 5 nêu điều kiện trả lời đúng mới có thể rời đi.
+@shift_clock|Công việc: bàn giao ca và thời gian biểu|p392_27|准时=>đúng giờ~来得及=>kịp~前后=>khoảng trước sau
+L|我 每天 准时 到 厂 ， 先 看 时间表 ， 再 确认 今天 要 做 哪 几 项 工作 。|Mỗi ngày tôi đến xưởng đúng giờ, xem thời gian biểu trước rồi xác nhận hôm nay phải làm những mục nào.
+L|今天 早上 七点 前后 ， 上 一 班 的 同事 告诉 我 还有 一 项 检查 没有 做 完 。|Khoảng bảy giờ sáng nay, đồng nghiệp ca trước nói còn một mục kiểm tra chưa xong.
+L|他 问 我 一个 小时 以内 能否 完成 ， 我 看 了 看 剩 下 的 工作 。|Anh hỏi tôi có thể hoàn thành trong vòng một giờ không; tôi xem phần việc còn lại.
+L*|时间 还 够 ， 我 来得及 在 八点 前 完成 检查 。|Thời gian vẫn đủ, tôi kịp hoàn thành kiểm tra trước tám giờ.
+L|他 点头 表示 同意 ， 并 把 详细 的 情况 写 在 本子 上 。|Anh ấy gật đầu bày tỏ đồng ý và viết tình hình chi tiết vào sổ.
+L|两#1473 天 后 我们 要 重#1086 做 一次 检查 ， 保证 结果 正确 。|Vài ngày nữa chúng tôi sẽ kiểm tra lại một lần để bảo đảm kết quả đúng.
+Q|上一班有什么事情没完成？|Ca trước chưa làm xong việc gì?|一项检查~一项材料准备工作~一次设备修理~一张工作时间表~给负责人的情况说明|Một mục kiểm tra~Một mục chuẩn bị vật liệu~Một lần sửa thiết bị~Một bảng giờ làm~Báo tình hình cho người phụ trách|Dòng 2 nêu một mục kiểm tra chưa làm xong.
+Q|说话人认为八点前能完成吗？|Người kể cho rằng có hoàn thành trước tám giờ không?|能，时间还够~不能，设备坏了~不能，要等明天~能，但要取消检查~不知道什么时候开始|Có, vẫn đủ thời gian~Không, thiết bị hỏng~Không, phải đợi mai~Có, nhưng phải hủy kiểm tra~Không biết khi nào bắt đầu|Dòng 2–4: khoảng bảy giờ, hỏi trong một giờ, người kể xác nhận kịp trước tám giờ.

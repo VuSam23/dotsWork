@@ -1,0 +1,40 @@
+'use strict'
+const fs=require('node:fs'),vm=require('node:vm'),cp=require('node:child_process'),assert=require('node:assert/strict'),crypto=require('node:crypto')
+const e={innerHTML:'',textContent:'',open:false,showModal(){this.open=true},close(){this.open=false},addEventListener(){},querySelector(){return null},scrollIntoView(){},matches(){return false},focus(){}}
+const storage=new Map(),ctx=vm.createContext({assert,crypto:crypto.webcrypto,TextEncoder,TextDecoder,console,document:{querySelector(){return e},querySelectorAll(){return []},addEventListener(){}},window:{setInterval(){},scrollTo(){},addEventListener(){}},localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},location:{hash:'#ngu-canh'},lucide:{...require('../dist/icons.js'),createElement(){return {outerHTML:'<svg></svg>'}}},setTimeout(){},clearTimeout(){}})
+const run=s=>vm.runInContext(s,ctx),read=f=>fs.readFileSync('dist/'+f+'.js','utf8')
+;(async()=>{
+ for(const f of ['lesson','catalog','vendor-fsrs-6.0.1','scheduler'])run(read(f));await run('Engine.ready')
+ for(const f of ['book','library','app'])run(process.env.TRANSFER_BASELINE==='1'&&f==='app'?cp.execFileSync('git',['show','db26786:dist/app.js'],{encoding:'utf8'}):read(f))
+ const expected=JSON.parse(fs.readFileSync('v15/context-transfer.json','utf8')),actual=JSON.parse(run('JSON.stringify(contextTransferItems)'))
+ assert.deepEqual(actual,expected);assert.equal(Object.keys(actual).length,44)
+ const packs=JSON.parse(run('JSON.stringify(HS.contexts)')),words=JSON.parse(run('JSON.stringify(HS.words)')),index=new Map(words.map(w=>[w.id,w]))
+ assert.deepEqual(Object.keys(actual),packs.slice(33).map(p=>p.pack_id))
+ const answers=new Set(),prompts=new Set(),targets=new Set()
+ for(let k=0;k<packs.length;k++){
+  const p=packs[k],item=actual[p.pack_id];run('packIndex='+String(k+1)+';stage=0')
+  assert.equal(run('contextExercises(currentPack())'),'')
+  assert.equal(run('contextTransferButton(currentPack())'),'')
+  run('stage=1')
+  const page=run('contextExercises(currentPack())')
+  if(!item){assert(!page.includes('data-action="transfer-open"'));continue}
+  assert(page.includes('data-action="transfer-open"')&&!page.includes(item.answer_zh)&&!page.includes(item.prompt_vi))
+  assert(item.native_reviewed===false);assert(index.has(item.target_id));const w=index.get(item.target_id)
+  assert.equal(w.hsk30_level,4);assert.equal(w.hanzi,item.target);assert.equal(w.pinyin,item.pinyin)
+  assert(p.items.some(l=>l.vocab_ids.includes(item.target_id)))
+  assert(item.answer_zh.includes(w.hanzi));assert(!p.items.some(l=>l.zh===item.answer_zh));assert(!p.speaking.model_zh.includes(item.answer_zh))
+  assert(!answers.has(item.answer_zh));answers.add(item.answer_zh);assert(!prompts.has(item.prompt_vi));prompts.add(item.prompt_vi)
+  assert(!targets.has(item.target_id));targets.add(item.target_id)
+  // The existing write draft and FSRS state are byte-identical across optional oral transfer use.
+  run(`saveContextDraft(currentPack().pack_id,'QA draft ${k}')`);const before=JSON.stringify([...storage]);const profile=run('JSON.stringify(state)')
+  run('openContextTransfer()')
+  assert(e.innerHTML.includes(item.prompt_vi)&&!e.innerHTML.includes(item.target)&&!e.innerHTML.includes(item.pinyin)&&!e.innerHTML.includes(item.answer_zh))
+  run('changeContextTransfer("hint")');assert(e.innerHTML.includes(item.target)&&e.innerHTML.includes(item.pinyin)&&!e.innerHTML.includes(item.answer_zh))
+  run('changeContextTransfer("sample")');assert(e.innerHTML.includes(item.answer_zh)&&e.innerHTML.includes('chưa duyệt bản ngữ')&&e.innerHTML.includes('Không chấm đúng/sai'))
+  run('changeContextTransfer("retry")');assert(!e.innerHTML.includes(item.target)&&!e.innerHTML.includes(item.answer_zh))
+  assert.equal(JSON.stringify([...storage]),before);assert.equal(run('JSON.stringify(state)'),profile)
+  run('stage=0');assert.equal(run('contextTransferButton(currentPack())'),'')
+ }
+ assert.equal(targets.size,44);assert.equal(run('state.migration.per_review_log.length'),0)
+ console.log('PASS L-05: 44 source-linked HSK4 target IDs and novel prompts/models; all 77 packs blind safe; hint/reveal/retry; exact draft and FSRS bytes unchanged; no automatic grading.')
+})().catch(e=>{console.error(e);process.exitCode=1})

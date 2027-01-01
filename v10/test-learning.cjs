@@ -1,0 +1,60 @@
+'use strict'
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),crypto=require('node:crypto')
+let click
+const elem={innerHTML:'',textContent:'',showModal(){this.open=true},close(){this.open=false},addEventListener(){},querySelector(){return null},scrollIntoView(){}}
+const box={assert,crypto:crypto.webcrypto,TextEncoder,TextDecoder,console,document:{querySelector(){return elem},querySelectorAll(){return []},addEventListener(k,fn){if(k==='click')click=fn}},window:{setInterval(){},addEventListener(){}},localStorage:{getItem(){return null},setItem(){}},location:{hash:''},lucide:{...require('../dist/icons.js'),createElement(node){assert(node);return {outerHTML:'<svg></svg>'}}},setTimeout(){},clearTimeout(){}}
+const ctx=vm.createContext(box),r=f=>fs.readFileSync('dist/'+f+'.js','utf8')
+const run=code=>vm.runInContext(code,ctx)
+;(async()=>{
+ for(const f of ['lesson','catalog','vendor-fsrs-6.0.1','scheduler'])run(r(f))
+ await run('Engine.ready')
+ for(const f of ['book','library','app'])run(r(f))
+ run(`
+ assert.equal(db.core.length,1000)
+ assert.equal(db.grammarCore.length,94)
+ assert.equal(HS.words.length,2000)
+ assert.equal(Object.keys(HS.v10.tier2).length,1000)
+ assert(db.core.every(w=>w.tier2.collocations.length===2&&w.tier2.native_reviewed===false))
+ assert(HS.words.every(w=>w.pinyin_clean&&!/[0-9]/.test(w.pinyin_clean)))
+ const lower=lookup['v_hsk25_1363'];
+ assert.equal(lower.example.zh,'我们要降低手机使用频率。')
+ assert.equal(catalog.get(lower.id).example.zh,'要降低手机的使用时间。')
+ assert(reviewWarnings(lower).includes('Đã sửa câu gượng'))
+ assert(dataAnnotations(lower).includes('ví dụ đã thay'))
+ state.id=lower.id;state.mode='cards';resetView()
+ assert(!card(lower).includes(lower.pinyin))
+ assert(!card(lower).includes(lower.meaning_vi))
+ assert(!study().includes('Ví dụ · HSK 4'))
+ assert(card(lower).includes('Gợi ý pinyin'))
+ back=true;assert(card(lower).includes('降低手机使用频率'));assert(card(lower).includes('Cụm từ thường dùng'))
+ state.id='g_hsk4_2025_p392_08';back=true;assert(card(lookup[state.id]).includes('Từng nhóm nhỏ'))
+ assert.equal(HS.v10.grammar_units[state.id].length,4)
+ grammarDrill=1;grammarReveal=true;assert(microGrammar(lookup[state.id]).includes('从来没'))
+ state.mode='production';answer=true;assert(quiz(lookup[state.id]).includes('从来没(有)'))
+ assert(!quiz(lookup[state.id]).includes('Với 将要'))
+ state=Engine.fresh();rebuild();resetView()
+ const before=JSON.stringify(state.records)
+ startSession()
+ assert.equal(session.phase,0);assert(sessionRemaining()<=480000&&sessionRemaining()>470000)
+ assert(study().includes('Chưa có lượt đến hạn'))
+ nextSessionPhase();assert.equal(session.phase,1);assert(sessionRemaining()<=360000&&sessionRemaining()>350000);
+ selectDrill(0);assert(!drillPanel().includes('Tự nhớ')||drillPanel().includes('pinyin'));assert(!drillPanel().includes('Khớp đáp án'))
+ drillDraft=HS.v10.drills[0].answer_zh;drillReveal=true;assert(drillPanel().includes('Khớp đáp án'))
+ nextSessionPhase();assert.equal(session.phase,2);assert(state.mode==='talk')
+ nextSessionPhase();assert.equal(session.phase,3);assert(contextExercises(currentPack()).includes('Nói 45–60 giây'))
+ nextSessionPhase();assert(session.done);assert.equal(JSON.stringify(state.records),before)
+ assert.equal(state.migration.per_review_log.length,0)
+ session=null;state.mode='talk';packIndex=1;dialogStep=0;stage=1;assert(conversation().includes(currentPack().items[0].zh))
+ `)
+ function action(a,v=''){click({target:{closest(){return {dataset:{action:a,v}}}}})}
+ action('talkline','1')
+ run(`assert.equal(stage,1);assert.equal(dialogStep,1);assert(conversation().includes(currentPack().items[1].zh));
+ assert(HS.contexts.length>12);assert(HS.contexts.every(p=>p.reading.question_zh));assert(HS.contexts.every(p=>p.audio.kind==='tts'));
+ assert(report().includes('Báo cáo v1.0'))
+ assert(HS.chars.filter(x=>x.confusing_lookalikes?.length).length>0)
+ assert(HS.v10.summary.hsk4_unique_context>=500)
+ assert(HS.v10.summary.tier2_complete===1000)
+ assert(readProfile(JSON.stringify(state)).schema_version==='0.6.0')
+ `)
+ console.log('PASS v1.0 runtime: corrected flag and example; flashcard hides answer; tier2 all; grammar microdrills and focused hint; timer phases and no synthetic review; preserve conversation stage; Chinese reading prompts; export/import')
+})().catch(e=>{console.error(e);process.exitCode=1})

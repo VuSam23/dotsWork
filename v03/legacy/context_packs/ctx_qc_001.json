@@ -1,0 +1,165 @@
+{
+  "pack_id": "ctx_qc_001",
+  "topic": "Bàn giao công việc & kiểm tra chất lượng",
+  "level": "hsk30_4",
+  "audio_ref": null,
+  "items": [
+    {
+      "line_id": "ctx_qc_001_l01",
+      "speaker": "A",
+      "zh": "你已经把今天的检查工作安排好了吗？",
+      "vi": "Bạn đã bố trí xong công việc kiểm tra hôm nay chưa?",
+      "tokens": [
+        {
+          "t": "你",
+          "p": "nǐ",
+          "v_id": null
+        },
+        {
+          "t": "已经",
+          "p": "yǐjīng",
+          "v_id": null
+        },
+        {
+          "t": "把",
+          "p": "bǎ",
+          "v_id": null
+        },
+        {
+          "t": "今天",
+          "p": "jīntiān",
+          "v_id": null
+        },
+        {
+          "t": "的",
+          "p": "de",
+          "v_id": null
+        },
+        {
+          "t": "检查",
+          "p": "jiǎnchá",
+          "v_id": "v_jiancha_01"
+        },
+        {
+          "t": "工作",
+          "p": "gōngzuò",
+          "v_id": null
+        },
+        {
+          "t": "安排",
+          "p": "ānpái",
+          "v_id": "v_anpai_01"
+        },
+        {
+          "t": "好",
+          "p": "hǎo",
+          "v_id": null
+        },
+        {
+          "t": "了",
+          "p": "le",
+          "v_id": null
+        },
+        {
+          "t": "吗",
+          "p": "ma",
+          "v_id": null
+        },
+        {
+          "t": "？",
+          "p": "",
+          "v_id": null
+        }
+      ],
+      "vocab_ids": [
+        "v_jiancha_01",
+        "v_anpai_01"
+      ],
+      "grammar_ids": [
+        "g_ba_result_01"
+      ],
+      "phonetic_notes": "Khi đọc liền 你已经, 你 và 已 đều mang thanh 3 nên thường đọc ní yǐjīng. 经 mang thanh 1. Đọc nhẹ 了 và 吗.",
+      "sct2_trap_hint": "Đặt 把 trước 今天的检查工作. 好 đứng sau 安排 để chỉ kết quả."
+    },
+    {
+      "line_id": "ctx_qc_001_l02",
+      "speaker": "B",
+      "zh": "安排好了。检查标准我也看过了。",
+      "vi": "Xong rồi. Tôi cũng đã xem tiêu chuẩn kiểm tra rồi.",
+      "tokens": [
+        {
+          "t": "安排",
+          "p": "ānpái",
+          "v_id": "v_anpai_01"
+        },
+        {
+          "t": "好",
+          "p": "hǎo",
+          "v_id": null
+        },
+        {
+          "t": "了",
+          "p": "le",
+          "v_id": null
+        },
+        {
+          "t": "。",
+          "p": "",
+          "v_id": null
+        },
+        {
+          "t": "检查",
+          "p": "jiǎnchá",
+          "v_id": "v_jiancha_01"
+        },
+        {
+          "t": "标准",
+          "p": "biāozhǔn",
+          "v_id": "v_biaozhun_01"
+        },
+        {
+          "t": "我",
+          "p": "wǒ",
+          "v_id": null
+        },
+        {
+          "t": "也",
+          "p": "yě",
+          "v_id": null
+        },
+        {
+          "t": "看",
+          "p": "kàn",
+          "v_id": null
+        },
+        {
+          "t": "过",
+          "p": "guo",
+          "v_id": null
+        },
+        {
+          "t": "了",
+          "p": "le",
+          "v_id": null
+        },
+        {
+          "t": "。",
+          "p": "",
+          "v_id": null
+        }
+      ],
+      "vocab_ids": [
+        "v_anpai_01",
+        "v_jiancha_01",
+        "v_biaozhun_01"
+      ],
+      "grammar_ids": [],
+      "phonetic_notes": "Ngắt sau 安排好了. Trong nhóm 我也, thường đọc wó yě. Trợ từ 过 và 了 đọc nhẹ.",
+      "sct2_trap_hint": "Trong 检查标准, 标准 là danh từ chính, 检查 đứng trước để bổ nghĩa."
+    }
+  ],
+  "audit": {
+    "verified": false,
+    "native_reviewed": false
+  }
+}

@@ -1,0 +1,36 @@
+@radio_episode|Học qua đài: nghe và trao đổi lại|p392_22|嗯=>ừ~期=>số/kỳ~开玩笑=>nói đùa
+L|今天 我 收听 了 一 个 节目 ， 这 是 关于 语言 学习 的 第 三 期 节目 。|Hôm nay tôi nghe một chương trình, đây là số thứ ba về học ngôn ngữ.
+L|这 期 节目 介绍 了 一种 练习 法 ， 这种 方法 叫作 跟读 。|Số này giới thiệu một cách luyện tập gọi là đọc nhại.
+L|听众 可以 根据 自己 的 水平 选择 短 句子 ， 听 一 次 后 跟着 读 一 次 。|Thính giả có thể chọn câu ngắn theo trình độ, nghe một lần rồi đọc theo một lần.
+L*|朋友 听 了 我 的 建议 ， 点头 说 ： “ 嗯 ， 这个 方法 不错 。 ”|Bạn nghe gợi ý của tôi, gật đầu nói: “Ừ, phương pháp này khá tốt.”
+L|他 开玩笑 说 ， 如果 一 天 就 能 学会 汉语 ， 那 我 也 不用 再 上课 了 。|Anh đùa rằng nếu chỉ một ngày học được tiếng Trung thì tôi cũng chẳng cần lên lớp nữa.
+L|就算 我们 每天 只能 练习 十 分钟 ， 只要 坚持 ， 也 能 提高 水平 。|Dù mỗi ngày chỉ có thể luyện mười phút, chỉ cần kiên trì cũng có thể nâng cao trình độ.
+Q|节目介绍的是哪一种学习方法？|Chương trình giới thiệu phương pháp nào?|听一遍后跟着读~先看完中文再听录音~每天把长句子写很多遍~先自己说一句再听原句~听完节目后查所有生词|Nghe một lần rồi đọc theo~Đọc tiếng Trung xong mới nghe~Mỗi ngày viết câu dài nhiều lần~Tự nói một câu rồi nghe câu gốc~Nghe xong tra hết từ mới|Dòng 2–3 giới thiệu phương pháp 跟读 và cách thực hiện.
+Q|这期节目的建议适合怎样练习？|Gợi ý của số này thích hợp luyện thế nào?|根据自己的水平选短句~选择比自己水平高很多的内容~每天只练同一个句子~不听原句就开始读~一次读完整篇长文章|Chọn câu ngắn theo trình độ~Chọn nội dung vượt xa trình độ~Mỗi ngày chỉ luyện một câu~Đọc mà không nghe câu gốc~Đọc cả bài dài trong một lần|Dòng 3 nêu chọn câu ngắn theo trình độ.
+@factory_stock|Xưởng: quản lý vật tư thiếu hụt|p394_32|管=>quản lý~数=>con số~缺=>thiếu
+L|我 管 着 三 个 小组 ， 每 月 末 都 要 检查 剩 下 的 材料 。|Tôi quản lý ba nhóm, cuối mỗi tháng đều kiểm tra số vật liệu còn lại.
+L|今天 表 上 写 的 数 是 两百 ， 但是 我们 实际 只有 一百 件 ， 还 缺 一百 件 。|Hôm nay con số ghi trên bảng là hai trăm, nhưng thực tế chúng tôi chỉ có một trăm món, còn thiếu một trăm.
+L*|表 上 的 数 正好 是 实际 数量 的 两 倍 ， 必须 查 清楚 原因 。|Con số trên bảng vừa đúng gấp đôi số lượng thực tế, phải tra rõ nguyên nhân.
+L|同事 用 同样 的 方法 检查 另外 两 组 ， 发现 结果 都 写 得 很 准 。|Đồng nghiệp dùng cùng phương pháp kiểm tra hai nhóm còn lại, phát hiện kết quả đều ghi rất chính xác.
+L|检查 时 有 一 个 箱子 压 在 另 一 个 上面 ， 我们 叫 来 同事 一起 搬 开 。|Khi kiểm tra có một thùng đè lên thùng khác, chúng tôi gọi đồng nghiệp cùng chuyển ra.
+L|后来 我们 找 到 错误 的 原因 ， 重新 写 好 了 表 ， 也 决定 今后 更 细心 。|Sau đó chúng tôi tìm được nguyên nhân sai, viết lại bảng cho đúng và quyết định về sau cẩn thận hơn.
+Q|实际有多少件材料？|Thực tế có bao nhiêu món vật liệu?|一百件~两百件~三百件~五十件~四百件|100 món~200 món~300 món~50 món~400 món|Dòng 2 nói số ghi là 200 nhưng thực tế 100.
+Q|另外两组的检查结果怎么样？|Kết quả kiểm tra hai nhóm khác ra sao?|都写得很准~都多写了一百件~都缺全部材料~都没有完成检查~两个小组都停止工作|Đều ghi chính xác~Đều ghi thừa 100~Đều thiếu toàn bộ~Đều chưa kiểm tra~Hai nhóm đều dừng việc|Dòng 4 nói kết quả ghi rất chuẩn.
+@town_tour|Đời sống: hướng dẫn đường và lịch sử quê|p392_14|有着=>có~通=>thông tới~自=>kể từ
+L|这个 小城 有着 很长 的 历史 ， 但是 最近 几年 变化 很 大 。|Thành nhỏ này có lịch sử lâu đời, nhưng mấy năm gần đây thay đổi nhiều.
+L*|自 去年 起 ， 城里 的 公共汽车 就 增加 了 几 条 新 的 路线 。|Kể từ năm ngoái, xe buýt trong thành phố đã tăng thêm vài tuyến mới.
+L|从 车站 向 右 转 ， 有 一 条 小路 通 到 河边 的 公园 。|Từ trạm xe rẽ phải, có đường nhỏ thông đến công viên ven sông.
+L|公园 的 入口 写 着 “ 无 票 不得 入 ” ， 但 周一 可以 免费 进去 。|Lối vào công viên ghi “không vé không được vào”, nhưng thứ Hai được vào miễn phí.
+L|秋天 来 这里 的 游客 喜欢 看 叶子 落 下来 ， 也 喜欢 在 河边 散步 。|Khách đến đây vào mùa thu thích ngắm lá rụng và đi dạo ven sông.
+L|这里 的 老人 说 ， 在 自己 的 家乡 活 得 健康 ， 就 是 很 大 的 幸福 。|Người cao tuổi ở đây nói sống khỏe mạnh tại quê mình đã là hạnh phúc lớn.
+Q|从车站如何走到公园附近？|Từ trạm đi thế nào đến gần công viên?|向右转，沿小路走~向左转，坐火车~一直走到机场~从学校的后门走~先坐高速公路上的车|Rẽ phải đi đường nhỏ~Rẽ trái đi tàu~Thẳng đến sân bay~Đi từ cổng sau trường~Trước hết đi xe cao tốc|Dòng 3 cho biết rẽ phải và có đường nhỏ dẫn đến công viên.
+Q|哪一天不用买票就可以进公园？|Ngày nào không cần mua vé vào công viên?|周一~周二~周三~周六~周日|Thứ Hai~Thứ Ba~Thứ Tư~Thứ Bảy~Chủ nhật|Dòng 4 nói ngoại lệ là thứ Hai, miễn phí.
+@protect_team|Công việc: an toàn và tính khả thi của đề xuất|p392_21|安全感=>cảm giác an toàn~可能性=>khả năng~帮助=>giúp đỡ
+L|新的 工作 环境 让 很多 人 感到 放心 ， 有了 一定 的 安全 感 。|Môi trường làm việc mới khiến nhiều người yên tâm, có được cảm giác an toàn nhất định.
+L|负责人 说 提出 新 方法 以前 ， 要 先 考虑 成功 的 可能 性 。|Người phụ trách nói trước khi đưa ra phương pháp cải tiến, cần cân nhắc khả năng thành công trước.
+L|有 一 位 同事 的 妻子 刚 生#1646 了 孩子 ， 他 最近 希望 能 改变 工作 时间 。|Vợ một đồng nghiệp vừa sinh con, gần đây anh mong có thể điều chỉnh giờ làm.
+L*|照顾 有 特别 情况 的 人 ， 是 我们 工作 计划 中 的 重要 任务 之 一 。|Quan tâm người có hoàn cảnh đặc biệt là một trong những nhiệm vụ quan trọng trong kế hoạch làm việc của chúng tôi.
+L|大家 先 帮 同事 找到 合适 的 时间 ， 再 把 新 的 安排 告诉 每 个 人 。|Mọi người trước hết giúp anh tìm giờ phù hợp, rồi thông báo lịch mới cho từng người.
+L|同事 非常 感谢 大家 ， 说 希望 以后 也 能 给 别人 提供 帮助 。|Đồng nghiệp rất cảm ơn mọi người, nói hy vọng về sau cũng có thể hỗ trợ người khác.
+Q|同事为什么想调整工作时间？|Vì sao đồng nghiệp muốn đổi giờ làm?|妻子刚生了孩子~他准备出国旅游~他不喜欢所有同事~他要参加球赛~他没有找到工作|Vợ vừa sinh con~Chuẩn bị du lịch nước ngoài~Không thích tất cả đồng nghiệp~Muốn thi bóng~Chưa tìm được việc|Dòng 3 ghi rõ vợ vừa sinh con.
+Q|大家是怎样帮助他的？|Mọi người giúp anh thế nào?|帮他找合适的时间并通知大家~让他马上离开公司~给他买一台电脑~取消所有人的工作~请他自己解决|Giúp tìm giờ phù hợp và thông báo mọi người~Bảo rời công ty ngay~Mua máy tính~Hủy công việc mọi người~Bảo tự giải quyết|Dòng 5 giải thích cách hỗ trợ cụ thể.

@@ -1,0 +1,822 @@
+[
+  {
+    "id": "v_anpai_01",
+    "hanzi": "安排",
+    "pos": [
+      "v",
+      "n"
+    ],
+    "han_viet": "an bài",
+    "meaning_vi": "sắp xếp, bố trí",
+    "tier2": {
+      "collocations": [
+        {
+          "zh": "安排工作",
+          "pinyin": "ānpái gōngzuò",
+          "vi": "sắp xếp công việc"
+        },
+        {
+          "zh": "时间安排",
+          "pinyin": "shíjiān ānpái",
+          "vi": "sự sắp xếp thời gian"
+        }
+      ],
+      "vn_trap": "Tránh nhầm với 整理 (zhěnglǐ = dọn dẹp, chỉnh lý đồ vật/tài liệu); 安排 dùng cho công việc, lịch trình, nhân sự.",
+      "confusable_ids": [
+        "v_zhengli_01"
+      ],
+      "register": "neutral"
+    },
+    "traditional": "安排",
+    "pinyin": "ānpái",
+    "hsk30_level": 4,
+    "hanzi_ids": [
+      "hz_安",
+      "hz_排"
+    ],
+    "tier1": {
+      "cedict_en": [
+        "to arrange",
+        "to plan",
+        "to set up",
+        "arrangements",
+        "plans"
+      ],
+      "subtlex_rank": 829,
+      "subtlex_per_million": 112.56,
+      "source": [
+        "hsk30-2025",
+        "cc-cedict",
+        "user-v0.2",
+        "subtlex-ch-wf"
+      ]
+    },
+    "audit": {
+      "verified": false,
+      "review_note": ""
+    }
+  },
+  {
+    "id": "v_anshi_01",
+    "hanzi": "按时",
+    "pos": [
+      "adv"
+    ],
+    "han_viet": "án thời",
+    "meaning_vi": "đúng thời gian đã định",
+    "tier2": {
+      "collocations": [
+        {
+          "zh": "按时完成",
+          "pinyin": "ànshí wánchéng",
+          "vi": "hoàn thành đúng hạn"
+        }
+      ],
+      "vn_trap": "Khác 及时: đúng hạn, không nhất thiết là xử lý kịp thời khi có vấn đề.",
+      "confusable_ids": [],
+      "register": "neutral"
+    },
+    "traditional": "按時",
+    "pinyin": "ànshí",
+    "hsk30_level": 4,
+    "hanzi_ids": [
+      "hz_按",
+      "hz_时"
+    ],
+    "tier1": {
+      "cedict_en": [
+        "on time",
+        "before deadline",
+        "on schedule"
+      ],
+      "subtlex_rank": 6711,
+      "subtlex_per_million": 7.12,
+      "source": [
+        "hsk30-2025",
+        "cc-cedict",
+        "base-v0.1",
+        "subtlex-ch-wf"
+      ]
+    },
+    "audit": {
+      "verified": false,
+      "review_note": ""
+    }
+  },
+  {
+    "id": "v_anzhao_01",
+    "hanzi": "按照",
+    "pos": [
+      "prep"
+    ],
+    "han_viet": "án chiếu",
+    "meaning_vi": "theo, căn cứ theo",
+    "tier2": {
+      "collocations": [
+        {
+          "zh": "按照规定",
+          "pinyin": "ànzhào guīdìng",
+          "vi": "theo quy định"
+        }
+      ],
+      "vn_trap": "Đứng trước căn cứ, không dùng như động từ làm theo đứng độc lập.",
+      "confusable_ids": [],
+      "register": "neutral"
+    },
+    "traditional": "按照",
+    "pinyin": "ànzhào",
+    "hsk30_level": 4,
+    "hanzi_ids": [
+      "hz_按",
+      "hz_照"
+    ],
+    "tier1": {
+      "cedict_en": [
+        "according to; in accordance with; on the basis of"
+      ],
+      "subtlex_rank": 2082,
+      "subtlex_per_million": 35.95,
+      "source": [
+        "hsk30-2025",
+        "cc-cedict",
+        "base-v0.1",
+        "subtlex-ch-wf"
+      ]
+    },
+    "audit": {
+      "verified": false,
+      "review_note": ""
+    }
+  },
+  {
+    "id": "v_biaozhun_01",
+    "hanzi": "标准",
+    "pos": [
+      "n",
+      "adj"
+    ],
+    "han_viet": "tiêu chuẩn",
+    "meaning_vi": "tiêu chuẩn; chuẩn",
+    "tier2": {
+      "collocations": [
+        {
+          "zh": "质量标准",
+          "pinyin": "zhìliàng biāozhǔn",
+          "vi": "tiêu chuẩn chất lượng"
+        }
+      ],
+      "vn_trap": "标准 là tiêu chí, không phải hành động kiểm tra.",
+      "confusable_ids": [],
+      "register": "neutral"
+    },
+    "traditional": "標準",
+    "pinyin": "biāozhǔn",
+    "hsk30_level": 4,
+    "hanzi_ids": [
+      "hz_标",
+      "hz_准"
+    ],
+    "tier1": {
+      "cedict_en": [
+        "standard; norm; criterion",
+        "(adjective) standard",
+        "good; correct; conforming to a standard"
+      ],
+      "subtlex_rank": 2238,
+      "subtlex_per_million": 32.76,
+      "source": [
+        "hsk30-2025",
+        "cc-cedict",
+        "base-v0.1",
+        "subtlex-ch-wf"
+      ]
+    },
+    "audit": {
+      "verified": false,
+      "review_note": ""
+    }
+  },
+  {
+    "id": "v_fuze_01",
+    "hanzi": "负责",
+    "pos": [
+      "v",
+      "adj"
+    ],
+    "han_viet": "phụ trách",
+    "meaning_vi": "chịu trách nhiệm, phụ trách",
+    "tier2": {
+      "collocations": [
+        {
+          "zh": "负责检查",
+          "pinyin": "fùzé jiǎnchá",
+          "vi": "phụ trách kiểm tra"
+        }
+      ],
+      "vn_trap": "Không dịch ngược mọi trường hợp 'có trách nhiệm' thành 负责 + người; dùng 对…负责 khi nói chịu trách nhiệm đối với.",
+      "confusable_ids": [],
+      "register": "neutral"
+    },
+    "traditional": "負責",
+    "pinyin": "fùzé",
+    "hsk30_level": 4,
+    "hanzi_ids": [
+      "hz_负",
+      "hz_责"
+    ],
+    "tier1": {
+      "cedict_en": [
+        "to be responsible for; to be in charge of; to bear responsibility for",
+        "conscientious"
+      ],
+      "subtlex_rank": 771,
+      "subtlex_per_million": 121.03,
+      "source": [
+        "hsk30-2025",
+        "cc-cedict",
+        "base-v0.1",
+        "subtlex-ch-wf"
+      ]
+    },
+    "audit": {
+      "verified": false,
+      "review_note": ""
+    }
+  },
+  {
+    "id": "v_jishi_01",
+    "hanzi": "及时",
+    "pos": [
+      "adv",
+      "adj"
+    ],
+    "han_viet": "cập thời",
+    "meaning_vi": "kịp thời",
+    "tier2": {
+      "collocations": [
+        {
+          "zh": "及时处理",
+          "pinyin": "jíshí chǔlǐ",
+          "vi": "xử lý kịp thời"
+        }
+      ],
+      "vn_trap": "Khác 按时: phản ứng đúng lúc trước khi quá muộn.",
+      "confusable_ids": [],
+      "register": "neutral"
+    },
+    "traditional": "及時",
+    "pinyin": "jíshí",
+    "hsk30_level": 4,
+    "hanzi_ids": [
+      "hz_及",
+      "hz_时"
+    ],
+    "tier1": {
+      "cedict_en": [
+        "timely; at the right time",
+        "promptly; without delay"
+      ],
+      "subtlex_rank": 3426,
+      "subtlex_per_million": 18.6,
+      "source": [
+        "hsk30-2025",
+        "cc-cedict",
+        "base-v0.1",
+        "subtlex-ch-wf"
+      ]
+    },
+    "audit": {
+      "verified": false,
+      "review_note": ""
+    }
+  },
+  {
+    "id": "v_zhiliang_01",
+    "hanzi": "质量",
+    "pos": [
+      "n"
+    ],
+    "han_viet": "chất lượng",
+    "meaning_vi": "chất lượng",
+    "tier2": {
+      "collocations": [
+        {
+          "zh": "产品质量",
+          "pinyin": "chǎnpǐn zhìliàng",
+          "vi": "chất lượng sản phẩm"
+        }
+      ],
+      "vn_trap": "Không nhầm 数量 là số lượng.",
+      "confusable_ids": [],
+      "register": "neutral"
+    },
+    "traditional": "質量",
+    "pinyin": "zhìliàng",
+    "hsk30_level": 4,
+    "hanzi_ids": [
+      "hz_质",
+      "hz_量"
+    ],
+    "tier1": {
+      "cedict_en": [
+        "(physics) mass",
+        "quality (i.e. degree of excellence)",
+        "quality and quantity"
+      ],
+      "subtlex_rank": 5068,
+      "subtlex_per_million": 10.73,
+      "source": [
+        "hsk30-2025",
+        "cc-cedict",
+        "base-v0.1",
+        "subtlex-ch-wf"
+      ]
+    },
+    "audit": {
+      "verified": false,
+      "review_note": ""
+    }
+  },
+  {
+    "id": "v_guiding_01",
+    "hanzi": "规定",
+    "pos": [
+      "n",
+      "v"
+    ],
+    "han_viet": "quy định",
+    "meaning_vi": "quy định; quy định rằng",
+    "tier2": {
+      "collocations": [
+        {
+          "zh": "公司规定",
+          "pinyin": "gōngsī guīdìng",
+          "vi": "quy định công ty"
+        }
+      ],
+      "vn_trap": "遵守规定 là tuân thủ quy định, không phải 遵守规则 trong mọi trường hợp (cả hai có phạm vi dùng khác nhau).",
+      "confusable_ids": [],
+      "register": "neutral"
+    },
+    "traditional": "規定",
+    "pinyin": "guīdìng",
+    "hsk30_level": 4,
+    "hanzi_ids": [
+      "hz_规",
+      "hz_定"
+    ],
+    "tier1": {
+      "cedict_en": [
+        "to stipulate; to specify; to prescribe; to fix (a price); to set (a quota)",
+        "regulations; rules; provisions; stipulations"
+      ],
+      "subtlex_rank": 1965,
+      "subtlex_per_million": 39.14,
+      "source": [
+        "hsk30-2025",
+        "cc-cedict",
+        "base-v0.1",
+        "subtlex-ch-wf"
+      ]
+    },
+    "audit": {
+      "verified": false,
+      "review_note": ""
+    }
+  },
+  {
+    "id": "v_renwu_01",
+    "hanzi": "任务",
+    "pos": [
+      "n"
+    ],
+    "han_viet": "nhiệm vụ",
+    "meaning_vi": "nhiệm vụ",
+    "tier2": {
+      "collocations": [
+        {
+          "zh": "完成任务",
+          "pinyin": "wánchéng rènwu",
+          "vi": "hoàn thành nhiệm vụ"
+        }
+      ],
+      "vn_trap": "Phân biệt 工作 (công việc nói chung) và 任务 (việc cụ thể được giao).",
+      "confusable_ids": [],
+      "register": "neutral"
+    },
+    "traditional": "任務",
+    "pinyin": "rènwu",
+    "hsk30_level": 4,
+    "hanzi_ids": [
+      "hz_任",
+      "hz_务"
+    ],
+    "tier1": {
+      "cedict_en": [
+        "mission; assignment; task; duty; role (CL:項|项[xiang4])"
+      ],
+      "subtlex_rank": 657,
+      "subtlex_per_million": 146.93,
+      "source": [
+        "hsk30-2025",
+        "cc-cedict",
+        "base-v0.1",
+        "subtlex-ch-wf"
+      ]
+    },
+    "audit": {
+      "verified": false,
+      "review_note": ""
+    }
+  },
+  {
+    "id": "v_qingkuang_01",
+    "hanzi": "情况",
+    "pos": [
+      "n"
+    ],
+    "han_viet": "tình huống",
+    "meaning_vi": "tình hình, tình trạng",
+    "tier2": {
+      "collocations": [
+        {
+          "zh": "了解情况",
+          "pinyin": "liǎojiě qíngkuàng",
+          "vi": "tìm hiểu tình hình"
+        }
+      ],
+      "vn_trap": "Không phải 情况 trong mọi trường hợp đều là tình huống bất ngờ.",
+      "confusable_ids": [],
+      "register": "neutral"
+    },
+    "traditional": "情況",
+    "pinyin": "qíngkuàng",
+    "hsk30_level": 4,
+    "hanzi_ids": [
+      "hz_情",
+      "hz_况"
+    ],
+    "tier1": {
+      "cedict_en": [
+        "circumstances; state of affairs; situation (CL:種|种[zhong3])"
+      ],
+      "subtlex_rank": 333,
+      "subtlex_per_million": 318.16,
+      "source": [
+        "hsk30-2025",
+        "cc-cedict",
+        "base-v0.1",
+        "subtlex-ch-wf"
+      ]
+    },
+    "audit": {
+      "verified": false,
+      "review_note": ""
+    }
+  },
+  {
+    "id": "v_hege_01",
+    "hanzi": "合格",
+    "pos": [
+      "adj",
+      "v"
+    ],
+    "han_viet": "hợp cách",
+    "meaning_vi": "đạt yêu cầu, đạt chuẩn",
+    "tier2": {
+      "collocations": [
+        {
+          "zh": "产品合格",
+          "pinyin": "chǎnpǐn hégé",
+          "vi": "sản phẩm đạt chuẩn"
+        }
+      ],
+      "vn_trap": "Không nhầm 合适 (phù hợp) với 合格 (đạt tiêu chí).",
+      "confusable_ids": [],
+      "register": "neutral"
+    },
+    "traditional": "合格",
+    "pinyin": "hégé",
+    "hsk30_level": 4,
+    "hanzi_ids": [
+      "hz_合",
+      "hz_格"
+    ],
+    "tier1": {
+      "cedict_en": [
+        "to meet the standard required",
+        "qualified",
+        "eligible (voter etc)"
+      ],
+      "subtlex_rank": 7060,
+      "subtlex_per_million": 6.59,
+      "source": [
+        "hsk30-2025",
+        "cc-cedict",
+        "base-v0.1",
+        "subtlex-ch-wf"
+      ]
+    },
+    "audit": {
+      "verified": false,
+      "review_note": ""
+    }
+  },
+  {
+    "id": "v_gongtong_01",
+    "hanzi": "共同",
+    "pos": [
+      "adj",
+      "adv"
+    ],
+    "han_viet": "cộng đồng",
+    "meaning_vi": "chung; cùng nhau",
+    "tier2": {
+      "collocations": [
+        {
+          "zh": "共同努力",
+          "pinyin": "gòngtóng nǔlì",
+          "vi": "cùng nỗ lực"
+        }
+      ],
+      "vn_trap": "Hán Việt cộng đồng không đồng nghĩa danh từ 'cộng đồng' tiếng Việt; thường nói 社区 hoặc 群体.",
+      "confusable_ids": [],
+      "register": "neutral"
+    },
+    "traditional": "共同",
+    "pinyin": "gòngtóng",
+    "hsk30_level": 4,
+    "hanzi_ids": [
+      "hz_共",
+      "hz_同"
+    ],
+    "tier1": {
+      "cedict_en": [
+        "common",
+        "joint",
+        "jointly",
+        "together",
+        "collaborative"
+      ],
+      "subtlex_rank": 2509,
+      "subtlex_per_million": 28.29,
+      "source": [
+        "hsk30-2025",
+        "cc-cedict",
+        "base-v0.1",
+        "subtlex-ch-wf"
+      ]
+    },
+    "audit": {
+      "verified": false,
+      "review_note": ""
+    }
+  },
+  {
+    "id": "v_jihua_01",
+    "hanzi": "计划",
+    "pos": [
+      "n",
+      "v"
+    ],
+    "han_viet": "kế hoạch",
+    "meaning_vi": "kế hoạch; dự định",
+    "tier2": {
+      "collocations": [
+        {
+          "zh": "工作计划",
+          "pinyin": "gōngzuò jìhuà",
+          "vi": "kế hoạch làm việc"
+        }
+      ],
+      "vn_trap": "Khi là động từ có thể nói 计划做某事; không phải luôn cần 要.",
+      "confusable_ids": [],
+      "register": "neutral"
+    },
+    "traditional": "計劃",
+    "pinyin": "jìhuà",
+    "hsk30_level": 4,
+    "hanzi_ids": [
+      "hz_计",
+      "hz_划"
+    ],
+    "tier1": {
+      "cedict_en": [
+        "plan",
+        "project",
+        "program",
+        "to plan",
+        "to map out",
+        "CL:個|个[ge4],項|项[xiang4]"
+      ],
+      "subtlex_rank": 377,
+      "subtlex_per_million": 273.32,
+      "source": [
+        "hsk30-2025",
+        "cc-cedict",
+        "base-v0.1",
+        "subtlex-ch-wf"
+      ]
+    },
+    "audit": {
+      "verified": false,
+      "review_note": ""
+    }
+  },
+  {
+    "id": "v_jixu_01",
+    "hanzi": "继续",
+    "pos": [
+      "v"
+    ],
+    "han_viet": "kế tục",
+    "meaning_vi": "tiếp tục",
+    "tier2": {
+      "collocations": [
+        {
+          "zh": "继续工作",
+          "pinyin": "jìxù gōngzuò",
+          "vi": "tiếp tục làm việc"
+        }
+      ],
+      "vn_trap": "Đứng trước động từ/cụm động từ: 继续工作, không cần thêm 再 trong mọi câu.",
+      "confusable_ids": [],
+      "register": "neutral"
+    },
+    "traditional": "繼續",
+    "pinyin": "jìxù",
+    "hsk30_level": 4,
+    "hanzi_ids": [
+      "hz_继",
+      "hz_续"
+    ],
+    "tier1": {
+      "cedict_en": [
+        "to continue; to proceed with; to go on with"
+      ],
+      "subtlex_rank": 278,
+      "subtlex_per_million": 394.11,
+      "source": [
+        "hsk30-2025",
+        "cc-cedict",
+        "base-v0.1",
+        "subtlex-ch-wf"
+      ]
+    },
+    "audit": {
+      "verified": false,
+      "review_note": ""
+    }
+  },
+  {
+    "id": "v_jiaoliu_01",
+    "hanzi": "交流",
+    "pos": [
+      "v",
+      "n"
+    ],
+    "han_viet": "giao lưu",
+    "meaning_vi": "trao đổi, giao lưu",
+    "tier2": {
+      "collocations": [
+        {
+          "zh": "交流经验",
+          "pinyin": "jiāoliú jīngyàn",
+          "vi": "trao đổi kinh nghiệm"
+        }
+      ],
+      "vn_trap": "Không nhầm 交流 với 交换 (đổi vật, đổi vị trí hoặc trao đổi cụ thể).",
+      "confusable_ids": [],
+      "register": "neutral"
+    },
+    "traditional": "交流",
+    "pinyin": "jiāoliú",
+    "hsk30_level": 4,
+    "hanzi_ids": [
+      "hz_交",
+      "hz_流"
+    ],
+    "tier1": {
+      "cedict_en": [
+        "to exchange",
+        "exchange",
+        "communication",
+        "interaction",
+        "to have social contact (with sb)"
+      ],
+      "subtlex_rank": 2457,
+      "subtlex_per_million": 29.21,
+      "source": [
+        "hsk30-2025",
+        "cc-cedict",
+        "base-v0.1",
+        "subtlex-ch-wf"
+      ]
+    },
+    "audit": {
+      "verified": false,
+      "review_note": ""
+    }
+  },
+  {
+    "id": "v_jiancha_01",
+    "hanzi": "检查",
+    "pos": [
+      "v"
+    ],
+    "han_viet": null,
+    "meaning_vi": "kiểm tra",
+    "tier2": {
+      "collocations": [
+        {
+          "zh": "检查产品质量",
+          "pinyin": "jiǎnchá chǎnpǐn zhìliàng",
+          "vi": "kiểm tra chất lượng sản phẩm"
+        }
+      ],
+      "vn_trap": "检查 là hành động kiểm tra. 标准 là tiêu chí dùng khi kiểm tra.",
+      "confusable_ids": [],
+      "register": "neutral"
+    },
+    "traditional": "檢查",
+    "pinyin": "jiǎnchá",
+    "hsk30_level": 3,
+    "hanzi_ids": [
+      "hz_检",
+      "hz_查"
+    ],
+    "tier1": {
+      "cedict_en": [
+        "inspection",
+        "to examine",
+        "to inspect",
+        "CL:次[ci4]"
+      ],
+      "subtlex_rank": 653,
+      "subtlex_per_million": 148.06,
+      "source": [
+        "hsk30-2025",
+        "cc-cedict",
+        "user-v0.2",
+        "subtlex-ch-wf"
+      ]
+    },
+    "audit": {
+      "verified": false,
+      "review_note": "Thiếu âm Hán Việt của từ."
+    }
+  },
+  {
+    "id": "v_zhengli_01",
+    "hanzi": "整理",
+    "pos": [
+      "v"
+    ],
+    "han_viet": null,
+    "meaning_vi": "dọn dẹp, chỉnh lý",
+    "tier2": {
+      "collocations": [
+        {
+          "zh": "整理文件",
+          "pinyin": "zhěnglǐ wénjiàn",
+          "vi": "sắp xếp lại tài liệu"
+        }
+      ],
+      "vn_trap": "Dùng 整理 khi thu xếp đồ vật hoặc tài liệu cho gọn. Dùng 安排 khi bố trí lịch làm việc.",
+      "confusable_ids": [
+        "v_anpai_01"
+      ],
+      "register": "neutral"
+    },
+    "traditional": "整理",
+    "pinyin": "zhěnglǐ",
+    "hsk30_level": 4,
+    "hanzi_ids": [
+      "hz_整",
+      "hz_理"
+    ],
+    "tier1": {
+      "cedict_en": [
+        "to arrange",
+        "to tidy up",
+        "to sort out",
+        "to straighten out",
+        "to list systematically",
+        "to collate (data, files)",
+        "to pack (luggage)"
+      ],
+      "subtlex_rank": 2759,
+      "subtlex_per_million": 24.95,
+      "source": [
+        "hsk30-2025",
+        "cc-cedict",
+        "user-v0.2",
+        "subtlex-ch-wf"
+      ]
+    },
+    "audit": {
+      "verified": false,
+      "review_note": "Thiếu âm Hán Việt của từ."
+    }
+  }
+]

@@ -1,0 +1,186 @@
+{
+  "4:gong4 tong2": {
+    "rows": [
+      "v_gongtong_01"
+    ],
+    "count": "1"
+  },
+  "4:phu hop": {
+    "rows": [
+      "v_hsk25_1208",
+      "v_hsk25_1671"
+    ],
+    "count": "2"
+  },
+  "4:chong2": {
+    "rows": [
+      "v_hsk25_1086",
+      "v_hsk25_1087"
+    ],
+    "count": "2"
+  },
+  "4:共同": {
+    "rows": [
+      "v_gongtong_01"
+    ],
+    "count": "1"
+  },
+  "4:conglai": {
+    "rows": [
+      "v_hsk25_1103"
+    ],
+    "count": "1"
+  },
+  "4:学习": {
+    "rows": [],
+    "count": "0"
+  },
+  "4:cong tong": {
+    "rows": [
+      "v_hsk25_1258"
+    ],
+    "count": "1"
+  },
+  "4:sua chua": {
+    "rows": [
+      "v_hsk25_1707",
+      "v_hsk25_1834",
+      "v_hsk25_1835"
+    ],
+    "count": "3"
+  },
+  "4:shi4he2": {
+    "rows": [
+      "v_hsk25_1671"
+    ],
+    "count": "1"
+  },
+  "4:xin chao": {
+    "rows": [],
+    "count": "0"
+  },
+  "4:gong3tong2": {
+    "rows": [],
+    "count": "0"
+  },
+  "4:": {
+    "rows": [
+      "v_hsk25_1001",
+      "v_hsk25_1002",
+      "v_hsk25_1003",
+      "v_hsk25_1004",
+      "v_anpai_01",
+      "v_hsk25_1006",
+      "v_anshi_01",
+      "v_anzhao_01",
+      "v_hsk25_1009",
+      "v_hsk25_1010",
+      "v_hsk25_1011",
+      "v_hsk25_1012",
+      "v_hsk25_1013",
+      "v_hsk25_1014",
+      "v_hsk25_1015",
+      "v_hsk25_1016",
+      "v_hsk25_1017",
+      "v_hsk25_1018"
+    ],
+    "count": "1000"
+  },
+  "0:gong4 tong2": {
+    "rows": [
+      "v_gongtong_01"
+    ],
+    "count": "1"
+  },
+  "0:phu hop": {
+    "rows": [
+      "v_hsk25_0044",
+      "v_hsk25_0583",
+      "v_hsk25_0668",
+      "v_hsk25_0731",
+      "v_hsk25_1208",
+      "v_hsk25_1671"
+    ],
+    "count": "6"
+  },
+  "0:chong2": {
+    "rows": [
+      "v_hsk25_1086",
+      "v_hsk25_1087"
+    ],
+    "count": "2"
+  },
+  "0:共同": {
+    "rows": [
+      "v_gongtong_01"
+    ],
+    "count": "1"
+  },
+  "0:conglai": {
+    "rows": [
+      "v_hsk25_1103"
+    ],
+    "count": "1"
+  },
+  "0:学习": {
+    "rows": [
+      "v_hsk25_0249"
+    ],
+    "count": "1"
+  },
+  "0:cong tong": {
+    "rows": [
+      "v_hsk25_1258"
+    ],
+    "count": "1"
+  },
+  "0:sua chua": {
+    "rows": [
+      "v_hsk25_0491",
+      "v_hsk25_1707",
+      "v_hsk25_1834",
+      "v_hsk25_1835"
+    ],
+    "count": "4"
+  },
+  "0:shi4he2": {
+    "rows": [
+      "v_hsk25_1671"
+    ],
+    "count": "1"
+  },
+  "0:xin chao": {
+    "rows": [
+      "v_hsk25_0071",
+      "v_hsk25_0147"
+    ],
+    "count": "2"
+  },
+  "0:gong3tong2": {
+    "rows": [],
+    "count": "0"
+  },
+  "0:": {
+    "rows": [
+      "v_hsk25_0001",
+      "v_hsk25_0002",
+      "v_hsk25_0003",
+      "v_hsk25_0004",
+      "v_hsk25_0005",
+      "v_hsk25_0006",
+      "v_hsk25_0007",
+      "v_hsk25_0008",
+      "v_hsk25_0009",
+      "v_hsk25_0010",
+      "v_hsk25_0011",
+      "v_hsk25_0012",
+      "v_hsk25_0013",
+      "v_hsk25_0014",
+      "v_hsk25_0015",
+      "v_hsk25_0016",
+      "v_hsk25_0017",
+      "v_hsk25_0018"
+    ],
+    "count": "2000"
+  }
+}

@@ -1,0 +1,100 @@
+1901 Xin hãy tha lỗi vì tôi đến muộn.
+1902 Lý do anh ấy đến muộn là vì kẹt xe.
+1903 Chúng ta phải tránh xa những nơi nguy hiểm.
+1904 Viện trưởng đang họp trong văn phòng. || 院长 có thể là viện trưởng, hiệu trưởng hoặc người đứng đầu cơ sở tùy ngữ cảnh.
+1905 Trong sân trồng hai cây.
+1906 Chúng tôi hẹn gặp nhau ở ga.
+1907 Cuối tuần anh ấy có một cuộc hẹn.
+1908 Vào dịp lễ, mọi người ăn bánh trung thu.
+1909 Đọc sách có thể nâng cao trình độ tiếng Trung.
+1910 Đây là tháng đẹp nhất trong năm.
+1911 Mây trên trời có màu trắng.
+1912 Thầy cô cho phép chúng tôi sử dụng từ điển.
+1913 Anh ấy mua hai quyển tạp chí mỗi tháng.
+1914 Anh ấy lại hỏi nghĩa của từ này.
+1915 Vấn đề này để mai bàn tiếp.
+1916 Anh ấy tạm thời ở nhà bạn.
+1917 Trận đấu đã tạm dừng mười phút.
+1918 Bữa sáng cần ăn uống lành mạnh.
+1919 Không khí buổi sáng rất trong lành.
+1920 Mỗi người đều có trách nhiệm riêng.
+1921 Thu nhập tháng này đã tăng lên.
+1922 Số lượng ô tô trong thành phố đang tăng lên.
+1923 Công ty này tuyển nhân viên mới.
+1924 Anh ấy bị nhiễm lạnh, hơi cảm.
+1925 Nhà bếp cháy rồi, mau đi gọi người!
+1926 Phóng viên hỏi khán giả vài câu hỏi.
+1927 Anh ấy là một người bạn thực sự.
+1928 Anh ấy dành cả tuần để chuẩn bị cho kỳ thi.
+1929 Cả thành phố đều đang ăn mừng ngày lễ.
+1930 Hãy sắp xếp hành lý của bạn cho gọn.
+1931 Khi vào sân bay cần xuất trình giấy tờ.
+1932 Tình trạng sức khỏe của anh ấy đã trở lại bình thường.
+1933 Bạn đến thật đúng lúc, cùng ăn cơm nhé.
+1934 Khi vào sân bay phải kiểm tra giấy tờ.
+1935 Thành tích đã chứng minh sự nỗ lực của anh ấy.
+1936 Câu trả lời của anh ấy hoàn toàn chính xác.
+1937 Ngày mai công ty tổ chức cuộc họp chính thức.
+1938 Đây là một trong những cách giải quyết vấn đề.
+1939 Bố mẹ ủng hộ tôi đi Trung Quốc du học.
+1940 Có thể thanh toán bằng điện thoại.
+1941 Sau kỳ thi, chúng tôi sẽ đi ăn mừng.
+1942 Giữa hai thành phố này có một con sông.
+1943 Trước khi ăn cơm cần rửa tay.
+1944 Anh ấy học được nhiều kiến thức từ sách.
+1945 Trong những vấn đề này có một vấn đề nghiêm trọng nhất.
+1946 Quyển sách này rất đáng mua, nội dung rất hay.
+1947 Quyển sách này đáng để đọc hai lần.
+1948 Có vấn đề gì thì hãy hỏi trực tiếp tôi.
+1949 Loài cây này ưa ánh nắng.
+1950 Nghề nghiệp của bố mẹ bạn là gì?
+1951 Anh ấy chỉ vào bản đồ để chỉ đường. || Câu gốc 指着地图告诉路 diễn đạt thiếu tự nhiên; hiểu theo ý chỉ đường dựa vào bản đồ.
+1952 Thầy cô đã chỉ ra lỗi sai của tôi.
+1953 Xe hỏng rồi, chúng tôi đành đi bộ về nhà.
+1954 Cho tôi một tờ khăn giấy.
+1955 Chất lượng của sản phẩm này rất tốt.
+1956 Bạn phải học tiếng Trung ít nhất một năm.
+1957 Tôi thích ăn món Trung Quốc.
+1958 Anh ấy bốn mươi tuổi, đúng độ trung niên.
+1959 Bà nội trồng hoa trong sân.
+1960 Chiếc hộp này nặng quá.
+1961 Trọng tâm của kỳ thi là ngữ pháp.
+1962 Bố mẹ rất coi trọng việc giáo dục con cái.
+1963 Xung quanh trường có rất nhiều cửa hàng.
+1964 Đây là một ý hay.
+1965 Chúc bạn sinh nhật vui vẻ!
+1966 Chúc mừng bạn đã thi thành công.
+1967 Đây là một thành phố nổi tiếng.
+1968 Anh ấy chuyên học nấu món Trung Quốc.
+1969 Ở đại học, anh ấy học chuyên ngành tiếng Trung.
+1970 Đến giao lộ thứ hai thì rẽ phải.
+1971 Hãy chuyển tiếp tin này cho anh ấy.
+1972 Chúng tôi nối chuyến tại Thượng Hải để đi nước ngoài.
+1973 Cửa hàng này kiếm được nhiều tiền mỗi tháng.
+1974 Đổ nước vào chai.
+1975 Thầy cô cho phép chúng tôi tan học sớm.
+1976 Tiếng Trung của anh ấy rất chính xác.
+1977 Tàu hỏa đến ga đúng giờ.
+1978 Trước kỳ thi cần ôn lại toàn bộ tài liệu.
+1979 Hãy kiểm tra kỹ đáp án của bạn.
+1980 Từ nhỏ anh ấy đã thích đọc sách.
+1981 Mọi người đều yêu thích thiên nhiên.
+1982 Buổi chiều có hai tiết tự học.
+1983 Anh ấy rất tự tin về kỳ thi.
+1984 Anh ấy tự học tiếng Trung tại nhà.
+1985 Cuối kỳ, chúng tôi tổng kết kinh nghiệm học tập.
+1986 Anh ấy đã thuê một căn phòng nhỏ.
+1987 Nhóm này có mười học sinh.
+1988 Cuối cùng họ quyết định đi tàu hỏa.
+1989 Chúng ta cần tôn trọng ý kiến của người khác.
+1990 Anh ấy về đến nhà vào khoảng tám giờ. || Câu gốc dùng đồng thời 大约 và 左右; dịch một lần để tránh lặp ý.
+1991 Đây là một cây cầu nổi tiếng.
+1992 Cách làm của anh ấy đáng để học hỏi.
+1993 Cô ấy là một nhà văn nổi tiếng.
+1994 Buổi tối anh ấy thường nằm mơ.
+1995 Tác phẩm của nhà văn này rất nổi tiếng.
+1996 Là học sinh, chúng ta cần học tập chăm chỉ.
+1997 Hãy nhường chỗ ngồi cho người cao tuổi.
+1998 Bài văn hôm nay rất khó viết.
+1999 Vận động có tác dụng tốt đối với cơ thể.
+2000 Tác giả này đã viết rất nhiều tiểu thuyết.

@@ -1,0 +1,72 @@
+@work_meeting|Công việc: họp đề xuất cải tiến|p392_17|反对=>phản đối~起到=>phát huy tác dụng~目的=>mục đích
+L|今天 的 会议 目的 是 讨论 现有 的 工作 方法 ， 找出 其中 的 缺点 。|Mục đích cuộc họp hôm nay là bàn phương pháp làm việc hiện tại, tìm ra khuyết điểm.
+L|负责人 说 有些 工作 缺少 明确 的 标准 ， 各 小组 之间 的 方法 也 不 相同 。|Người phụ trách nói một số việc thiếu quy chuẩn rõ ràng, phương pháp giữa các nhóm cũng không giống nhau.
+L|我 提出 三 个 建议 ， 例如 用 一 张 表 列 出 每 一 步 要 做 的 事 。|Tôi đề xuất ba gợi ý, ví dụ dùng một bảng liệt kê việc cần làm của từng bước.
+L*|对于 我 的 想法 ， 多数 人 表示 支持 ， 只有 少数 人 反对 。|Đối với ý tưởng của tôi, đa số ủng hộ, chỉ một số ít phản đối.
+L|他们 认为 太 严格 的 方法 也许 会 让 工人 感到 有 压力 ， 所以 我们 还 要 继续 讨论 。|Họ cho rằng phương pháp quá nghiêm có thể gây áp lực cho công nhân nên chúng tôi còn phải bàn tiếp.
+L|最终 大家 同意 先 试用 一 周 ， 看 它 能否 起到 积极 的 作用 ， 再 决定 怎么 改 。|Cuối cùng mọi người đồng ý dùng thử một tuần, xem có phát huy tác dụng tích cực không rồi quyết định sửa thế nào.
+Q|说话人提出了什么具体建议？|Người kể đưa ra gợi ý cụ thể nào?|用表列出每一步的工作~让每组制定自己的标准~请一个人检查所有材料~把每个小组的工作时间缩短~每天开一次会讨论工作方法|Dùng bảng liệt kê từng bước việc~Mỗi nhóm tự đặt tiêu chuẩn~Một người kiểm tra mọi vật liệu~Rút ngắn thời gian mỗi nhóm~Họp hàng ngày bàn cách làm|Dòng 3 cho biết dùng bảng liệt kê từng bước.
+Q|大家最终决定怎样处理建议？|Cuối cùng mọi người xử lý đề xuất thế nào?|先试用一周，再决定修改方法~直接使用一年~马上拒绝所有建议~只在一个人家里使用~不再讨论工作|Dùng thử một tuần rồi quyết định chỉnh~Dùng ngay một năm~Bác hết đề xuất~Chỉ dùng tại nhà một người~Không bàn công việc nữa|Dòng 6 nêu rõ thử một tuần.
+@water_clean|Xưởng: dọn dẹp cuối ca|g_ba_result_01|桶=>thùng~底=>đáy~整=>cả
+L|下班 以前 ， 我们 要 把 整 间 房子 打扫 干净 ， 不 可以 留下 垃圾 。|Trước khi tan làm, chúng tôi phải dọn sạch cả phòng, không được để rác lại.
+L|我 发现 桶 的 底 有 一层 黑色 的 东西 ， 准备 洗 干净 。|Tôi phát hiện đáy thùng nước có một lớp chất màu đen, chuẩn bị rửa cho sạch.
+L*|我 把 桶 里 的 水 倒 掉 了 ， 再 用 干净 的 水 洗 桶 。|Tôi đổ hết nước trong thùng, rồi dùng nước sạch rửa thùng.
+L|一 位 同事 用 布 轻 轻 地 擦 桌子 ， 另 一 位 同事 拉 开 窗 让 空气 进来 。|Một đồng nghiệp nhẹ nhàng lau bàn bằng vải, người khác kéo mở cửa sổ để không khí vào.
+L|这个 做法 可以 让 房间 更 卫生 ， 也 能 大大 减少 不 好 的 味道 。|Cách làm này giúp phòng sạch sẽ và giảm đáng kể mùi khó chịu.
+L|工作 完 后 ， 我们 检查 一切 是否 放 好 ， 最后 关 门 离开 。|Làm xong, chúng tôi kiểm tra mọi thứ đã gọn gàng chưa, cuối cùng đóng cửa rời đi.
+Q|说话人为什么要洗桶？|Vì sao người kể phải rửa thùng?|桶底有一层黑色的东西~桶里的水太热~同事要换桌子~要给客户送水~桶没有盖子|Đáy thùng có lớp chất màu đen~Nước quá nóng~Đồng nghiệp muốn đổi bàn~Cần đưa nước cho khách~Thùng không có nắp|Dòng 2 ghi rõ dưới đáy thùng có chất màu đen.
+Q|关门以前大家做什么？|Trước khi đóng cửa mọi người làm gì?|检查东西是否整齐~把所有桶里的水重新装满~把使用过的布拿回家~检查窗户打开了多久~再把房间里的桌子换个地方|Kiểm tra đồ đạc gọn gàng chưa~Đổ đầy nước vào tất cả thùng~Mang vải đã dùng về nhà~Kiểm tra cửa sổ đã mở bao lâu~Chuyển vị trí các bàn thêm lần nữa|Dòng cuối nêu bước kiểm tra cuối cùng.
+@skin_health|Sức khỏe: phân biệt kích ứng da|p394_02|皮肤=>da~区别=>phân biệt~引起=>gây ra
+L|我 以前 用 过#0351 一种 很 流行 的 洗脸 用 的 商品 ， 后来 皮肤 开始 不舒服 。|Trước đây tôi dùng một sản phẩm rửa mặt đang thịnh hành, sau đó da bắt đầu khó chịu.
+L|医生 问 我 是 哪 一种 商品 引起 的 ， 我 拿出 手机 给 他 看 了 图片 。|Bác sĩ hỏi loại sản phẩm nào gây ra, tôi lấy điện thoại cho ông xem ảnh.
+L*|跟 之前 用 的 商品 相比 ， 这种 商品 的 味道 更 浓 。|So với sản phẩm dùng trước đây, sản phẩm này có mùi nồng hơn.
+L|医生 说 不同 商品 的 特点 有 区别 ， 有的人 皮肤 比较 容易 出 问题 。|Bác sĩ nói đặc điểm các sản phẩm khác nhau, da một số người dễ gặp vấn đề hơn.
+L|他 建议 我 先 停止 使用 ， 如果 仍 不舒服 ， 再 去 医院 检查 。|Ông khuyên tôi ngừng sử dụng trước, nếu vẫn khó chịu thì lại đi khám.
+L|我 觉得 不是 所有 流行 的 商品 都 适合 自己 ， 不必 羡慕 别人 用 什么 。|Tôi thấy không phải tất cả sản phẩm thịnh hành đều hợp với mình, không cần ngưỡng mộ người khác dùng gì.
+Q|说话人为什么去看医生？|Vì sao người kể đi khám?|使用新的商品以后皮肤不舒服~皮肤在运动后受伤~洗脸后眼睛开始疼~使用以前的商品后发烧~闻到商品的味道以后头晕|Da khó chịu sau dùng sản phẩm mới~Da bị thương sau vận động~Mắt đau sau khi rửa mặt~Sốt sau khi dùng sản phẩm cũ~Choáng sau khi ngửi mùi sản phẩm|Dòng 1 nêu vấn đề về da sau khi sử dụng sản phẩm.
+Q|医生现在建议做什么？|Bác sĩ hiện khuyên làm gì?|先停止使用这个商品~马上买更多商品~继续每天多用~只看广告决定~把旧商品全部扔掉|Ngừng dùng sản phẩm trước~Mua thêm ngay~Dùng nhiều mỗi ngày~Chỉ xem quảng cáo quyết định~Vứt hết đồ cũ|Dòng 5 nêu lời khuyên ngừng sử dụng trước.
+@online_course|Học tập: chọn lớp trực tuyến hay trực tiếp|p394_06|线上=>trực tuyến~线下=>trực tiếp~相反=>trái lại
+L|今年 一家 学校 推出 了 新 的 汉语 课程 ， 分为 线上 和 线下 两 种 。|Năm nay một trường mở khóa tiếng Trung mới, chia thành hai dạng trực tuyến và trực tiếp.
+L|线上 课程 用于 帮助 工作 忙 的 人 学习 ， 可以 在 家里 听课 。|Khóa online nhằm hỗ trợ người bận việc học tập, có thể nghe giảng tại nhà.
+L|线下 课程 则 专门 安排 老师 与 学生 面对面 交流 ， 对 口语 有 帮助 。|Khóa trực tiếp đặc biệt sắp xếp giáo viên giao tiếp mặt đối mặt với học sinh, có lợi cho khẩu ngữ.
+L*|一方面 我 觉得 线上 比较 方便 ， 另一方面 却 希望 有 更多 机会 练习 说话 。|Một mặt tôi thấy học online thuận tiện, mặt khác lại muốn thêm cơ hội luyện nói.
+L|朋友 的 想法 正好 相反 ， 她 更 喜欢 线上 练习 ， 因为 不用 出门 。|Ý tưởng của bạn lại ngược hẳn, cô thích luyện trên mạng hơn vì không phải ra ngoài.
+L|最终 我 报名 了 线下 班 ， 她 选择 了 线上 班 ， 我们 都 觉得 很 合适 。|Cuối cùng tôi đăng ký lớp trực tiếp, cô chọn lớp trực tuyến; cả hai đều thấy phù hợp.
+Q|哪种课程主要提供面对面交流？|Khóa nào chủ yếu cung cấp giao tiếp trực tiếp?|线下课程~两种课程都提供相同的交流方式~只允许在家里学习的课程~专门播放视频的课程~学校还没推出的课程|Khóa trực tiếp~Hai khóa cung cấp cách giao tiếp giống nhau~Khóa chỉ cho học tại nhà~Khóa chuyên phát video~Khóa trường chưa mở|Dòng 3 nêu lớp trực tiếp có trao đổi mặt đối mặt.
+Q|朋友为什么选择线上班？|Vì sao bạn chọn lớp online?|不用出门，更喜欢线上练习~线上班有更多面对面交流~朋友觉得线下班的内容太难~学校只允许她报名线上班~线上课程的费用比较低|Không phải ra ngoài, thích luyện online hơn~Lớp online có nhiều trao đổi trực tiếp hơn~Bạn thấy lớp trực tiếp quá khó~Trường chỉ cho cô đăng ký online~Học phí khóa online thấp hơn|Dòng 5 nêu lý do không cần ra ngoài.
+@embassy_form|Thủ tục: làm giấy tờ tại cơ quan lãnh sự|p392_02|使馆=>đại sứ quán~性别=>giới tính~证=>giấy chứng nhận
+L|我 到 使馆 办 一 个 证 ， 工作人员 请 我 先 填写 一 张 表 。|Tôi đến đại sứ quán làm một giấy chứng nhận, nhân viên yêu cầu tôi điền một biểu mẫu trước.
+L|表 上 需要 写 姓名 、 性别 、 出生 的 年 和 月份 、 国籍 。|Biểu mẫu cần ghi họ tên, giới tính, năm và tháng sinh cùng quốc tịch.
+L|我 发现 有 一 项 不明白 ， 就 问 工作人员 这个 词 是 什么 意思 。|Tôi phát hiện có một mục chưa hiểu nên hỏi nhân viên từ này nghĩa là gì.
+L*|此 表 需要 自己 签名 ， 任何 人 都 不 可以 替 你 签名 。|Biểu mẫu này cần chính người khai ký tên, bất kỳ ai cũng không thể ký thay.
+L|工作人员 说 不 允许 用 别人 的 身份证 来 办 ， 这 是 国际 旅行 中 常见 的 要求 。|Nhân viên nói không cho phép dùng căn cước của người khác để làm, đây là yêu cầu thường gặp khi đi lại quốc tế.
+L|我 把 表 填写 好 之后 交 给 他 ， 他 让我 一 周 后 再 来 取 证 。|Tôi điền xong biểu mẫu rồi giao cho anh, anh bảo tôi một tuần sau quay lại lấy giấy.
+Q|签字有什么要求？|Chữ ký có yêu cầu gì?|必须本人签字~任何朋友可以代签~只需要填写国籍~由工作人员签字~只需要写一个数字|Chính người khai phải ký~Bạn bè nào cũng ký hộ được~Chỉ cần ghi quốc tịch~Nhân viên ký~Chỉ ghi một con số|Dòng 4 yêu cầu本人 ký, không được thay.
+Q|说话人什么时候来取证？|Người kể khi nào đến lấy giấy?|一周后~当天中午~当天晚上~一个月后~明天上午|Một tuần sau~Trưa hôm đó~Tối hôm đó~Một tháng sau~Sáng mai|Dòng 6 nêu một tuần sau.
+@museum_history|Văn hóa: đi bảo tàng và nghe giới thiệu|p392_21|世纪=>thế kỷ~亚洲=>châu Á~之中=>trong số
+L|星期天 我 去 了 一家 博物馆 ， 那里 有 许多 来自 亚洲 不同 国家 的 东西 。|Chủ nhật tôi đi một bảo tàng, ở đó có nhiều hiện vật từ các nước châu Á khác nhau.
+L|其中 一件 东西 是 上 个 世纪 的 一 块 牌 ， 上面 的 字 很 特别 。|Trong số đó có một tấm biển từ thế kỷ trước, chữ bên trên rất đặc biệt.
+L|介绍 牌 说 它 原来 用来 说明 商店 的 名字 ， 今天 这种 牌 已经 很 少见 了 。|Bảng giới thiệu nói ngày trước nó dùng để ghi tên cửa hàng, ngày nay loại biển này đã rất hiếm.
+L*|这些 东西 之中 ， 这块 牌 是 最 有意思 的 东西 之 一 。|Trong những hiện vật này, tấm biển là một trong những hiện vật thú vị nhất.
+L|参观 者 可以 自己 看 图片 ， 也 可以 请 工作人员 介绍 这些 东西 的 历史 。|Khách tham quan có thể tự xem ảnh hoặc nhờ nhân viên giới thiệu lịch sử hiện vật.
+L|我 觉得 了解 历史 很 有 意思 ， 这次 参观 给 我 留 下 了 很 深 的 印象 。|Tôi thấy tìm hiểu lịch sử rất thú vị, chuyến tham quan này để lại ấn tượng sâu đậm.
+Q|那块牌原来用来做什么？|Tấm biển ngày trước dùng làm gì?|说明商店的名字~记录参观人数~介绍所有国家~作为门票使用~显示当天的天气|Ghi tên cửa hàng~Ghi số khách tham quan~Giới thiệu mọi nước~Dùng làm vé~Hiển thị thời tiết hôm đó|Dòng 3 ghi dùng để说明商店的名字.
+Q|参观者可以怎样了解物品？|Khách có thể tìm hiểu hiện vật thế nào?|看图片或请工作人员介绍~只看门口的介绍牌~必须先参加统一讲座~只通过购买介绍的书~把物品带回家研究|Xem ảnh hoặc nhờ nhân viên giới thiệu~Chỉ xem bảng giới thiệu ở cửa~Phải dự buổi giảng chung trước~Chỉ bằng cách mua sách giới thiệu~Mang hiện vật về nhà nghiên cứu|Dòng 5 nêu hai cách.
+@late_evening|Sinh hoạt: gọi cửa và chăm sóc giấc ngủ|p393_19|困=>buồn ngủ~响=>vang~讨厌=>ghét
+L|昨天 我 加班 到 很 晚 ， 回家 后 很 困 ， 想 早 一点儿 睡觉 。|Hôm qua tôi tăng ca đến muộn, về nhà buồn ngủ vô cùng, muốn ngủ sớm.
+L|正 要 睡 时 ， 忽然 门铃 响 了 ， 有 人 在 敲 门 。|Đang định ngủ thì chuông cửa bỗng reo, có người gõ cửa.
+L|原来 是 邻居 ， 他 问 能不能 借 一点儿 盐 ， 我 给 了 他 一些 。|Thì ra là hàng xóm, anh hỏi mượn chút muối được không, tôi đưa cho anh một ít.
+L*|邻居 走 后 我 困 死 了 ， 赶紧 关 灯 睡觉 。|Hàng xóm đi rồi tôi buồn ngủ muốn chết, vội tắt đèn ngủ.
+L|我 并不 讨厌 邻居 ， 但是 希望 大家 注意 时间 ， 晚上 不要 太 晚 打扰 别人 。|Tôi không ghét hàng xóm, nhưng mong mọi người để ý thời gian, đừng làm phiền người khác quá muộn vào buổi tối.
+L|第二 天 他 见到 我 ， 笑着 说 ： “ 昨天 晚上 麻烦 你 了 ！ ” 我 说 没关系 。|Hôm sau gặp tôi, anh cười nói: “Tối qua làm phiền bạn rồi!” Tôi nói không sao.
+Q|邻居晚上来做什么？|Hàng xóm tối đến làm gì?|借一点盐~邀请去看电影~请他修门铃~送来新的灯~拿走自己的书|Mượn chút muối~Mời xem phim~Nhờ sửa chuông~Mang đèn mới~Lấy sách của mình|Dòng 3 nói hàng xóm hỏi mượn muối.
+Q|说话人对邻居是什么态度？|Người kể có thái độ gì với hàng xóm?|不讨厌，但希望别太晚打扰~已经不愿意见他~要求邻居搬走~想每天晚上找他~不愿意借给他任何东西|Không ghét, nhưng mong đừng làm phiền quá muộn~Không muốn gặp~Yêu cầu dọn đi~Muốn đến mỗi tối~Không chịu cho mượn gì|Dòng 5 nói rõ hai vế thái độ.
+@careful_choices|Chi tiêu: giới hạn và so sánh giá trị|p392_07|仅仅=>chỉ~值=>đáng giá~至少=>ít nhất
+L|我 想 买 一台 新 电脑 ， 但 不想 花#0357 光 这个 月 的 工资 ， 就 先 算 了 算 钱 。|Tôi muốn mua máy tính mới nhưng không muốn tiêu sạch lương tháng này, nên tính tiền trước.
+L|朋友 推荐 一台 价格 很 高 的 电脑 ， 说 这样 的 电脑 肯定 值 这个 价钱 。|Bạn giới thiệu máy giá rất cao, nói máy như vậy chắc chắn xứng với giá.
+L|我 说 自己 仅仅 用 电脑 来 学习 和 写 文件 ， 并 不 需要 最 贵 的 那 台 。|Tôi nói mình chỉ dùng máy để học và viết tài liệu, không cần chiếc đắt nhất.
+L*|不管 买 哪 一台 ， 我 至少 要 留 一千 元 用来 交 房租 。|Dù mua chiếc nào, tôi phải giữ lại ít nhất một nghìn tệ để trả tiền thuê nhà.
+L|再说 我 已经 有 手机 ， 可以 用来 看 视频 ， 电脑 的 功能 不必 太 多 。|Hơn nữa tôi đã có điện thoại để xem video, máy tính không cần quá nhiều chức năng.
+L|最后 我 买 了 一台 普通 的 电脑 ， 感到 非常 满意 。|Cuối cùng tôi mua một máy tính bình thường, cảm thấy rất hài lòng.
+Q|说话人买电脑的主要用途是什么？|Người kể mua máy chủ yếu để làm gì?|学习和写文件~看视频和玩游戏~处理网上的商品订单~在家和朋友进行视频交流~制作很多复杂的图片|Học và viết tài liệu~Xem video và chơi trò chơi~Xử lý đơn hàng online~Trao đổi video tại nhà với bạn~Tạo nhiều hình ảnh phức tạp|Dòng 3 nêu hai mục đích học và viết tài liệu.
+Q|买电脑后他至少需要留下多少钱？|Sau khi mua máy cần giữ ít nhất bao nhiêu tiền?|一千元~一百元~两千元~五百元~一万元|1.000 tệ~100 tệ~2.000 tệ~500 tệ~10.000 tệ|Dòng 4 nói ít nhất 1.000 tệ để trả tiền thuê.

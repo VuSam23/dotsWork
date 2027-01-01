@@ -1,0 +1,20 @@
+factory_orders	0	l01–l03	订单数量减少了	设备数量不够了	交货时间推迟了	准备材料太慢了	Phân biệt tăng đơn, thời điểm giao, thiết bị và chuẩn bị.
+inspection_table	0	l02	超过规定长度的商品	低于规定长度的商品	刚记录完数字的商品	还没有测量的商品	Kích thước dưới hoặc trên chuẩn đều không được giao; ghi số không đồng nghĩa đạt.
+salary_discussion	1	l01–l02	每月的收入减少了	上班的路更近了	每天工作时间短了	每月收入没有变化	Thu nhập tháng tăng; các thay đổi khác không được nêu.
+doctor_visit	1	l04–l06	现在就要去打针	不用休息只喝水	明天必须再检查	多喝水继续工作	Theo lời bác sĩ trong bài; phân biệt điều kiện tái khám với không cần tiêm. Không phải tư vấn y tế.
+clinic_help	1	l04–l05	很感谢他，但认为这样做太麻烦	觉得他应该先送少年回到家里	很感谢他，但不想学习他的做法	感谢他的帮助，但觉得他来晚了	Đối chiếu cảm xúc người mẹ, không nhầm với lời cảm ơn của viện trưởng.
+rented_flat	1	l04–l06	请房东修好第一间厕所	过两天再看另一间房子	当天签第一间的合同	先搬进去再签租房合同	Phân biệt phòng thứ hai và thời điểm ký sau hai ngày.
+online_shop	0	l02–l03	买家拍的图片看不清	广告没写商品的价格	照片都是店家自己拍的	商品价格高于平时	Hình ảnh trùng cửa hàng khác là phát hiện; không đánh đồng với giá thấp.
+commute_bus	1	l04–l05	没赶上车，要等下辆	上了车，却没有座位	上了车，发现坐错了	没赶上车，只能走路	Phân biệt kịp xe, có chỗ ngồi và trình tự nhắn tin.
+language_club	0	l02–l04	嫌别人说得太慢了	怕老师不讲笑话	怕同学们不愿交流	觉得自己不必练习	Phân biệt sợ người lạ, sợ làm phiền với suy đoán khác.
+school_award	0	l02–l03	顺利讲完，但没能获奖	太放松，把内容全讲完	没准备好，就没去比赛	顺利讲完，得了第一名	Đối chiếu quên một phần và không được giải.
+school_award	1	l05–l06	获奖以后就不必再努力	觉得自己永远是第一名	很得意，不想继续努力	认为自己已经学得很好	Không kiêu và vẫn tiếp tục cố gắng.
+football_fans	0	l01–l04	自己的队进了一球	双方都没有再进球	对方的进球被取消	自己的队首次得分	Đối phương ghi thêm bàn trong 10 giây cuối, không nhầm đội.
+zoo_family	0	l01–l03	有些害怕，想回家	觉得老虎没有特点	很高兴，觉得它很小	觉得老虎玩水有趣	Con gấu chơi trong nước, hổ gây ngạc nhiên vì lớn.
+film_radio	1	l04–l06	男演员长得特别帅	听众谈论故事的方式	人物的生活用品	电视剧的播放时间	Phân biệt vẻ ngoài diễn viên, bình luận chương trình và tình cảm gia đình.
+lost_wallet	1	l05–l06	只请他说出丢钱包的时间和地点	请他找出以前拍的钱包照片	让他联系银行去确认账户的余额	请找到钱包的顾客帮忙确认身份	Cảnh sát kiểm tra đồ trong ví; không hỏi ảnh hoặc bên thứ ba.
+skin_health	0	l01–l03	洗脸时闻到商品的味道后开始咳嗽	换了洗脸商品以后眼睛开始疼	发现旧商品的味道比以前更浓	使用以前的商品以后开始头痛	Theo bài là da khó chịu sau dùng sản phẩm; không phải tư vấn y tế.
+skin_health	1	l04–l05	先看看商品广告再用	换味道更浓的商品用	先购买另一种新商品	继续用几天看看效果	Theo bài là dừng dùng trước và tái khám có điều kiện; phương án sai không phải lời khuyên.
+museum_history	0	l02–l03	说明商店营业时间	写出商品的价格	介绍商店的地址	记录来店的客人	Cùng bối cảnh biển hiệu nhưng mục đích là ghi tên cửa hàng.
+museum_history	1	l05	只能通过介绍牌了解物品	请工作人员把物品带回家	先参加活动才可以看图片	只能看物品，不能问工作人员	Hai cách xem ảnh hoặc hỏi nhân viên, không có quy định bắt buộc.
+late_evening	1	l03–l06	愿意借东西，但不愿再见他	不介意邻居晚上来打扰	不想借东西，希望邻居搬走	希望每天晚上去找邻居	Không ghét hàng xóm, chỉ mong đừng phiền quá muộn.

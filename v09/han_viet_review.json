@@ -1,0 +1,2284 @@
+{
+  "v_hsk25_1020": {
+    "han_viet": "bối",
+    "han_viet_suggestion": "bối",
+    "review_status": "character_reading_two_sources_agree",
+    "verification_level": "single_character_reading",
+    "needs_review": false,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn độc lập ghi cùng âm của chữ tương ứng. Đây là đối chiếu âm chữ, không chứng nhận bản ngữ.",
+    "id": "v_hsk25_1020",
+    "hanzi": "背",
+    "traditional": "背",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "背",
+        "traditional": "背",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "bối",
+          "bội"
+        ],
+        "unihan_form": "背",
+        "unihan_kVietnamese": "bối",
+        "candidate_reading": "bối",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1039": {
+    "han_viet": null,
+    "han_viet_suggestion": "tịnh",
+    "review_status": "needs_review",
+    "verification_level": "unconfirmed",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+    "id": "v_hsk25_1039",
+    "hanzi": "并",
+    "traditional": "並",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "并",
+        "traditional": "並",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "tịnh"
+        ],
+        "unihan_form": null,
+        "unihan_kVietnamese": null,
+        "candidate_reading": "tịnh",
+        "matches_both_sources": false
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1045": {
+    "han_viet": null,
+    "han_viet_suggestion": "bất đoạn",
+    "review_status": "components_two_sources_agree_not_word_level",
+    "verification_level": "character_components_only",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+    "id": "v_hsk25_1045",
+    "hanzi": "不断",
+    "traditional": "不斷",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "不",
+        "traditional": "不",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "bất",
+          "phầu",
+          "phủ",
+          "phi"
+        ],
+        "unihan_form": "不",
+        "unihan_kVietnamese": "bất",
+        "candidate_reading": "bất",
+        "matches_both_sources": true
+      },
+      {
+        "hanzi": "断",
+        "traditional": "斷",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "đoạn",
+          "đoán"
+        ],
+        "unihan_form": "断",
+        "unihan_kVietnamese": "đoạn",
+        "candidate_reading": "đoạn",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1046": {
+    "han_viet": null,
+    "han_viet_suggestion": "bất cú",
+    "review_status": "needs_review",
+    "verification_level": "unconfirmed",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+    "id": "v_hsk25_1046",
+    "hanzi": "不够",
+    "traditional": "不夠",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "不",
+        "traditional": "不",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "bất",
+          "phầu",
+          "phủ",
+          "phi"
+        ],
+        "unihan_form": "不",
+        "unihan_kVietnamese": "bất",
+        "candidate_reading": "bất",
+        "matches_both_sources": true
+      },
+      {
+        "hanzi": "够",
+        "traditional": "夠",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "cú",
+          "hú"
+        ],
+        "unihan_form": null,
+        "unihan_kVietnamese": null,
+        "candidate_reading": "cú",
+        "matches_both_sources": false
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1048": {
+    "han_viet": null,
+    "han_viet_suggestion": "bất luận",
+    "review_status": "components_two_sources_agree_not_word_level",
+    "verification_level": "character_components_only",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+    "id": "v_hsk25_1048",
+    "hanzi": "不论",
+    "traditional": "不論",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "不",
+        "traditional": "不",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "bất",
+          "phầu",
+          "phủ",
+          "phi"
+        ],
+        "unihan_form": "不",
+        "unihan_kVietnamese": "bất",
+        "candidate_reading": "bất",
+        "matches_both_sources": true
+      },
+      {
+        "hanzi": "论",
+        "traditional": "論",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "luận",
+          "luân"
+        ],
+        "unihan_form": "論",
+        "unihan_kVietnamese": "luận",
+        "candidate_reading": "luận",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1049": {
+    "han_viet": "bộ",
+    "han_viet_suggestion": "bộ",
+    "review_status": "character_reading_two_sources_agree",
+    "verification_level": "single_character_reading",
+    "needs_review": false,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn độc lập ghi cùng âm của chữ tương ứng. Đây là đối chiếu âm chữ, không chứng nhận bản ngữ.",
+    "id": "v_hsk25_1049",
+    "hanzi": "步",
+    "traditional": "步",
+    "sources": [
+      "kaihanzi",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "步",
+        "traditional": "步",
+        "hanzi_base_source": "kaihanzi",
+        "hanzi_base_readings": [
+          "bộ"
+        ],
+        "unihan_form": "步",
+        "unihan_kVietnamese": "bộ",
+        "candidate_reading": "bộ",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1105": {
+    "han_viet": "thô",
+    "han_viet_suggestion": "thô",
+    "review_status": "character_reading_two_sources_agree",
+    "verification_level": "single_character_reading",
+    "needs_review": false,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn độc lập ghi cùng âm của chữ tương ứng. Đây là đối chiếu âm chữ, không chứng nhận bản ngữ.",
+    "id": "v_hsk25_1105",
+    "hanzi": "粗",
+    "traditional": "粗",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "粗",
+        "traditional": "粗",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "thô"
+        ],
+        "unihan_form": "粗",
+        "unihan_kVietnamese": "thô",
+        "candidate_reading": "thô",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1107": {
+    "han_viet": "thôn",
+    "han_viet_suggestion": "thôn",
+    "review_status": "character_reading_two_sources_agree",
+    "verification_level": "single_character_reading",
+    "needs_review": false,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn độc lập ghi cùng âm của chữ tương ứng. Đây là đối chiếu âm chữ, không chứng nhận bản ngữ.",
+    "id": "v_hsk25_1107",
+    "hanzi": "村",
+    "traditional": "村",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "村",
+        "traditional": "村",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "thôn"
+        ],
+        "unihan_form": "村",
+        "unihan_kVietnamese": "thôn",
+        "candidate_reading": "thôn",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1132": {
+    "han_viet": null,
+    "han_viet_suggestion": "đái",
+    "review_status": "needs_review",
+    "verification_level": "unconfirmed",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+    "id": "v_hsk25_1132",
+    "hanzi": "戴",
+    "traditional": "戴",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "戴",
+        "traditional": "戴",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "đái"
+        ],
+        "unihan_form": null,
+        "unihan_kVietnamese": null,
+        "candidate_reading": "đái",
+        "matches_both_sources": false
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1137": {
+    "han_viet": "đao",
+    "han_viet_suggestion": "đao",
+    "review_status": "character_reading_two_sources_agree",
+    "verification_level": "single_character_reading",
+    "needs_review": false,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn độc lập ghi cùng âm của chữ tương ứng. Đây là đối chiếu âm chữ, không chứng nhận bản ngữ.",
+    "id": "v_hsk25_1137",
+    "hanzi": "刀",
+    "traditional": "刀",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "刀",
+        "traditional": "刀",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "đao"
+        ],
+        "unihan_form": "刀",
+        "unihan_kVietnamese": "đao",
+        "candidate_reading": "đao",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1199": {
+    "han_viet": "phí",
+    "han_viet_suggestion": "phí",
+    "review_status": "character_reading_two_sources_agree",
+    "verification_level": "single_character_reading",
+    "needs_review": false,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn độc lập ghi cùng âm của chữ tương ứng. Đây là đối chiếu âm chữ, không chứng nhận bản ngữ.",
+    "id": "v_hsk25_1199",
+    "hanzi": "费",
+    "traditional": "費",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "费",
+        "traditional": "費",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "phí",
+          "bỉ"
+        ],
+        "unihan_form": "費",
+        "unihan_kVietnamese": "phí",
+        "candidate_reading": "phí",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1200": {
+    "han_viet": null,
+    "han_viet_suggestion": "phí dụng",
+    "review_status": "components_two_sources_agree_not_word_level",
+    "verification_level": "character_components_only",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+    "id": "v_hsk25_1200",
+    "hanzi": "费用",
+    "traditional": "費用",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "费",
+        "traditional": "費",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "phí",
+          "bỉ"
+        ],
+        "unihan_form": "費",
+        "unihan_kVietnamese": "phí",
+        "candidate_reading": "phí",
+        "matches_both_sources": true
+      },
+      {
+        "hanzi": "用",
+        "traditional": "用",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "dụng"
+        ],
+        "unihan_form": "用",
+        "unihan_kVietnamese": "dụng",
+        "candidate_reading": "dụng",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1209": {
+    "han_viet": "phó",
+    "han_viet_suggestion": "phó",
+    "review_status": "character_reading_two_sources_agree",
+    "verification_level": "single_character_reading",
+    "needs_review": false,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn độc lập ghi cùng âm của chữ tương ứng. Đây là đối chiếu âm chữ, không chứng nhận bản ngữ.",
+    "id": "v_hsk25_1209",
+    "hanzi": "付",
+    "traditional": "付",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "付",
+        "traditional": "付",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "phó"
+        ],
+        "unihan_form": "付",
+        "unihan_kVietnamese": "phó",
+        "candidate_reading": "phó",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1220": {
+    "han_viet": null,
+    "han_viet_suggestion": "can",
+    "review_status": "needs_review",
+    "verification_level": "unconfirmed",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "干/乾: âm can trong dạng giản thể, kiền trong Unihan dạng phồn thể; nguồn Kai ghi cán cũ. Không kết luận can cho nghĩa khô.",
+    "id": "v_hsk25_1220",
+    "hanzi": "干",
+    "traditional": "乾",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "干",
+        "traditional": "乾",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "can"
+        ],
+        "unihan_form": "乾",
+        "unihan_kVietnamese": "kiền",
+        "candidate_reading": "can",
+        "matches_both_sources": false
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1304": {
+    "han_viet": null,
+    "han_viet_suggestion": "hoại xứ",
+    "review_status": "needs_review",
+    "verification_level": "unconfirmed",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "坏/壞: dữ liệu cũ phôi/bùi, Kai hoại; 處: xứ/xử. Không coi âm giản thể khác nghĩa là âm của từ ghép.",
+    "id": "v_hsk25_1304",
+    "hanzi": "坏处",
+    "traditional": "壞處",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "坏",
+        "traditional": "壞",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "phôi",
+          "bùi"
+        ],
+        "unihan_form": "壞",
+        "unihan_kVietnamese": "hoại",
+        "candidate_reading": "hoại",
+        "matches_both_sources": false
+      },
+      {
+        "hanzi": "处",
+        "traditional": "處",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "xứ",
+          "xử"
+        ],
+        "unihan_form": "處",
+        "unihan_kVietnamese": "xử",
+        "candidate_reading": "xứ",
+        "matches_both_sources": false
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1313": {
+    "han_viet": null,
+    "han_viet_suggestion": "hoạt bát",
+    "review_status": "needs_review",
+    "verification_level": "unconfirmed",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+    "id": "v_hsk25_1313",
+    "hanzi": "活泼",
+    "traditional": "活潑",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "活",
+        "traditional": "活",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "hoạt",
+          "quạt"
+        ],
+        "unihan_form": "活",
+        "unihan_kVietnamese": "hoạt",
+        "candidate_reading": "hoạt",
+        "matches_both_sources": true
+      },
+      {
+        "hanzi": "泼",
+        "traditional": "潑",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "bát"
+        ],
+        "unihan_form": null,
+        "unihan_kVietnamese": null,
+        "candidate_reading": "bát",
+        "matches_both_sources": false
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1314": {
+    "han_viet": "hỏa",
+    "han_viet_suggestion": "hỏa",
+    "review_status": "character_reading_two_sources_agree",
+    "verification_level": "single_character_reading",
+    "needs_review": false,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn độc lập ghi cùng âm của chữ tương ứng. Đây là đối chiếu âm chữ, không chứng nhận bản ngữ.",
+    "id": "v_hsk25_1314",
+    "hanzi": "火",
+    "traditional": "火",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "火",
+        "traditional": "火",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "hỏa"
+        ],
+        "unihan_form": "火",
+        "unihan_kVietnamese": "hoả",
+        "candidate_reading": "hỏa",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1320": {
+    "han_viet": null,
+    "han_viet_suggestion": "cơ bản thượng",
+    "review_status": "components_two_sources_agree_not_word_level",
+    "verification_level": "character_components_only",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+    "id": "v_hsk25_1320",
+    "hanzi": "基本上",
+    "traditional": "基本上",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "基",
+        "traditional": "基",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "cơ"
+        ],
+        "unihan_form": "基",
+        "unihan_kVietnamese": "cơ",
+        "candidate_reading": "cơ",
+        "matches_both_sources": true
+      },
+      {
+        "hanzi": "本",
+        "traditional": "本",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "bản",
+          "bổn"
+        ],
+        "unihan_form": "本",
+        "unihan_kVietnamese": "bản",
+        "candidate_reading": "bản",
+        "matches_both_sources": true
+      },
+      {
+        "hanzi": "上",
+        "traditional": "上",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "thượng",
+          "thướng"
+        ],
+        "unihan_form": "上",
+        "unihan_kVietnamese": "thượng",
+        "candidate_reading": "thượng",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1347": {
+    "han_viet": null,
+    "han_viet_suggestion": "giá tiền",
+    "review_status": "needs_review",
+    "verification_level": "unconfirmed",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "价/價: dữ liệu Thiều Chửu cho 价 ghi giới, Unicode cho 價/价 ghi giá. Cần đối chiếu đúng dạng chữ và nghĩa.",
+    "id": "v_hsk25_1347",
+    "hanzi": "价钱",
+    "traditional": "價錢",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "价",
+        "traditional": "價",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "giới"
+        ],
+        "unihan_form": "價",
+        "unihan_kVietnamese": "giá",
+        "candidate_reading": "giá",
+        "matches_both_sources": false
+      },
+      {
+        "hanzi": "钱",
+        "traditional": "錢",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "tiền",
+          "tiễn"
+        ],
+        "unihan_form": "錢",
+        "unihan_kVietnamese": "tiền",
+        "candidate_reading": "tiền",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1355": {
+    "han_viet": "giang",
+    "han_viet_suggestion": "giang",
+    "review_status": "character_reading_two_sources_agree",
+    "verification_level": "single_character_reading",
+    "needs_review": false,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn độc lập ghi cùng âm của chữ tương ứng. Đây là đối chiếu âm chữ, không chứng nhận bản ngữ.",
+    "id": "v_hsk25_1355",
+    "hanzi": "江",
+    "traditional": "江",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "江",
+        "traditional": "江",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "giang"
+        ],
+        "unihan_form": "江",
+        "unihan_kVietnamese": "giang",
+        "candidate_reading": "giang",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1371": {
+    "han_viet": null,
+    "han_viet_suggestion": "giao khu",
+    "review_status": "needs_review",
+    "verification_level": "unconfirmed",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+    "id": "v_hsk25_1371",
+    "hanzi": "郊区",
+    "traditional": "郊區",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "郊",
+        "traditional": "郊",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "giao"
+        ],
+        "unihan_form": null,
+        "unihan_kVietnamese": null,
+        "candidate_reading": "giao",
+        "matches_both_sources": false
+      },
+      {
+        "hanzi": "区",
+        "traditional": "區",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "khu",
+          "âu"
+        ],
+        "unihan_form": "區",
+        "unihan_kVietnamese": "khu",
+        "candidate_reading": "khu",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1430": {
+    "han_viet": "khắc",
+    "han_viet_suggestion": "khắc",
+    "review_status": "character_reading_two_sources_agree",
+    "verification_level": "single_character_reading",
+    "needs_review": false,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn độc lập ghi cùng âm của chữ tương ứng. Đây là đối chiếu âm chữ, không chứng nhận bản ngữ.",
+    "id": "v_hsk25_1430",
+    "hanzi": "克",
+    "traditional": "克",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "克",
+        "traditional": "克",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "khắc"
+        ],
+        "unihan_form": "克",
+        "unihan_kVietnamese": "khắc",
+        "candidate_reading": "khắc",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1452": {
+    "han_viet": null,
+    "han_viet_suggestion": "lãn",
+    "review_status": "needs_review",
+    "verification_level": "unconfirmed",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+    "id": "v_hsk25_1452",
+    "hanzi": "懒",
+    "traditional": "懶",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "懒",
+        "traditional": "懶",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "lãn",
+          "lại"
+        ],
+        "unihan_form": null,
+        "unihan_kVietnamese": null,
+        "candidate_reading": "lãn",
+        "matches_both_sources": false
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1469": {
+    "han_viet": "liên",
+    "han_viet_suggestion": "liên",
+    "review_status": "character_reading_two_sources_agree",
+    "verification_level": "single_character_reading",
+    "needs_review": false,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn độc lập ghi cùng âm của chữ tương ứng. Đây là đối chiếu âm chữ, không chứng nhận bản ngữ.",
+    "id": "v_hsk25_1469",
+    "hanzi": "连",
+    "traditional": "連",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "连",
+        "traditional": "連",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "liên"
+        ],
+        "unihan_form": "連",
+        "unihan_kVietnamese": "liên",
+        "candidate_reading": "liên",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1470": {
+    "han_viet": null,
+    "han_viet_suggestion": "liên hệ",
+    "review_status": "components_two_sources_agree_not_word_level",
+    "verification_level": "character_components_only",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+    "id": "v_hsk25_1470",
+    "hanzi": "联系",
+    "traditional": "聯繫",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "联",
+        "traditional": "聯",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "liên"
+        ],
+        "unihan_form": "聯",
+        "unihan_kVietnamese": "liên",
+        "candidate_reading": "liên",
+        "matches_both_sources": true
+      },
+      {
+        "hanzi": "系",
+        "traditional": "繫",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "hệ"
+        ],
+        "unihan_form": "系",
+        "unihan_kVietnamese": "hệ",
+        "candidate_reading": "hệ",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1471": {
+    "han_viet": "lương",
+    "han_viet_suggestion": "lương",
+    "review_status": "character_reading_two_sources_agree",
+    "verification_level": "single_character_reading",
+    "needs_review": false,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn độc lập ghi cùng âm của chữ tương ứng. Đây là đối chiếu âm chữ, không chứng nhận bản ngữ.",
+    "id": "v_hsk25_1471",
+    "hanzi": "凉",
+    "traditional": "涼",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "凉",
+        "traditional": "涼",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "lương"
+        ],
+        "unihan_form": "涼",
+        "unihan_kVietnamese": "lương",
+        "candidate_reading": "lương",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1473": {
+    "han_viet": null,
+    "han_viet_suggestion": "lưỡng",
+    "review_status": "needs_review",
+    "verification_level": "unconfirmed",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "两/兩: dữ liệu cũ lạng, Kai lưỡng và Unihan lưỡng. Không tự chọn khi nguồn trước đó xung đột.",
+    "id": "v_hsk25_1473",
+    "hanzi": "两",
+    "traditional": "兩",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "两",
+        "traditional": "兩",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "lạng"
+        ],
+        "unihan_form": "兩",
+        "unihan_kVietnamese": "lưỡng",
+        "candidate_reading": "lưỡng",
+        "matches_both_sources": false
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1534": {
+    "han_viet": null,
+    "han_viet_suggestion": "ân",
+    "review_status": "needs_review",
+    "verification_level": "unconfirmed",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "嗯 là thán từ hiện đại, âm ân là gợi ý từ xử lý cũ; không có dữ liệu Thiều Chửu hoặc Unihan phục vụ xác minh.",
+    "id": "v_hsk25_1534",
+    "hanzi": "嗯",
+    "traditional": "嗯",
+    "sources": [
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "嗯",
+        "traditional": "嗯",
+        "hanzi_base_source": null,
+        "hanzi_base_readings": [],
+        "unihan_form": null,
+        "unihan_kVietnamese": null,
+        "candidate_reading": "ân",
+        "matches_both_sources": false
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1538": {
+    "han_viet": "lộng",
+    "han_viet_suggestion": "lộng",
+    "review_status": "character_reading_two_sources_agree",
+    "verification_level": "single_character_reading",
+    "needs_review": false,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn độc lập ghi cùng âm của chữ tương ứng. Đây là đối chiếu âm chữ, không chứng nhận bản ngữ.",
+    "id": "v_hsk25_1538",
+    "hanzi": "弄",
+    "traditional": "弄",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "弄",
+        "traditional": "弄",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "lộng"
+        ],
+        "unihan_form": "弄",
+        "unihan_kVietnamese": "lộng",
+        "candidate_reading": "lộng",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1579": {
+    "han_viet": null,
+    "han_viet_suggestion": "cường",
+    "review_status": "needs_review",
+    "verification_level": "unconfirmed",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "强/強: Thiều Chửu cường, Unihan càng. Đây có thể là âm Nôm hay khác hệ đọc; không lấy càng thay Hán Việt.",
+    "id": "v_hsk25_1579",
+    "hanzi": "强",
+    "traditional": "強",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "强",
+        "traditional": "強",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "cường"
+        ],
+        "unihan_form": "強",
+        "unihan_kVietnamese": "càng",
+        "candidate_reading": "cường",
+        "matches_both_sources": false
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1585": {
+    "han_viet": "cầm",
+    "han_viet_suggestion": "cầm",
+    "review_status": "character_reading_two_sources_agree",
+    "verification_level": "single_character_reading",
+    "needs_review": false,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn độc lập ghi cùng âm của chữ tương ứng. Đây là đối chiếu âm chữ, không chứng nhận bản ngữ.",
+    "id": "v_hsk25_1585",
+    "hanzi": "琴",
+    "traditional": "琴",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "琴",
+        "traditional": "琴",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "cầm"
+        ],
+        "unihan_form": "琴",
+        "unihan_kVietnamese": "cầm",
+        "candidate_reading": "cầm",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1642": {
+    "han_viet": "thâm",
+    "han_viet_suggestion": "thâm",
+    "review_status": "character_reading_two_sources_agree",
+    "verification_level": "single_character_reading",
+    "needs_review": false,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn độc lập ghi cùng âm của chữ tương ứng. Đây là đối chiếu âm chữ, không chứng nhận bản ngữ.",
+    "id": "v_hsk25_1642",
+    "hanzi": "深",
+    "traditional": "深",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "深",
+        "traditional": "深",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "thâm"
+        ],
+        "unihan_form": "深",
+        "unihan_kVietnamese": "thâm",
+        "candidate_reading": "thâm",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1651": {
+    "han_viet": null,
+    "han_viet_suggestion": "thặng",
+    "review_status": "needs_review",
+    "verification_level": "unconfirmed",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+    "id": "v_hsk25_1651",
+    "hanzi": "剩",
+    "traditional": "剩",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "剩",
+        "traditional": "剩",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "thặng"
+        ],
+        "unihan_form": null,
+        "unihan_kVietnamese": null,
+        "candidate_reading": "thặng",
+        "matches_both_sources": false
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1684": {
+    "han_viet": null,
+    "han_viet_suggestion": "thụ bất liễu",
+    "review_status": "components_two_sources_agree_not_word_level",
+    "verification_level": "character_components_only",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+    "id": "v_hsk25_1684",
+    "hanzi": "受不了",
+    "traditional": "受不了",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "受",
+        "traditional": "受",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "thụ"
+        ],
+        "unihan_form": "受",
+        "unihan_kVietnamese": "thụ",
+        "candidate_reading": "thụ",
+        "matches_both_sources": true
+      },
+      {
+        "hanzi": "不",
+        "traditional": "不",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "bất",
+          "phầu",
+          "phủ",
+          "phi"
+        ],
+        "unihan_form": "不",
+        "unihan_kVietnamese": "bất",
+        "candidate_reading": "bất",
+        "matches_both_sources": true
+      },
+      {
+        "hanzi": "了",
+        "traditional": "了",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "liễu"
+        ],
+        "unihan_form": "了",
+        "unihan_kVietnamese": "liễu",
+        "candidate_reading": "liễu",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1689": {
+    "han_viet": null,
+    "han_viet_suggestion": "thục tất",
+    "review_status": "needs_review",
+    "verification_level": "unconfirmed",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "悉: Thiều Chửu tất, Unihan tạt. Không hòa lẫn âm Nôm/Hán Việt.",
+    "id": "v_hsk25_1689",
+    "hanzi": "熟悉",
+    "traditional": "熟悉",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "熟",
+        "traditional": "熟",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "thục"
+        ],
+        "unihan_form": "熟",
+        "unihan_kVietnamese": "thục",
+        "candidate_reading": "thục",
+        "matches_both_sources": true
+      },
+      {
+        "hanzi": "悉",
+        "traditional": "悉",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "tất"
+        ],
+        "unihan_form": "悉",
+        "unihan_kVietnamese": "tạt",
+        "candidate_reading": "tất",
+        "matches_both_sources": false
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1693": {
+    "han_viet": null,
+    "han_viet_suggestion": "thụ lâm",
+    "review_status": "components_two_sources_agree_not_word_level",
+    "verification_level": "character_components_only",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+    "id": "v_hsk25_1693",
+    "hanzi": "树林",
+    "traditional": "樹林",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "树",
+        "traditional": "樹",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "thụ"
+        ],
+        "unihan_form": "樹",
+        "unihan_kVietnamese": "thụ",
+        "candidate_reading": "thụ",
+        "matches_both_sources": true
+      },
+      {
+        "hanzi": "林",
+        "traditional": "林",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "lâm"
+        ],
+        "unihan_form": "林",
+        "unihan_kVietnamese": "lâm",
+        "candidate_reading": "lâm",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1695": {
+    "han_viet": null,
+    "han_viet_suggestion": "soái",
+    "review_status": "needs_review",
+    "verification_level": "unconfirmed",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "帅/帥: Kai suý, Unihan soái; nguồn cũ có nhiều âm. Không tự coi biến thể suý và soái là một.",
+    "id": "v_hsk25_1695",
+    "hanzi": "帅",
+    "traditional": "帥",
+    "sources": [
+      "kaihanzi",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "帅",
+        "traditional": "帥",
+        "hanzi_base_source": "kaihanzi",
+        "hanzi_base_readings": [
+          "suý"
+        ],
+        "unihan_form": "帥",
+        "unihan_kVietnamese": "soái",
+        "candidate_reading": "soái",
+        "matches_both_sources": false
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1714": {
+    "han_viet": null,
+    "han_viet_suggestion": "đài",
+    "review_status": "needs_review",
+    "verification_level": "unconfirmed",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "台 là giản thể của nhiều dạng chữ. Unihan 台 ghi thai, còn 臺 không có kVietnamese trong bản này; không xác nhận đài theo ngữ cảnh.",
+    "id": "v_hsk25_1714",
+    "hanzi": "台",
+    "traditional": "臺",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "台",
+        "traditional": "臺",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "đài",
+          "thai",
+          "di"
+        ],
+        "unihan_form": "台",
+        "unihan_kVietnamese": "thai",
+        "candidate_reading": "đài",
+        "matches_both_sources": false
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1715": {
+    "han_viet": null,
+    "han_viet_suggestion": "đài",
+    "review_status": "needs_review",
+    "verification_level": "unconfirmed",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+    "id": "v_hsk25_1715",
+    "hanzi": "抬",
+    "traditional": "抬",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "抬",
+        "traditional": "抬",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "đài",
+          "sĩ"
+        ],
+        "unihan_form": null,
+        "unihan_kVietnamese": null,
+        "candidate_reading": "đài",
+        "matches_both_sources": false
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1717": {
+    "han_viet": null,
+    "han_viet_suggestion": "thái độ",
+    "review_status": "components_two_sources_agree_not_word_level",
+    "verification_level": "character_components_only",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+    "id": "v_hsk25_1717",
+    "hanzi": "态度",
+    "traditional": "態度",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "态",
+        "traditional": "態",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "thái"
+        ],
+        "unihan_form": "態",
+        "unihan_kVietnamese": "thái",
+        "candidate_reading": "thái",
+        "matches_both_sources": true
+      },
+      {
+        "hanzi": "度",
+        "traditional": "度",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "độ",
+          "đạc"
+        ],
+        "unihan_form": "度",
+        "unihan_kVietnamese": "độ",
+        "candidate_reading": "độ",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1720": {
+    "han_viet": "thang",
+    "han_viet_suggestion": "thang",
+    "review_status": "character_reading_two_sources_agree",
+    "verification_level": "single_character_reading",
+    "needs_review": false,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn độc lập ghi cùng âm của chữ tương ứng. Đây là đối chiếu âm chữ, không chứng nhận bản ngữ.",
+    "id": "v_hsk25_1720",
+    "hanzi": "汤",
+    "traditional": "湯",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "汤",
+        "traditional": "湯",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "thang",
+          "sương",
+          "thãng"
+        ],
+        "unihan_form": "湯",
+        "unihan_kVietnamese": "thang",
+        "candidate_reading": "thang",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1754": {
+    "han_viet": "thổ",
+    "han_viet_suggestion": "thổ",
+    "review_status": "character_reading_two_sources_agree",
+    "verification_level": "single_character_reading",
+    "needs_review": false,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn độc lập ghi cùng âm của chữ tương ứng. Đây là đối chiếu âm chữ, không chứng nhận bản ngữ.",
+    "id": "v_hsk25_1754",
+    "hanzi": "土",
+    "traditional": "土",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "土",
+        "traditional": "土",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "thổ",
+          "độ",
+          "đỗ"
+        ],
+        "unihan_form": "土",
+        "unihan_kVietnamese": "thổ",
+        "candidate_reading": "thổ",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1773": {
+    "han_viet": null,
+    "han_viet_suggestion": "vị đạo",
+    "review_status": "components_two_sources_agree_not_word_level",
+    "verification_level": "character_components_only",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+    "id": "v_hsk25_1773",
+    "hanzi": "味道",
+    "traditional": "味道",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "味",
+        "traditional": "味",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "vị"
+        ],
+        "unihan_form": "味",
+        "unihan_kVietnamese": "vị",
+        "candidate_reading": "vị",
+        "matches_both_sources": true
+      },
+      {
+        "hanzi": "道",
+        "traditional": "道",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "đạo",
+          "đáo"
+        ],
+        "unihan_form": "道",
+        "unihan_kVietnamese": "đạo",
+        "candidate_reading": "đạo",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1796": {
+    "han_viet": null,
+    "han_viet_suggestion": "hàm",
+    "review_status": "needs_review",
+    "verification_level": "unconfirmed",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+    "id": "v_hsk25_1796",
+    "hanzi": "咸",
+    "traditional": "鹹",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "咸",
+        "traditional": "鹹",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "hàm"
+        ],
+        "unihan_form": null,
+        "unihan_kVietnamese": null,
+        "candidate_reading": "hàm",
+        "matches_both_sources": false
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1810": {
+    "han_viet": "hạng",
+    "han_viet_suggestion": "hạng",
+    "review_status": "character_reading_two_sources_agree",
+    "verification_level": "single_character_reading",
+    "needs_review": false,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn độc lập ghi cùng âm của chữ tương ứng. Đây là đối chiếu âm chữ, không chứng nhận bản ngữ.",
+    "id": "v_hsk25_1810",
+    "hanzi": "项",
+    "traditional": "項",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "项",
+        "traditional": "項",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "hạng"
+        ],
+        "unihan_form": "項",
+        "unihan_kVietnamese": "hạng",
+        "candidate_reading": "hạng",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1813": {
+    "han_viet": null,
+    "han_viet_suggestion": "tiểu khỏa tử",
+    "review_status": "needs_review",
+    "verification_level": "unconfirmed",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "伙/夥: dữ liệu cũ hỏa, ứng viên khỏa; 子 Unihan tí, cách đọc gợi ý tử. Không tự xác nhận từ ghép xưng hô khẩu ngữ.",
+    "id": "v_hsk25_1813",
+    "hanzi": "小伙子",
+    "traditional": "小夥子",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "小",
+        "traditional": "小",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "tiểu"
+        ],
+        "unihan_form": "小",
+        "unihan_kVietnamese": "tiểu",
+        "candidate_reading": "tiểu",
+        "matches_both_sources": true
+      },
+      {
+        "hanzi": "伙",
+        "traditional": "夥",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "hỏa"
+        ],
+        "unihan_form": null,
+        "unihan_kVietnamese": null,
+        "candidate_reading": "khỏa",
+        "matches_both_sources": false
+      },
+      {
+        "hanzi": "子",
+        "traditional": "子",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "tử",
+          "tý"
+        ],
+        "unihan_form": "子",
+        "unihan_kVietnamese": "tí",
+        "candidate_reading": "tử",
+        "matches_both_sources": false
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1818": {
+    "han_viet": "huyết",
+    "han_viet_suggestion": "huyết",
+    "review_status": "character_reading_two_sources_agree",
+    "verification_level": "single_character_reading",
+    "needs_review": false,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn độc lập ghi cùng âm của chữ tương ứng. Đây là đối chiếu âm chữ, không chứng nhận bản ngữ.",
+    "id": "v_hsk25_1818",
+    "hanzi": "血",
+    "traditional": "血",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "血",
+        "traditional": "血",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "huyết"
+        ],
+        "unihan_form": "血",
+        "unihan_kVietnamese": "huyết",
+        "candidate_reading": "huyết",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1843": {
+    "han_viet": null,
+    "han_viet_suggestion": "yên",
+    "review_status": "needs_review",
+    "verification_level": "unconfirmed",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+    "id": "v_hsk25_1843",
+    "hanzi": "烟",
+    "traditional": "煙",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "烟",
+        "traditional": "煙",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "yên"
+        ],
+        "unihan_form": null,
+        "unihan_kVietnamese": null,
+        "candidate_reading": "yên",
+        "matches_both_sources": false
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1862": {
+    "han_viet": "dạ",
+    "han_viet_suggestion": "dạ",
+    "review_status": "character_reading_two_sources_agree",
+    "verification_level": "single_character_reading",
+    "needs_review": false,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn độc lập ghi cùng âm của chữ tương ứng. Đây là đối chiếu âm chữ, không chứng nhận bản ngữ.",
+    "id": "v_hsk25_1862",
+    "hanzi": "夜",
+    "traditional": "夜",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "夜",
+        "traditional": "夜",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "dạ"
+        ],
+        "unihan_form": "夜",
+        "unihan_kVietnamese": "dạ",
+        "candidate_reading": "dạ",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1893": {
+    "han_viet": null,
+    "han_viet_suggestion": "hữu nghị",
+    "review_status": "needs_review",
+    "verification_level": "unconfirmed",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+    "id": "v_hsk25_1893",
+    "hanzi": "友谊",
+    "traditional": "友誼",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "友",
+        "traditional": "友",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "hữu"
+        ],
+        "unihan_form": "友",
+        "unihan_kVietnamese": "hữu",
+        "candidate_reading": "hữu",
+        "matches_both_sources": true
+      },
+      {
+        "hanzi": "谊",
+        "traditional": "誼",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "nghị"
+        ],
+        "unihan_form": null,
+        "unihan_kVietnamese": null,
+        "candidate_reading": "nghị",
+        "matches_both_sources": false
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1908": {
+    "han_viet": null,
+    "han_viet_suggestion": "nguyệt bính",
+    "review_status": "needs_review",
+    "verification_level": "unconfirmed",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "餅: dữ liệu Thiều Chửu bính, Unihan bánh; đây không nhất thiết cùng loại âm Hán Việt, giữ chưa duyệt.",
+    "id": "v_hsk25_1908",
+    "hanzi": "月饼",
+    "traditional": "月餅",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "月",
+        "traditional": "月",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "nguyệt"
+        ],
+        "unihan_form": "月",
+        "unihan_kVietnamese": "nguyệt",
+        "candidate_reading": "nguyệt",
+        "matches_both_sources": true
+      },
+      {
+        "hanzi": "饼",
+        "traditional": "餅",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "bính"
+        ],
+        "unihan_form": "餅",
+        "unihan_kVietnamese": "bánh",
+        "candidate_reading": "bính",
+        "matches_both_sources": false
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1911": {
+    "han_viet": "vân",
+    "han_viet_suggestion": "vân",
+    "review_status": "character_reading_two_sources_agree",
+    "verification_level": "single_character_reading",
+    "needs_review": false,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn độc lập ghi cùng âm của chữ tương ứng. Đây là đối chiếu âm chữ, không chứng nhận bản ngữ.",
+    "id": "v_hsk25_1911",
+    "hanzi": "云",
+    "traditional": "雲",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "云",
+        "traditional": "雲",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "vân"
+        ],
+        "unihan_form": "雲",
+        "unihan_kVietnamese": "vân",
+        "candidate_reading": "vân",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1919": {
+    "han_viet": null,
+    "han_viet_suggestion": "tảo thần",
+    "review_status": "components_two_sources_agree_not_word_level",
+    "verification_level": "character_components_only",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+    "id": "v_hsk25_1919",
+    "hanzi": "早晨",
+    "traditional": "早晨",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "早",
+        "traditional": "早",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "tảo"
+        ],
+        "unihan_form": "早",
+        "unihan_kVietnamese": "tảo",
+        "candidate_reading": "tảo",
+        "matches_both_sources": true
+      },
+      {
+        "hanzi": "晨",
+        "traditional": "晨",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "thần"
+        ],
+        "unihan_form": "晨",
+        "unihan_kVietnamese": "thần",
+        "candidate_reading": "thần",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1924": {
+    "han_viet": null,
+    "han_viet_suggestion": "trứ",
+    "review_status": "needs_review",
+    "verification_level": "unconfirmed",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "着/著: nghĩa zháo hiện đại, Thiều Chửu cho 着 khán, Unicode cho 著 trứ, Kai trước. Không suy ra âm từ hai dạng chữ khác nghĩa.",
+    "id": "v_hsk25_1924",
+    "hanzi": "着",
+    "traditional": "著",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "着",
+        "traditional": "著",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "khán"
+        ],
+        "unihan_form": "著",
+        "unihan_kVietnamese": "trứ",
+        "candidate_reading": "trứ",
+        "matches_both_sources": false
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1931": {
+    "han_viet": "chứng",
+    "han_viet_suggestion": "chứng",
+    "review_status": "character_reading_two_sources_agree",
+    "verification_level": "single_character_reading",
+    "needs_review": false,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn độc lập ghi cùng âm của chữ tương ứng. Đây là đối chiếu âm chữ, không chứng nhận bản ngữ.",
+    "id": "v_hsk25_1931",
+    "hanzi": "证",
+    "traditional": "證",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "证",
+        "traditional": "證",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "chứng"
+        ],
+        "unihan_form": "證",
+        "unihan_kVietnamese": "chứng",
+        "candidate_reading": "chứng",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1947": {
+    "han_viet": null,
+    "han_viet_suggestion": "trị đắc",
+    "review_status": "needs_review",
+    "verification_level": "unconfirmed",
+    "needs_review": true,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+    "id": "v_hsk25_1947",
+    "hanzi": "值得",
+    "traditional": "值得",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "值",
+        "traditional": "值",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "trị"
+        ],
+        "unihan_form": null,
+        "unihan_kVietnamese": null,
+        "candidate_reading": "trị",
+        "matches_both_sources": false
+      },
+      {
+        "hanzi": "得",
+        "traditional": "得",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "đắc"
+        ],
+        "unihan_form": "得",
+        "unihan_kVietnamese": "đắc",
+        "candidate_reading": "đắc",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1965": {
+    "han_viet": "chúc",
+    "han_viet_suggestion": "chúc",
+    "review_status": "character_reading_two_sources_agree",
+    "verification_level": "single_character_reading",
+    "needs_review": false,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn độc lập ghi cùng âm của chữ tương ứng. Đây là đối chiếu âm chữ, không chứng nhận bản ngữ.",
+    "id": "v_hsk25_1965",
+    "hanzi": "祝",
+    "traditional": "祝",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "祝",
+        "traditional": "祝",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "chúc",
+          "chú"
+        ],
+        "unihan_form": "祝",
+        "unihan_kVietnamese": "chúc",
+        "candidate_reading": "chúc",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  },
+  "v_hsk25_1987": {
+    "han_viet": "tổ",
+    "han_viet_suggestion": "tổ",
+    "review_status": "character_reading_two_sources_agree",
+    "verification_level": "single_character_reading",
+    "needs_review": false,
+    "native_reviewed": false,
+    "human_verified": false,
+    "note": "Hai nguồn độc lập ghi cùng âm của chữ tương ứng. Đây là đối chiếu âm chữ, không chứng nhận bản ngữ.",
+    "id": "v_hsk25_1987",
+    "hanzi": "组",
+    "traditional": "組",
+    "sources": [
+      "thieu-chuu",
+      "Unicode UCD 18.0.0: kVietnamese"
+    ],
+    "character_readings": [
+      {
+        "hanzi": "组",
+        "traditional": "組",
+        "hanzi_base_source": "thieu-chuu",
+        "hanzi_base_readings": [
+          "tổ"
+        ],
+        "unihan_form": "組",
+        "unihan_kVietnamese": "tổ",
+        "candidate_reading": "tổ",
+        "matches_both_sources": true
+      }
+    ],
+    "unihan_url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+    "unihan_version": "18.0.0",
+    "unihan_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+  }
+}

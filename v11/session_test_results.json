@@ -1,0 +1,257 @@
+{
+  "graded_days": [
+    {
+      "day": 1,
+      "reviewed": 0,
+      "newToday": [
+        "v_hsk25_1001",
+        "v_hsk25_1924"
+      ]
+    },
+    {
+      "day": 2,
+      "reviewed": 0,
+      "newToday": [
+        "v_hsk25_1771",
+        "v_hsk25_1703"
+      ]
+    },
+    {
+      "day": 3,
+      "reviewed": 0,
+      "newToday": [
+        "v_hsk25_1220",
+        "g_jishi_ye_01"
+      ]
+    },
+    {
+      "day": 4,
+      "reviewed": 0,
+      "newToday": [
+        "v_hsk25_1183",
+        "v_hsk25_1473"
+      ]
+    },
+    {
+      "day": 5,
+      "reviewed": 0,
+      "newToday": [
+        "v_hsk25_1534",
+        "v_hsk25_1147"
+      ]
+    },
+    {
+      "day": 6,
+      "reviewed": 4,
+      "newToday": [
+        "v_hsk25_1135",
+        "g_hsk4_2025_p392_01"
+      ]
+    },
+    {
+      "day": 7,
+      "reviewed": 4,
+      "newToday": [
+        "v_hsk25_1408",
+        "v_hsk25_1713"
+      ]
+    },
+    {
+      "day": 8,
+      "reviewed": 4,
+      "newToday": [
+        "v_hsk25_1861",
+        "v_hsk25_1356"
+      ]
+    },
+    {
+      "day": 9,
+      "reviewed": 4,
+      "newToday": [
+        "v_hsk25_1047",
+        "g_hsk4_2025_p392_02"
+      ]
+    },
+    {
+      "day": 10,
+      "reviewed": 4,
+      "newToday": [
+        "v_hsk25_1865",
+        "v_hsk25_1019"
+      ]
+    },
+    {
+      "day": 11,
+      "reviewed": 4,
+      "newToday": [
+        "v_hsk25_1227",
+        "v_hsk25_1039"
+      ]
+    },
+    {
+      "day": 12,
+      "reviewed": 4,
+      "newToday": [
+        "v_hsk25_1435",
+        "g_hsk4_2025_p392_03"
+      ]
+    },
+    {
+      "day": 13,
+      "reviewed": 4,
+      "newToday": [
+        "v_hsk25_1013",
+        "v_hsk25_1161"
+      ]
+    },
+    {
+      "day": 14,
+      "reviewed": 4,
+      "newToday": [
+        "v_hsk25_1938",
+        "v_hsk25_1959"
+      ]
+    },
+    {
+      "day": 15,
+      "reviewed": 4,
+      "newToday": [
+        "v_hsk25_1943",
+        "g_hsk4_2025_p392_04"
+      ]
+    },
+    {
+      "day": 16,
+      "reviewed": 4,
+      "newToday": [
+        "v_hsk25_1613",
+        "v_hsk25_1897"
+      ]
+    },
+    {
+      "day": 17,
+      "reviewed": 4,
+      "newToday": [
+        "v_hsk25_1538",
+        "v_hsk25_1606"
+      ]
+    },
+    {
+      "day": 18,
+      "reviewed": 4,
+      "newToday": [
+        "v_hsk25_1708",
+        "g_hsk4_2025_p392_05"
+      ]
+    },
+    {
+      "day": 19,
+      "reviewed": 4,
+      "newToday": [
+        "v_jixu_01",
+        "v_hsk25_1260"
+      ]
+    },
+    {
+      "day": 20,
+      "reviewed": 4,
+      "newToday": [
+        "v_hsk25_1212",
+        "v_hsk25_1762"
+      ]
+    },
+    {
+      "day": 21,
+      "reviewed": 4,
+      "newToday": [
+        "v_hsk25_1719",
+        "g_hsk4_2025_p392_06"
+      ]
+    },
+    {
+      "day": 22,
+      "reviewed": 4,
+      "newToday": [
+        "v_hsk25_1311",
+        "v_hsk25_1926"
+      ]
+    },
+    {
+      "day": 23,
+      "reviewed": 4,
+      "newToday": [
+        "v_hsk25_1400",
+        "v_hsk25_1941"
+      ]
+    },
+    {
+      "day": 24,
+      "reviewed": 4,
+      "newToday": [
+        "v_hsk25_1073",
+        "g_hsk4_2025_p392_07"
+      ]
+    },
+    {
+      "day": 25,
+      "reviewed": 4,
+      "newToday": [
+        "v_qingkuang_01",
+        "v_hsk25_1203"
+      ]
+    },
+    {
+      "day": 26,
+      "reviewed": 4,
+      "newToday": [
+        "v_hsk25_1141",
+        "v_hsk25_1082"
+      ]
+    },
+    {
+      "day": 27,
+      "reviewed": 4,
+      "newToday": [
+        "v_hsk25_1878",
+        "g_hsk4_2025_p392_08"
+      ]
+    },
+    {
+      "day": 28,
+      "reviewed": 4,
+      "newToday": [
+        "v_hsk25_1482",
+        "v_jihua_01"
+      ]
+    },
+    {
+      "day": 29,
+      "reviewed": 4,
+      "newToday": [
+        "v_hsk25_1468",
+        "v_hsk25_1739"
+      ]
+    },
+    {
+      "day": 30,
+      "reviewed": 4,
+      "newToday": [
+        "v_hsk25_1480",
+        "g_hsk4_2025_p392_09"
+      ]
+    }
+  ],
+  "unique_graded": 60,
+  "view_only_unique": 60,
+  "view_only_logs": 0,
+  "overshoot_ms": 130000,
+  "total_elapsed_ms": 1630000,
+  "drafts": 33,
+  "probes": {
+    "correct": 27,
+    "incorrect": 9,
+    "review": 3,
+    "variant": 7
+  },
+  "simulated": true
+}

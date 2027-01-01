@@ -1,0 +1,454 @@
+[
+  {
+    "item_id": "D02-B02-001",
+    "status": "PASS",
+    "changes": {},
+    "reason": "转 đọc zhuǎn khi chỉ hướng rẽ, mốc cần tìm là quầy thu ngân.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-002",
+    "status": "PASS",
+    "changes": {},
+    "reason": "不想放弃 là lời quyết tâm học tiếp, âm cuối 试试 nhẹ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-003",
+    "status": "PASS",
+    "changes": {},
+    "reason": "加油 ở trạm xăng là tiếp nhiên liệu, tạo đối chiếu tốt với nghĩa cổ vũ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-004",
+    "status": "PASS",
+    "changes": {},
+    "reason": "实际上 và 昨天就 đính chính dự đoán thời điểm nhận hàng.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-005",
+    "status": "PASS",
+    "changes": {},
+    "reason": "冷静一下 giúp trấn an người mất hành lý trước khi đề xuất cách xử lý.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-006",
+    "status": "PASS",
+    "changes": {},
+    "reason": "别扔 là lời ngăn vứt áo, 还 nêu lý do giữ lại.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-007",
+    "status": "PASS",
+    "changes": {},
+    "reason": "祝你一路平安 đúng vai người tiễn, 一 trước 路 đọc yí.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-008",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Kể lại giấc mơ cho bạn vào buổi sáng",
+      "model_zh": "还好，我做了个梦，梦见自己会飞。",
+      "model_pinyin": "Hái hǎo, wǒ zuò le ge mèng, mèngjiàn zìjǐ huì fēi.",
+      "model_vi": "Tôi ngủ khá ngon. Tôi mơ thấy mình biết bay."
+    },
+    "reason": "Nêu cụ thể cảnh trong giấc mơ để phân biệt câu hỏi buổi sáng với giấc mơ ngắm sao ở bài gốc.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-009",
+    "status": "PASS",
+    "changes": {},
+    "reason": "各位同学 là cách mở lời với cả lớp, giữ câu chào tiếng Việt đã duyệt.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-010",
+    "status": "PASS",
+    "changes": {},
+    "reason": "气消了 diễn tả nguôi giận sau tranh cãi, khác tình huống đội bóng thua.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-011",
+    "status": "PASS",
+    "changes": {},
+    "reason": "姑娘 dùng để nhận diện người đang đợi, âm niang đọc nhẹ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-012",
+    "status": "PASS",
+    "changes": {},
+    "reason": "还没拿钥匙 giải thích vì sao chưa thể đi ngay, 匙 đọc nhẹ trong 钥匙.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-013",
+    "status": "PASS",
+    "changes": {},
+    "reason": "即使…也… nêu giả định trời mưa và ý định không đổi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-014",
+    "status": "PASS",
+    "changes": {},
+    "reason": "向他道歉 xác định người nhận lời xin lỗi sau va chạm.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-015",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hàng người mua vé quá dài",
+      "model_vi": "Đông quá, hôm khác mình quay lại nhé."
+    },
+    "reason": "Sửa vị trí bổ ngữ tiếng Việt để “dài” chỉ hàng người. Dùng lời rủ tự nhiên hơn khi đổi ngày.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-016",
+    "status": "PASS",
+    "changes": {},
+    "reason": "加入 nhận tên nhóm, câu đáp mở rộng lời mời chạy cùng thành ý định gia nhập.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-017",
+    "status": "PASS",
+    "changes": {},
+    "reason": "原谅我 dùng để xin tha thứ khi lỡ hẹn, 不 trong 对不起 đọc nhẹ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-018",
+    "status": "PASS",
+    "changes": {},
+    "reason": "乱 tả tình trạng phòng, 一点儿 ở dạng khẩu ngữ rút gọn 有点儿.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-019",
+    "status": "PASS",
+    "changes": {},
+    "reason": "假 đọc jiǎ khi bác độ xác thực của tin, không dùng jià chỉ nghỉ phép.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-020",
+    "status": "PASS",
+    "changes": {},
+    "reason": "Đã hứa trông mèo nên dùng 答应…了 và lời trấn an 放心吧.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-021",
+    "status": "PASS",
+    "changes": {},
+    "reason": "日子 là cuộc sống sau chuyển nhà, 过得 dẫn đánh giá về mức độ thoải mái.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-022",
+    "status": "PASS",
+    "changes": {},
+    "reason": "不严重 giúp đánh giá tình trạng điện thoại, 还 xác nhận vẫn dùng được.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-023",
+    "status": "PASS",
+    "changes": {},
+    "reason": "请先脱鞋 là lời nhắc lịch sự trước khi vào nhà.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-024",
+    "status": "PASS",
+    "changes": {},
+    "reason": "多么…啊 tạo câu cảm thán về bầu trời, không diễn đạt câu hỏi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-025",
+    "status": "PASS",
+    "changes": {},
+    "reason": "仍然在下大雨 diễn đạt mưa tiếp diễn và trả lời gián tiếp là chưa ngớt.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-026",
+    "status": "PASS",
+    "changes": {},
+    "reason": "从记录来看 nêu căn cứ về hiệu quả, không thêm tỷ lệ giảm sai sót.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-027",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "报告这么长，怎么才能说得简单一点儿？",
+      "question_pinyin": "Bàogào zhème cháng, zěnme cái néng shuō de jiǎndān yìdiǎnr?",
+      "question_vi": "Báo cáo dài thế này thì làm sao trình bày cho ngắn gọn hơn?",
+      "model_vi": "Nêu ý chính trước, rồi giải thích lý do."
+    },
+    "reason": "Sửa cách hỏi để gợi cách trình bày báo cáo ngắn gọn và tự nhiên trong cuộc họp.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-028",
+    "status": "FIXED",
+    "changes": {
+      "model_zh": "负责人昨天面试了他，最后是谁选的，我不清楚。",
+      "model_pinyin": "Fùzérén zuótiān miànshì le tā, zuìhòu shì shéi xuǎn de, wǒ bù qīngchu.",
+      "model_vi": "Hôm qua người phụ trách đã phỏng vấn anh ấy. Tôi không rõ cuối cùng ai là người chọn.",
+      "usage_note_vi": "面试 là phỏng vấn. Chỉ biết ai phỏng vấn thì chưa thể kết luận ai quyết định tuyển."
+    },
+    "reason": "Giữ câu đáp gián tiếp và thêm giới hạn suy luận. Người phỏng vấn chưa chắc là người chọn.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-029",
+    "status": "FIXED",
+    "changes": {
+      "question_vi": "Bạn dùng thiết bị mới có thuận lợi không?"
+    },
+    "reason": "Điều chỉnh lời Việt để tự nhiên khi hỏi về việc dùng thiết bị, 适应 là quen dần.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-030",
+    "status": "PASS",
+    "changes": {},
+    "reason": "还不能判断 giữ đúng ý tạm hoãn kết luận ai gây lỗi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-031",
+    "status": "PASS",
+    "changes": {},
+    "reason": "大量 chỉ số lượng lớn, không ép người đáp đưa ra một con số.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-032",
+    "status": "PASS",
+    "changes": {},
+    "reason": "第二组 nêu nhóm cần đợi, 缺一位老师 cho biết lý do.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-033",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "顾客对检查报告有什么要求？",
+      "question_pinyin": "Gùkè duì jiǎnchá bàogào yǒu shénme yāoqiú?",
+      "question_vi": "Khách hàng có yêu cầu gì về báo cáo kiểm tra?"
+    },
+    "reason": "Hỏi thẳng mong muốn của khách để câu đáp về hình thức báo cáo trả lời đúng yêu cầu.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-034",
+    "status": "PASS",
+    "changes": {},
+    "reason": "量 đọc liáng khi đo chiều rộng bàn, 一下 đọc yíxià.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-035",
+    "status": "PASS",
+    "changes": {},
+    "reason": "以…为准 nêu tiêu chí đối chiếu số liệu, 为 đọc wéi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-036",
+    "status": "PASS",
+    "changes": {},
+    "reason": "拉 là hành động kéo thùng, lời đáp phân công người còn lại quan sát.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-037",
+    "status": "PASS",
+    "changes": {},
+    "reason": "全 trước 填好 nhấn mạnh toàn bộ biểu mẫu đã xong.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-038",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Đón khách mời đến đào tạo nhân viên",
+      "question_zh": "今天谁来给新员工讲法律知识？",
+      "question_pinyin": "Jīntiān shéi lái gěi xīn yuángōng jiǎng fǎlǜ zhīshi?",
+      "question_vi": "Hôm nay ai sẽ đến phổ biến kiến thức pháp luật cho nhân viên mới?",
+      "model_zh": "公司请了一位律师。",
+      "model_pinyin": "Gōngsī qǐng le yí wèi lǜshī.",
+      "model_vi": "Công ty đã mời một luật sư.",
+      "usage_note_vi": "Dùng 一位律师 để giới thiệu một luật sư một cách lịch sự."
+    },
+    "reason": "Tránh lặp cảnh đọc hợp đồng với luật sư trong bài gốc. Chuyển sang hỏi nghề của khách mời buổi đào tạo.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-039",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Trao đổi về rủi ro gửi hàng trễ",
+      "question_vi": "Vì sao mọi người đều coi trọng việc gửi hàng đúng hạn?",
+      "model_vi": "Gửi trễ có thể khiến ta mất lòng tin của khách hàng."
+    },
+    "reason": "发货 là gửi hàng đi, không khẳng định người mua đã nhận. Giữ sắc thái có thể của 可能.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-040",
+    "status": "PASS",
+    "changes": {},
+    "reason": "生了孩子 đi với 休假 giải thích lý do đồng nghiệp vắng mặt. Người nghỉ là người sinh con.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-041",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Quảng cáo thực phẩm địa phương"
+    },
+    "reason": "Khớp chủ đề với thực phẩm địa phương, chưa có căn cứ gọi là món truyền thống.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-042",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "这条街上又开了几家咖啡店，老板们会担心吗？",
+      "question_pinyin": "Zhè tiáo jiē shang yòu kāi le jǐ jiā kāfēidiàn, lǎobǎnmen huì dānxīn ma?",
+      "question_vi": "Phố này vừa có thêm mấy quán cà phê. Các chủ quán có lo không?",
+      "usage_note_vi": "竞争更激烈 là cạnh tranh gay gắt hơn. Câu đáp nêu lý do có thể khiến chủ quán lo.",
+      "model_vi": "Quán nhiều hơn, cạnh tranh cũng gay gắt hơn."
+    },
+    "reason": "Bản cũ hỏi nguyên nhân mở quán nhưng đáp về hệ quả. Đổi sang hỏi ảnh hưởng với chủ quán, giữ nhãn đáp gián tiếp.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-043",
+    "status": "PASS",
+    "changes": {},
+    "reason": "经济发展 nêu lợi ích có thể có của du lịch, không khẳng định kết quả chắc chắn.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-044",
+    "status": "FIXED",
+    "changes": {
+      "model_vi": "Cùng với sự phát triển của công nghệ, việc thanh toán đã tiện hơn."
+    },
+    "reason": "Sửa cụm dịch thiếu từ “sự”, giữ quan hệ biến đổi theo thời gian của 随着.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-045",
+    "status": "PASS",
+    "changes": {},
+    "reason": "正好相反 bác giả định không thích làm ở nhà và nêu ý kiến đối lập.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-046",
+    "status": "PASS",
+    "changes": {},
+    "reason": "从基础教起 chỉ dạy từ đầu, 教 ở đây đọc jiāo.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-047",
+    "status": "FIXED",
+    "changes": {
+      "question_vi": "Bạn đã đọc hiểu hết bản tin này chưa?"
+    },
+    "reason": "基本上 khẳng định hiểu phần lớn bài tin. Đổi cách gọi tin tiếng Việt cho tự nhiên.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-048",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hỏi lại khi nghe giảng trên lớp",
+      "usage_note_vi": "举个例子 là nêu một ví dụ. Xin ví dụ là cách gián tiếp cho biết mình muốn hiểu rõ hơn."
+    },
+    "reason": "Giữ lời xin ví dụ gián tiếp, bỏ ghi chú biên tập không có ích cho người học.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-049",
+    "status": "PASS",
+    "changes": {},
+    "reason": "加强交流 nêu mục đích gặp mặt, 一 trong 一次 đọc yí.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B02-050",
+    "status": "PASS",
+    "changes": {},
+    "reason": "分数 dùng với nghĩa phân số đúng ngữ cảnh. 一 cuối 二分之一 giữ âm yī, khác yí trong 一个.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  }
+]

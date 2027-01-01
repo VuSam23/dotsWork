@@ -1,0 +1,1253 @@
+{
+  "meaning_vi": [
+    {
+      "id": "v_hsk25_1363",
+      "notes": "Ví dụ cũ 要降低手机的使用时间 hơi gượng, nên ưu tiên 减少手机的使用时间 hoặc 降低手机使用频率; nghĩa từ đúng. Gắn cờ để sửa câu. Nghĩa gốc giữ nguyên; chưa được người bản ngữ duyệt."
+    }
+  ],
+  "han_viet": [
+    {
+      "id": "v_hsk25_1039",
+      "hanzi": "并",
+      "suggestion": "tịnh",
+      "reason": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "v_hsk25_1045",
+      "hanzi": "不断",
+      "suggestion": "bất đoạn",
+      "reason": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+      "review_status": "components_two_sources_agree_not_word_level"
+    },
+    {
+      "id": "v_hsk25_1046",
+      "hanzi": "不够",
+      "suggestion": "bất cú",
+      "reason": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "v_hsk25_1048",
+      "hanzi": "不论",
+      "suggestion": "bất luận",
+      "reason": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+      "review_status": "components_two_sources_agree_not_word_level"
+    },
+    {
+      "id": "v_hsk25_1132",
+      "hanzi": "戴",
+      "suggestion": "đái",
+      "reason": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "v_hsk25_1200",
+      "hanzi": "费用",
+      "suggestion": "phí dụng",
+      "reason": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+      "review_status": "components_two_sources_agree_not_word_level"
+    },
+    {
+      "id": "v_hsk25_1220",
+      "hanzi": "干",
+      "suggestion": "can",
+      "reason": "干/乾: âm can trong dạng giản thể, kiền trong Unihan dạng phồn thể; nguồn Kai ghi cán cũ. Không kết luận can cho nghĩa khô.",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "v_hsk25_1304",
+      "hanzi": "坏处",
+      "suggestion": "hoại xứ",
+      "reason": "坏/壞: dữ liệu cũ phôi/bùi, Kai hoại; 處: xứ/xử. Không coi âm giản thể khác nghĩa là âm của từ ghép.",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "v_hsk25_1313",
+      "hanzi": "活泼",
+      "suggestion": "hoạt bát",
+      "reason": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "v_hsk25_1320",
+      "hanzi": "基本上",
+      "suggestion": "cơ bản thượng",
+      "reason": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+      "review_status": "components_two_sources_agree_not_word_level"
+    },
+    {
+      "id": "v_hsk25_1347",
+      "hanzi": "价钱",
+      "suggestion": "giá tiền",
+      "reason": "价/價: dữ liệu Thiều Chửu cho 价 ghi giới, Unicode cho 價/价 ghi giá. Cần đối chiếu đúng dạng chữ và nghĩa.",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "v_hsk25_1371",
+      "hanzi": "郊区",
+      "suggestion": "giao khu",
+      "reason": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "v_hsk25_1452",
+      "hanzi": "懒",
+      "suggestion": "lãn",
+      "reason": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "v_hsk25_1470",
+      "hanzi": "联系",
+      "suggestion": "liên hệ",
+      "reason": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+      "review_status": "components_two_sources_agree_not_word_level"
+    },
+    {
+      "id": "v_hsk25_1473",
+      "hanzi": "两",
+      "suggestion": "lưỡng",
+      "reason": "两/兩: dữ liệu cũ lạng, Kai lưỡng và Unihan lưỡng. Không tự chọn khi nguồn trước đó xung đột.",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "v_hsk25_1534",
+      "hanzi": "嗯",
+      "suggestion": "ân",
+      "reason": "嗯 là thán từ hiện đại, âm ân là gợi ý từ xử lý cũ; không có dữ liệu Thiều Chửu hoặc Unihan phục vụ xác minh.",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "v_hsk25_1579",
+      "hanzi": "强",
+      "suggestion": "cường",
+      "reason": "强/強: Thiều Chửu cường, Unihan càng. Đây có thể là âm Nôm hay khác hệ đọc; không lấy càng thay Hán Việt.",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "v_hsk25_1651",
+      "hanzi": "剩",
+      "suggestion": "thặng",
+      "reason": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "v_hsk25_1684",
+      "hanzi": "受不了",
+      "suggestion": "thụ bất liễu",
+      "reason": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+      "review_status": "components_two_sources_agree_not_word_level"
+    },
+    {
+      "id": "v_hsk25_1689",
+      "hanzi": "熟悉",
+      "suggestion": "thục tất",
+      "reason": "悉: Thiều Chửu tất, Unihan tạt. Không hòa lẫn âm Nôm/Hán Việt.",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "v_hsk25_1693",
+      "hanzi": "树林",
+      "suggestion": "thụ lâm",
+      "reason": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+      "review_status": "components_two_sources_agree_not_word_level"
+    },
+    {
+      "id": "v_hsk25_1695",
+      "hanzi": "帅",
+      "suggestion": "soái",
+      "reason": "帅/帥: Kai suý, Unihan soái; nguồn cũ có nhiều âm. Không tự coi biến thể suý và soái là một.",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "v_hsk25_1714",
+      "hanzi": "台",
+      "suggestion": "đài",
+      "reason": "台 là giản thể của nhiều dạng chữ. Unihan 台 ghi thai, còn 臺 không có kVietnamese trong bản này; không xác nhận đài theo ngữ cảnh.",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "v_hsk25_1715",
+      "hanzi": "抬",
+      "suggestion": "đài",
+      "reason": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "v_hsk25_1717",
+      "hanzi": "态度",
+      "suggestion": "thái độ",
+      "reason": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+      "review_status": "components_two_sources_agree_not_word_level"
+    },
+    {
+      "id": "v_hsk25_1773",
+      "hanzi": "味道",
+      "suggestion": "vị đạo",
+      "reason": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+      "review_status": "components_two_sources_agree_not_word_level"
+    },
+    {
+      "id": "v_hsk25_1796",
+      "hanzi": "咸",
+      "suggestion": "hàm",
+      "reason": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "v_hsk25_1813",
+      "hanzi": "小伙子",
+      "suggestion": "tiểu khỏa tử",
+      "reason": "伙/夥: dữ liệu cũ hỏa, ứng viên khỏa; 子 Unihan tí, cách đọc gợi ý tử. Không tự xác nhận từ ghép xưng hô khẩu ngữ.",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "v_hsk25_1843",
+      "hanzi": "烟",
+      "suggestion": "yên",
+      "reason": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "v_hsk25_1893",
+      "hanzi": "友谊",
+      "suggestion": "hữu nghị",
+      "reason": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "v_hsk25_1908",
+      "hanzi": "月饼",
+      "suggestion": "nguyệt bính",
+      "reason": "餅: dữ liệu Thiều Chửu bính, Unihan bánh; đây không nhất thiết cùng loại âm Hán Việt, giữ chưa duyệt.",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "v_hsk25_1919",
+      "hanzi": "早晨",
+      "suggestion": "tảo thần",
+      "reason": "Hai nguồn đồng quy ở từng âm chữ. Chưa có nguồn xác minh âm Hán Việt của toàn bộ từ ghép; giữ gợi ý tách riêng.",
+      "review_status": "components_two_sources_agree_not_word_level"
+    },
+    {
+      "id": "v_hsk25_1924",
+      "hanzi": "着",
+      "suggestion": "trứ",
+      "reason": "着/著: nghĩa zháo hiện đại, Thiều Chửu cho 着 khán, Unicode cho 著 trứ, Kai trước. Không suy ra âm từ hai dạng chữ khác nghĩa.",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "v_hsk25_1947",
+      "hanzi": "值得",
+      "suggestion": "trị đắc",
+      "reason": "Thiếu đọc tương ứng trong một hoặc cả hai nguồn, hoặc âm trong gợi ý không khớp. Giữ null, chỉ lưu gợi ý ban đầu.",
+      "review_status": "needs_review"
+    }
+  ],
+  "blind_examples": [
+    {
+      "id": "v_hsk25_1019",
+      "notes": "您 là ngôi thứ hai kính trọng, thường chỉ một người; “quý vị” dễ hiểu nhiều người như 各位.",
+      "severity": "minor",
+      "vi_suggestion": "Thành thật xin lỗi vì đã để quý khách đợi lâu."
+    },
+    {
+      "id": "v_hsk25_1022",
+      "notes": "北部 là khu vực phía bắc thuộc thành phố; Bắc thành phố có thể hiểu ngoài thành phố (北面).",
+      "severity": "minor",
+      "vi_suggestion": "Ở khu vực phía bắc của thành phố có một ngọn núi."
+    },
+    {
+      "id": "v_hsk25_1043",
+      "notes": "我很好 thường là “tôi vẫn ổn”, không chỉ nói sức khỏe như 身体很好.",
+      "severity": "minor",
+      "vi_suggestion": "Bạn không cần lo lắng, tôi vẫn ổn."
+    },
+    {
+      "id": "v_hsk25_1047",
+      "notes": "件衣服 là một món quần áo, không chắc cả bộ như 套衣服.",
+      "severity": "minor",
+      "vi_suggestion": "Món đồ này rất tốt, chỉ có điều quá đắt."
+    },
+    {
+      "id": "v_hsk25_1086",
+      "notes": "重写 là viết lại, hẹp hơn 重做 (làm lại).",
+      "severity": "minor",
+      "vi_suggestion": "Anh ấy đến muộn, phải viết lại bài tập."
+    },
+    {
+      "id": "v_hsk25_1114",
+      "notes": "成绩 chỉ thành tích/điểm số; 结果 có nghĩa chung hơn.",
+      "severity": "minor",
+      "vi_suggestion": "Thành tích đã đạt tiêu chuẩn của thầy cô."
+    },
+    {
+      "id": "v_hsk25_1121",
+      "notes": "件衣服 không chắc là bộ quần áo như 套衣服; 打折了 là đã giảm giá.",
+      "severity": "minor",
+      "vi_suggestion": "Món đồ này đã được giảm giá."
+    },
+    {
+      "id": "v_hsk25_1127",
+      "notes": "大赛 là cuộc thi quy mô lớn/chính thức, dịch chung 比赛 mất sắc thái.",
+      "severity": "minor",
+      "vi_suggestion": "Anh ấy đã tham gia một cuộc thi tiếng Trung lớn."
+    },
+    {
+      "id": "v_hsk25_1165",
+      "notes": "东部 là khu vực phía đông thuộc thành phố, không nhất thiết ngoài thành phố (东边).",
+      "severity": "minor",
+      "vi_suggestion": "Ở khu vực phía đông của thành phố có một công viên."
+    },
+    {
+      "id": "v_hsk25_1254",
+      "notes": "车站 là bến/ga, không xác định bến ô tô (汽车站).",
+      "severity": "minor",
+      "vi_suggestion": "Nơi này cách bến/ga năm ki-lô-mét."
+    },
+    {
+      "id": "v_hsk25_1283",
+      "notes": "很多动物 là nhiều động vật, không khẳng định nhiều loài (很多种动物).",
+      "severity": "minor",
+      "vi_suggestion": "Trong đại dương có rất nhiều động vật."
+    },
+    {
+      "id": "v_hsk25_1356",
+      "notes": "来 và 去 khác góc nhìn; “đến Trung Quốc” trung tính và vẫn có thể chấp nhận.",
+      "severity": "minor",
+      "vi_suggestion": "Anh ấy sắp đến Trung Quốc du học."
+    },
+    {
+      "id": "v_hsk25_1383",
+      "notes": "节假日 gồm ngày lễ và ngày nghỉ; 出游 là đi chơi/du lịch, không nhất thiết xa.",
+      "severity": "medium",
+      "vi_suggestion": "Vào những ngày lễ và ngày nghỉ, mọi người thích đi chơi."
+    },
+    {
+      "id": "v_hsk25_1398",
+      "notes": "工作经历 là trải nghiệm/công việc từng trải qua, chưa chắc là nhiều loại công việc khác nhau.",
+      "severity": "minor",
+      "vi_suggestion": "Anh ấy có nhiều trải nghiệm trong công việc."
+    },
+    {
+      "id": "v_hsk25_1442",
+      "notes": "吃了 đánh dấu hành động đã diễn ra; bản dịch không có “đã”, dễ dịch ngược thành thói quen.",
+      "severity": "minor",
+      "vi_suggestion": "Buổi trưa anh ấy đã ăn đồ ăn nhanh."
+    },
+    {
+      "id": "v_hsk25_1465",
+      "notes": "力气很大 chỉ có sức lực mạnh; “rất khỏe” có thể bị hiểu thành sức khỏe/ thể trạng tốt.",
+      "severity": "medium",
+      "vi_suggestion": "Anh ấy có sức lực rất mạnh."
+    },
+    {
+      "id": "v_hsk25_1469",
+      "notes": "不吃 có thể biểu thị không ăn như một thói quen/tình trạng; bản Việt không phân biệt rõ với 没吃 (đã không ăn).",
+      "severity": "minor",
+      "vi_suggestion": "Anh ấy bận đến mức cơm cũng không ăn."
+    },
+    {
+      "id": "v_hsk25_1541",
+      "notes": "Câu nguồn 他偶尔去电影院看电影 nói rõ mục đích đi xem phim. Bản Việt chỉ nói đến rạp chiếu phim; bản dịch ngược cũng thiếu 看电影. Đề xuất: Thỉnh thoảng anh ấy đến rạp xem phim.",
+      "severity": "unknown",
+      "vi_suggestion": null
+    },
+    {
+      "id": "v_hsk25_1643",
+      "notes": "身份证 chỉ thẻ/giấy chứng minh danh tính cụ thể, không phải mọi giấy tờ tùy thân. Bản Việt làm rộng nghĩa; bản dịch ngược dùng 身份证件. Đề xuất: Đi tàu hỏa cần mang theo thẻ căn cước.",
+      "severity": "unknown",
+      "vi_suggestion": null
+    },
+    {
+      "id": "v_hsk25_1794",
+      "notes": "鲜 trong câu canh cá diễn tả vị tươi ngon, vị umami tự nhiên, không nhất thiết ngọt. Bản Việt 'ngọt thanh' có thể khiến hiểu nhầm là vị ngọt; dịch ngược dùng 鲜甜. Đề xuất: Món canh cá này rất tươi ngon, có vị ngọt tự nhiên của cá.",
+      "severity": "unknown",
+      "vi_suggestion": null
+    },
+    {
+      "id": "v_hsk25_1827",
+      "notes": "就 trong 他早上六点就醒了 mang sắc thái đã tỉnh sớm từ sáu giờ. Bản Việt và dịch ngược chỉ nói giờ tỉnh giấc, làm mất sắc thái sớm. Đề xuất: Mới sáu giờ sáng anh ấy đã tỉnh giấc.",
+      "severity": "unknown",
+      "vi_suggestion": null
+    },
+    {
+      "id": "v_hsk25_1884",
+      "notes": "经理 thường là người quản lý/quản lý bộ phận; 'giám đốc' có thể chỉ chức vụ cao hơn tùy cơ quan. Bản dịch ngược vẫn chọn 经理 nhưng đối chiếu từ cần làm rõ. Đề xuất: Vấn đề này do người quản lý quyết định.",
+      "severity": "unknown",
+      "vi_suggestion": null
+    },
+    {
+      "id": "v_hsk25_1899",
+      "notes": "预习课文 có nghĩa đọc hoặc học bài khóa trước khi lên lớp, không chỉ chuẩn bị chung. Bản Việt có thể hiểu là chuẩn bị tài liệu, mặc dù bản dịch ngược suy ra đúng 预习. Đề xuất: Trước giờ học, hãy đọc/học trước bài khóa.",
+      "severity": "unknown",
+      "vi_suggestion": null
+    },
+    {
+      "id": "v_hsk25_1910",
+      "notes": "最好 là tốt nhất, thuận lợi nhất nói chung; đẹp nhất thu hẹp sang vẻ đẹp. Bản dịch ngược thành 最美. Đề xuất: Đây là tháng tốt nhất trong năm.",
+      "severity": "unknown",
+      "vi_suggestion": null
+    },
+    {
+      "id": "v_hsk25_1960",
+      "notes": "箱子 là hòm/thùng/hộp lớn hoặc va-li tùy ngữ cảnh, trong khi hộp thông thường khiến bản dịch ngược thành 盒子. Đề xuất: Chiếc thùng này nặng quá.",
+      "severity": "unknown",
+      "vi_suggestion": null
+    }
+  ],
+  "separable": [
+    {
+      "id": "v_hsk25_1010",
+      "reason": "办公 có cấu tạo động–tân nhưng những dạng tách kiểu 办了公 không đủ phổ biến để xác nhận; cần đối chiếu thêm."
+    },
+    {
+      "id": "v_hsk25_1089",
+      "reason": "出口 nhiều nghĩa danh từ/động từ; chưa đủ căn cứ để khẳng định toàn mục có thể tách."
+    },
+    {
+      "id": "v_hsk25_1138",
+      "reason": "导游 chủ yếu là danh từ trong ví dụ; động từ dẫn khách đi tham quan ít dạng tách rõ, cần kiểm tra thêm."
+    },
+    {
+      "id": "v_hsk25_1262",
+      "reason": "购物 là cấu tạo động–tân nhưng cách tách 购过物/购个物 không đồng đều về độ tự nhiên; chưa đủ căn cứ."
+    },
+    {
+      "id": "v_hsk25_1284",
+      "reason": "害羞 là tính từ theo HSK nhưng có kiểu khẩu ngữ 害什么羞; chưa xác nhận năng suất của các kiểu tách khác hoặc phạm vi mục từ."
+    },
+    {
+      "id": "v_hsk25_1352",
+      "reason": "健身 có cách nói khẩu ngữ 健个身, nhưng chưa xác nhận khả năng tách ổn định của từ."
+    },
+    {
+      "id": "v_hsk25_1576",
+      "reason": "Nghĩa danh từ visa không tách; nghĩa động từ ký/cấp thị thực có thể xuất hiện 签了证 nhưng chưa đủ chắc về tư cách ly hợp cho toàn mục."
+    },
+    {
+      "id": "v_hsk25_1624",
+      "reason": "入了学 có thể thấy nhưng mức độ thông dụng và phân loại ly hợp chưa xác định chắc; giữ null."
+    },
+    {
+      "id": "v_hsk25_1732",
+      "reason": "Có dạng khẩu ngữ 体个检 nhưng mức chấp nhận trong chuẩn dạy HSK không chắc; giữ null."
+    },
+    {
+      "id": "v_hsk25_1998",
+      "reason": "Nghĩa danh từ bài văn không tách; động từ 作文 có cấu trúc cổ/ít dùng, chưa đủ chắc để gán ly hợp toàn mục."
+    }
+  ],
+  "tone_lexical": [
+    {
+      "id": "v_hsk25_1043",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "hsk_source_has_non_citation_yi_bu_tone",
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference",
+        "yi_bu_context_required"
+      ],
+      "source": "búbì"
+    },
+    {
+      "id": "v_hsk25_1044",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "hsk_source_has_non_citation_yi_bu_tone",
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference",
+        "yi_bu_context_required"
+      ],
+      "source": "búbiàn"
+    },
+    {
+      "id": "v_hsk25_1045",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "hsk_source_has_non_citation_yi_bu_tone",
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference",
+        "yi_bu_context_required"
+      ],
+      "source": "búduàn"
+    },
+    {
+      "id": "v_hsk25_1046",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "hsk_source_has_non_citation_yi_bu_tone",
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference",
+        "yi_bu_context_required"
+      ],
+      "source": "búgòu"
+    },
+    {
+      "id": "v_hsk25_1047",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "hsk_source_has_non_citation_yi_bu_tone",
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference",
+        "yi_bu_context_required"
+      ],
+      "source": "búguò"
+    },
+    {
+      "id": "v_hsk25_1048",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "hsk_source_has_non_citation_yi_bu_tone",
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference",
+        "yi_bu_context_required"
+      ],
+      "source": "búlùn"
+    },
+    {
+      "id": "v_hsk25_1051",
+      "flags": [
+        "lexical_yi_bu_context_qualification",
+        "sandhi_rule_context_unresolved",
+        "yi_bu_context_required"
+      ],
+      "source": "bùdébù"
+    },
+    {
+      "id": "v_hsk25_1053",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "lexical_yi_bu_context_qualification",
+        "yi_bu_context_required"
+      ],
+      "source": "bùguǎn"
+    },
+    {
+      "id": "v_hsk25_1054",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "lexical_yi_bu_context_qualification",
+        "yi_bu_context_required"
+      ],
+      "source": "bùguāng"
+    },
+    {
+      "id": "v_hsk25_1055",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "lexical_yi_bu_context_qualification",
+        "yi_bu_context_required"
+      ],
+      "source": "bùjǐn"
+    },
+    {
+      "id": "v_hsk25_1056",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "lexical_yi_bu_context_qualification",
+        "yi_bu_context_required"
+      ],
+      "source": "bùmǎn"
+    },
+    {
+      "id": "v_hsk25_1058",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "lexical_yi_bu_context_qualification",
+        "yi_bu_context_required"
+      ],
+      "source": "bùrú"
+    },
+    {
+      "id": "v_hsk25_1200",
+      "flags": [
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference"
+      ],
+      "source": "fèiyong"
+    },
+    {
+      "id": "v_hsk25_1290",
+      "flags": [
+        "multiple_dictionary_tone_candidates",
+        "source_dictionary_tone_difference"
+      ],
+      "source": "hǎochù"
+    },
+    {
+      "id": "v_hsk25_1304",
+      "flags": [
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference"
+      ],
+      "source": "huàichù"
+    },
+    {
+      "id": "v_hsk25_1313",
+      "flags": [
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference"
+      ],
+      "source": "huópō"
+    },
+    {
+      "id": "v_hsk25_1320",
+      "flags": [
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference"
+      ],
+      "source": "jīběnshàng"
+    },
+    {
+      "id": "v_hsk25_1347",
+      "flags": [
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference"
+      ],
+      "source": "jiàqián"
+    },
+    {
+      "id": "v_hsk25_1450",
+      "flags": [
+        "hsk_source_has_non_citation_yi_bu_tone",
+        "lexical_yi_bu_context_qualification",
+        "sandhi_rule_context_unresolved",
+        "yi_bu_context_required"
+      ],
+      "source": "láibují"
+    },
+    {
+      "id": "v_hsk25_1458",
+      "flags": [
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference"
+      ],
+      "source": "lǎoshì"
+    },
+    {
+      "id": "v_hsk25_1485",
+      "flags": [
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference"
+      ],
+      "source": "liúxia"
+    },
+    {
+      "id": "v_hsk25_1534",
+      "flags": [
+        "no_matching_full_word_cedict_reading"
+      ],
+      "source": "ǹg"
+    },
+    {
+      "id": "v_hsk25_1684",
+      "flags": [
+        "hsk_source_has_non_citation_yi_bu_tone",
+        "lexical_tone_not_confirmed",
+        "sandhi_rule_context_unresolved",
+        "source_dictionary_tone_difference",
+        "yi_bu_context_required"
+      ],
+      "source": "shòubuliǎo"
+    },
+    {
+      "id": "v_hsk25_1688",
+      "flags": [
+        "multiple_official_readings",
+        "no_matching_full_word_cedict_reading"
+      ],
+      "source": "shú/shóu"
+    },
+    {
+      "id": "v_hsk25_1689",
+      "flags": [
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference"
+      ],
+      "source": "shúxi"
+    },
+    {
+      "id": "v_hsk25_1717",
+      "flags": [
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference"
+      ],
+      "source": "tàidù"
+    },
+    {
+      "id": "v_hsk25_1773",
+      "flags": [
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference"
+      ],
+      "source": "wèidào"
+    },
+    {
+      "id": "v_hsk25_1818",
+      "flags": [
+        "no_matching_full_word_cedict_reading"
+      ],
+      "source": "xiě"
+    },
+    {
+      "id": "v_hsk25_1865",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "hsk_source_has_non_citation_yi_bu_tone",
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference",
+        "yi_bu_context_required"
+      ],
+      "source": "yíqiè"
+    },
+    {
+      "id": "v_hsk25_1869",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "hsk_source_has_non_citation_yi_bu_tone",
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference",
+        "yi_bu_context_required"
+      ],
+      "source": "yìshēng"
+    },
+    {
+      "id": "v_hsk25_1908",
+      "flags": [
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference"
+      ],
+      "source": "yuèbing"
+    },
+    {
+      "id": "v_hsk25_1919",
+      "flags": [
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference"
+      ],
+      "source": "zǎochen"
+    },
+    {
+      "id": "v_hsk25_1947",
+      "flags": [
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference"
+      ],
+      "source": "zhídé"
+    }
+  ],
+  "tone_context": [
+    {
+      "id": "v_hsk25_1043",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "hsk_source_has_non_citation_yi_bu_tone",
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference",
+        "yi_bu_context_required"
+      ]
+    },
+    {
+      "id": "v_hsk25_1044",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "hsk_source_has_non_citation_yi_bu_tone",
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference",
+        "yi_bu_context_required"
+      ]
+    },
+    {
+      "id": "v_hsk25_1045",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "hsk_source_has_non_citation_yi_bu_tone",
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference",
+        "yi_bu_context_required"
+      ]
+    },
+    {
+      "id": "v_hsk25_1046",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "hsk_source_has_non_citation_yi_bu_tone",
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference",
+        "yi_bu_context_required"
+      ]
+    },
+    {
+      "id": "v_hsk25_1047",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "hsk_source_has_non_citation_yi_bu_tone",
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference",
+        "yi_bu_context_required"
+      ]
+    },
+    {
+      "id": "v_hsk25_1048",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "hsk_source_has_non_citation_yi_bu_tone",
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference",
+        "yi_bu_context_required"
+      ]
+    },
+    {
+      "id": "v_hsk25_1051",
+      "flags": [
+        "lexical_yi_bu_context_qualification",
+        "sandhi_rule_context_unresolved",
+        "yi_bu_context_required"
+      ]
+    },
+    {
+      "id": "v_hsk25_1053",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "lexical_yi_bu_context_qualification",
+        "yi_bu_context_required"
+      ]
+    },
+    {
+      "id": "v_hsk25_1054",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "lexical_yi_bu_context_qualification",
+        "yi_bu_context_required"
+      ]
+    },
+    {
+      "id": "v_hsk25_1055",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "lexical_yi_bu_context_qualification",
+        "yi_bu_context_required"
+      ]
+    },
+    {
+      "id": "v_hsk25_1056",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "lexical_yi_bu_context_qualification",
+        "yi_bu_context_required"
+      ]
+    },
+    {
+      "id": "v_hsk25_1058",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "lexical_yi_bu_context_qualification",
+        "yi_bu_context_required"
+      ]
+    },
+    {
+      "id": "v_hsk25_1118",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1226",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1273",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1291",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "sandhi_rule_context_unresolved"
+      ]
+    },
+    {
+      "id": "v_hsk25_1351",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1389",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1390",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "sandhi_rule_context_unresolved"
+      ]
+    },
+    {
+      "id": "v_hsk25_1401",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1440",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1450",
+      "flags": [
+        "hsk_source_has_non_citation_yi_bu_tone",
+        "lexical_yi_bu_context_qualification",
+        "sandhi_rule_context_unresolved",
+        "yi_bu_context_required"
+      ]
+    },
+    {
+      "id": "v_hsk25_1455",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1461",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1463",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1488",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1501",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1502",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1514",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1516",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1541",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1627",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1667",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1684",
+      "flags": [
+        "hsk_source_has_non_citation_yi_bu_tone",
+        "lexical_tone_not_confirmed",
+        "sandhi_rule_context_unresolved",
+        "source_dictionary_tone_difference",
+        "yi_bu_context_required"
+      ]
+    },
+    {
+      "id": "v_hsk25_1713",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1732",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1766",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "sandhi_rule_context_unresolved"
+      ]
+    },
+    {
+      "id": "v_hsk25_1768",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1769",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1809",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1813",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1815",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1861",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1865",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "hsk_source_has_non_citation_yi_bu_tone",
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference",
+        "yi_bu_context_required"
+      ]
+    },
+    {
+      "id": "v_hsk25_1869",
+      "flags": [
+        "conditional_word_sandhi_candidate",
+        "hsk_source_has_non_citation_yi_bu_tone",
+        "lexical_tone_not_confirmed",
+        "source_dictionary_tone_difference",
+        "yi_bu_context_required"
+      ]
+    },
+    {
+      "id": "v_hsk25_1872",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1877",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1878",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1889",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1898",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1912",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_zhengli_01",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    },
+    {
+      "id": "v_hsk25_1953",
+      "flags": [
+        "adjacent_third_tone_context_required",
+        "conditional_word_sandhi_candidate"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g_hsk4_2025_p392_02",
+      "reason": "Nhóm danh từ chỉ định có nhiều cách dùng cụ thể; độ phủ từng nghĩa phụ thuộc bài mở rộng."
+    },
+    {
+      "id": "g_hsk4_2025_p392_08",
+      "reason": "HSK liệt kê cả phó từ riêng và dạng có nhiều phân tích; 将要 ở góc nhìn quá khứ có thể đúng ngữ cảnh; cần người duyệt phân biệt tất cả nghĩa thời."
+    },
+    {
+      "id": "g_hsk4_2025_p392_13",
+      "reason": "Nhóm 13 mục có số hiệu homograph trong nguồn, chưa tách theo mục từ chính thức; cần giảng riêng nghĩa 才4、就5、并1、还4."
+    },
+    {
+      "id": "g_hsk4_2025_p392_14",
+      "reason": "等1/由1 có thể phân tích khác theo ngữ cảnh; cần đối chiếu phân loại chi tiết."
+    },
+    {
+      "id": "g_hsk4_2025_p392_15",
+      "reason": "将、由2、叫、让 phân loại đa chức năng; cần đối chiếu cách phân loại giới từ/cấu trúc bị động."
+    },
+    {
+      "id": "g_hsk4_2025_p392_19",
+      "reason": "而/与 có nhiều cách nối khác nhau; cần duyệt cụ thể theo ngữ cảnh."
+    },
+    {
+      "id": "g_hsk4_2025_p392_20",
+      "reason": "Nhóm 13 liên từ bao quát nhưng chưa đủ bài tập tách từng liên từ và số hiệu đa nghĩa."
+    },
+    {
+      "id": "g_hsk4_2025_p392_21",
+      "reason": "就是 có nhiều chức năng cú pháp, ví dụ hiện chỉ minh họa một số cách dùng; cần đối chiếu đúng số hiệu trong nguồn."
+    },
+    {
+      "id": "g_hsk4_2025_p392_23",
+      "reason": "Cặp đối chiếu đều có thể đúng, khác phạm vi bổ nghĩa; label ngữ cảnh cần hiển thị rõ."
+    },
+    {
+      "id": "g_hsk4_2025_p392_24",
+      "reason": "Thành ngữ biến thể có thể gặp; dùng cụm chuẩn thông dụng, không phủ định mọi biến thể."
+    },
+    {
+      "id": "g_hsk4_2025_p392_25",
+      "reason": "Thành ngữ biến thể có thể gặp; dùng cụm chuẩn thông dụng."
+    },
+    {
+      "id": "g_hsk4_2025_p392_26",
+      "reason": "Thành ngữ biến thể có thể gặp; dùng cụm chuẩn thông dụng."
+    },
+    {
+      "id": "g_hsk4_2025_p393_03",
+      "reason": "够…的 có sắc thái khẩu ngữ; điều kiện dùng với VP cần thêm ngữ cảnh."
+    },
+    {
+      "id": "g_hsk4_2025_p393_10",
+      "reason": "Cặp đối chiếu đều đúng ngữ pháp, khác nghĩa theo ngữ cảnh."
+    },
+    {
+      "id": "g_hsk4_2025_p393_28",
+      "reason": "Cấu trúc 表扬/批评 + NP + VP có thể phân tích theo nhiều trường phái ngữ pháp; ví dụ dùng ngữ cảnh rõ."
+    },
+    {
+      "id": "g_hsk4_2025_p394_06",
+      "reason": "Câu đầu có thể chấp nhận, khác tính quy ước đối xứng của mẫu."
+    },
+    {
+      "id": "g_hsk4_2025_p394_12",
+      "reason": "并且 có thể nối các thông tin không đối lập trực tiếp; lỗi phụ thuộc ý định truyền đạt."
+    },
+    {
+      "id": "g_hsk4_2025_p394_16",
+      "reason": "Hai từ nối khác quan hệ; câu đầu có thể hợp nếu nguyên nhân thực sự dẫn đến hệ quả."
+    },
+    {
+      "id": "g_hsk4_2025_p394_21",
+      "reason": "Câu đầu đúng ngữ pháp, không thực hiện chức năng hai nhánh khác nhau."
+    },
+    {
+      "id": "g_hsk4_2025_p394_24",
+      "reason": "Cả hai câu đúng ngữ pháp; khác tiền đề giả định hay sự thật."
+    },
+    {
+      "id": "g_hsk4_2025_p394_28",
+      "reason": "Phân loại câu rút gọn và ranh giới ngữ dụng cần đối chiếu bản ngữ/giáo viên."
+    },
+    {
+      "id": "g_hsk4_2025_p394_30",
+      "reason": "Độ tự nhiên của số + 来 phụ thuộc loại số và khu vực; không bác bỏ tuyệt đối."
+    },
+    {
+      "id": "g_hsk4_2025_p394_32",
+      "reason": "Đối chiếu sai nghĩa tỷ lệ, không phải phân số 3/1 sai cú pháp."
+    }
+  ],
+  "adapter_compatibility": [
+    {
+      "target": "SCT2",
+      "reason": "Target importer schema/sample unavailable"
+    },
+    {
+      "target": "Listening4",
+      "reason": "Target importer schema/sample unavailable"
+    }
+  ]
+}

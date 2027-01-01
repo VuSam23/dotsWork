@@ -1,0 +1,1761 @@
+{
+  "schema": "hanzi-lab-content-proposals-v1",
+  "round": 15,
+  "base_commit": "f54ffef1afae31738dceef72174c6c488894f835",
+  "scope": {
+    "first": 12,
+    "last": 19
+  },
+  "native_reviewed": false,
+  "status": "proposal_only_not_applied",
+  "lessons": [
+    {
+      "lesson": 12,
+      "pack_id": "ctx_deadline_008",
+      "topic": "Công sở: trao đổi khi công việc chậm tiến độ",
+      "grammar_id": "g_hsk4_2025_p394_15",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 146,
+        "dialogue_lines": 8,
+        "hsk4_ids": 22,
+        "passage": "Lời thoại rõ, l04 用 按时 nên hiểu đúng hạn/đúng giờ tùy việc; giữ.",
+        "reading_questions": 2,
+        "reading": "Hai khóa đúng; Q2 khóa dài 15 chữ so với 11/13, giảm chênh để khó đoán.",
+        "listening": "8 nghĩa Việt khác nhau; 3 dòng ngẫu nhiên có thể khác xa ý. Một bộ nhiễu gần nghĩa, giữ audio gốc, không tuyên bố nghe mẫu thật.",
+        "cloze": "Câu mở đầu chứa từ nhiều chữ đầu tiên; có cách điền khác hợp cú pháp. Gợi ý nghĩa + khôi phục nguyên mẫu; không chấm đáp án khác là sai.",
+        "reorder": "2 cụm thực; tăng lên 6 cụm, giữ câu mẫu. Ràng buộc thứ tự ý rõ.",
+        "writing": "Chủ đề + 4 ID gợi ý; đề xuất ngữ cảnh thực và mẫu ngữ pháp, rubric tự đối chiếu, không tự chấm."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_deadline_008_l04",
+            "zh": "尽管时间不够，但是我们还是能按时完成。",
+            "vi": "Mặc dù thời gian không đủ, nhưng chúng tôi vẫn có thể hoàn thành đúng hạn."
+          },
+          "after": {
+            "line_id": "ctx_deadline_008_l04",
+            "options_vi": [
+              "Mặc dù thời gian không đủ, nhưng chúng tôi vẫn có thể hoàn thành đúng hạn.",
+              "Mặc dù thời gian không đủ, chúng tôi vẫn phải lùi hạn hoàn thành.",
+              "Vì thời gian còn đủ, chúng tôi chắc chắn có thể hoàn thành đúng hạn."
+            ],
+            "correct_index": 0,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "Khớp đúng câu nguồn.",
+              "1": "l04 还是能按时完成, không lùi hạn.",
+              "2": "l04 nói 时间不够, không phải thời gian còn đủ."
+            }
+          },
+          "reason_vi": "Hai nhiễu sát mục tiêu nghe, mỗi phương án sai điểm chính cụ thể theo câu nguồn; giữ nguyên audio/TTS, chờ Codex loader và native review.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_deadline_008_l04"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_deadline_008_l01",
+            "target_id": "v_renwu_01",
+            "zh": "今天的任务只完成了一部分，请解释一下实际情况。",
+            "answer": "任务",
+            "cloze_zh": "今天的 ___ 只完成了一部分，请解释一下实际情况。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục đúng từ trong câu gốc (gợi ý: nhiệm vụ). Từ khác có thể hợp cú pháp; tự đối chiếu, không coi khác mẫu là sai tiếng Trung.",
+            "target_id": "v_renwu_01",
+            "answer": "任务",
+            "possible_other_fill_example": "工作",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Câu trống mở không bảo đảm duy nhất ngoài văn bản nguồn; gợi nghĩa và chỉ rõ yêu cầu, không mở rộng tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_deadline_008_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "prompt_vi": "Dùng 尽管…但是… nêu khó khăn thật và cam kết.",
+            "chunks_zh": [
+              "但是我们还是能按时完成",
+              "尽管时间不够",
+              "，"
+            ],
+            "answer_zh": "尽管时间不够，但是我们还是能按时完成。",
+            "answer_vi": "Dù thời gian không đủ, chúng tôi vẫn có thể hoàn thành đúng giờ.",
+            "grammar_id": "g_hsk4_2025_p394_15",
+            "type": "reorder_chunks"
+          },
+          "after": {
+            "prompt_vi": "Dùng 尽管…但是… nêu khó khăn thật và cam kết. Bắt đầu bằng 尽管, khó khăn trước rồi cam kết đúng hạn.",
+            "chunks_zh": [
+              "按时完成",
+              "尽管",
+              "我们",
+              "时间不够",
+              "但是",
+              "还是能",
+              "，"
+            ],
+            "answer_zh": "尽管时间不够，但是我们还是能按时完成。",
+            "answer_vi": "Dù thời gian không đủ, chúng tôi vẫn có thể hoàn thành đúng giờ.",
+            "grammar_id": "g_hsk4_2025_p394_15",
+            "type": "reorder_chunks"
+          },
+          "reason_vi": "Tách thành nhiều cụm hơn để luyện trật tự từ, giữ câu mẫu gốc; chỉ dẫn theo mẫu, không gán câu khác mẫu là sai.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_15",
+            "answer_order_indices": [
+              1,
+              3,
+              4,
+              2,
+              5,
+              0
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Công sở: trao đổi khi công việc chậm tiến độ",
+            "example_vocab_ids": [
+              "v_renwu_01",
+              "v_hsk25_1052",
+              "v_hsk25_1386",
+              "v_hsk25_1658"
+            ],
+            "grammar_id": "g_hsk4_2025_p394_15",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu báo cáo công việc bị chậm: việc chưa xong, lý do, cách xử lý, cam kết. Dùng 尽管…但是… và ít nhất hai từ mới.",
+            "grammar_id": "g_hsk4_2025_p394_15",
+            "suggested_vocab_ids": [
+              "v_renwu_01",
+              "v_hsk25_1052",
+              "v_hsk25_1386",
+              "v_hsk25_1658"
+            ],
+            "self_check_vi": [
+              "3–5 câu có ý liên kết",
+              "Ít nhất hai từ đúng nghĩa trong ngữ cảnh",
+              "Ngữ pháp mục tiêu đúng quan hệ hoặc cách gọi đối tượng",
+              "Tự đọc lại trật tự từ/dấu câu, không lấy số đếm làm điểm"
+            ]
+          },
+          "reason_vi": "Nhiệm vụ đầu ra gắn với ngữ pháp mục tiêu và thực tế; không lộ bài mẫu, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_15"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[1]",
+          "before": {
+            "question_zh": "负责人希望大家以后怎样交流？",
+            "question_vi": "Người phụ trách muốn mọi người sau này trao đổi thế nào?",
+            "options_zh": [
+              "只在开会前报告最终进度",
+              "先自己处理问题，第二天再说明",
+              "及时说明情况，不要等到最后才报告"
+            ],
+            "options_vi": [
+              "Chỉ báo cáo tiến độ cuối trước họp",
+              "Tự xử lý trước, ngày sau mới báo",
+              "Báo tình hình kịp thời, không chờ đến cuối mới nói"
+            ],
+            "answer_index": 2,
+            "explanation_vi": "Lời yêu cầu là kịp thời báo tình hình, đừng đến cuối mới nói."
+          },
+          "after": {
+            "question_zh": "负责人希望大家以后怎样交流？",
+            "question_vi": "Người phụ trách muốn mọi người sau này trao đổi thế nào?",
+            "options_zh": [
+              "开会之前只报告最后的工作进度",
+              "先自己解决问题，第二天再说明",
+              "及时说明情况，不要等到最后才报告"
+            ],
+            "options_vi": [
+              "Trước họp chỉ báo cáo tiến độ công việc cuối cùng",
+              "Tự giải quyết vấn đề trước, ngày sau mới báo",
+              "Báo tình hình kịp thời, không chờ đến cuối mới nói"
+            ],
+            "answer_index": 2,
+            "explanation_vi": "Lời yêu cầu là kịp thời báo tình hình, đừng đến cuối mới nói."
+          },
+          "reason_vi": "L05 yêu cầu báo kịp thời, không đợi cuối; kéo nhiễu gần độ dài khóa 15 chữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "question_index": 1,
+            "correct_index": 2,
+            "mirror_reading_if_equal": false
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 13,
+      "pack_id": "ctx_airport_010",
+      "topic": "Sân bay: thông báo đổi giờ lên máy bay và nối chuyến",
+      "grammar_id": "g_hsk4_2025_p392_02",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 125,
+        "dialogue_lines": 6,
+        "hsk4_ids": 30,
+        "passage": "l01 cảnh chuyến bay sắp hạ cánh chuyển sang hướng dẫn nối chuyến/lên chuyến mới, thiếu phân biệt rõ hai chuyến. Không coi câu gốc sai; giữ MP3, đề xuất note.",
+        "reading_questions": 2,
+        "reading": "Q1 khóa ngắn 3 chữ; Q2 một nhiễu 15 chữ khác rõ hai lựa chọn 6 chữ. Cần cân bằng.",
+        "listening": "6 nghĩa Việt khác nhau; 3 dòng ngẫu nhiên có thể khác xa ý. Một bộ nhiễu gần nghĩa, giữ audio gốc, không tuyên bố nghe mẫu thật.",
+        "cloze": "Câu mở đầu chứa từ nhiều chữ đầu tiên; có cách điền khác hợp cú pháp. Gợi ý nghĩa + khôi phục nguyên mẫu; không chấm đáp án khác là sai.",
+        "reorder": "3 cụm thực; tăng lên 5 cụm, giữ câu mẫu. Ràng buộc thứ tự ý rõ.",
+        "writing": "Chủ đề + 4 ID gợi ý; đề xuất ngữ cảnh thực và mẫu ngữ pháp, rubric tự đối chiếu, không tự chấm."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_airport_010_l03",
+            "zh": "请注意广播，新的登机时间是下午四点，原来的时间已改变。",
+            "vi": "Xin chú ý thông báo phát thanh, giờ lên máy bay mới là bốn giờ chiều; giờ ban đầu đã thay đổi."
+          },
+          "after": {
+            "line_id": "ctx_airport_010_l03",
+            "options_vi": [
+              "Xin chú ý thông báo phát thanh, giờ lên máy bay mới là hai giờ chiều; giờ ban đầu đã thay đổi.",
+              "Xin chú ý thông báo phát thanh, giờ lên máy bay mới là bốn giờ chiều; giờ ban đầu đã thay đổi.",
+              "Xin chú ý thông báo phát thanh, bốn giờ chiều là giờ cất cánh mới, không phải giờ lên máy bay."
+            ],
+            "correct_index": 1,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "l03 下午四点 chứ không phải hai giờ.",
+              "1": "Khớp đúng câu nguồn.",
+              "2": "l03 新的登机时间, không phải 起飞时间."
+            }
+          },
+          "reason_vi": "Hai nhiễu sát mục tiêu nghe, mỗi phương án sai điểm chính cụ thể theo câu nguồn; giữ nguyên audio/TTS, chờ Codex loader và native review.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_airport_010_l03"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_airport_010_l01",
+            "target_id": "v_hsk25_1247",
+            "zh": "各位旅客，去首都的航班将要降落，请准备好证件。",
+            "answer": "各位",
+            "cloze_zh": " ___ 旅客，去首都的航班将要降落，请准备好证件。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục đúng từ trong câu gốc (gợi ý: kính thưa các vị). Từ khác có thể hợp cú pháp; tự đối chiếu, không coi khác mẫu là sai tiếng Trung.",
+            "target_id": "v_hsk25_1247",
+            "answer": "各位",
+            "possible_other_fill_example": "尊敬的",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Câu trống mở không bảo đảm duy nhất ngoài văn bản nguồn; gợi nghĩa và chỉ rõ yêu cầu, không mở rộng tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_airport_010_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p392_02",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung thành câu đúng, sử dụng cấu trúc ngữ pháp: 各、各位、各种、任何、此. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "请",
+              "准备好证件",
+              "各位旅客"
+            ],
+            "answer_zh": "各位旅客，请准备好证件。",
+            "answer_vi": "Kính thưa quý hành khách, hãy chuẩn bị giấy tờ."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p392_02",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung thành câu đúng, sử dụng cấu trúc ngữ pháp: 各、各位、各种、任何、此. Có thể thêm dấu câu. Mở đầu bằng 各位旅客. Bài này chỉ cần dùng 各位, không cần cả năm từ trong nhãn ngữ pháp.",
+            "chunks_zh": [
+              "证件",
+              "各位",
+              "准备好",
+              "请",
+              "旅客"
+            ],
+            "answer_zh": "各位旅客，请准备好证件。",
+            "answer_vi": "Kính thưa quý hành khách, hãy chuẩn bị giấy tờ."
+          },
+          "reason_vi": "Tách thành nhiều cụm hơn để luyện trật tự từ, giữ câu mẫu gốc; chỉ dẫn theo mẫu, không gán câu khác mẫu là sai.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_02",
+            "answer_order_indices": [
+              1,
+              4,
+              3,
+              2,
+              0
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Sân bay: thông báo đổi giờ lên máy bay và nối chuyến",
+            "example_vocab_ids": [
+              "v_hsk25_1247",
+              "v_hsk25_1489",
+              "v_hsk25_1682",
+              "v_hsk25_1289"
+            ],
+            "grammar_id": "g_hsk4_2025_p392_02",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu thông báo cho khách nối chuyến: gọi hành khách, giờ lên máy bay mới, nơi xem thông tin, một lưu ý. Dùng 各位; chọn ít nhất hai từ mới.",
+            "grammar_id": "g_hsk4_2025_p392_02",
+            "suggested_vocab_ids": [
+              "v_hsk25_1247",
+              "v_hsk25_1489",
+              "v_hsk25_1682",
+              "v_hsk25_1289"
+            ],
+            "self_check_vi": [
+              "3–5 câu có ý liên kết",
+              "Ít nhất hai từ đúng nghĩa trong ngữ cảnh",
+              "Ngữ pháp mục tiêu đúng quan hệ hoặc cách gọi đối tượng",
+              "Tự đọc lại trật tự từ/dấu câu, không lấy số đếm làm điểm"
+            ]
+          },
+          "reason_vi": "Nhiệm vụ đầu ra gắn với ngữ pháp mục tiêu và thực tế; không lộ bài mẫu, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_02"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[0]",
+          "before": {
+            "question_zh": "旅客应该在哪里查看转机信息？",
+            "question_vi": "Khách nên xem thông tin nối chuyến ở đâu?",
+            "options_zh": [
+              "在安检口",
+              "在大厅",
+              "在出口外的服务台"
+            ],
+            "options_vi": [
+              "Tại cửa kiểm tra an ninh",
+              "Trong sảnh",
+              "Tại quầy hỗ trợ bên ngoài lối ra"
+            ],
+            "answer_index": 1,
+            "explanation_vi": "Thông báo yêu cầu khách nối chuyến xem thông tin tại sảnh."
+          },
+          "after": {
+            "question_zh": "旅客应该在哪里查看转机信息？",
+            "question_vi": "Khách nên xem thông tin nối chuyến ở đâu?",
+            "options_zh": [
+              "在安检口",
+              "在大厅",
+              "在登机口"
+            ],
+            "options_vi": [
+              "Tại cửa kiểm tra an ninh",
+              "Trong sảnh",
+              "Tại cửa lên máy bay"
+            ],
+            "answer_index": 1,
+            "explanation_vi": "Thông báo yêu cầu khách nối chuyến xem thông tin tại sảnh."
+          },
+          "reason_vi": "L02 xem thông tin tại sảnh trước an ninh. Cả ba nơi cùng sân bay; giảm nhiễu dài vượt trội.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "question_index": 0,
+            "correct_index": 1,
+            "mirror_reading_if_equal": true
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[1]",
+          "before": {
+            "question_zh": "关于新的登机时间，哪项正确？",
+            "question_vi": "Điều nào đúng về giờ lên máy bay mới?",
+            "options_zh": [
+              "下午四点登机",
+              "下午两点登机",
+              "下午四点是起飞时间，不是登机时间"
+            ],
+            "options_vi": [
+              "Lên máy bay lúc bốn giờ chiều",
+              "Lên máy bay lúc hai giờ chiều",
+              "Bốn giờ chiều là giờ cất cánh, không phải lên máy bay"
+            ],
+            "answer_index": 0,
+            "explanation_vi": "Thông báo nêu giờ lên máy bay mới là 4 giờ chiều."
+          },
+          "after": {
+            "question_zh": "关于新的登机时间，哪项正确？",
+            "question_vi": "Điều nào đúng về giờ lên máy bay mới?",
+            "options_zh": [
+              "下午四点登机",
+              "下午两点登机",
+              "下午四点起飞"
+            ],
+            "options_vi": [
+              "Lên máy bay lúc bốn giờ chiều",
+              "Lên máy bay lúc hai giờ chiều",
+              "Cất cánh lúc bốn giờ chiều"
+            ],
+            "answer_index": 0,
+            "explanation_vi": "Thông báo nêu giờ lên máy bay mới là 4 giờ chiều."
+          },
+          "reason_vi": "L03 là 登机时间. Giữ khóa và hai nhiễu sát mốc/loại giờ, cùng 6 chữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "question_index": 1,
+            "correct_index": 0,
+            "mirror_reading_if_equal": false
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 14,
+      "pack_id": "ctx_scholarship_010",
+      "topic": "Thư khoa: học bổng và đăng ký cao học",
+      "grammar_id": "g_hsk4_2025_p394_19",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 122,
+        "dialogue_lines": 6,
+        "hsk4_ids": 31,
+        "passage": "l01 学院 có thể là khoa/viện tùy thể chế, nghĩa Học viện không luôn đồng nhất. Câu tiếng Trung giữ, thêm gợi ý VI trong overlay.",
+        "reading_questions": 2,
+        "reading": "Q2 khóa 4 chữ ngắn hơn 6/7; dùng nhiễu giấy tờ cùng độ dài. Q1 rõ.",
+        "listening": "6 nghĩa Việt khác nhau; 3 dòng ngẫu nhiên có thể khác xa ý. Một bộ nhiễu gần nghĩa, giữ audio gốc, không tuyên bố nghe mẫu thật.",
+        "cloze": "Câu mở đầu chứa từ nhiều chữ đầu tiên; có cách điền khác hợp cú pháp. Gợi ý nghĩa + khôi phục nguyên mẫu; không chấm đáp án khác là sai.",
+        "reorder": "3 cụm thực; tăng lên 7 cụm, giữ câu mẫu. Ràng buộc thứ tự ý rõ.",
+        "writing": "Chủ đề + 4 ID gợi ý; đề xuất ngữ cảnh thực và mẫu ngữ pháp, rubric tự đối chiếu, không tự chấm."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_scholarship_010_l04",
+            "zh": "想申请奖学金的考生请先准备分数证明，否则无法完成报名。",
+            "vi": "Thí sinh muốn xin học bổng hãy chuẩn bị giấy chứng nhận điểm trước, nếu không không thể đăng ký xong."
+          },
+          "after": {
+            "line_id": "ctx_scholarship_010_l04",
+            "options_vi": [
+              "Thí sinh muốn xin học bổng hãy nộp giấy chứng nhận điểm sau khi đăng ký xong.",
+              "Thí sinh muốn xin học bổng hãy chuẩn bị chứng nhận học phí trước, nếu không không thể đăng ký xong.",
+              "Thí sinh muốn xin học bổng hãy chuẩn bị giấy chứng nhận điểm trước, nếu không không thể đăng ký xong."
+            ],
+            "correct_index": 2,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "l04 先准备…否则无法完成报名, chuẩn bị trước.",
+              "1": "l04 分数证明 là chứng nhận điểm, không phải học phí.",
+              "2": "Khớp đúng câu nguồn."
+            }
+          },
+          "reason_vi": "Hai nhiễu sát mục tiêu nghe, mỗi phương án sai điểm chính cụ thể theo câu nguồn; giữ nguyên audio/TTS, chờ Codex loader và native review.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_scholarship_010_l04"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_scholarship_010_l01",
+            "target_id": "v_hsk25_1838",
+            "zh": "本学院将举办一场硕士专业介绍活动。",
+            "answer": "学院",
+            "cloze_zh": "本 ___ 将举办一场硕士专业介绍活动。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục đúng từ trong câu gốc (gợi ý: khoa/viện trong trường). Từ khác có thể hợp cú pháp; tự đối chiếu, không coi khác mẫu là sai tiếng Trung.",
+            "target_id": "v_hsk25_1838",
+            "answer": "学院",
+            "possible_other_fill_example": "学校",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Câu trống mở không bảo đảm duy nhất ngoài văn bản nguồn; gợi nghĩa và chỉ rõ yêu cầu, không mở rộng tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_scholarship_010_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p394_19",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung thành câu đúng, sử dụng cấu trúc ngữ pháp: ……，否则……. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "否则无法完成报名",
+              "想申请奖学金的考生",
+              "请先准备分数证明"
+            ],
+            "answer_zh": "想申请奖学金的考生请先准备分数证明，否则无法完成报名。",
+            "answer_vi": "Thí sinh muốn xin học bổng hãy chuẩn bị chứng nhận điểm, nếu không không thể hoàn tất đăng ký."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p394_19",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung thành câu đúng, sử dụng cấu trúc ngữ pháp: ……，否则……. Có thể thêm dấu câu. Nêu điều kiện chuẩn bị giấy chứng nhận điểm trước, hậu quả sau 否则.",
+            "chunks_zh": [
+              "分数证明",
+              "否则",
+              "想申请",
+              "无法完成",
+              "请先准备",
+              "奖学金的考生",
+              "报名"
+            ],
+            "answer_zh": "想申请奖学金的考生请先准备分数证明，否则无法完成报名。",
+            "answer_vi": "Thí sinh muốn xin học bổng hãy chuẩn bị chứng nhận điểm, nếu không không thể hoàn tất đăng ký."
+          },
+          "reason_vi": "Tách thành nhiều cụm hơn để luyện trật tự từ, giữ câu mẫu gốc; chỉ dẫn theo mẫu, không gán câu khác mẫu là sai.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_19",
+            "answer_order_indices": [
+              2,
+              5,
+              4,
+              0,
+              1,
+              3,
+              6
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Thư khoa: học bổng và đăng ký cao học",
+            "example_vocab_ids": [
+              "v_hsk25_1838",
+              "v_hsk25_1356",
+              "v_hsk25_1410",
+              "v_hsk25_1073"
+            ],
+            "grammar_id": "g_hsk4_2025_p394_19",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu nhắn cho bạn muốn xin học bổng: buổi giới thiệu, yêu cầu dự tuyển, giấy tờ phải chuẩn bị, hậu quả nếu thiếu. Dùng 否则; chọn ít nhất hai từ mới.",
+            "grammar_id": "g_hsk4_2025_p394_19",
+            "suggested_vocab_ids": [
+              "v_hsk25_1838",
+              "v_hsk25_1356",
+              "v_hsk25_1410",
+              "v_hsk25_1073"
+            ],
+            "self_check_vi": [
+              "3–5 câu có ý liên kết",
+              "Ít nhất hai từ đúng nghĩa trong ngữ cảnh",
+              "Ngữ pháp mục tiêu đúng quan hệ hoặc cách gọi đối tượng",
+              "Tự đọc lại trật tự từ/dấu câu, không lấy số đếm làm điểm"
+            ]
+          },
+          "reason_vi": "Nhiệm vụ đầu ra gắn với ngữ pháp mục tiêu và thực tế; không lộ bài mẫu, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_19"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[1]",
+          "before": {
+            "question_zh": "申请奖学金前需要准备什么？",
+            "question_vi": "Cần chuẩn bị gì trước khi xin học bổng?",
+            "options_zh": [
+              "老师的同意书",
+              "分数证明",
+              "报名费用的证明"
+            ],
+            "options_vi": [
+              "Giấy đồng ý của giáo viên",
+              "Giấy chứng nhận điểm",
+              "Giấy chứng nhận phí đăng ký"
+            ],
+            "answer_index": 1,
+            "explanation_vi": "Không có chứng nhận điểm sẽ không hoàn tất đăng ký."
+          },
+          "after": {
+            "question_zh": "申请奖学金前需要准备什么？",
+            "question_vi": "Cần chuẩn bị gì trước khi xin học bổng?",
+            "options_zh": [
+              "推荐信",
+              "分数证明",
+              "缴费证明"
+            ],
+            "options_vi": [
+              "Thư giới thiệu",
+              "Giấy chứng nhận điểm",
+              "Giấy chứng nhận đã đóng phí"
+            ],
+            "answer_index": 1,
+            "explanation_vi": "Không có chứng nhận điểm sẽ không hoàn tất đăng ký."
+          },
+          "reason_vi": "L04 yêu cầu 分数证明; ba giấy tờ cùng chủ đề, 3/4/4 chữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "question_index": 1,
+            "correct_index": 1,
+            "mirror_reading_if_equal": false
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 15,
+      "pack_id": "ctx_sports_010",
+      "topic": "Nhật ký đội bóng: giải đấu của trường",
+      "grammar_id": "g_hsk4_2025_p394_15",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 120,
+        "dialogue_lines": 6,
+        "hsk4_ids": 30,
+        "passage": "l01 操场 là sân chơi/sân thể thao ở trường, 'sân vận động' có thể khiến nhầm 体育场. Chỉ đề xuất chỉnh nghĩa Việt, không thay MP3.",
+        "reading_questions": 2,
+        "reading": "Q1 khóa 5 chữ quá ngắn so với 8/10; Q2 khóa 10 so với 14/15. Dùng nhiễu ngắn, sát lời thoại.",
+        "listening": "6 nghĩa Việt khác nhau; 3 dòng ngẫu nhiên có thể khác xa ý. Một bộ nhiễu gần nghĩa, giữ audio gốc, không tuyên bố nghe mẫu thật.",
+        "cloze": "Câu mở đầu chứa từ nhiều chữ đầu tiên; có cách điền khác hợp cú pháp. Gợi ý nghĩa + khôi phục nguyên mẫu; không chấm đáp án khác là sai.",
+        "reorder": "3 cụm thực; tăng lên 7 cụm, giữ câu mẫu. Ràng buộc thứ tự ý rõ.",
+        "writing": "Chủ đề + 4 ID gợi ý; đề xuất ngữ cảnh thực và mẫu ngữ pháp, rubric tự đối chiếu, không tự chấm."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_sports_010_l03",
+            "zh": "尽管对方队员很强，但是在教练的鼓励下，我们仍然赢得了比赛。",
+            "vi": "Dù các thành viên đối phương rất mạnh, nhờ sự động viên của huấn luyện viên chúng tôi vẫn giành chiến thắng."
+          },
+          "after": {
+            "line_id": "ctx_sports_010_l03",
+            "options_vi": [
+              "Dù các thành viên đối phương rất mạnh, nhờ sự động viên của huấn luyện viên chúng tôi vẫn giành chiến thắng.",
+              "Dù đối phương rất mạnh, huấn luyện viên động viên chúng tôi nhưng chúng tôi vẫn thua.",
+              "Dù đối phương rất mạnh, đội chúng tôi thắng vì đối phương bỏ cuộc."
+            ],
+            "correct_index": 0,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "Khớp đúng câu nguồn.",
+              "1": "l03 仍然赢得了比赛, không thua.",
+              "2": "l03 在教练的鼓励下, không nói đối phương bỏ cuộc."
+            }
+          },
+          "reason_vi": "Hai nhiễu sát mục tiêu nghe, mỗi phương án sai điểm chính cụ thể theo câu nguồn; giữ nguyên audio/TTS, chờ Codex loader và native review.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_sports_010_l03"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_sports_010_l01",
+            "target_id": "v_hsk25_1065",
+            "zh": "昨天学校在操场举行排球大赛，有八支球队参赛。",
+            "answer": "操场",
+            "cloze_zh": "昨天学校在 ___ 举行排球大赛，有八支球队参赛。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục đúng từ trong câu gốc (gợi ý: sân thể thao của trường). Từ khác có thể hợp cú pháp; tự đối chiếu, không coi khác mẫu là sai tiếng Trung.",
+            "target_id": "v_hsk25_1065",
+            "answer": "操场",
+            "possible_other_fill_example": "体育馆",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Câu trống mở không bảo đảm duy nhất ngoài văn bản nguồn; gợi nghĩa và chỉ rõ yêu cầu, không mở rộng tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_sports_010_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p394_15",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung thành câu đúng, sử dụng cấu trúc ngữ pháp: 尽管……，但是/可是……. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "我们仍然赢得了比赛",
+              "尽管对方队员很强",
+              "但是"
+            ],
+            "answer_zh": "尽管对方队员很强，但是我们仍然赢得了比赛。",
+            "answer_vi": "Dù đối phương mạnh, chúng tôi vẫn chiến thắng."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p394_15",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung thành câu đúng, sử dụng cấu trúc ngữ pháp: 尽管……，但是/可是……. Có thể thêm dấu câu. Bắt đầu bằng 尽管, nêu đối phương mạnh rồi kết quả.",
+            "chunks_zh": [
+              "仍然",
+              "尽管",
+              "赢得了比赛",
+              "但是",
+              "对方队员",
+              "我们",
+              "很强"
+            ],
+            "answer_zh": "尽管对方队员很强，但是我们仍然赢得了比赛。",
+            "answer_vi": "Dù đối phương mạnh, chúng tôi vẫn chiến thắng."
+          },
+          "reason_vi": "Tách thành nhiều cụm hơn để luyện trật tự từ, giữ câu mẫu gốc; chỉ dẫn theo mẫu, không gán câu khác mẫu là sai.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_15",
+            "answer_order_indices": [
+              1,
+              4,
+              6,
+              3,
+              5,
+              0,
+              2
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Nhật ký đội bóng: giải đấu của trường",
+            "example_vocab_ids": [
+              "v_hsk25_1065",
+              "v_hsk25_1412",
+              "v_hsk25_1546",
+              "v_hsk25_1127"
+            ],
+            "grammar_id": "g_hsk4_2025_p394_15",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu kể một trận thi đấu: cảm xúc trước trận, đối thủ, kết quả và điều học được. Dùng 尽管…但是…; chọn ít nhất hai từ mới.",
+            "grammar_id": "g_hsk4_2025_p394_15",
+            "suggested_vocab_ids": [
+              "v_hsk25_1065",
+              "v_hsk25_1412",
+              "v_hsk25_1546",
+              "v_hsk25_1127"
+            ],
+            "self_check_vi": [
+              "3–5 câu có ý liên kết",
+              "Ít nhất hai từ đúng nghĩa trong ngữ cảnh",
+              "Ngữ pháp mục tiêu đúng quan hệ hoặc cách gọi đối tượng",
+              "Tự đọc lại trật tự từ/dấu câu, không lấy số đếm làm điểm"
+            ]
+          },
+          "reason_vi": "Nhiệm vụ đầu ra gắn với ngữ pháp mục tiêu và thực tế; không lộ bài mẫu, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_15"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[0]",
+          "before": {
+            "question_zh": "比赛前队长对作者说了什么？",
+            "question_vi": "Trước trận đấu, đội trưởng nói gì với tác giả?",
+            "options_zh": [
+              "不要害怕输",
+              "先练好动作再上场",
+              "先安排各个队员的位置"
+            ],
+            "options_vi": [
+              "Đừng sợ thua",
+              "Luyện động tác thật tốt trước khi ra sân",
+              "Sắp vị trí từng đội viên trước"
+            ],
+            "answer_index": 0,
+            "explanation_vi": "队长让他不要害怕输。"
+          },
+          "after": {
+            "question_zh": "比赛前队长对作者说了什么？",
+            "question_vi": "Trước trận đấu, đội trưởng nói gì với tác giả?",
+            "options_zh": [
+              "不要害怕输",
+              "不要急着赢",
+              "别担心受伤"
+            ],
+            "options_vi": [
+              "Đừng sợ thua",
+              "Đừng nóng vội giành chiến thắng",
+              "Đừng lo bị thương"
+            ],
+            "answer_index": 0,
+            "explanation_vi": "队长让他不要害怕输。"
+          },
+          "reason_vi": "L02 trích đúng lời đội trưởng. Các nhiễu khuyên khác, cùng 5 chữ, không cần đoán độ dài.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "question_index": 0,
+            "correct_index": 0,
+            "mirror_reading_if_equal": true
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[1]",
+          "before": {
+            "question_zh": "比赛结束后作者有什么变化？",
+            "question_vi": "Sau trận đấu, tác giả thay đổi gì?",
+            "options_zh": [
+              "更关注个人表现，希望下次当队长",
+              "有了信心，也更喜欢运动",
+              "想先休息一段时间，再决定是否参赛"
+            ],
+            "options_vi": [
+              "Quan tâm phần thể hiện cá nhân hơn, muốn lần sau làm đội trưởng",
+              "Có tự tin và yêu vận động hơn",
+              "Muốn nghỉ một thời gian rồi mới quyết định thi tiếp"
+            ],
+            "answer_index": 1,
+            "explanation_vi": "Đoạn cuối nhấn mạnh sự tự tin và yêu thích vận động."
+          },
+          "after": {
+            "question_zh": "比赛结束后作者有什么变化？",
+            "question_vi": "Sau trận đấu, tác giả thay đổi gì?",
+            "options_zh": [
+              "更重视技术，想当队长",
+              "有了信心，也更喜欢运动",
+              "想先休息，不想再参赛"
+            ],
+            "options_vi": [
+              "Coi trọng kỹ thuật hơn, muốn làm đội trưởng",
+              "Có tự tin và yêu vận động hơn",
+              "Muốn nghỉ trước, không muốn thi đấu nữa"
+            ],
+            "answer_index": 1,
+            "explanation_vi": "Đoạn cuối nhấn mạnh sự tự tin và yêu thích vận động."
+          },
+          "reason_vi": "L06 tự tin hơn và thích vận động; nhiễu gần độ dài, phát triển khác không được nêu.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "question_index": 1,
+            "correct_index": 1,
+            "mirror_reading_if_equal": false
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "items[0].vi",
+          "before": "Hôm qua trường tổ chức giải bóng chuyền tại sân vận động, có tám đội tham gia.",
+          "after": "Hôm qua trường tổ chức giải bóng chuyền tại sân thể thao của trường, có tám đội tham gia.",
+          "reason_vi": "操场 thường là sân chơi/sân thể thao tại trường; tránh nhầm nghĩa với 体育场 (sân vận động). Giữ nguyên tiếng Trung, token và MP3.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "line_ids": [
+              "ctx_sports_010_l01"
+            ],
+            "zh_original": "昨天学校在操场举行排球大赛，有八支球队参赛。"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 16,
+      "pack_id": "ctx_cooking_010",
+      "topic": "Bếp nhà: nấu bữa tối thanh đạm",
+      "grammar_id": "g_hsk4_2025_p394_08",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 115,
+        "dialogue_lines": 6,
+        "hsk4_ids": 18,
+        "passage": "l06 共同吃了一顿晚餐 không sai rõ nhưng sắc thái trang trọng, 一起吃晚饭 tự nhiên hơn đời thường; cần giữ mục tiêu 共同 và MP3.",
+        "reading_questions": 2,
+        "reading": "Hai câu đọc khóa rõ và độ dài gần nhau, giữ.",
+        "listening": "6 nghĩa Việt khác nhau; 3 dòng ngẫu nhiên có thể khác xa ý. Một bộ nhiễu gần nghĩa, giữ audio gốc, không tuyên bố nghe mẫu thật.",
+        "cloze": "Câu mở đầu chứa từ nhiều chữ đầu tiên; có cách điền khác hợp cú pháp. Gợi ý nghĩa + khôi phục nguyên mẫu; không chấm đáp án khác là sai.",
+        "reorder": "2 cụm thực; tăng lên 6 cụm, giữ câu mẫu. Ràng buộc thứ tự ý rõ.",
+        "writing": "Chủ đề + 4 ID gợi ý; đề xuất ngữ cảnh thực và mẫu ngữ pháp, rubric tự đối chiếu, không tự chấm."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_cooking_010_l04",
+            "zh": "妈妈告诉我，鸡蛋一定要做熟，盐不能放得太多。",
+            "vi": "Mẹ dặn trứng phải chín kỹ, không cho quá nhiều muối."
+          },
+          "after": {
+            "line_id": "ctx_cooking_010_l04",
+            "options_vi": [
+              "Mẹ dặn trứng có thể chưa chín hẳn, không cho quá nhiều muối.",
+              "Mẹ dặn trứng phải chín kỹ, không cho quá nhiều muối.",
+              "Mẹ dặn trứng phải chín kỹ, cần cho nhiều muối."
+            ],
+            "correct_index": 1,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "l04 鸡蛋一定要做熟, không phải chưa chín hẳn.",
+              "1": "Khớp đúng câu nguồn.",
+              "2": "l04 盐不能放得太多, không phải cho nhiều muối."
+            }
+          },
+          "reason_vi": "Hai nhiễu sát mục tiêu nghe, mỗi phương án sai điểm chính cụ thể theo câu nguồn; giữ nguyên audio/TTS, chờ Codex loader và native review.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_cooking_010_l04"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_cooking_010_l01",
+            "target_id": "v_hsk25_1093",
+            "zh": "妈妈正在厨房准备晚餐，我想跟她学做菜。",
+            "answer": "厨房",
+            "cloze_zh": "妈妈正在 ___ 准备晚餐，我想跟她学做菜。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục đúng từ trong câu gốc (gợi ý: nhà bếp). Từ khác có thể hợp cú pháp; tự đối chiếu, không coi khác mẫu là sai tiếng Trung.",
+            "target_id": "v_hsk25_1093",
+            "answer": "厨房",
+            "possible_other_fill_example": "家里",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Câu trống mở không bảo đảm duy nhất ngoài văn bản nguồn; gợi nghĩa và chỉ rõ yêu cầu, không mở rộng tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_cooking_010_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p394_08",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung thành câu đúng, sử dụng cấu trúc ngữ pháp: 首先……，然后……. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "然后用刀切成小片",
+              "首先把西红柿洗干净"
+            ],
+            "answer_zh": "首先把西红柿洗干净，然后用刀切成小片。",
+            "answer_vi": "Trước hết rửa sạch cà chua, sau đó dùng dao cắt thành lát nhỏ."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p394_08",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung thành câu đúng, sử dụng cấu trúc ngữ pháp: 首先……，然后……. Có thể thêm dấu câu. Mở đầu 首先, rửa cà chua rồi mới cắt; khôi phục đúng mẫu.",
+            "chunks_zh": [
+              "然后",
+              "首先",
+              "切成小片",
+              "把西红柿",
+              "用刀",
+              "洗干净"
+            ],
+            "answer_zh": "首先把西红柿洗干净，然后用刀切成小片。",
+            "answer_vi": "Trước hết rửa sạch cà chua, sau đó dùng dao cắt thành lát nhỏ."
+          },
+          "reason_vi": "Tách thành nhiều cụm hơn để luyện trật tự từ, giữ câu mẫu gốc; chỉ dẫn theo mẫu, không gán câu khác mẫu là sai.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_08",
+            "answer_order_indices": [
+              1,
+              3,
+              5,
+              0,
+              4,
+              2
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Bếp nhà: nấu bữa tối thanh đạm",
+            "example_vocab_ids": [
+              "v_hsk25_1093",
+              "v_hsk25_1764",
+              "v_hsk25_1683",
+              "v_hsk25_1789"
+            ],
+            "grammar_id": "g_hsk4_2025_p394_08",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu chỉ dẫn một món bạn nấu: nguyên liệu, trình tự hai bước, một lưu ý và vị món. Dùng 首先…然后…; chọn ít nhất hai từ mới.",
+            "grammar_id": "g_hsk4_2025_p394_08",
+            "suggested_vocab_ids": [
+              "v_hsk25_1093",
+              "v_hsk25_1764",
+              "v_hsk25_1683",
+              "v_hsk25_1789"
+            ],
+            "self_check_vi": [
+              "3–5 câu có ý liên kết",
+              "Ít nhất hai từ đúng nghĩa trong ngữ cảnh",
+              "Ngữ pháp mục tiêu đúng quan hệ hoặc cách gọi đối tượng",
+              "Tự đọc lại trật tự từ/dấu câu, không lấy số đếm làm điểm"
+            ]
+          },
+          "reason_vi": "Nhiệm vụ đầu ra gắn với ngữ pháp mục tiêu và thực tế; không lộ bài mẫu, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_08"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "items[5].zh",
+          "before": "我们还烤了面包，买了馒头和葡萄，一家人共同吃了一顿晚餐。",
+          "after": "我们还烤了面包，买了馒头和葡萄，一家人一起吃了一顿晚餐。",
+          "reason_vi": "共同吃… hiểu được, 一起 ăn tối thường tự nhiên hơn; nếu 共同 là mục tiêu, giữ câu và dạy sắc thái, tránh mất ID.",
+          "severity": "P2",
+          "integration": "hold_native_and_audio",
+          "evidence": {
+            "line_ids": [
+              "ctx_cooking_010_l06"
+            ],
+            "vi_original": "Chúng tôi còn nướng bánh mì, mua màn thầu và nho, cả nhà cùng ăn một bữa tối."
+          },
+          "requires_regen_audio": true,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 17,
+      "pack_id": "ctx_theater_010",
+      "topic": "Thông báo rạp hát: cuối tuần nghệ thuật",
+      "grammar_id": "g_hsk4_2025_p394_11",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 131,
+        "dialogue_lines": 6,
+        "hsk4_ids": 33,
+        "passage": "l03 著名歌手 có thể chỉ một hay nhóm ca sĩ; 他们 gợi nhóm. Không tự biến thành lỗi số, ghi chú nếu cần rõ số lượng. ",
+        "reading_questions": 2,
+        "reading": "Q2 khóa 6 chữ quá ngắn so với 9/13; dùng lựa chọn về điều kiện miễn phí/thu phí có độ dài gần.",
+        "listening": "6 nghĩa Việt khác nhau; 3 dòng ngẫu nhiên có thể khác xa ý. Một bộ nhiễu gần nghĩa, giữ audio gốc, không tuyên bố nghe mẫu thật.",
+        "cloze": "Câu mở đầu chứa từ nhiều chữ đầu tiên; có cách điền khác hợp cú pháp. Gợi ý nghĩa + khôi phục nguyên mẫu; không chấm đáp án khác là sai.",
+        "reorder": "2 cụm thực; tăng lên 5 cụm, giữ câu mẫu. Ràng buộc thứ tự ý rõ.",
+        "writing": "Chủ đề + 4 ID gợi ý; đề xuất ngữ cảnh thực và mẫu ngữ pháp, rubric tự đối chiếu, không tự chấm."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_theater_010_l02",
+            "zh": "活动不仅有精彩的京剧演出，还有一部年轻演员演的话剧。",
+            "vi": "Hoạt động không chỉ có buổi diễn kinh kịch đặc sắc mà còn có vở kịch do diễn viên trẻ biểu diễn."
+          },
+          "after": {
+            "line_id": "ctx_theater_010_l02",
+            "options_vi": [
+              "Hoạt động không chỉ có buổi diễn kinh kịch đặc sắc mà còn có một vở nhạc kịch do diễn viên trẻ biểu diễn.",
+              "Hoạt động chỉ có buổi diễn kinh kịch đặc sắc, không có vở kịch nói.",
+              "Hoạt động không chỉ có buổi diễn kinh kịch đặc sắc mà còn có vở kịch do diễn viên trẻ biểu diễn."
+            ],
+            "correct_index": 2,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "l02 话剧 là kịch nói, không phải nhạc kịch.",
+              "1": "l02 不仅…还有… có cả hai nội dung.",
+              "2": "Khớp đúng câu nguồn."
+            }
+          },
+          "reason_vi": "Hai nhiễu sát mục tiêu nghe, mỗi phương án sai điểm chính cụ thể theo câu nguồn; giữ nguyên audio/TTS, chờ Codex loader và native review.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_theater_010_l02"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_theater_010_l01",
+            "target_id": "v_hsk25_1418",
+            "zh": "本周末剧院将举办民族艺术活动，欢迎各地游客来观看。",
+            "answer": "剧院",
+            "cloze_zh": "本周末 ___ 将举办民族艺术活动，欢迎各地游客来观看。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục đúng từ trong câu gốc (gợi ý: nhà hát). Từ khác có thể hợp cú pháp; tự đối chiếu, không coi khác mẫu là sai tiếng Trung.",
+            "target_id": "v_hsk25_1418",
+            "answer": "剧院",
+            "possible_other_fill_example": "博物馆",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Câu trống mở không bảo đảm duy nhất ngoài văn bản nguồn; gợi nghĩa và chỉ rõ yêu cầu, không mở rộng tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_theater_010_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p394_11",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung thành câu đúng, sử dụng cấu trúc ngữ pháp: 不仅/不光……，还/而且……. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "还有一部话剧",
+              "活动不仅有京剧演出"
+            ],
+            "answer_zh": "活动不仅有京剧演出，还有一部话剧。",
+            "answer_vi": "Hoạt động không chỉ có kinh kịch mà còn có một vở kịch nói."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p394_11",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung thành câu đúng, sử dụng cấu trúc ngữ pháp: 不仅/不光……，还/而且……. Có thể thêm dấu câu. Bắt đầu 活动不仅…; nói kinh kịch trước rồi kịch nói.",
+            "chunks_zh": [
+              "一部话剧",
+              "活动",
+              "不仅有",
+              "还有",
+              "京剧演出"
+            ],
+            "answer_zh": "活动不仅有京剧演出，还有一部话剧。",
+            "answer_vi": "Hoạt động không chỉ có kinh kịch mà còn có một vở kịch nói."
+          },
+          "reason_vi": "Tách thành nhiều cụm hơn để luyện trật tự từ, giữ câu mẫu gốc; chỉ dẫn theo mẫu, không gán câu khác mẫu là sai.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_11",
+            "answer_order_indices": [
+              1,
+              2,
+              4,
+              3,
+              0
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Thông báo rạp hát: cuối tuần nghệ thuật",
+            "example_vocab_ids": [
+              "v_hsk25_1418",
+              "v_hsk25_1356",
+              "v_hsk25_1410",
+              "v_hsk25_1512"
+            ],
+            "grammar_id": "g_hsk4_2025_p394_11",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu giới thiệu một hoạt động nghệ thuật: hai chương trình, vé/tham quan, một lưu ý. Dùng 不仅…还…; chọn ít nhất hai từ mới.",
+            "grammar_id": "g_hsk4_2025_p394_11",
+            "suggested_vocab_ids": [
+              "v_hsk25_1418",
+              "v_hsk25_1356",
+              "v_hsk25_1410",
+              "v_hsk25_1512"
+            ],
+            "self_check_vi": [
+              "3–5 câu có ý liên kết",
+              "Ít nhất hai từ đúng nghĩa trong ngữ cảnh",
+              "Ngữ pháp mục tiêu đúng quan hệ hoặc cách gọi đối tượng",
+              "Tự đọc lại trật tự từ/dấu câu, không lấy số đếm làm điểm"
+            ]
+          },
+          "reason_vi": "Nhiệm vụ đầu ra gắn với ngữ pháp mục tiêu và thực tế; không lộ bài mẫu, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_11"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[1]",
+          "before": {
+            "question_zh": "关于参观大厅里的作品，哪项正确？",
+            "question_vi": "Điều nào đúng về việc xem các tác phẩm trong sảnh?",
+            "options_zh": [
+              "先在大厅交参观费用",
+              "可以免费参观",
+              "购买当天演出门票后才能参观"
+            ],
+            "options_vi": [
+              "Trả phí xem tại sảnh trước",
+              "Có thể tham quan miễn phí",
+              "Mua vé biểu diễn hôm đó rồi mới được xem"
+            ],
+            "answer_index": 1,
+            "explanation_vi": "Câu thứ tư nói rõ miễn phí."
+          },
+          "after": {
+            "question_zh": "关于参观大厅里的作品，哪项正确？",
+            "question_vi": "Điều nào đúng về việc xem các tác phẩm trong sảnh?",
+            "options_zh": [
+              "参观需要买票",
+              "可以免费参观",
+              "只对游客免费"
+            ],
+            "options_vi": [
+              "Tham quan cần mua vé",
+              "Có thể tham quan miễn phí",
+              "Chỉ miễn phí cho du khách"
+            ],
+            "answer_index": 1,
+            "explanation_vi": "Câu thứ tư nói rõ miễn phí."
+          },
+          "reason_vi": "L04 cho khán giả miễn phí, không yêu cầu vé hay giới hạn chỉ du khách; phương án 6/6/6 chữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "question_index": 1,
+            "correct_index": 1,
+            "mirror_reading_if_equal": false
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 18,
+      "pack_id": "ctx_traffic_010",
+      "topic": "Thông báo giao thông: sửa đường",
+      "grammar_id": "g_hsk4_2025_p394_20",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 130,
+        "dialogue_lines": 6,
+        "hsk4_ids": 33,
+        "passage": "l01 公路修理 hiểu được nhưng 道路维修/施工 thường gặp trong thông báo. Giữ 修理 nếu là từ mục tiêu; native + MP3 trước sửa.",
+        "reading_questions": 2,
+        "reading": "Q1 khóa 4 chữ, nhiễu dài 12; dùng phương án nơi chờ xe ngắn hơn. Q2 đúng.",
+        "listening": "6 nghĩa Việt khác nhau; 3 dòng ngẫu nhiên có thể khác xa ý. Một bộ nhiễu gần nghĩa, giữ audio gốc, không tuyên bố nghe mẫu thật.",
+        "cloze": "Câu mở đầu chứa từ nhiều chữ đầu tiên; có cách điền khác hợp cú pháp. Gợi ý nghĩa + khôi phục nguyên mẫu; không chấm đáp án khác là sai.",
+        "reorder": "2 cụm thực; tăng lên 5 cụm, giữ câu mẫu. Ràng buộc thứ tự ý rõ.",
+        "writing": "Chủ đề + 4 ID gợi ý; đề xuất ngữ cảnh thực và mẫu ngữ pháp, rubric tự đối chiếu, không tự chấm."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_traffic_010_l03",
+            "zh": "乘坐公共汽车的乘客需要到对面的站等车。",
+            "vi": "Hành khách đi xe buýt cần sang trạm đối diện đợi xe."
+          },
+          "after": {
+            "line_id": "ctx_traffic_010_l03",
+            "options_vi": [
+              "Hành khách đi xe buýt cần sang trạm đối diện đợi xe.",
+              "Hành khách đi xe buýt cần chờ ở trạm ban đầu.",
+              "Hành khách đi xe buýt cần đến trạm ở ngã tư tiếp theo để đợi xe."
+            ],
+            "correct_index": 0,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "Khớp đúng câu nguồn.",
+              "1": "l03 到对面的站, không phải trạm ban đầu.",
+              "2": "l03 对面 không phải 下一十字路口."
+            }
+          },
+          "reason_vi": "Hai nhiễu sát mục tiêu nghe, mỗi phương án sai điểm chính cụ thể theo câu nguồn; giữ nguyên audio/TTS, chờ Codex loader và native review.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_traffic_010_l03"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_traffic_010_l01",
+            "target_id": "v_hsk25_1100",
+            "zh": "此次公路修理将从明天开始，前方十字路口附近的道路暂停通车。",
+            "answer": "此次",
+            "cloze_zh": " ___ 公路修理将从明天开始，前方十字路口附近的道路暂停通车。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục đúng từ trong câu gốc (gợi ý: lần này / đợt này). Từ khác có thể hợp cú pháp; tự đối chiếu, không coi khác mẫu là sai tiếng Trung.",
+            "target_id": "v_hsk25_1100",
+            "answer": "此次",
+            "possible_other_fill_example": "这次",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Câu trống mở không bảo đảm duy nhất ngoài văn bản nguồn; gợi nghĩa và chỉ rõ yêu cầu, không mở rộng tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_traffic_010_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p394_20",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung thành câu đúng, sử dụng cấu trúc ngữ pháp: 要是……，就……. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "就请降低车速",
+              "要是骑电动车经过这里"
+            ],
+            "answer_zh": "要是骑电动车经过这里，就请降低车速。",
+            "answer_vi": "Nếu đi xe điện qua đây thì xin giảm tốc độ."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p394_20",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung thành câu đúng, sử dụng cấu trúc ngữ pháp: 要是……，就……. Có thể thêm dấu câu. Mở đầu 要是, điều kiện đi xe điện qua đây rồi lời nhắc giảm tốc.",
+            "chunks_zh": [
+              "降低车速",
+              "要是",
+              "经过这里",
+              "就请",
+              "骑电动车"
+            ],
+            "answer_zh": "要是骑电动车经过这里，就请降低车速。",
+            "answer_vi": "Nếu đi xe điện qua đây thì xin giảm tốc độ."
+          },
+          "reason_vi": "Tách thành nhiều cụm hơn để luyện trật tự từ, giữ câu mẫu gốc; chỉ dẫn theo mẫu, không gán câu khác mẫu là sai.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_20",
+            "answer_order_indices": [
+              1,
+              4,
+              2,
+              3,
+              0
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Thông báo giao thông: sửa đường",
+            "example_vocab_ids": [
+              "v_hsk25_1100",
+              "v_hsk25_1255",
+              "v_hsk25_1835",
+              "v_hsk25_1356"
+            ],
+            "grammar_id": "g_hsk4_2025_p394_20",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu thông báo đường sửa: đoạn bị ảnh hưởng, cách đi xe buýt/đi vòng, điều kiện khi qua đường. Dùng 要是…就…; chọn ít nhất hai từ mới.",
+            "grammar_id": "g_hsk4_2025_p394_20",
+            "suggested_vocab_ids": [
+              "v_hsk25_1100",
+              "v_hsk25_1255",
+              "v_hsk25_1835",
+              "v_hsk25_1356"
+            ],
+            "self_check_vi": [
+              "3–5 câu có ý liên kết",
+              "Ít nhất hai từ đúng nghĩa trong ngữ cảnh",
+              "Ngữ pháp mục tiêu đúng quan hệ hoặc cách gọi đối tượng",
+              "Tự đọc lại trật tự từ/dấu câu, không lấy số đếm làm điểm"
+            ]
+          },
+          "reason_vi": "Nhiệm vụ đầu ra gắn với ngữ pháp mục tiêu và thực tế; không lộ bài mẫu, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_20"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[0]",
+          "before": {
+            "question_zh": "乘公共汽车的乘客应该去哪里等车？",
+            "question_vi": "Hành khách xe buýt nên chờ ở đâu?",
+            "options_zh": [
+              "对面的站",
+              "原来的车站",
+              "前方下一个十字路口的车站"
+            ],
+            "options_vi": [
+              "Trạm đối diện",
+              "Trạm ban đầu",
+              "Trạm ở ngã tư kế tiếp phía trước"
+            ],
+            "answer_index": 0,
+            "explanation_vi": "Thông báo hướng dẫn sang trạm đối diện."
+          },
+          "after": {
+            "question_zh": "乘公共汽车的乘客应该去哪里等车？",
+            "question_vi": "Hành khách xe buýt nên chờ ở đâu?",
+            "options_zh": [
+              "对面的站",
+              "原来的车站",
+              "下个路口的站"
+            ],
+            "options_vi": [
+              "Trạm đối diện",
+              "Trạm ban đầu",
+              "Trạm ở ngã tư kế tiếp"
+            ],
+            "answer_index": 0,
+            "explanation_vi": "Thông báo hướng dẫn sang trạm đối diện."
+          },
+          "reason_vi": "L03 đến trạm đối diện. Cân bằng 4/5/6 chữ thay 4/5/12.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "question_index": 0,
+            "correct_index": 0,
+            "mirror_reading_if_equal": true
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "items[0].zh",
+          "before": "此次公路修理将从明天开始，前方十字路口附近的道路暂停通车。",
+          "after": "此次道路维修将从明天开始，前方十字路口附近的道路暂停通车。",
+          "reason_vi": "公路修理 hiểu được, 道路维修 thường hợp văn cảnh thông báo hơn. Đổi có thể mất từ HSK4 修理; cần bản ngữ/giáo viên, token/ID và audio.",
+          "severity": "P2",
+          "integration": "hold_native_and_audio",
+          "evidence": {
+            "line_ids": [
+              "ctx_traffic_010_l01"
+            ],
+            "vi_original": "Đợt sửa đường lần này bắt đầu ngày mai; đoạn đường gần ngã tư phía trước tạm dừng lưu thông."
+          },
+          "requires_regen_audio": true,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 19,
+      "pack_id": "ctx_childhood_010",
+      "topic": "Nhớ về quê: một ngày Tết tuổi thơ",
+      "grammar_id": "g_hsk4_2025_p394_09",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 137,
+        "dialogue_lines": 6,
+        "hsk4_ids": 22,
+        "passage": "l05 今年假日 hơi gượng; 今年假期/今年放假的时候 thường tự nhiên hơn. Câu sắp xếp cũng dùng 今年假日; ghi review, không đổi audio.",
+        "reading_questions": 2,
+        "reading": "Hai khóa đọc rõ, giữ các lựa chọn gần chủ đề.",
+        "listening": "6 nghĩa Việt khác nhau; 3 dòng ngẫu nhiên có thể khác xa ý. Một bộ nhiễu gần nghĩa, giữ audio gốc, không tuyên bố nghe mẫu thật.",
+        "cloze": "Câu mở đầu chứa từ nhiều chữ đầu tiên; có cách điền khác hợp cú pháp. Gợi ý nghĩa + khôi phục nguyên mẫu; không chấm đáp án khác là sai.",
+        "reorder": "3 cụm thực; tăng lên 6 cụm, giữ câu mẫu. Ràng buộc thứ tự ý rõ.",
+        "writing": "Chủ đề + 4 ID gợi ý; đề xuất ngữ cảnh thực và mẫu ngữ pháp, rubric tự đối chiếu, không tự chấm."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_childhood_010_l05",
+            "zh": "我很久没有回老家了，于是今年假日决定和父亲母亲一起回去。",
+            "vi": "Tôi lâu rồi chưa về quê, thế là năm nay vào dịp nghỉ quyết định về cùng cha mẹ."
+          },
+          "after": {
+            "line_id": "ctx_childhood_010_l05",
+            "options_vi": [
+              "Tôi lâu rồi chưa về quê, năm nay dịp nghỉ quyết định về một mình.",
+              "Tôi lâu rồi chưa về quê, thế là năm nay vào dịp nghỉ quyết định về cùng cha mẹ.",
+              "Tôi lâu rồi chưa về quê, năm nay dịp nghỉ quyết định đi du lịch nơi khác cùng cha mẹ."
+            ],
+            "correct_index": 1,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "l05 和父亲母亲一起回去, không một mình.",
+              "1": "Khớp đúng câu nguồn.",
+              "2": "l05 回老家/回去, không đi du lịch nơi khác."
+            }
+          },
+          "reason_vi": "Hai nhiễu sát mục tiêu nghe, mỗi phương án sai điểm chính cụ thể theo câu nguồn; giữ nguyên audio/TTS, chờ Codex loader và native review.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_childhood_010_l05"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_childhood_010_l01",
+            "target_id": "v_hsk25_1456",
+            "zh": "我的老家在农村，那里有一个安静的小村，我的童年就是在那里过的。",
+            "answer": "老家",
+            "cloze_zh": "我的 ___ 在农村，那里有一个安静的小村，我的童年就是在那里过的。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục đúng từ trong câu gốc (gợi ý: quê nhà). Từ khác có thể hợp cú pháp; tự đối chiếu, không coi khác mẫu là sai tiếng Trung.",
+            "target_id": "v_hsk25_1456",
+            "answer": "老家",
+            "possible_other_fill_example": "家乡",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Câu trống mở không bảo đảm duy nhất ngoài văn bản nguồn; gợi nghĩa và chỉ rõ yêu cầu, không mở rộng tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_childhood_010_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p394_09",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung thành câu đúng, sử dụng cấu trúc ngữ pháp: ……，于是……. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "今年假日决定和父母一起回去",
+              "我很久没回老家了",
+              "于是"
+            ],
+            "answer_zh": "我很久没回老家了，于是今年假日决定和父母一起回去。",
+            "answer_vi": "Lâu rồi tôi chưa về quê, nên kỳ nghỉ này quyết định về cùng cha mẹ."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p394_09",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung thành câu đúng, sử dụng cấu trúc ngữ pháp: ……，于是……. Có thể thêm dấu câu. Mở đầu bằng 我很久没回老家了, 于是 dẫn tới quyết định về quê.",
+            "chunks_zh": [
+              "和父母一起回去",
+              "我",
+              "今年假日",
+              "于是",
+              "很久没回老家了",
+              "决定"
+            ],
+            "answer_zh": "我很久没回老家了，于是今年假日决定和父母一起回去。",
+            "answer_vi": "Lâu rồi tôi chưa về quê, nên kỳ nghỉ này quyết định về cùng cha mẹ."
+          },
+          "reason_vi": "Tách thành nhiều cụm hơn để luyện trật tự từ, giữ câu mẫu gốc; chỉ dẫn theo mẫu, không gán câu khác mẫu là sai.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_09",
+            "answer_order_indices": [
+              1,
+              4,
+              3,
+              2,
+              5,
+              0
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Nhớ về quê: một ngày Tết tuổi thơ",
+            "example_vocab_ids": [
+              "v_hsk25_1456",
+              "v_hsk25_1537",
+              "v_hsk25_1107",
+              "v_hsk25_1746"
+            ],
+            "grammar_id": "g_hsk4_2025_p394_09",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu kể kỷ niệm quê nhà: ai chăm sóc, hoạt động Tết, lý do lâu chưa về và quyết định dịp nghỉ. Dùng 于是; chọn ít nhất hai từ mới.",
+            "grammar_id": "g_hsk4_2025_p394_09",
+            "suggested_vocab_ids": [
+              "v_hsk25_1456",
+              "v_hsk25_1537",
+              "v_hsk25_1107",
+              "v_hsk25_1746"
+            ],
+            "self_check_vi": [
+              "3–5 câu có ý liên kết",
+              "Ít nhất hai từ đúng nghĩa trong ngữ cảnh",
+              "Ngữ pháp mục tiêu đúng quan hệ hoặc cách gọi đối tượng",
+              "Tự đọc lại trật tự từ/dấu câu, không lấy số đếm làm điểm"
+            ]
+          },
+          "reason_vi": "Nhiệm vụ đầu ra gắn với ngữ pháp mục tiêu và thực tế; không lộ bài mẫu, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_09"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "items[4].zh",
+          "before": "我很久没有回老家了，于是今年假日决定和父亲母亲一起回去。",
+          "after": "我很久没有回老家了，于是决定今年假期和父母一起回去。",
+          "reason_vi": "今年假日 hơi gượng, 今年假期 tự nhiên hơn. Nếu sửa phải đối chiếu cả bài sắp câu hiện có, HSK ID, token, dịch và MP3.",
+          "severity": "P2",
+          "integration": "hold_native_and_audio",
+          "evidence": {
+            "line_ids": [
+              "ctx_childhood_010_l05"
+            ],
+            "vi_original": "Tôi lâu rồi chưa về quê, thế là năm nay vào dịp nghỉ quyết định về cùng cha mẹ."
+          },
+          "requires_regen_audio": true,
+          "native_reviewed": false
+        }
+      ]
+    }
+  ]
+}

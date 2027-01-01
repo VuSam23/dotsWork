@@ -1,0 +1,293 @@
+{
+  "schema": "hanzi-lab-D02-context-batch-v1",
+  "batch": 14,
+  "round": 49,
+  "native_reviewed": false,
+  "status": "proposal_only_not_applied",
+  "sources": {
+    "D01": "auto_lab/D01-vocab-reuse-inventory.json",
+    "D04": "auto_lab/D04-task-map.json",
+    "cvdict": {
+      "repo": "https://github.com/ph0ngp/CVDICT",
+      "url": "https://raw.githubusercontent.com/ph0ngp/CVDICT/c379d909e308343a247e51619f7839a2060a271c/CVDICT.u8",
+      "commit": "c379d909e308343a247e51619f7839a2060a271c",
+      "sha256": "4dde4b204193efa9c192d7f7daeab1bb579c8ccd7c41ed90d1b6caee22ba0948",
+      "author": "Phong Phan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "license_verified_from": "https://github.com/ph0ngp/CVDICT/blob/c379d909e308343a247e51619f7839a2060a271c/README.md",
+      "use": "Meaning comparison only; AI-translated dictionary, not native review."
+    },
+    "context": "AI original; source catalog evidence and D01/D04 references. No Tatoeba sentence used in this batch."
+  },
+  "pinyin_policy": "Tone-marked pinyin, common 一/不 sandhi shown, third-tone sandhi not rewritten; source target reading retained; no generated or reused audio.",
+  "practice_mode": "Listen to question when audio later exists; respond aloud 2–5 seconds as a goal, then compare with model. No timing measurement or automated grading.",
+  "stats": {
+    "count": 7,
+    "groups": {
+      "daily": 4,
+      "work": 2,
+      "hsk": 1
+    },
+    "source_groups": {
+      "daily": 7
+    },
+    "cumulative_singleton_ids": 657,
+    "remaining_singleton_ids": 0
+  },
+  "rows": [
+    {
+      "item_id": "D02-B14-001",
+      "word_id": "v_hsk25_1908",
+      "hanzi": "月饼",
+      "pinyin_source": "yuèbing",
+      "pos_hsk_source": "名",
+      "meaning_vi_source": null,
+      "source_priority_group": "daily",
+      "topic_group": "daily",
+      "priority_order": 447,
+      "source_pack_id": "ctx_x_market_trip_011",
+      "source_line_ids": [
+        "ctx_x_market_trip_011_l02"
+      ],
+      "source_topic": "Chợ cuối tuần: mua đồ và mặc cả",
+      "new_context_vi": "Nói về món ăn dịp Trung thu",
+      "communication_task_id": "T27",
+      "communication_task_relation": "practice_direction_only_not_full_coverage",
+      "question_zh": "你们中秋节通常吃什么？",
+      "question_pinyin": "Nǐmen Zhōngqiūjié tōngcháng chī shénme?",
+      "question_vi": "Tết Trung thu các bạn thường ăn gì?",
+      "model_zh": "我们通常吃月饼。",
+      "model_pinyin": "Wǒmen tōngcháng chī yuèbing.",
+      "model_vi": "Chúng tôi thường ăn bánh trung thu.",
+      "usage_note_vi": "月饼 là bánh trung thu, cách đọc khinh thanh theo nguồn.",
+      "src": {
+        "word": "auto_lab/D01-vocab-reuse-inventory.json; dist/catalog.js",
+        "context": "AI original"
+      },
+      "native_reviewed": false,
+      "audio_file": null,
+      "answer_policy": "self_compare_accept_equivalent_no_autograde",
+      "qa_indirect": false,
+      "is_morpheme": false,
+      "morpheme_note_vi": ""
+    },
+    {
+      "item_id": "D02-B14-002",
+      "word_id": "v_hsk25_1172",
+      "hanzi": "短信",
+      "pinyin_source": "duǎnxìn",
+      "pos_hsk_source": "名",
+      "meaning_vi_source": "tin nhắn văn bản · SMS",
+      "source_priority_group": "daily",
+      "topic_group": "daily",
+      "priority_order": 449,
+      "source_pack_id": "ctx_lostbag_010",
+      "source_line_ids": [
+        "ctx_lostbag_010_l05"
+      ],
+      "source_topic": "Đối thoại ga tàu: tìm lại ba lô",
+      "new_context_vi": "Gửi địa chỉ qua điện thoại",
+      "communication_task_id": "T02",
+      "communication_task_relation": "practice_direction_only_not_full_coverage",
+      "question_zh": "你打算怎么把地址发给我？",
+      "question_pinyin": "Nǐ dǎsuàn zěnme bǎ dìzhǐ fā gěi wǒ?",
+      "question_vi": "Bạn định gửi địa chỉ cho tôi bằng cách nào?",
+      "model_zh": "我给你发一条短信。",
+      "model_pinyin": "Wǒ gěi nǐ fā yì tiáo duǎnxìn.",
+      "model_vi": "Tôi sẽ gửi cho bạn một tin nhắn.",
+      "usage_note_vi": "发短信, lượng từ 条.",
+      "src": {
+        "word": "auto_lab/D01-vocab-reuse-inventory.json; dist/catalog.js",
+        "context": "AI original"
+      },
+      "native_reviewed": false,
+      "audio_file": null,
+      "answer_policy": "self_compare_accept_equivalent_no_autograde",
+      "qa_indirect": false,
+      "is_morpheme": false,
+      "morpheme_note_vi": ""
+    },
+    {
+      "item_id": "D02-B14-003",
+      "word_id": "v_hsk25_1768",
+      "hanzi": "网友",
+      "pinyin_source": "wǎngyǒu",
+      "pos_hsk_source": "名",
+      "meaning_vi_source": "bạn online · người dùng Internet",
+      "source_priority_group": "daily",
+      "topic_group": "daily",
+      "priority_order": 444,
+      "source_pack_id": "ctx_x_online_shop_011",
+      "source_line_ids": [
+        "ctx_x_online_shop_011_l01",
+        "ctx_x_online_shop_011_l06"
+      ],
+      "source_topic": "Mua hàng qua mạng: kiểm chứng quảng cáo",
+      "new_context_vi": "Hỏi về người bạn quen trên mạng",
+      "communication_task_id": "T03",
+      "communication_task_relation": "practice_direction_only_not_full_coverage",
+      "question_zh": "你和她是怎么认识的？",
+      "question_pinyin": "Nǐ hé tā shì zěnme rènshi de?",
+      "question_vi": "Bạn và cô ấy quen nhau thế nào?",
+      "model_zh": "我们是网友，在网上认识的。",
+      "model_pinyin": "Wǒmen shì wǎngyǒu, zài wǎngshàng rènshi de.",
+      "model_vi": "Chúng tôi là bạn trên mạng, quen nhau qua mạng.",
+      "usage_note_vi": "网友 chỉ người bạn quen qua mạng; không nhất thiết đã gặp ngoài đời.",
+      "src": {
+        "word": "auto_lab/D01-vocab-reuse-inventory.json; dist/catalog.js",
+        "context": "AI original"
+      },
+      "native_reviewed": false,
+      "audio_file": null,
+      "answer_policy": "self_compare_accept_equivalent_no_autograde",
+      "qa_indirect": false,
+      "is_morpheme": false,
+      "morpheme_note_vi": ""
+    },
+    {
+      "item_id": "D02-B14-004",
+      "word_id": "v_hsk25_1495",
+      "hanzi": "馒头",
+      "pinyin_source": "mántou",
+      "pos_hsk_source": "名",
+      "meaning_vi_source": "bánh màn thầu",
+      "source_priority_group": "daily",
+      "topic_group": "daily",
+      "priority_order": 438,
+      "source_pack_id": "ctx_cooking_010",
+      "source_line_ids": [
+        "ctx_cooking_010_l06"
+      ],
+      "source_topic": "Bếp nhà: nấu bữa tối thanh đạm",
+      "new_context_vi": "Chọn món ăn sáng",
+      "communication_task_id": "T05",
+      "communication_task_relation": "practice_direction_only_not_full_coverage",
+      "question_zh": "你早饭想吃点儿什么？",
+      "question_pinyin": "Nǐ zǎofàn xiǎng chī diǎnr shénme?",
+      "question_vi": "Bữa sáng bạn muốn ăn gì?",
+      "model_zh": "我想吃两个馒头。",
+      "model_pinyin": "Wǒ xiǎng chī liǎng ge mántou.",
+      "model_vi": "Tôi muốn ăn hai cái màn thầu.",
+      "usage_note_vi": "馒头 là bánh hấp thường không có nhân, phân biệt 包子.",
+      "src": {
+        "word": "auto_lab/D01-vocab-reuse-inventory.json; dist/catalog.js",
+        "context": "AI original"
+      },
+      "native_reviewed": false,
+      "audio_file": null,
+      "answer_policy": "self_compare_accept_equivalent_no_autograde",
+      "qa_indirect": false,
+      "is_morpheme": false,
+      "morpheme_note_vi": ""
+    },
+    {
+      "item_id": "D02-B14-005",
+      "word_id": "v_hsk25_1627",
+      "hanzi": "扫码",
+      "pinyin_source": "sǎomǎ",
+      "pos_hsk_source": "动",
+      "meaning_vi_source": "quét mã QR hoặc mã vạch",
+      "source_priority_group": "daily",
+      "topic_group": "work",
+      "priority_order": 450,
+      "source_pack_id": "ctx_sale_010",
+      "source_line_ids": [
+        "ctx_sale_010_l06"
+      ],
+      "source_topic": "Thông báo cửa hàng: đợt giảm giá cuối năm",
+      "new_context_vi": "Tra hồ sơ thùng hàng tại xưởng",
+      "communication_task_id": "T15",
+      "communication_task_relation": "practice_direction_only_not_full_coverage",
+      "question_zh": "这箱货的记录怎么查？",
+      "question_pinyin": "Zhè xiāng huò de jìlù zěnme chá?",
+      "question_vi": "Làm sao tra hồ sơ của thùng hàng này?",
+      "model_zh": "扫码就可以查看记录。",
+      "model_pinyin": "Sǎomǎ jiù kěyǐ chákàn jìlù.",
+      "model_vi": "Quét mã là có thể xem hồ sơ.",
+      "usage_note_vi": "扫码: quét mã, bối cảnh giả định có hệ thống tra cứu.",
+      "src": {
+        "word": "auto_lab/D01-vocab-reuse-inventory.json; dist/catalog.js",
+        "context": "AI original"
+      },
+      "native_reviewed": false,
+      "audio_file": null,
+      "answer_policy": "self_compare_accept_equivalent_no_autograde",
+      "qa_indirect": false,
+      "is_morpheme": false,
+      "morpheme_note_vi": ""
+    },
+    {
+      "item_id": "D02-B14-006",
+      "word_id": "v_hsk25_1535",
+      "hanzi": "年底",
+      "pinyin_source": "niándǐ",
+      "pos_hsk_source": "名",
+      "meaning_vi_source": "cuối năm",
+      "source_priority_group": "daily",
+      "topic_group": "work",
+      "priority_order": 434,
+      "source_pack_id": "ctx_sale_010",
+      "source_line_ids": [
+        "ctx_sale_010_l01"
+      ],
+      "source_topic": "Thông báo cửa hàng: đợt giảm giá cuối năm",
+      "new_context_vi": "Hỏi hạn nộp báo cáo năm",
+      "communication_task_id": "T15",
+      "communication_task_relation": "practice_direction_only_not_full_coverage",
+      "question_zh": "这份年度报告什么时候交？",
+      "question_pinyin": "Zhè fèn niándù bàogào shénme shíhou jiāo?",
+      "question_vi": "Báo cáo năm này khi nào phải nộp?",
+      "model_zh": "我们要在年底前交。",
+      "model_pinyin": "Wǒmen yào zài niándǐ qián jiāo.",
+      "model_vi": "Chúng tôi phải nộp trước cuối năm.",
+      "usage_note_vi": "年底前 là trước thời điểm cuối năm.",
+      "src": {
+        "word": "auto_lab/D01-vocab-reuse-inventory.json; dist/catalog.js",
+        "context": "AI original"
+      },
+      "native_reviewed": false,
+      "audio_file": null,
+      "answer_policy": "self_compare_accept_equivalent_no_autograde",
+      "qa_indirect": false,
+      "is_morpheme": false,
+      "morpheme_note_vi": ""
+    },
+    {
+      "item_id": "D02-B14-007",
+      "word_id": "v_hsk25_1397",
+      "hanzi": "京剧",
+      "pinyin_source": "jīngjù",
+      "pos_hsk_source": "名",
+      "meaning_vi_source": "Kinh kịch · LT:場|场[chang3],齣|出[chu1]",
+      "source_priority_group": "daily",
+      "topic_group": "hsk",
+      "priority_order": 448,
+      "source_pack_id": "ctx_theater_010",
+      "source_line_ids": [
+        "ctx_theater_010_l02"
+      ],
+      "source_topic": "Thông báo rạp hát: cuối tuần nghệ thuật",
+      "new_context_vi": "Đi xem biểu diễn nghệ thuật truyền thống",
+      "communication_task_id": "T23",
+      "communication_task_relation": "practice_direction_only_not_full_coverage",
+      "question_zh": "你们今晚去剧院看什么？",
+      "question_pinyin": "Nǐmen jīnwǎn qù jùyuàn kàn shénme?",
+      "question_vi": "Tối nay các bạn đến nhà hát xem gì?",
+      "model_zh": "我们去看京剧演出。",
+      "model_pinyin": "Wǒmen qù kàn jīngjù yǎnchū.",
+      "model_vi": "Chúng tôi đi xem biểu diễn Kinh kịch.",
+      "usage_note_vi": "京剧 là Kinh kịch, một loại hình sân khấu truyền thống Trung Quốc.",
+      "src": {
+        "word": "auto_lab/D01-vocab-reuse-inventory.json; dist/catalog.js",
+        "context": "AI original"
+      },
+      "native_reviewed": false,
+      "audio_file": null,
+      "answer_policy": "self_compare_accept_equivalent_no_autograde",
+      "qa_indirect": false,
+      "is_morpheme": false,
+      "morpheme_note_vi": ""
+    }
+  ]
+}

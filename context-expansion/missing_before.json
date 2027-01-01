@@ -1,0 +1,3033 @@
+[
+  {
+    "id": "v_hsk25_1001",
+    "hanzi": "啊",
+    "pinyin": "ā",
+    "pos_hsk": "叹",
+    "meaning_vi": "à!; ồ! (thán từ khi nhận ra hoặc ngạc nhiên)"
+  },
+  {
+    "id": "v_hsk25_1002",
+    "hanzi": "爱情",
+    "pinyin": "àiqíng",
+    "pos_hsk": "名",
+    "meaning_vi": "tình yêu (nam nữ); tình yêu đôi lứa"
+  },
+  {
+    "id": "v_hsk25_1003",
+    "hanzi": "爱心",
+    "pinyin": "àixīn",
+    "pos_hsk": "名",
+    "meaning_vi": "lòng nhân ái; sự quan tâm, yêu thương người khác"
+  },
+  {
+    "id": "v_hsk25_1006",
+    "hanzi": "按",
+    "pinyin": "àn",
+    "pos_hsk": "动、介",
+    "meaning_vi": "theo, căn cứ vào; ấn, nhấn"
+  },
+  {
+    "id": "v_hsk25_1009",
+    "hanzi": "白酒",
+    "pinyin": "báijiǔ",
+    "pos_hsk": "名",
+    "meaning_vi": "rượu trắng Trung Quốc (rượu chưng cất nồng độ cao)"
+  },
+  {
+    "id": "v_hsk25_1013",
+    "hanzi": "棒",
+    "pinyin": "bàng",
+    "pos_hsk": "形、（名）",
+    "meaning_vi": "giỏi; tuyệt vời; xuất sắc"
+  },
+  {
+    "id": "v_hsk25_1016",
+    "hanzi": "抱",
+    "pinyin": "bào",
+    "pos_hsk": "动",
+    "meaning_vi": "ôm; bế; ấp"
+  },
+  {
+    "id": "v_hsk25_1020",
+    "hanzi": "背",
+    "pinyin": "bēi",
+    "pos_hsk": "动",
+    "meaning_vi": "cõng; đeo hoặc mang trên lưng; gánh vác"
+  },
+  {
+    "id": "v_hsk25_1023",
+    "hanzi": "倍",
+    "pinyin": "bèi",
+    "pos_hsk": "量",
+    "meaning_vi": "gấp… lần (lượng từ chỉ tỷ lệ)"
+  },
+  {
+    "id": "v_hsk25_1026",
+    "hanzi": "笨",
+    "pinyin": "bèn",
+    "pos_hsk": "形",
+    "meaning_vi": "chậm hiểu; vụng về; ngốc"
+  },
+  {
+    "id": "v_hsk25_1027",
+    "hanzi": "鼻子",
+    "pinyin": "bízi",
+    "pos_hsk": "名",
+    "meaning_vi": "mũi"
+  },
+  {
+    "id": "v_hsk25_1031",
+    "hanzi": "便于",
+    "pinyin": "biànyú",
+    "pos_hsk": "动",
+    "meaning_vi": "thuận tiện cho; dễ thực hiện"
+  },
+  {
+    "id": "v_hsk25_1035",
+    "hanzi": "表示",
+    "pinyin": "biǎoshì",
+    "pos_hsk": "动",
+    "meaning_vi": "bày tỏ; biểu thị; thể hiện"
+  },
+  {
+    "id": "v_hsk25_1041",
+    "hanzi": "播放",
+    "pinyin": "bōfàng",
+    "pos_hsk": "动",
+    "meaning_vi": "phát (âm thanh, hình ảnh, chương trình)"
+  },
+  {
+    "id": "v_hsk25_1044",
+    "hanzi": "不便",
+    "pinyin": "búbiàn",
+    "pos_hsk": "形、动",
+    "meaning_vi": "bất tiện; không thích hợp"
+  },
+  {
+    "id": "v_hsk25_1045",
+    "hanzi": "不断",
+    "pinyin": "búduàn",
+    "pos_hsk": "动、副",
+    "meaning_vi": "không ngừng; liên tục"
+  },
+  {
+    "id": "v_hsk25_1048",
+    "hanzi": "不论",
+    "pinyin": "búlùn",
+    "pos_hsk": "连",
+    "meaning_vi": "bất kể; cho dù; dù thế nào"
+  },
+  {
+    "id": "v_hsk25_1049",
+    "hanzi": "步",
+    "pinyin": "bù",
+    "pos_hsk": "名",
+    "meaning_vi": "bước; bước chân; bước trong một quá trình"
+  },
+  {
+    "id": "v_hsk25_1051",
+    "hanzi": "不得不",
+    "pinyin": "bùdébù",
+    "pos_hsk": "副",
+    "meaning_vi": "buộc phải; không thể không"
+  },
+  {
+    "id": "v_hsk25_1054",
+    "hanzi": "不光",
+    "pinyin": "bùguāng",
+    "pos_hsk": "副、连",
+    "meaning_vi": "không chỉ; không những"
+  },
+  {
+    "id": "v_hsk25_1056",
+    "hanzi": "不满",
+    "pinyin": "bùmǎn",
+    "pos_hsk": "形",
+    "meaning_vi": "bất mãn; không hài lòng"
+  },
+  {
+    "id": "v_hsk25_1058",
+    "hanzi": "不如",
+    "pinyin": "bùrú",
+    "pos_hsk": "动",
+    "meaning_vi": "không bằng; chẳng bằng; chi bằng"
+  },
+  {
+    "id": "v_hsk25_1059",
+    "hanzi": "擦",
+    "pinyin": "cā",
+    "pos_hsk": "动",
+    "meaning_vi": "lau; chà; tẩy, xóa"
+  },
+  {
+    "id": "v_hsk25_1060",
+    "hanzi": "猜",
+    "pinyin": "cāi",
+    "pos_hsk": "动",
+    "meaning_vi": "đoán"
+  },
+  {
+    "id": "v_hsk25_1066",
+    "hanzi": "厕所",
+    "pinyin": "cèsuǒ",
+    "pos_hsk": "名",
+    "meaning_vi": "nhà vệ sinh"
+  },
+  {
+    "id": "v_hsk25_1068",
+    "hanzi": "茶叶",
+    "pinyin": "cháyè",
+    "pos_hsk": "名",
+    "meaning_vi": "lá trà; trà (chưa pha)"
+  },
+  {
+    "id": "v_hsk25_1070",
+    "hanzi": "差点儿",
+    "pinyin": "chàdiǎnr",
+    "pos_hsk": "形、副",
+    "meaning_vi": "suýt; gần như; thiếu một chút"
+  },
+  {
+    "id": "v_hsk25_1072",
+    "hanzi": "厂",
+    "pinyin": "chǎng",
+    "pos_hsk": "名",
+    "meaning_vi": "nhà máy; xưởng"
+  },
+  {
+    "id": "v_hsk25_1074",
+    "hanzi": "超过",
+    "pinyin": "chāoguò",
+    "pos_hsk": "动",
+    "meaning_vi": "vượt quá; vượt hơn"
+  },
+  {
+    "id": "v_hsk25_1077",
+    "hanzi": "城",
+    "pinyin": "chéng",
+    "pos_hsk": "名",
+    "meaning_vi": "thành phố; thành trì"
+  },
+  {
+    "id": "v_hsk25_1078",
+    "hanzi": "乘",
+    "pinyin": "chéng",
+    "pos_hsk": "动",
+    "meaning_vi": "đi, lên, sử dụng phương tiện giao thông"
+  },
+  {
+    "id": "v_hsk25_1084",
+    "hanzi": "吃惊",
+    "pinyin": "chījīng",
+    "pos_hsk": "动",
+    "meaning_vi": "ngạc nhiên; kinh ngạc"
+  },
+  {
+    "id": "v_hsk25_1085",
+    "hanzi": "迟",
+    "pinyin": "chí",
+    "pos_hsk": "形",
+    "meaning_vi": "muộn; chậm; trễ"
+  },
+  {
+    "id": "v_hsk25_1086",
+    "hanzi": "重",
+    "pinyin": "chóng",
+    "pos_hsk": "副、（动）",
+    "meaning_vi": "lại; một lần nữa (chóng)"
+  },
+  {
+    "id": "v_hsk25_1088",
+    "hanzi": "出差",
+    "pinyin": "chūchāi",
+    "pos_hsk": "动",
+    "meaning_vi": "đi công tác"
+  },
+  {
+    "id": "v_hsk25_1090",
+    "hanzi": "出现",
+    "pinyin": "chūxiàn",
+    "pos_hsk": "动",
+    "meaning_vi": "xuất hiện; nảy sinh"
+  },
+  {
+    "id": "v_hsk25_1094",
+    "hanzi": "厨师",
+    "pinyin": "chúshī",
+    "pos_hsk": "名",
+    "meaning_vi": "đầu bếp"
+  },
+  {
+    "id": "v_hsk25_1095",
+    "hanzi": "窗",
+    "pinyin": "chuāng",
+    "pos_hsk": "名",
+    "meaning_vi": "cửa sổ"
+  },
+  {
+    "id": "v_hsk25_1097",
+    "hanzi": "吹",
+    "pinyin": "chuī",
+    "pos_hsk": "动",
+    "meaning_vi": "thổi; thổi nhạc cụ; khoác lác"
+  },
+  {
+    "id": "v_hsk25_1099",
+    "hanzi": "此",
+    "pinyin": "cǐ",
+    "pos_hsk": "代",
+    "meaning_vi": "này; đó (đại từ dùng trong văn viết)"
+  },
+  {
+    "id": "v_hsk25_1102",
+    "hanzi": "从此",
+    "pinyin": "cóngcǐ",
+    "pos_hsk": "副",
+    "meaning_vi": "từ đó trở đi; kể từ đây"
+  },
+  {
+    "id": "v_hsk25_1103",
+    "hanzi": "从来",
+    "pinyin": "cónglái",
+    "pos_hsk": "副",
+    "meaning_vi": "từ trước đến nay; xưa nay (phủ định: chưa bao giờ)"
+  },
+  {
+    "id": "v_hsk25_1104",
+    "hanzi": "从中",
+    "pinyin": "cóngzhōng",
+    "pos_hsk": "副",
+    "meaning_vi": "từ đó; từ trong việc ấy"
+  },
+  {
+    "id": "v_hsk25_1105",
+    "hanzi": "粗",
+    "pinyin": "cū",
+    "pos_hsk": "形",
+    "meaning_vi": "to, dày; thô; thô ráp; thô lỗ"
+  },
+  {
+    "id": "v_hsk25_1106",
+    "hanzi": "粗心",
+    "pinyin": "cūxīn",
+    "pos_hsk": "形",
+    "meaning_vi": "bất cẩn; sơ ý; cẩu thả"
+  },
+  {
+    "id": "v_hsk25_1109",
+    "hanzi": "错过",
+    "pinyin": "cuòguò",
+    "pos_hsk": "动",
+    "meaning_vi": "bỏ lỡ; lỡ mất"
+  },
+  {
+    "id": "v_hsk25_1111",
+    "hanzi": "答应",
+    "pinyin": "dāying",
+    "pos_hsk": "动",
+    "meaning_vi": "đồng ý; nhận lời; hứa"
+  },
+  {
+    "id": "v_hsk25_1112",
+    "hanzi": "答",
+    "pinyin": "dá",
+    "pos_hsk": "动",
+    "meaning_vi": "trả lời; đáp"
+  },
+  {
+    "id": "v_hsk25_1113",
+    "hanzi": "答案",
+    "pinyin": "dá’àn",
+    "pos_hsk": "名",
+    "meaning_vi": "đáp án; câu trả lời"
+  },
+  {
+    "id": "v_hsk25_1114",
+    "hanzi": "达到",
+    "pinyin": "dádào",
+    "pos_hsk": "动",
+    "meaning_vi": "đạt tới; đạt được"
+  },
+  {
+    "id": "v_hsk25_1117",
+    "hanzi": "打工",
+    "pinyin": "dǎgōng",
+    "pos_hsk": "动",
+    "meaning_vi": "làm thuê; đi làm kiếm tiền"
+  },
+  {
+    "id": "v_hsk25_1118",
+    "hanzi": "打扰",
+    "pinyin": "dǎrǎo",
+    "pos_hsk": "动",
+    "meaning_vi": "làm phiền; quấy rầy"
+  },
+  {
+    "id": "v_hsk25_1122",
+    "hanzi": "打针",
+    "pinyin": "dǎzhēn",
+    "pos_hsk": "动",
+    "meaning_vi": "tiêm; chích thuốc"
+  },
+  {
+    "id": "v_hsk25_1124",
+    "hanzi": "大大",
+    "pinyin": "dàdà",
+    "pos_hsk": "副",
+    "meaning_vi": "rất nhiều; đáng kể; hết sức"
+  },
+  {
+    "id": "v_hsk25_1125",
+    "hanzi": "大夫",
+    "pinyin": "dàifu",
+    "pos_hsk": "名",
+    "meaning_vi": "bác sĩ (cách gọi khẩu ngữ)"
+  },
+  {
+    "id": "v_hsk25_1126",
+    "hanzi": "大量",
+    "pinyin": "dàliàng",
+    "pos_hsk": "形",
+    "meaning_vi": "số lượng lớn; rất nhiều"
+  },
+  {
+    "id": "v_hsk25_1135",
+    "hanzi": "当",
+    "pinyin": "dāng",
+    "pos_hsk": "动、介",
+    "meaning_vi": "làm (nghề, chức vụ); đảm nhiệm; khi, lúc"
+  },
+  {
+    "id": "v_hsk25_1139",
+    "hanzi": "倒",
+    "pinyin": "dào",
+    "pos_hsk": "动、（副）",
+    "meaning_vi": "lật úp; rót; đổ chất lỏng; ngược lại (dào)"
+  },
+  {
+    "id": "v_hsk25_1141",
+    "hanzi": "到底",
+    "pinyin": "dàodǐ",
+    "pos_hsk": "副",
+    "meaning_vi": "rốt cuộc; đến cùng; cuối cùng"
+  },
+  {
+    "id": "v_hsk25_1142",
+    "hanzi": "到来",
+    "pinyin": "dàolái",
+    "pos_hsk": "动",
+    "meaning_vi": "đến; sự đến, xuất hiện"
+  },
+  {
+    "id": "v_hsk25_1145",
+    "hanzi": "得意",
+    "pinyin": "déyì",
+    "pos_hsk": "形",
+    "meaning_vi": "đắc ý; hài lòng, tự hào về mình"
+  },
+  {
+    "id": "v_hsk25_1152",
+    "hanzi": "低于",
+    "pinyin": "dīyú",
+    "pos_hsk": "动",
+    "meaning_vi": "thấp hơn"
+  },
+  {
+    "id": "v_hsk25_1153",
+    "hanzi": "底",
+    "pinyin": "dǐ",
+    "pos_hsk": "名",
+    "meaning_vi": "đáy; dưới cùng; cuối"
+  },
+  {
+    "id": "v_hsk25_1154",
+    "hanzi": "底下",
+    "pinyin": "dǐxia",
+    "pos_hsk": "名",
+    "meaning_vi": "bên dưới; ở phía dưới"
+  },
+  {
+    "id": "v_hsk25_1157",
+    "hanzi": "点名",
+    "pinyin": "diǎnmíng",
+    "pos_hsk": "动",
+    "meaning_vi": "điểm danh; gọi tên"
+  },
+  {
+    "id": "v_hsk25_1158",
+    "hanzi": "点头",
+    "pinyin": "diǎntóu",
+    "pos_hsk": "动",
+    "meaning_vi": "gật đầu"
+  },
+  {
+    "id": "v_hsk25_1160",
+    "hanzi": "电视剧",
+    "pinyin": "diànshìjù",
+    "pos_hsk": "名",
+    "meaning_vi": "phim truyền hình"
+  },
+  {
+    "id": "v_hsk25_1161",
+    "hanzi": "掉",
+    "pinyin": "diào",
+    "pos_hsk": "动",
+    "meaning_vi": "rơi; rụng; mất; giảm"
+  },
+  {
+    "id": "v_hsk25_1163",
+    "hanzi": "订",
+    "pinyin": "dìng",
+    "pos_hsk": "动",
+    "meaning_vi": "đặt trước; đặt mua; đặt chỗ"
+  },
+  {
+    "id": "v_hsk25_1164",
+    "hanzi": "定",
+    "pinyin": "dìng",
+    "pos_hsk": "动",
+    "meaning_vi": "ấn định; xác định; quyết định"
+  },
+  {
+    "id": "v_hsk25_1165",
+    "hanzi": "东部",
+    "pinyin": "dōngbù",
+    "pos_hsk": "名",
+    "meaning_vi": "phần phía đông; miền đông"
+  },
+  {
+    "id": "v_hsk25_1171",
+    "hanzi": "肚子",
+    "pinyin": "dùzi",
+    "pos_hsk": "名",
+    "meaning_vi": "bụng"
+  },
+  {
+    "id": "v_hsk25_1173",
+    "hanzi": "队",
+    "pinyin": "duì",
+    "pos_hsk": "名、（量）",
+    "meaning_vi": "đội; nhóm; hàng người"
+  },
+  {
+    "id": "v_hsk25_1176",
+    "hanzi": "对于",
+    "pinyin": "duìyú",
+    "pos_hsk": "介",
+    "meaning_vi": "đối với; về vấn đề…"
+  },
+  {
+    "id": "v_hsk25_1180",
+    "hanzi": "多么",
+    "pinyin": "duōme",
+    "pos_hsk": "副",
+    "meaning_vi": "biết bao; thật là;… đến mức nào"
+  },
+  {
+    "id": "v_hsk25_1181",
+    "hanzi": "多数",
+    "pinyin": "duōshù",
+    "pos_hsk": "名",
+    "meaning_vi": "đa số; phần lớn"
+  },
+  {
+    "id": "v_hsk25_1182",
+    "hanzi": "多样",
+    "pinyin": "duōyàng",
+    "pos_hsk": "形",
+    "meaning_vi": "đa dạng; nhiều kiểu"
+  },
+  {
+    "id": "v_hsk25_1187",
+    "hanzi": "法",
+    "pinyin": "fǎ",
+    "pos_hsk": "名",
+    "meaning_vi": "pháp luật; phương pháp; cách làm"
+  },
+  {
+    "id": "v_hsk25_1188",
+    "hanzi": "法律",
+    "pinyin": "fǎlǜ",
+    "pos_hsk": "名",
+    "meaning_vi": "pháp luật; luật"
+  },
+  {
+    "id": "v_hsk25_1190",
+    "hanzi": "烦",
+    "pinyin": "fán",
+    "pos_hsk": "形、动",
+    "meaning_vi": "bực bội; phiền; làm phiền"
+  },
+  {
+    "id": "v_hsk25_1191",
+    "hanzi": "烦恼",
+    "pinyin": "fánnǎo",
+    "pos_hsk": "形",
+    "meaning_vi": "phiền não; lo lắng; buồn phiền"
+  },
+  {
+    "id": "v_hsk25_1192",
+    "hanzi": "反对",
+    "pinyin": "fǎnduì",
+    "pos_hsk": "动",
+    "meaning_vi": "phản đối; không tán thành"
+  },
+  {
+    "id": "v_hsk25_1195",
+    "hanzi": "房东",
+    "pinyin": "fángdōng",
+    "pos_hsk": "名",
+    "meaning_vi": "chủ cho thuê nhà"
+  },
+  {
+    "id": "v_hsk25_1198",
+    "hanzi": "放松",
+    "pinyin": "fàngsōng",
+    "pos_hsk": "动",
+    "meaning_vi": "thư giãn; thả lỏng"
+  },
+  {
+    "id": "v_hsk25_1199",
+    "hanzi": "费",
+    "pinyin": "fèi",
+    "pos_hsk": "名、动",
+    "meaning_vi": "phí; khoản tiền phải trả; tốn, hao phí"
+  },
+  {
+    "id": "v_hsk25_1202",
+    "hanzi": "分为",
+    "pinyin": "fēnwéi",
+    "pos_hsk": "动",
+    "meaning_vi": "chia thành; phân thành"
+  },
+  {
+    "id": "v_hsk25_1204",
+    "hanzi": "丰富",
+    "pinyin": "fēngfù",
+    "pos_hsk": "形",
+    "meaning_vi": "phong phú; dồi dào; làm phong phú"
+  },
+  {
+    "id": "v_hsk25_1205",
+    "hanzi": "风景",
+    "pinyin": "fēngjǐng",
+    "pos_hsk": "名",
+    "meaning_vi": "phong cảnh; cảnh vật"
+  },
+  {
+    "id": "v_hsk25_1217",
+    "hanzi": "父子",
+    "pinyin": "fùzǐ",
+    "pos_hsk": "名",
+    "meaning_vi": "cha và con trai"
+  },
+  {
+    "id": "v_hsk25_1218",
+    "hanzi": "改",
+    "pinyin": "gǎi",
+    "pos_hsk": "动",
+    "meaning_vi": "sửa; thay đổi"
+  },
+  {
+    "id": "v_hsk25_1222",
+    "hanzi": "赶",
+    "pinyin": "gǎn",
+    "pos_hsk": "动",
+    "meaning_vi": "đuổi kịp; tranh thủ; vội; lùa, đuổi"
+  },
+  {
+    "id": "v_hsk25_1224",
+    "hanzi": "感",
+    "pinyin": "gǎn",
+    "pos_hsk": "后缀",
+    "meaning_vi": "cảm thấy; cảm giác; hậu tố chỉ cảm giác"
+  },
+  {
+    "id": "v_hsk25_1225",
+    "hanzi": "感动",
+    "pinyin": "gǎndòng",
+    "pos_hsk": "形、动",
+    "meaning_vi": "cảm động; làm cảm động"
+  },
+  {
+    "id": "v_hsk25_1226",
+    "hanzi": "赶紧",
+    "pinyin": "gǎnjǐn",
+    "pos_hsk": "副",
+    "meaning_vi": "mau lên; khẩn trương; tranh thủ"
+  },
+  {
+    "id": "v_hsk25_1228",
+    "hanzi": "赶快",
+    "pinyin": "gǎnkuài",
+    "pos_hsk": "副",
+    "meaning_vi": "mau chóng; nhanh lên"
+  },
+  {
+    "id": "v_hsk25_1229",
+    "hanzi": "感情",
+    "pinyin": "gǎnqíng",
+    "pos_hsk": "名",
+    "meaning_vi": "tình cảm; cảm xúc"
+  },
+  {
+    "id": "v_hsk25_1230",
+    "hanzi": "感人",
+    "pinyin": "gǎnrén",
+    "pos_hsk": "形",
+    "meaning_vi": "cảm động; lay động lòng người"
+  },
+  {
+    "id": "v_hsk25_1234",
+    "hanzi": "干活儿",
+    "pinyin": "gànhuór",
+    "pos_hsk": "动",
+    "meaning_vi": "làm việc; làm công việc lao động"
+  },
+  {
+    "id": "v_hsk25_1237",
+    "hanzi": "高考",
+    "pinyin": "gāokǎo",
+    "pos_hsk": "名",
+    "meaning_vi": "kỳ thi tuyển sinh đại học tại Trung Quốc"
+  },
+  {
+    "id": "v_hsk25_1238",
+    "hanzi": "高速",
+    "pinyin": "gāosù",
+    "pos_hsk": "形",
+    "meaning_vi": "tốc độ cao; cao tốc"
+  },
+  {
+    "id": "v_hsk25_1239",
+    "hanzi": "高温",
+    "pinyin": "gāowēn",
+    "pos_hsk": "名",
+    "meaning_vi": "nhiệt độ cao; nóng cao"
+  },
+  {
+    "id": "v_hsk25_1244",
+    "hanzi": "各",
+    "pinyin": "gè",
+    "pos_hsk": "代、副",
+    "meaning_vi": "mỗi; từng; các"
+  },
+  {
+    "id": "v_hsk25_1246",
+    "hanzi": "各个",
+    "pinyin": "gègè",
+    "pos_hsk": "代、副",
+    "meaning_vi": "từng; mỗi một; các… riêng"
+  },
+  {
+    "id": "v_hsk25_1248",
+    "hanzi": "各种",
+    "pinyin": "gèzhǒng",
+    "pos_hsk": "代",
+    "meaning_vi": "đủ loại; các loại khác nhau"
+  },
+  {
+    "id": "v_hsk25_1251",
+    "hanzi": "功夫",
+    "pinyin": "gōngfu",
+    "pos_hsk": "名",
+    "meaning_vi": "công sức; thời gian; kỹ năng; võ công"
+  },
+  {
+    "id": "v_hsk25_1253",
+    "hanzi": "功课",
+    "pinyin": "gōngkè",
+    "pos_hsk": "名",
+    "meaning_vi": "bài vở; bài tập; môn học"
+  },
+  {
+    "id": "v_hsk25_1257",
+    "hanzi": "工资",
+    "pinyin": "gōngzī",
+    "pos_hsk": "名",
+    "meaning_vi": "tiền lương; tiền công"
+  },
+  {
+    "id": "v_hsk25_1258",
+    "hanzi": "共",
+    "pinyin": "gòng",
+    "pos_hsk": "副",
+    "meaning_vi": "tổng cộng; cùng chung"
+  },
+  {
+    "id": "v_hsk25_1263",
+    "hanzi": "估计",
+    "pinyin": "gūjì",
+    "pos_hsk": "动",
+    "meaning_vi": "ước tính; dự đoán; đoán rằng"
+  },
+  {
+    "id": "v_hsk25_1268",
+    "hanzi": "挂",
+    "pinyin": "guà",
+    "pos_hsk": "动",
+    "meaning_vi": "treo; mắc; gác máy; đăng ký khám bệnh"
+  },
+  {
+    "id": "v_hsk25_1272",
+    "hanzi": "管",
+    "pinyin": "guǎn",
+    "pos_hsk": "动、（名、量）",
+    "meaning_vi": "quản lý; phụ trách; trông nom; quan tâm"
+  },
+  {
+    "id": "v_hsk25_1274",
+    "hanzi": "光",
+    "pinyin": "guāng",
+    "pos_hsk": "名、形、动、副",
+    "meaning_vi": "ánh sáng; chỉ; hết sạch; trơ trụi"
+  },
+  {
+    "id": "v_hsk25_1276",
+    "hanzi": "广告",
+    "pinyin": "guǎnggào",
+    "pos_hsk": "名",
+    "meaning_vi": "quảng cáo"
+  },
+  {
+    "id": "v_hsk25_1277",
+    "hanzi": "逛",
+    "pinyin": "guàng",
+    "pos_hsk": "动",
+    "meaning_vi": "dạo; đi xem, mua sắm"
+  },
+  {
+    "id": "v_hsk25_1280",
+    "hanzi": "国际",
+    "pinyin": "guójì",
+    "pos_hsk": "形、名",
+    "meaning_vi": "quốc tế"
+  },
+  {
+    "id": "v_hsk25_1285",
+    "hanzi": "寒假",
+    "pinyin": "hánjià",
+    "pos_hsk": "名",
+    "meaning_vi": "kỳ nghỉ đông"
+  },
+  {
+    "id": "v_hsk25_1287",
+    "hanzi": "喊",
+    "pinyin": "hǎn",
+    "pos_hsk": "动",
+    "meaning_vi": "gọi to; la; hô"
+  },
+  {
+    "id": "v_hsk25_1290",
+    "hanzi": "好处",
+    "pinyin": "hǎochù",
+    "pos_hsk": "名",
+    "meaning_vi": "lợi ích; điểm có lợi; ưu điểm"
+  },
+  {
+    "id": "v_hsk25_1291",
+    "hanzi": "好好",
+    "pinyin": "hǎohǎo",
+    "pos_hsk": "形、副",
+    "meaning_vi": "thật tốt; cẩn thận; nghiêm túc"
+  },
+  {
+    "id": "v_hsk25_1292",
+    "hanzi": "好笑",
+    "pinyin": "hǎoxiào",
+    "pos_hsk": "形",
+    "meaning_vi": "buồn cười; hài hước"
+  },
+  {
+    "id": "v_hsk25_1300",
+    "hanzi": "护士",
+    "pinyin": "hùshi",
+    "pos_hsk": "名",
+    "meaning_vi": "y tá; điều dưỡng"
+  },
+  {
+    "id": "v_hsk25_1303",
+    "hanzi": "怀疑",
+    "pinyin": "huáiyí",
+    "pos_hsk": "动",
+    "meaning_vi": "nghi ngờ; hoài nghi"
+  },
+  {
+    "id": "v_hsk25_1304",
+    "hanzi": "坏处",
+    "pinyin": "huàichù",
+    "pos_hsk": "名",
+    "meaning_vi": "tác hại; điểm bất lợi; mặt xấu"
+  },
+  {
+    "id": "v_hsk25_1311",
+    "hanzi": "活",
+    "pinyin": "huó",
+    "pos_hsk": "动、形、名",
+    "meaning_vi": "sống; đang sống; sinh động; việc làm"
+  },
+  {
+    "id": "v_hsk25_1314",
+    "hanzi": "火",
+    "pinyin": "huǒ",
+    "pos_hsk": "名、形",
+    "meaning_vi": "lửa; nổi tiếng, được ưa chuộng; nóng giận"
+  },
+  {
+    "id": "v_hsk25_1315",
+    "hanzi": "货",
+    "pinyin": "huò",
+    "pos_hsk": "名",
+    "meaning_vi": "hàng hóa; hàng"
+  },
+  {
+    "id": "v_hsk25_1317",
+    "hanzi": "获奖",
+    "pinyin": "huòjiǎng",
+    "pos_hsk": "动",
+    "meaning_vi": "đoạt giải; nhận giải thưởng"
+  },
+  {
+    "id": "v_hsk25_1318",
+    "hanzi": "获取",
+    "pinyin": "huòqǔ",
+    "pos_hsk": "动",
+    "meaning_vi": "thu được; lấy được; tiếp nhận"
+  },
+  {
+    "id": "v_hsk25_1319",
+    "hanzi": "基本",
+    "pinyin": "jīběn",
+    "pos_hsk": "形、副",
+    "meaning_vi": "cơ bản; nền tảng; về cơ bản"
+  },
+  {
+    "id": "v_hsk25_1323",
+    "hanzi": "积极",
+    "pinyin": "jījí",
+    "pos_hsk": "形",
+    "meaning_vi": "tích cực; chủ động"
+  },
+  {
+    "id": "v_hsk25_1336",
+    "hanzi": "加快",
+    "pinyin": "jiākuài",
+    "pos_hsk": "动",
+    "meaning_vi": "đẩy nhanh; tăng tốc"
+  },
+  {
+    "id": "v_hsk25_1338",
+    "hanzi": "加入",
+    "pinyin": "jiārù",
+    "pos_hsk": "动",
+    "meaning_vi": "tham gia; gia nhập; thêm vào"
+  },
+  {
+    "id": "v_hsk25_1339",
+    "hanzi": "加上",
+    "pinyin": "jiāshàng",
+    "pos_hsk": "连",
+    "meaning_vi": "thêm vào; cộng thêm; hơn nữa"
+  },
+  {
+    "id": "v_hsk25_1341",
+    "hanzi": "家乡",
+    "pinyin": "jiāxiāng",
+    "pos_hsk": "名",
+    "meaning_vi": "quê hương; quê nhà"
+  },
+  {
+    "id": "v_hsk25_1342",
+    "hanzi": "加油",
+    "pinyin": "jiāyóu",
+    "pos_hsk": "动",
+    "meaning_vi": "cố lên; cổ vũ; tiếp thêm nhiên liệu"
+  },
+  {
+    "id": "v_hsk25_1343",
+    "hanzi": "加油站",
+    "pinyin": "jiāyóuzhàn",
+    "pos_hsk": "名",
+    "meaning_vi": "trạm xăng"
+  },
+  {
+    "id": "v_hsk25_1344",
+    "hanzi": "家长",
+    "pinyin": "jiāzhǎng",
+    "pos_hsk": "名",
+    "meaning_vi": "phụ huynh; người đứng đầu gia đình"
+  },
+  {
+    "id": "v_hsk25_1345",
+    "hanzi": "假",
+    "pinyin": "jiǎ",
+    "pos_hsk": "形",
+    "meaning_vi": "giả; không thật; nhân tạo"
+  },
+  {
+    "id": "v_hsk25_1359",
+    "hanzi": "奖",
+    "pinyin": "jiǎng",
+    "pos_hsk": "名、（动）",
+    "meaning_vi": "giải thưởng; thưởng, khen thưởng"
+  },
+  {
+    "id": "v_hsk25_1362",
+    "hanzi": "降",
+    "pinyin": "jiàng",
+    "pos_hsk": "动",
+    "meaning_vi": "hạ; giảm; hạ xuống (jiàng)"
+  },
+  {
+    "id": "v_hsk25_1368",
+    "hanzi": "骄傲",
+    "pinyin": "jiāo’ào",
+    "pos_hsk": "形、名",
+    "meaning_vi": "tự hào; kiêu ngạo"
+  },
+  {
+    "id": "v_hsk25_1374",
+    "hanzi": "教师",
+    "pinyin": "jiàoshī",
+    "pos_hsk": "名",
+    "meaning_vi": "giáo viên; nhà giáo"
+  },
+  {
+    "id": "v_hsk25_1376",
+    "hanzi": "教学",
+    "pinyin": "jiàoxué",
+    "pos_hsk": "名",
+    "meaning_vi": "giảng dạy; công tác dạy học"
+  },
+  {
+    "id": "v_hsk25_1378",
+    "hanzi": "叫作",
+    "pinyin": "jiàozuò",
+    "pos_hsk": "动",
+    "meaning_vi": "gọi là; được gọi là"
+  },
+  {
+    "id": "v_hsk25_1379",
+    "hanzi": "街道",
+    "pinyin": "jiēdào",
+    "pos_hsk": "名",
+    "meaning_vi": "đường phố; khu phố"
+  },
+  {
+    "id": "v_hsk25_1380",
+    "hanzi": "接受",
+    "pinyin": "jiēshòu",
+    "pos_hsk": "动",
+    "meaning_vi": "chấp nhận; tiếp nhận"
+  },
+  {
+    "id": "v_hsk25_1383",
+    "hanzi": "节假日",
+    "pinyin": "jiéjiàrì",
+    "pos_hsk": "名",
+    "meaning_vi": "ngày lễ và ngày nghỉ"
+  },
+  {
+    "id": "v_hsk25_1384",
+    "hanzi": "节约",
+    "pinyin": "jiéyuē",
+    "pos_hsk": "动",
+    "meaning_vi": "tiết kiệm; sử dụng tiết kiệm"
+  },
+  {
+    "id": "v_hsk25_1390",
+    "hanzi": "仅仅",
+    "pinyin": "jǐnjǐn",
+    "pos_hsk": "副",
+    "meaning_vi": "chỉ; vỏn vẹn"
+  },
+  {
+    "id": "v_hsk25_1400",
+    "hanzi": "警察",
+    "pinyin": "jǐngchá",
+    "pos_hsk": "名",
+    "meaning_vi": "cảnh sát"
+  },
+  {
+    "id": "v_hsk25_1404",
+    "hanzi": "竟然",
+    "pinyin": "jìngrán",
+    "pos_hsk": "副",
+    "meaning_vi": "vậy mà; không ngờ; thế mà"
+  },
+  {
+    "id": "v_hsk25_1407",
+    "hanzi": "究竟",
+    "pinyin": "jiūjìng",
+    "pos_hsk": "副、（名）",
+    "meaning_vi": "rốt cuộc; thực ra; đến cùng"
+  },
+  {
+    "id": "v_hsk25_1409",
+    "hanzi": "举",
+    "pinyin": "jǔ",
+    "pos_hsk": "动",
+    "meaning_vi": "giơ lên; nâng lên; nêu, dẫn ra"
+  },
+  {
+    "id": "v_hsk25_1413",
+    "hanzi": "聚",
+    "pinyin": "jù",
+    "pos_hsk": "动",
+    "meaning_vi": "tụ họp; tập hợp"
+  },
+  {
+    "id": "v_hsk25_1416",
+    "hanzi": "拒绝",
+    "pinyin": "jùjué",
+    "pos_hsk": "动",
+    "meaning_vi": "từ chối; khước từ"
+  },
+  {
+    "id": "v_hsk25_1417",
+    "hanzi": "距离",
+    "pinyin": "jùlí",
+    "pos_hsk": "动、名",
+    "meaning_vi": "khoảng cách; cách nhau"
+  },
+  {
+    "id": "v_hsk25_1419",
+    "hanzi": "开玩笑",
+    "pinyin": "kāiwánxiào",
+    "pos_hsk": "",
+    "meaning_vi": "đùa; nói đùa"
+  },
+  {
+    "id": "v_hsk25_1420",
+    "hanzi": "看法",
+    "pinyin": "kànfǎ",
+    "pos_hsk": "名",
+    "meaning_vi": "quan điểm; ý kiến; cách nhìn"
+  },
+  {
+    "id": "v_hsk25_1427",
+    "hanzi": "咳",
+    "pinyin": "ké",
+    "pos_hsk": "动",
+    "meaning_vi": "ho (ké)"
+  },
+  {
+    "id": "v_hsk25_1429",
+    "hanzi": "可惜",
+    "pinyin": "kěxī",
+    "pos_hsk": "形",
+    "meaning_vi": "tiếc; đáng tiếc"
+  },
+  {
+    "id": "v_hsk25_1430",
+    "hanzi": "克",
+    "pinyin": "kè",
+    "pos_hsk": "量",
+    "meaning_vi": "gam (đơn vị khối lượng)"
+  },
+  {
+    "id": "v_hsk25_1431",
+    "hanzi": "课程",
+    "pinyin": "kèchéng",
+    "pos_hsk": "名",
+    "meaning_vi": "khóa học; môn học; chương trình học"
+  },
+  {
+    "id": "v_hsk25_1432",
+    "hanzi": "客气",
+    "pinyin": "kèqi",
+    "pos_hsk": "形、动",
+    "meaning_vi": "lịch sự; khách sáo"
+  },
+  {
+    "id": "v_hsk25_1433",
+    "hanzi": "课堂",
+    "pinyin": "kètáng",
+    "pos_hsk": "名",
+    "meaning_vi": "lớp học; giờ học"
+  },
+  {
+    "id": "v_hsk25_1435",
+    "hanzi": "肯定",
+    "pinyin": "kěndìng",
+    "pos_hsk": "动、形、副",
+    "meaning_vi": "chắc chắn; nhất định; khẳng định"
+  },
+  {
+    "id": "v_hsk25_1436",
+    "hanzi": "空",
+    "pinyin": "kōng",
+    "pos_hsk": "形、（副）",
+    "meaning_vi": "trống; trống rỗng; uổng công (kōng)"
+  },
+  {
+    "id": "v_hsk25_1437",
+    "hanzi": "空气",
+    "pinyin": "kōngqì",
+    "pos_hsk": "名",
+    "meaning_vi": "không khí"
+  },
+  {
+    "id": "v_hsk25_1439",
+    "hanzi": "空",
+    "pinyin": "kòng",
+    "pos_hsk": "动、形、名",
+    "meaning_vi": "rảnh; trống; để trống (kòng)"
+  },
+  {
+    "id": "v_hsk25_1441",
+    "hanzi": "苦",
+    "pinyin": "kǔ",
+    "pos_hsk": "形",
+    "meaning_vi": "đắng; khổ; chịu khổ"
+  },
+  {
+    "id": "v_hsk25_1442",
+    "hanzi": "快餐",
+    "pinyin": "kuàicān",
+    "pos_hsk": "名",
+    "meaning_vi": "bữa ăn nhanh; thức ăn nhanh"
+  },
+  {
+    "id": "v_hsk25_1445",
+    "hanzi": "困",
+    "pinyin": "kùn",
+    "pos_hsk": "形、（动）",
+    "meaning_vi": "buồn ngủ; mệt mỏi; bị mắc kẹt (nghĩa khác)"
+  },
+  {
+    "id": "v_hsk25_1447",
+    "hanzi": "拉",
+    "pinyin": "lā",
+    "pos_hsk": "动",
+    "meaning_vi": "kéo; lôi; chơi đàn dây bằng vĩ"
+  },
+  {
+    "id": "v_hsk25_1451",
+    "hanzi": "来得及",
+    "pinyin": "láidejí",
+    "pos_hsk": "动",
+    "meaning_vi": "còn kịp; vẫn còn đủ thời gian"
+  },
+  {
+    "id": "v_hsk25_1452",
+    "hanzi": "懒",
+    "pinyin": "lǎn",
+    "pos_hsk": "形",
+    "meaning_vi": "lười; lười biếng"
+  },
+  {
+    "id": "v_hsk25_1454",
+    "hanzi": "浪漫",
+    "pinyin": "làngmàn",
+    "pos_hsk": "形",
+    "meaning_vi": "lãng mạn"
+  },
+  {
+    "id": "v_hsk25_1455",
+    "hanzi": "老虎",
+    "pinyin": "lǎohǔ",
+    "pos_hsk": "名",
+    "meaning_vi": "hổ; cọp"
+  },
+  {
+    "id": "v_hsk25_1457",
+    "hanzi": "老年",
+    "pinyin": "lǎonián",
+    "pos_hsk": "名",
+    "meaning_vi": "tuổi già; tuổi cao"
+  },
+  {
+    "id": "v_hsk25_1458",
+    "hanzi": "老是",
+    "pinyin": "lǎoshì",
+    "pos_hsk": "副",
+    "meaning_vi": "cứ… mãi; luôn luôn (thường phàn nàn)"
+  },
+  {
+    "id": "v_hsk25_1460",
+    "hanzi": "理发",
+    "pinyin": "lǐfà",
+    "pos_hsk": "动",
+    "meaning_vi": "cắt tóc"
+  },
+  {
+    "id": "v_hsk25_1462",
+    "hanzi": "礼貌",
+    "pinyin": "lǐmào",
+    "pos_hsk": "名、形",
+    "meaning_vi": "lịch sự; lễ phép; phép lịch sự"
+  },
+  {
+    "id": "v_hsk25_1464",
+    "hanzi": "厉害",
+    "pinyin": "lìhai",
+    "pos_hsk": "形",
+    "meaning_vi": "giỏi, lợi hại; ghê gớm; nghiêm trọng; dữ dội"
+  },
+  {
+    "id": "v_hsk25_1466",
+    "hanzi": "例如",
+    "pinyin": "lìrú",
+    "pos_hsk": "动",
+    "meaning_vi": "ví dụ; chẳng hạn"
+  },
+  {
+    "id": "v_hsk25_1468",
+    "hanzi": "俩",
+    "pinyin": "liǎ",
+    "pos_hsk": "数量",
+    "meaning_vi": "hai người; cả hai"
+  },
+  {
+    "id": "v_hsk25_1469",
+    "hanzi": "连",
+    "pinyin": "lián",
+    "pos_hsk": "介、（动、副）",
+    "meaning_vi": "ngay cả… cũng/đều (连…都/也…); nối, liên kết"
+  },
+  {
+    "id": "v_hsk25_1471",
+    "hanzi": "凉",
+    "pinyin": "liáng",
+    "pos_hsk": "形",
+    "meaning_vi": "mát; nguội; lạnh; để nguội"
+  },
+  {
+    "id": "v_hsk25_1472",
+    "hanzi": "量",
+    "pinyin": "liáng",
+    "pos_hsk": "动",
+    "meaning_vi": "đo; đo lường (liáng)"
+  },
+  {
+    "id": "v_hsk25_1473",
+    "hanzi": "两",
+    "pinyin": "liǎng",
+    "pos_hsk": "量",
+    "meaning_vi": "vài; một vài; đôi ba (lượng từ nói số lượng ít)"
+  },
+  {
+    "id": "v_hsk25_1474",
+    "hanzi": "亮",
+    "pinyin": "liàng",
+    "pos_hsk": "形、动",
+    "meaning_vi": "sáng; sáng bóng; soi sáng, bật sáng"
+  },
+  {
+    "id": "v_hsk25_1475",
+    "hanzi": "列",
+    "pinyin": "liè",
+    "pos_hsk": "动、量",
+    "meaning_vi": "liệt kê; xếp thành hàng; hàng; đoàn tàu"
+  },
+  {
+    "id": "v_hsk25_1477",
+    "hanzi": "零花钱",
+    "pinyin": "línghuāqián",
+    "pos_hsk": "名",
+    "meaning_vi": "tiền tiêu vặt"
+  },
+  {
+    "id": "v_hsk25_1479",
+    "hanzi": "零食",
+    "pinyin": "língshí",
+    "pos_hsk": "名",
+    "meaning_vi": "đồ ăn vặt"
+  },
+  {
+    "id": "v_hsk25_1480",
+    "hanzi": "另",
+    "pinyin": "lìng",
+    "pos_hsk": "代、（副）",
+    "meaning_vi": "khác; riêng; thêm một…"
+  },
+  {
+    "id": "v_hsk25_1482",
+    "hanzi": "留",
+    "pinyin": "liú",
+    "pos_hsk": "动",
+    "meaning_vi": "ở lại; giữ lại; để lại"
+  },
+  {
+    "id": "v_hsk25_1486",
+    "hanzi": "流行",
+    "pinyin": "liúxíng",
+    "pos_hsk": "动",
+    "meaning_vi": "thịnh hành; phổ biến; lan truyền"
+  },
+  {
+    "id": "v_hsk25_1487",
+    "hanzi": "路过",
+    "pinyin": "lùguò",
+    "pos_hsk": "动",
+    "meaning_vi": "đi ngang qua; đi qua"
+  },
+  {
+    "id": "v_hsk25_1491",
+    "hanzi": "律师",
+    "pinyin": "lǜshī",
+    "pos_hsk": "名",
+    "meaning_vi": "luật sư"
+  },
+  {
+    "id": "v_hsk25_1492",
+    "hanzi": "乱",
+    "pinyin": "luàn",
+    "pos_hsk": "形、副",
+    "meaning_vi": "lộn xộn; hỗn loạn; bừa bãi; làm rối"
+  },
+  {
+    "id": "v_hsk25_1493",
+    "hanzi": "落",
+    "pinyin": "luò",
+    "pos_hsk": "动",
+    "meaning_vi": "rơi; rụng; hạ xuống; lặn (luò)"
+  },
+  {
+    "id": "v_hsk25_1494",
+    "hanzi": "麻烦",
+    "pinyin": "máfan",
+    "pos_hsk": "形、动、名",
+    "meaning_vi": "phiền; rắc rối; làm phiền; nhờ vả"
+  },
+  {
+    "id": "v_hsk25_1496",
+    "hanzi": "满",
+    "pinyin": "mǎn",
+    "pos_hsk": "形、动",
+    "meaning_vi": "đầy; chật kín; làm đầy; đủ hạn"
+  },
+  {
+    "id": "v_hsk25_1500",
+    "hanzi": "美",
+    "pinyin": "měi",
+    "pos_hsk": "形",
+    "meaning_vi": "đẹp; tốt đẹp; mỹ lệ"
+  },
+  {
+    "id": "v_hsk25_1505",
+    "hanzi": "梦",
+    "pinyin": "mèng",
+    "pos_hsk": "名、动",
+    "meaning_vi": "giấc mơ; mơ"
+  },
+  {
+    "id": "v_hsk25_1511",
+    "hanzi": "秒",
+    "pinyin": "miǎo",
+    "pos_hsk": "量",
+    "meaning_vi": "giây (đơn vị thời gian)"
+  },
+  {
+    "id": "v_hsk25_1513",
+    "hanzi": "末",
+    "pinyin": "mò",
+    "pos_hsk": "名",
+    "meaning_vi": "cuối; phần cuối; đầu mút"
+  },
+  {
+    "id": "v_hsk25_1516",
+    "hanzi": "母子",
+    "pinyin": "mǔzǐ",
+    "pos_hsk": "名",
+    "meaning_vi": "mẹ và con trai"
+  },
+  {
+    "id": "v_hsk25_1518",
+    "hanzi": "目的",
+    "pinyin": "mùdì",
+    "pos_hsk": "名",
+    "meaning_vi": "mục đích; ý định"
+  },
+  {
+    "id": "v_hsk25_1523",
+    "hanzi": "难道",
+    "pinyin": "nándào",
+    "pos_hsk": "副",
+    "meaning_vi": "chẳng lẽ; lẽ nào (câu hỏi tu từ)"
+  },
+  {
+    "id": "v_hsk25_1524",
+    "hanzi": "男士",
+    "pinyin": "nánshì",
+    "pos_hsk": "名",
+    "meaning_vi": "quý ông; nam giới (cách gọi lịch sự)"
+  },
+  {
+    "id": "v_hsk25_1527",
+    "hanzi": "男性",
+    "pinyin": "nánxìng",
+    "pos_hsk": "名",
+    "meaning_vi": "nam giới; giới tính nam"
+  },
+  {
+    "id": "v_hsk25_1530",
+    "hanzi": "内心",
+    "pinyin": "nèixīn",
+    "pos_hsk": "名",
+    "meaning_vi": "nội tâm; tận trong lòng"
+  },
+  {
+    "id": "v_hsk25_1531",
+    "hanzi": "能否",
+    "pinyin": "néngfǒu",
+    "pos_hsk": "",
+    "meaning_vi": "có thể… không; liệu có thể hay không"
+  },
+  {
+    "id": "v_hsk25_1534",
+    "hanzi": "嗯",
+    "pinyin": "ǹg",
+    "pos_hsk": "叹",
+    "meaning_vi": "ừ; ừm; vâng (thán từ biểu thị đồng ý, đã nghe)"
+  },
+  {
+    "id": "v_hsk25_1538",
+    "hanzi": "弄",
+    "pinyin": "nòng",
+    "pos_hsk": "动",
+    "meaning_vi": "làm; xử lý; sửa; nghịch"
+  },
+  {
+    "id": "v_hsk25_1539",
+    "hanzi": "女性",
+    "pinyin": "nǚxìng",
+    "pos_hsk": "名",
+    "meaning_vi": "nữ giới; giới tính nữ"
+  },
+  {
+    "id": "v_hsk25_1541",
+    "hanzi": "偶尔",
+    "pinyin": "ǒu’ěr",
+    "pos_hsk": "副、形",
+    "meaning_vi": "thỉnh thoảng; đôi khi"
+  },
+  {
+    "id": "v_hsk25_1542",
+    "hanzi": "拍",
+    "pinyin": "pāi",
+    "pos_hsk": "动、名",
+    "meaning_vi": "vỗ; đập, nảy (bóng); chụp ảnh; quay phim"
+  },
+  {
+    "id": "v_hsk25_1543",
+    "hanzi": "排",
+    "pinyin": "pái",
+    "pos_hsk": "动、名、量",
+    "meaning_vi": "xếp, sắp thành hàng; hàng, dãy; thải ra"
+  },
+  {
+    "id": "v_hsk25_1544",
+    "hanzi": "牌",
+    "pinyin": "pái",
+    "pos_hsk": "名",
+    "meaning_vi": "nhãn hiệu; biển; thẻ; bài"
+  },
+  {
+    "id": "v_hsk25_1545",
+    "hanzi": "排队",
+    "pinyin": "páiduì",
+    "pos_hsk": "动",
+    "meaning_vi": "xếp hàng"
+  },
+  {
+    "id": "v_hsk25_1548",
+    "hanzi": "判断",
+    "pinyin": "pànduàn",
+    "pos_hsk": "动",
+    "meaning_vi": "phán đoán; nhận định; xác định"
+  },
+  {
+    "id": "v_hsk25_1549",
+    "hanzi": "陪",
+    "pinyin": "péi",
+    "pos_hsk": "动",
+    "meaning_vi": "đi cùng; ở bên; bầu bạn"
+  },
+  {
+    "id": "v_hsk25_1551",
+    "hanzi": "皮肤",
+    "pinyin": "pífū",
+    "pos_hsk": "名",
+    "meaning_vi": "da"
+  },
+  {
+    "id": "v_hsk25_1556",
+    "hanzi": "乒乓球",
+    "pinyin": "pīngpāngqiú",
+    "pos_hsk": "名",
+    "meaning_vi": "bóng bàn"
+  },
+  {
+    "id": "v_hsk25_1561",
+    "hanzi": "普遍",
+    "pinyin": "pǔbiàn",
+    "pos_hsk": "形",
+    "meaning_vi": "phổ biến; rộng khắp"
+  },
+  {
+    "id": "v_hsk25_1562",
+    "hanzi": "普通",
+    "pinyin": "pǔtōng",
+    "pos_hsk": "形",
+    "meaning_vi": "thông thường; bình thường; phổ thông"
+  },
+  {
+    "id": "v_hsk25_1563",
+    "hanzi": "普通话",
+    "pinyin": "pǔtōnghuà",
+    "pos_hsk": "名",
+    "meaning_vi": "tiếng Quan thoại phổ thông (tiếng Trung phổ thông)"
+  },
+  {
+    "id": "v_hsk25_1564",
+    "hanzi": "期",
+    "pinyin": "qī",
+    "pos_hsk": "量",
+    "meaning_vi": "kỳ; đợt; số (tạp chí, khóa học)"
+  },
+  {
+    "id": "v_hsk25_1565",
+    "hanzi": "期末",
+    "pinyin": "qīmò",
+    "pos_hsk": "名",
+    "meaning_vi": "cuối kỳ"
+  },
+  {
+    "id": "v_hsk25_1566",
+    "hanzi": "期中",
+    "pinyin": "qīzhōng",
+    "pos_hsk": "名",
+    "meaning_vi": "giữa kỳ; giữa học kỳ"
+  },
+  {
+    "id": "v_hsk25_1568",
+    "hanzi": "其中",
+    "pinyin": "qízhōng",
+    "pos_hsk": "名",
+    "meaning_vi": "trong đó; trong số đó"
+  },
+  {
+    "id": "v_hsk25_1569",
+    "hanzi": "起到",
+    "pinyin": "qǐdào",
+    "pos_hsk": "动",
+    "meaning_vi": "có, phát huy (tác dụng); đóng (vai trò)"
+  },
+  {
+    "id": "v_hsk25_1570",
+    "hanzi": "气",
+    "pinyin": "qì",
+    "pos_hsk": "名、动",
+    "meaning_vi": "khí; hơi; không khí; sự giận dữ"
+  },
+  {
+    "id": "v_hsk25_1571",
+    "hanzi": "气候",
+    "pinyin": "qìhòu",
+    "pos_hsk": "名",
+    "meaning_vi": "khí hậu"
+  },
+  {
+    "id": "v_hsk25_1574",
+    "hanzi": "千克",
+    "pinyin": "qiānkè",
+    "pos_hsk": "量",
+    "meaning_vi": "kilôgam; cân (đơn vị 1 kg)"
+  },
+  {
+    "id": "v_hsk25_1575",
+    "hanzi": "千万",
+    "pinyin": "qiānwàn",
+    "pos_hsk": "副",
+    "meaning_vi": "nhất định phải; tuyệt đối (thường dùng lời dặn)"
+  },
+  {
+    "id": "v_hsk25_1578",
+    "hanzi": "前后",
+    "pinyin": "qiánhòu",
+    "pos_hsk": "名",
+    "meaning_vi": "trước và sau; khoảng (một thời điểm)"
+  },
+  {
+    "id": "v_hsk25_1580",
+    "hanzi": "敲",
+    "pinyin": "qiāo",
+    "pos_hsk": "动",
+    "meaning_vi": "gõ; đập nhẹ; đánh"
+  },
+  {
+    "id": "v_hsk25_1582",
+    "hanzi": "巧",
+    "pinyin": "qiǎo",
+    "pos_hsk": "形",
+    "meaning_vi": "trùng hợp; khéo léo; tình cờ đúng lúc"
+  },
+  {
+    "id": "v_hsk25_1586",
+    "hanzi": "轻",
+    "pinyin": "qīng",
+    "pos_hsk": "形",
+    "meaning_vi": "nhẹ; nhẹ nhàng; không nặng; trẻ (tuổi)"
+  },
+  {
+    "id": "v_hsk25_1592",
+    "hanzi": "球迷",
+    "pinyin": "qiúmí",
+    "pos_hsk": "名",
+    "meaning_vi": "người hâm mộ các môn thể thao dùng bóng"
+  },
+  {
+    "id": "v_hsk25_1593",
+    "hanzi": "区",
+    "pinyin": "qū",
+    "pos_hsk": "名",
+    "meaning_vi": "khu; vùng; quận"
+  },
+  {
+    "id": "v_hsk25_1594",
+    "hanzi": "区别",
+    "pinyin": "qūbié",
+    "pos_hsk": "动、名",
+    "meaning_vi": "khác biệt; sự phân biệt; phân biệt"
+  },
+  {
+    "id": "v_hsk25_1598",
+    "hanzi": "全",
+    "pinyin": "quán",
+    "pos_hsk": "形、副",
+    "meaning_vi": "toàn bộ; cả; đầy đủ; hoàn toàn"
+  },
+  {
+    "id": "v_hsk25_1599",
+    "hanzi": "全部",
+    "pinyin": "quánbù",
+    "pos_hsk": "名",
+    "meaning_vi": "toàn bộ; tất cả"
+  },
+  {
+    "id": "v_hsk25_1600",
+    "hanzi": "全都",
+    "pinyin": "quándōu",
+    "pos_hsk": "副",
+    "meaning_vi": "tất cả đều; hoàn toàn đều"
+  },
+  {
+    "id": "v_hsk25_1603",
+    "hanzi": "缺",
+    "pinyin": "quē",
+    "pos_hsk": "动",
+    "meaning_vi": "thiếu; còn thiếu"
+  },
+  {
+    "id": "v_hsk25_1604",
+    "hanzi": "缺点",
+    "pinyin": "quēdiǎn",
+    "pos_hsk": "名",
+    "meaning_vi": "khuyết điểm; nhược điểm"
+  },
+  {
+    "id": "v_hsk25_1605",
+    "hanzi": "缺少",
+    "pinyin": "quēshǎo",
+    "pos_hsk": "动",
+    "meaning_vi": "thiếu; thiếu hụt"
+  },
+  {
+    "id": "v_hsk25_1607",
+    "hanzi": "确实",
+    "pinyin": "quèshí",
+    "pos_hsk": "副",
+    "meaning_vi": "quả thật; thật sự; xác thực"
+  },
+  {
+    "id": "v_hsk25_1609",
+    "hanzi": "热闹",
+    "pinyin": "rènao",
+    "pos_hsk": "形、动、名",
+    "meaning_vi": "náo nhiệt; đông vui; làm cho sôi động"
+  },
+  {
+    "id": "v_hsk25_1610",
+    "hanzi": "人生",
+    "pinyin": "rénshēng",
+    "pos_hsk": "名",
+    "meaning_vi": "cuộc đời; đời người"
+  },
+  {
+    "id": "v_hsk25_1611",
+    "hanzi": "人数",
+    "pinyin": "rénshù",
+    "pos_hsk": "名",
+    "meaning_vi": "số người; số lượng người"
+  },
+  {
+    "id": "v_hsk25_1613",
+    "hanzi": "任何",
+    "pinyin": "rènhé",
+    "pos_hsk": "代",
+    "meaning_vi": "bất kỳ; bất cứ"
+  },
+  {
+    "id": "v_hsk25_1615",
+    "hanzi": "扔",
+    "pinyin": "rēng",
+    "pos_hsk": "动",
+    "meaning_vi": "ném; vứt; bỏ đi"
+  },
+  {
+    "id": "v_hsk25_1616",
+    "hanzi": "仍",
+    "pinyin": "réng",
+    "pos_hsk": "副",
+    "meaning_vi": "vẫn; vẫn còn"
+  },
+  {
+    "id": "v_hsk25_1618",
+    "hanzi": "日常",
+    "pinyin": "rìcháng",
+    "pos_hsk": "形",
+    "meaning_vi": "hằng ngày; thường nhật"
+  },
+  {
+    "id": "v_hsk25_1619",
+    "hanzi": "日记",
+    "pinyin": "rìjì",
+    "pos_hsk": "名",
+    "meaning_vi": "nhật ký"
+  },
+  {
+    "id": "v_hsk25_1622",
+    "hanzi": "入",
+    "pinyin": "rù",
+    "pos_hsk": "动",
+    "meaning_vi": "vào; gia nhập; được nhận vào"
+  },
+  {
+    "id": "v_hsk25_1623",
+    "hanzi": "入口",
+    "pinyin": "rùkǒu",
+    "pos_hsk": "名",
+    "meaning_vi": "lối vào; cửa ra vào phía vào"
+  },
+  {
+    "id": "v_hsk25_1624",
+    "hanzi": "入学",
+    "pinyin": "rùxué",
+    "pos_hsk": "动",
+    "meaning_vi": "nhập học; vào học"
+  },
+  {
+    "id": "v_hsk25_1628",
+    "hanzi": "森林",
+    "pinyin": "sēnlín",
+    "pos_hsk": "名",
+    "meaning_vi": "rừng; rừng cây"
+  },
+  {
+    "id": "v_hsk25_1632",
+    "hanzi": "上门",
+    "pinyin": "shàngmén",
+    "pos_hsk": "动",
+    "meaning_vi": "đến tận nhà; đến tận nơi"
+  },
+  {
+    "id": "v_hsk25_1633",
+    "hanzi": "稍",
+    "pinyin": "shāo",
+    "pos_hsk": "副",
+    "meaning_vi": "hơi; một chút"
+  },
+  {
+    "id": "v_hsk25_1634",
+    "hanzi": "稍微",
+    "pinyin": "shāowēi",
+    "pos_hsk": "副",
+    "meaning_vi": "hơi; một chút"
+  },
+  {
+    "id": "v_hsk25_1635",
+    "hanzi": "少见",
+    "pinyin": "shǎojiàn",
+    "pos_hsk": "形",
+    "meaning_vi": "hiếm thấy; ít gặp"
+  },
+  {
+    "id": "v_hsk25_1637",
+    "hanzi": "少数",
+    "pinyin": "shǎoshù",
+    "pos_hsk": "名",
+    "meaning_vi": "số ít; thiểu số"
+  },
+  {
+    "id": "v_hsk25_1638",
+    "hanzi": "少年",
+    "pinyin": "shàonián",
+    "pos_hsk": "名",
+    "meaning_vi": "thiếu niên; tuổi thiếu niên"
+  },
+  {
+    "id": "v_hsk25_1641",
+    "hanzi": "身",
+    "pinyin": "shēn",
+    "pos_hsk": "名、量",
+    "meaning_vi": "thân thể; bản thân; lượng từ cho bộ quần áo"
+  },
+  {
+    "id": "v_hsk25_1642",
+    "hanzi": "深",
+    "pinyin": "shēn",
+    "pos_hsk": "形、（副）",
+    "meaning_vi": "sâu; sâu sắc; đậm (màu); muộn (đêm)"
+  },
+  {
+    "id": "v_hsk25_1645",
+    "hanzi": "甚至",
+    "pinyin": "shènzhì",
+    "pos_hsk": "连",
+    "meaning_vi": "thậm chí; đến mức"
+  },
+  {
+    "id": "v_hsk25_1646",
+    "hanzi": "生",
+    "pinyin": "shēng",
+    "pos_hsk": "动",
+    "meaning_vi": "sinh; sinh ra; sinh con; mọc, phát sinh; nhóm (lửa)"
+  },
+  {
+    "id": "v_hsk25_1647",
+    "hanzi": "生",
+    "pinyin": "shēng",
+    "pos_hsk": "形、（副）",
+    "meaning_vi": "sống, chưa chín; lạ; chưa quen; cứng nhắc"
+  },
+  {
+    "id": "v_hsk25_1648",
+    "hanzi": "生命",
+    "pinyin": "shēngmìng",
+    "pos_hsk": "名",
+    "meaning_vi": "sinh mạng; sự sống; cuộc sống"
+  },
+  {
+    "id": "v_hsk25_1649",
+    "hanzi": "生意",
+    "pinyin": "shēngyi",
+    "pos_hsk": "名",
+    "meaning_vi": "việc buôn bán; kinh doanh; mối làm ăn"
+  },
+  {
+    "id": "v_hsk25_1650",
+    "hanzi": "省",
+    "pinyin": "shěng",
+    "pos_hsk": "名",
+    "meaning_vi": "tỉnh (đơn vị hành chính); tỉnh thành"
+  },
+  {
+    "id": "v_hsk25_1651",
+    "hanzi": "剩",
+    "pinyin": "shèng",
+    "pos_hsk": "动",
+    "meaning_vi": "còn lại; dư; thừa"
+  },
+  {
+    "id": "v_hsk25_1655",
+    "hanzi": "师生",
+    "pinyin": "shīshēng",
+    "pos_hsk": "名",
+    "meaning_vi": "giáo viên và học sinh"
+  },
+  {
+    "id": "v_hsk25_1659",
+    "hanzi": "时间表",
+    "pinyin": "shíjiānbiǎo",
+    "pos_hsk": "名",
+    "meaning_vi": "thời gian biểu; lịch trình"
+  },
+  {
+    "id": "v_hsk25_1660",
+    "hanzi": "实际上",
+    "pinyin": "shíjìshàng",
+    "pos_hsk": "副",
+    "meaning_vi": "thực ra; trên thực tế"
+  },
+  {
+    "id": "v_hsk25_1662",
+    "hanzi": "食堂",
+    "pinyin": "shítáng",
+    "pos_hsk": "名",
+    "meaning_vi": "nhà ăn; căng tin"
+  },
+  {
+    "id": "v_hsk25_1663",
+    "hanzi": "食物",
+    "pinyin": "shíwù",
+    "pos_hsk": "名",
+    "meaning_vi": "thức ăn; đồ ăn"
+  },
+  {
+    "id": "v_hsk25_1664",
+    "hanzi": "实在",
+    "pinyin": "shízài",
+    "pos_hsk": "形、副",
+    "meaning_vi": "thật sự; quả thật; thành thật"
+  },
+  {
+    "id": "v_hsk25_1667",
+    "hanzi": "使馆",
+    "pinyin": "shǐguǎn",
+    "pos_hsk": "名",
+    "meaning_vi": "đại sứ quán; cơ quan đại diện ngoại giao"
+  },
+  {
+    "id": "v_hsk25_1672",
+    "hanzi": "世纪",
+    "pinyin": "shìjì",
+    "pos_hsk": "名",
+    "meaning_vi": "thế kỷ"
+  },
+  {
+    "id": "v_hsk25_1675",
+    "hanzi": "试题",
+    "pinyin": "shìtí",
+    "pos_hsk": "名",
+    "meaning_vi": "câu hỏi thi; đề bài thi"
+  },
+  {
+    "id": "v_hsk25_1677",
+    "hanzi": "收费",
+    "pinyin": "shōufèi",
+    "pos_hsk": "动",
+    "meaning_vi": "thu phí; tính phí"
+  },
+  {
+    "id": "v_hsk25_1680",
+    "hanzi": "收听",
+    "pinyin": "shōutīng",
+    "pos_hsk": "动",
+    "meaning_vi": "nghe (đài, chương trình phát thanh)"
+  },
+  {
+    "id": "v_hsk25_1684",
+    "hanzi": "受不了",
+    "pinyin": "shòubuliǎo",
+    "pos_hsk": "动",
+    "meaning_vi": "không chịu nổi; không thể chịu đựng"
+  },
+  {
+    "id": "v_hsk25_1685",
+    "hanzi": "售票员",
+    "pinyin": "shòupiàoyuán",
+    "pos_hsk": "名",
+    "meaning_vi": "nhân viên bán vé"
+  },
+  {
+    "id": "v_hsk25_1690",
+    "hanzi": "暑假",
+    "pinyin": "shǔjià",
+    "pos_hsk": "名",
+    "meaning_vi": "kỳ nghỉ hè"
+  },
+  {
+    "id": "v_hsk25_1691",
+    "hanzi": "数",
+    "pinyin": "shù",
+    "pos_hsk": "名、数",
+    "meaning_vi": "số; số lượng; một vài (shù)"
+  },
+  {
+    "id": "v_hsk25_1694",
+    "hanzi": "数字",
+    "pinyin": "shùzì",
+    "pos_hsk": "名",
+    "meaning_vi": "chữ số; con số; số liệu"
+  },
+  {
+    "id": "v_hsk25_1695",
+    "hanzi": "帅",
+    "pinyin": "shuài",
+    "pos_hsk": "形",
+    "meaning_vi": "đẹp trai; bảnh bao; phong độ"
+  },
+  {
+    "id": "v_hsk25_1698",
+    "hanzi": "顺序",
+    "pinyin": "shùnxù",
+    "pos_hsk": "名",
+    "meaning_vi": "thứ tự; trình tự"
+  },
+  {
+    "id": "v_hsk25_1699",
+    "hanzi": "说法",
+    "pinyin": "shuōfǎ",
+    "pos_hsk": "名",
+    "meaning_vi": "cách nói; quan điểm; cách giải thích"
+  },
+  {
+    "id": "v_hsk25_1703",
+    "hanzi": "死",
+    "pinyin": "sǐ",
+    "pos_hsk": "动、形、（副）",
+    "meaning_vi": "chết; cứng đờ; cực kỳ (bổ ngữ mức độ)"
+  },
+  {
+    "id": "v_hsk25_1708",
+    "hanzi": "算",
+    "pinyin": "suàn",
+    "pos_hsk": "动、副",
+    "meaning_vi": "tính; được tính là; coi như"
+  },
+  {
+    "id": "v_hsk25_1709",
+    "hanzi": "随便",
+    "pinyin": "suíbiàn",
+    "pos_hsk": "动、形、连",
+    "meaning_vi": "tùy ý; tự nhiên; tùy tiện; bất cứ"
+  },
+  {
+    "id": "v_hsk25_1713",
+    "hanzi": "所有",
+    "pinyin": "suǒyǒu",
+    "pos_hsk": "形、（动、名）",
+    "meaning_vi": "tất cả; toàn bộ; sở hữu, có"
+  },
+  {
+    "id": "v_hsk25_1716",
+    "hanzi": "抬头",
+    "pinyin": "táitóu",
+    "pos_hsk": "动",
+    "meaning_vi": "ngẩng đầu; ngước lên"
+  },
+  {
+    "id": "v_hsk25_1719",
+    "hanzi": "谈",
+    "pinyin": "tán",
+    "pos_hsk": "动",
+    "meaning_vi": "nói chuyện; bàn bạc; thảo luận"
+  },
+  {
+    "id": "v_hsk25_1721",
+    "hanzi": "躺",
+    "pinyin": "tǎng",
+    "pos_hsk": "动",
+    "meaning_vi": "nằm; nằm xuống"
+  },
+  {
+    "id": "v_hsk25_1724",
+    "hanzi": "讨厌",
+    "pinyin": "tǎoyàn",
+    "pos_hsk": "形、动",
+    "meaning_vi": "ghét; không ưa; đáng ghét, phiền phức"
+  },
+  {
+    "id": "v_hsk25_1725",
+    "hanzi": "特点",
+    "pinyin": "tèdiǎn",
+    "pos_hsk": "名",
+    "meaning_vi": "đặc điểm; nét nổi bật"
+  },
+  {
+    "id": "v_hsk25_1726",
+    "hanzi": "提",
+    "pinyin": "tí",
+    "pos_hsk": "动",
+    "meaning_vi": "xách; nâng lên; nêu, nhắc tới"
+  },
+  {
+    "id": "v_hsk25_1728",
+    "hanzi": "提到",
+    "pinyin": "tídào",
+    "pos_hsk": "动",
+    "meaning_vi": "nhắc đến; đề cập đến"
+  },
+  {
+    "id": "v_hsk25_1738",
+    "hanzi": "听众",
+    "pinyin": "tīngzhòng",
+    "pos_hsk": "名",
+    "meaning_vi": "thính giả; người nghe"
+  },
+  {
+    "id": "v_hsk25_1739",
+    "hanzi": "停",
+    "pinyin": "tíng",
+    "pos_hsk": "动",
+    "meaning_vi": "dừng; ngừng; đỗ xe"
+  },
+  {
+    "id": "v_hsk25_1742",
+    "hanzi": "停止",
+    "pinyin": "tíngzhǐ",
+    "pos_hsk": "动",
+    "meaning_vi": "dừng lại; ngừng"
+  },
+  {
+    "id": "v_hsk25_1743",
+    "hanzi": "通",
+    "pinyin": "tōng",
+    "pos_hsk": "动、形、（量）",
+    "meaning_vi": "thông; thông qua được; nối đến"
+  },
+  {
+    "id": "v_hsk25_1747",
+    "hanzi": "同时",
+    "pinyin": "tóngshí",
+    "pos_hsk": "名、连",
+    "meaning_vi": "đồng thời; cùng lúc"
+  },
+  {
+    "id": "v_hsk25_1748",
+    "hanzi": "同样",
+    "pinyin": "tóngyàng",
+    "pos_hsk": "形",
+    "meaning_vi": "giống nhau; tương tự; như nhau"
+  },
+  {
+    "id": "v_hsk25_1749",
+    "hanzi": "桶",
+    "pinyin": "tǒng",
+    "pos_hsk": "名",
+    "meaning_vi": "thùng; xô"
+  },
+  {
+    "id": "v_hsk25_1752",
+    "hanzi": "图",
+    "pinyin": "tú",
+    "pos_hsk": "名、（动）",
+    "meaning_vi": "hình; sơ đồ; bản đồ; mưu tính"
+  },
+  {
+    "id": "v_hsk25_1753",
+    "hanzi": "图片",
+    "pinyin": "túpiàn",
+    "pos_hsk": "名",
+    "meaning_vi": "hình ảnh; ảnh"
+  },
+  {
+    "id": "v_hsk25_1754",
+    "hanzi": "土",
+    "pinyin": "tǔ",
+    "pos_hsk": "名、（形）",
+    "meaning_vi": "đất; đất trồng; thổ; quê mùa, thô mộc"
+  },
+  {
+    "id": "v_hsk25_1756",
+    "hanzi": "推迟",
+    "pinyin": "tuīchí",
+    "pos_hsk": "动",
+    "meaning_vi": "trì hoãn; hoãn đến lúc sau"
+  },
+  {
+    "id": "v_hsk25_1757",
+    "hanzi": "推出",
+    "pinyin": "tuīchū",
+    "pos_hsk": "动",
+    "meaning_vi": "đưa ra; ra mắt; giới thiệu (sản phẩm)"
+  },
+  {
+    "id": "v_hsk25_1758",
+    "hanzi": "脱",
+    "pinyin": "tuō",
+    "pos_hsk": "动",
+    "meaning_vi": "cởi; tháo ra; thoát khỏi"
+  },
+  {
+    "id": "v_hsk25_1762",
+    "hanzi": "完全",
+    "pinyin": "wánquán",
+    "pos_hsk": "形、副",
+    "meaning_vi": "hoàn toàn; toàn bộ; đầy đủ"
+  },
+  {
+    "id": "v_hsk25_1763",
+    "hanzi": "晚安",
+    "pinyin": "wǎn’ān",
+    "pos_hsk": "动",
+    "meaning_vi": "chúc ngủ ngon"
+  },
+  {
+    "id": "v_hsk25_1765",
+    "hanzi": "网购",
+    "pinyin": "wǎnggòu",
+    "pos_hsk": "动",
+    "meaning_vi": "mua hàng qua mạng; mua sắm trực tuyến"
+  },
+  {
+    "id": "v_hsk25_1768",
+    "hanzi": "网友",
+    "pinyin": "wǎngyǒu",
+    "pos_hsk": "名",
+    "meaning_vi": "bạn quen qua mạng; bạn trên mạng"
+  },
+  {
+    "id": "v_hsk25_1769",
+    "hanzi": "网址",
+    "pinyin": "wǎngzhǐ",
+    "pos_hsk": "名",
+    "meaning_vi": "địa chỉ trang web"
+  },
+  {
+    "id": "v_hsk25_1771",
+    "hanzi": "为",
+    "pinyin": "wéi",
+    "pos_hsk": "动",
+    "meaning_vi": "là; làm; đảm nhiệm; trở thành; coi là"
+  },
+  {
+    "id": "v_hsk25_1772",
+    "hanzi": "味",
+    "pinyin": "wèi",
+    "pos_hsk": "名",
+    "meaning_vi": "vị; mùi; hương vị"
+  },
+  {
+    "id": "v_hsk25_1774",
+    "hanzi": "卫生",
+    "pinyin": "wèishēng",
+    "pos_hsk": "形、名",
+    "meaning_vi": "vệ sinh; sạch sẽ; giữ vệ sinh"
+  },
+  {
+    "id": "v_hsk25_1775",
+    "hanzi": "温度",
+    "pinyin": "wēndù",
+    "pos_hsk": "名",
+    "meaning_vi": "nhiệt độ"
+  },
+  {
+    "id": "v_hsk25_1776",
+    "hanzi": "闻",
+    "pinyin": "wén",
+    "pos_hsk": "动",
+    "meaning_vi": "ngửi; đánh hơi; nghe nói, nghe tin"
+  },
+  {
+    "id": "v_hsk25_1780",
+    "hanzi": "污染",
+    "pinyin": "wūrǎn",
+    "pos_hsk": "动",
+    "meaning_vi": "làm ô nhiễm; ô nhiễm"
+  },
+  {
+    "id": "v_hsk25_1781",
+    "hanzi": "无",
+    "pinyin": "wú",
+    "pos_hsk": "动",
+    "meaning_vi": "không; không có; vô"
+  },
+  {
+    "id": "v_hsk25_1783",
+    "hanzi": "无聊",
+    "pinyin": "wúliáo",
+    "pos_hsk": "形",
+    "meaning_vi": "buồn chán; nhàm chán"
+  },
+  {
+    "id": "v_hsk25_1785",
+    "hanzi": "午餐",
+    "pinyin": "wǔcān",
+    "pos_hsk": "名",
+    "meaning_vi": "bữa trưa"
+  },
+  {
+    "id": "v_hsk25_1787",
+    "hanzi": "吸",
+    "pinyin": "xī",
+    "pos_hsk": "动",
+    "meaning_vi": "hút; hít; hấp thụ"
+  },
+  {
+    "id": "v_hsk25_1788",
+    "hanzi": "西部",
+    "pinyin": "xībù",
+    "pos_hsk": "名",
+    "meaning_vi": "phần phía tây; miền tây"
+  },
+  {
+    "id": "v_hsk25_1791",
+    "hanzi": "细",
+    "pinyin": "xì",
+    "pos_hsk": "形",
+    "meaning_vi": "mảnh; nhỏ; mịn; kỹ, chi tiết"
+  },
+  {
+    "id": "v_hsk25_1792",
+    "hanzi": "细心",
+    "pinyin": "xìxīn",
+    "pos_hsk": "形",
+    "meaning_vi": "cẩn thận; chu đáo, tỉ mỉ"
+  },
+  {
+    "id": "v_hsk25_1798",
+    "hanzi": "羡慕",
+    "pinyin": "xiànmù",
+    "pos_hsk": "动",
+    "meaning_vi": "ngưỡng mộ; ao ước được như người khác"
+  },
+  {
+    "id": "v_hsk25_1799",
+    "hanzi": "线上",
+    "pinyin": "xiànshàng",
+    "pos_hsk": "名",
+    "meaning_vi": "trực tuyến; qua mạng"
+  },
+  {
+    "id": "v_hsk25_1800",
+    "hanzi": "线下",
+    "pinyin": "xiànxià",
+    "pos_hsk": "名",
+    "meaning_vi": "trực tiếp; tại chỗ, không qua mạng"
+  },
+  {
+    "id": "v_hsk25_1801",
+    "hanzi": "现有",
+    "pinyin": "xiànyǒu",
+    "pos_hsk": "动、形",
+    "meaning_vi": "hiện có; có sẵn hiện nay"
+  },
+  {
+    "id": "v_hsk25_1804",
+    "hanzi": "相反",
+    "pinyin": "xiāngfǎn",
+    "pos_hsk": "形、连",
+    "meaning_vi": "trái ngược; ngược lại"
+  },
+  {
+    "id": "v_hsk25_1806",
+    "hanzi": "相同",
+    "pinyin": "xiāngtóng",
+    "pos_hsk": "形",
+    "meaning_vi": "giống nhau; như nhau"
+  },
+  {
+    "id": "v_hsk25_1807",
+    "hanzi": "详细",
+    "pinyin": "xiángxì",
+    "pos_hsk": "形",
+    "meaning_vi": "chi tiết; rõ ràng, tỉ mỉ"
+  },
+  {
+    "id": "v_hsk25_1808",
+    "hanzi": "响",
+    "pinyin": "xiǎng",
+    "pos_hsk": "动、形",
+    "meaning_vi": "vang; kêu; reo; tiếng lớn"
+  },
+  {
+    "id": "v_hsk25_1809",
+    "hanzi": "想法",
+    "pinyin": "xiǎngfǎ",
+    "pos_hsk": "名",
+    "meaning_vi": "ý tưởng; suy nghĩ; cách nghĩ"
+  },
+  {
+    "id": "v_hsk25_1810",
+    "hanzi": "项",
+    "pinyin": "xiàng",
+    "pos_hsk": "量",
+    "meaning_vi": "lượng từ cho mục, hạng mục, nhiệm vụ, khoản việc"
+  },
+  {
+    "id": "v_hsk25_1812",
+    "hanzi": "小吃",
+    "pinyin": "xiǎochī",
+    "pos_hsk": "名",
+    "meaning_vi": "đồ ăn vặt; món ăn nhẹ hoặc món đặc sản bình dân"
+  },
+  {
+    "id": "v_hsk25_1813",
+    "hanzi": "小伙子",
+    "pinyin": "xiǎohuǒzi",
+    "pos_hsk": "名",
+    "meaning_vi": "chàng trai; anh thanh niên"
+  },
+  {
+    "id": "v_hsk25_1815",
+    "hanzi": "小组",
+    "pinyin": "xiǎozǔ",
+    "pos_hsk": "名",
+    "meaning_vi": "nhóm nhỏ; tổ"
+  },
+  {
+    "id": "v_hsk25_1817",
+    "hanzi": "笑话",
+    "pinyin": "xiàohua",
+    "pos_hsk": "名、动",
+    "meaning_vi": "truyện cười; lời đùa; chê cười"
+  },
+  {
+    "id": "v_hsk25_1818",
+    "hanzi": "血",
+    "pinyin": "xiě",
+    "pos_hsk": "名",
+    "meaning_vi": "máu; huyết"
+  },
+  {
+    "id": "v_hsk25_1819",
+    "hanzi": "心",
+    "pinyin": "xīn",
+    "pos_hsk": "名",
+    "meaning_vi": "tim; lòng; tâm trí; ý định"
+  },
+  {
+    "id": "v_hsk25_1820",
+    "hanzi": "辛苦",
+    "pinyin": "xīnkǔ",
+    "pos_hsk": "形、动",
+    "meaning_vi": "vất vả; nhọc nhằn; làm việc cực khổ"
+  },
+  {
+    "id": "v_hsk25_1821",
+    "hanzi": "心情",
+    "pinyin": "xīnqíng",
+    "pos_hsk": "名",
+    "meaning_vi": "tâm trạng; cảm xúc"
+  },
+  {
+    "id": "v_hsk25_1826",
+    "hanzi": "星星",
+    "pinyin": "xīngxing",
+    "pos_hsk": "名",
+    "meaning_vi": "ngôi sao; các vì sao"
+  },
+  {
+    "id": "v_hsk25_1827",
+    "hanzi": "醒",
+    "pinyin": "xǐng",
+    "pos_hsk": "动",
+    "meaning_vi": "tỉnh dậy; tỉnh lại; tỉnh táo"
+  },
+  {
+    "id": "v_hsk25_1828",
+    "hanzi": "性",
+    "pinyin": "xìng",
+    "pos_hsk": "后缀",
+    "meaning_vi": "tính chất; bản tính; giới tính; hậu tố chỉ tính…"
+  },
+  {
+    "id": "v_hsk25_1829",
+    "hanzi": "性别",
+    "pinyin": "xìngbié",
+    "pos_hsk": "名",
+    "meaning_vi": "giới tính"
+  },
+  {
+    "id": "v_hsk25_1832",
+    "hanzi": "兄弟",
+    "pinyin": "xiōngdì",
+    "pos_hsk": "名",
+    "meaning_vi": "anh em; anh em trai; em trai"
+  },
+  {
+    "id": "v_hsk25_1833",
+    "hanzi": "熊",
+    "pinyin": "xióng",
+    "pos_hsk": "名",
+    "meaning_vi": "gấu (động vật)"
+  },
+  {
+    "id": "v_hsk25_1839",
+    "hanzi": "压",
+    "pinyin": "yā",
+    "pos_hsk": "动",
+    "meaning_vi": "đè; ép; ấn xuống; nén"
+  },
+  {
+    "id": "v_hsk25_1841",
+    "hanzi": "牙膏",
+    "pinyin": "yágāo",
+    "pos_hsk": "名",
+    "meaning_vi": "kem đánh răng"
+  },
+  {
+    "id": "v_hsk25_1842",
+    "hanzi": "亚洲",
+    "pinyin": "Yàzhōu",
+    "pos_hsk": "名",
+    "meaning_vi": "châu Á"
+  },
+  {
+    "id": "v_hsk25_1843",
+    "hanzi": "烟",
+    "pinyin": "yān",
+    "pos_hsk": "名",
+    "meaning_vi": "khói; thuốc lá; điếu thuốc"
+  },
+  {
+    "id": "v_hsk25_1845",
+    "hanzi": "严格",
+    "pinyin": "yángé",
+    "pos_hsk": "形、动",
+    "meaning_vi": "nghiêm khắc; nghiêm ngặt; chặt chẽ"
+  },
+  {
+    "id": "v_hsk25_1853",
+    "hanzi": "眼前",
+    "pinyin": "yǎnqián",
+    "pos_hsk": "名",
+    "meaning_vi": "trước mắt; hiện tại"
+  },
+  {
+    "id": "v_hsk25_1856",
+    "hanzi": "养成",
+    "pinyin": "yǎngchéng",
+    "pos_hsk": "动",
+    "meaning_vi": "hình thành; rèn luyện thành (thói quen)"
+  },
+  {
+    "id": "v_hsk25_1857",
+    "hanzi": "样子",
+    "pinyin": "yàngzi",
+    "pos_hsk": "名",
+    "meaning_vi": "dáng vẻ; vẻ ngoài; kiểu dáng"
+  },
+  {
+    "id": "v_hsk25_1862",
+    "hanzi": "夜",
+    "pinyin": "yè",
+    "pos_hsk": "名、量",
+    "meaning_vi": "đêm; ban đêm"
+  },
+  {
+    "id": "v_hsk25_1863",
+    "hanzi": "夜晚",
+    "pinyin": "yèwǎn",
+    "pos_hsk": "名",
+    "meaning_vi": "ban đêm; đêm tối"
+  },
+  {
+    "id": "v_hsk25_1864",
+    "hanzi": "叶子",
+    "pinyin": "yèzi",
+    "pos_hsk": "名",
+    "meaning_vi": "lá cây"
+  },
+  {
+    "id": "v_hsk25_1865",
+    "hanzi": "一切",
+    "pinyin": "yíqiè",
+    "pos_hsk": "代",
+    "meaning_vi": "tất cả; mọi thứ; mọi việc"
+  },
+  {
+    "id": "v_hsk25_1867",
+    "hanzi": "以内",
+    "pinyin": "yǐnèi",
+    "pos_hsk": "名",
+    "meaning_vi": "trong vòng; trong phạm vi; không quá"
+  },
+  {
+    "id": "v_hsk25_1872",
+    "hanzi": "引起",
+    "pinyin": "yǐnqǐ",
+    "pos_hsk": "动",
+    "meaning_vi": "gây ra; dẫn đến; khơi lên"
+  },
+  {
+    "id": "v_hsk25_1873",
+    "hanzi": "印象",
+    "pinyin": "yìnxiàng",
+    "pos_hsk": "名",
+    "meaning_vi": "ấn tượng"
+  },
+  {
+    "id": "v_hsk25_1874",
+    "hanzi": "赢",
+    "pinyin": "yíng",
+    "pos_hsk": "动",
+    "meaning_vi": "thắng; giành phần thắng"
+  },
+  {
+    "id": "v_hsk25_1879",
+    "hanzi": "用来",
+    "pinyin": "yònglái",
+    "pos_hsk": "动",
+    "meaning_vi": "dùng để"
+  },
+  {
+    "id": "v_hsk25_1880",
+    "hanzi": "用于",
+    "pinyin": "yòngyú",
+    "pos_hsk": "动",
+    "meaning_vi": "dùng cho; được sử dụng vào"
+  },
+  {
+    "id": "v_hsk25_1882",
+    "hanzi": "幽默",
+    "pinyin": "yōumò",
+    "pos_hsk": "形",
+    "meaning_vi": "hài hước; có khiếu hài hước"
+  },
+  {
+    "id": "v_hsk25_1891",
+    "hanzi": "有趣",
+    "pinyin": "yǒuqù",
+    "pos_hsk": "形",
+    "meaning_vi": "thú vị; hấp dẫn; vui"
+  },
+  {
+    "id": "v_hsk25_1892",
+    "hanzi": "有效",
+    "pinyin": "yǒuxiào",
+    "pos_hsk": "动",
+    "meaning_vi": "có hiệu quả; có hiệu lực"
+  },
+  {
+    "id": "v_hsk25_1894",
+    "hanzi": "有着",
+    "pinyin": "yǒuzhe",
+    "pos_hsk": "动",
+    "meaning_vi": "có; sở hữu (thường nhấn mạnh đặc điểm)"
+  },
+  {
+    "id": "v_hsk25_1897",
+    "hanzi": "与",
+    "pinyin": "yǔ",
+    "pos_hsk": "介、连",
+    "meaning_vi": "và; với; cùng với"
+  },
+  {
+    "id": "v_hsk25_1902",
+    "hanzi": "原因",
+    "pinyin": "yuányīn",
+    "pos_hsk": "名",
+    "meaning_vi": "nguyên nhân; lý do"
+  },
+  {
+    "id": "v_hsk25_1903",
+    "hanzi": "远离",
+    "pinyin": "yuǎnlí",
+    "pos_hsk": "动",
+    "meaning_vi": "tránh xa; rời xa"
+  },
+  {
+    "id": "v_hsk25_1904",
+    "hanzi": "院长",
+    "pinyin": "yuànzhǎng",
+    "pos_hsk": "名",
+    "meaning_vi": "viện trưởng; giám đốc bệnh viện; trưởng khoa"
+  },
+  {
+    "id": "v_hsk25_1906",
+    "hanzi": "约",
+    "pinyin": "yuē",
+    "pos_hsk": "动、副",
+    "meaning_vi": "hẹn; thỏa thuận; khoảng, chừng"
+  },
+  {
+    "id": "v_hsk25_1907",
+    "hanzi": "约会",
+    "pinyin": "yuēhuì",
+    "pos_hsk": "动、名",
+    "meaning_vi": "cuộc hẹn; hẹn hò; hẹn gặp"
+  },
+  {
+    "id": "v_hsk25_1908",
+    "hanzi": "月饼",
+    "pinyin": "yuèbing",
+    "pos_hsk": "名",
+    "meaning_vi": "bánh trung thu"
+  },
+  {
+    "id": "v_hsk25_1910",
+    "hanzi": "月份",
+    "pinyin": "yuèfèn",
+    "pos_hsk": "名",
+    "meaning_vi": "tháng (trong năm)"
+  },
+  {
+    "id": "v_hsk25_1911",
+    "hanzi": "云",
+    "pinyin": "yún",
+    "pos_hsk": "名",
+    "meaning_vi": "mây (trên trời)"
+  },
+  {
+    "id": "v_hsk25_1912",
+    "hanzi": "允许",
+    "pinyin": "yǔnxǔ",
+    "pos_hsk": "动",
+    "meaning_vi": "cho phép"
+  },
+  {
+    "id": "v_hsk25_1915",
+    "hanzi": "再说",
+    "pinyin": "zàishuō",
+    "pos_hsk": "动、连",
+    "meaning_vi": "nói sau; bàn sau; hơn nữa"
+  },
+  {
+    "id": "v_hsk25_1918",
+    "hanzi": "早餐",
+    "pinyin": "zǎocān",
+    "pos_hsk": "名",
+    "meaning_vi": "bữa sáng"
+  },
+  {
+    "id": "v_hsk25_1924",
+    "hanzi": "着",
+    "pinyin": "zháo",
+    "pos_hsk": "动",
+    "meaning_vi": "chạm, bắt; bị, nhiễm; bắt lửa; đạt được trạng thái (bổ ngữ)"
+  },
+  {
+    "id": "v_hsk25_1925",
+    "hanzi": "着火",
+    "pinyin": "zháohuǒ",
+    "pos_hsk": "动",
+    "meaning_vi": "bốc cháy; bén lửa"
+  },
+  {
+    "id": "v_hsk25_1926",
+    "hanzi": "者",
+    "pinyin": "zhě",
+    "pos_hsk": "助",
+    "meaning_vi": "hậu tố chỉ người làm việc hoặc có đặc điểm nào đó"
+  },
+  {
+    "id": "v_hsk25_1928",
+    "hanzi": "整",
+    "pinyin": "zhěng",
+    "pos_hsk": "形",
+    "meaning_vi": "toàn bộ; nguyên; trọn vẹn; sắp xếp"
+  },
+  {
+    "id": "v_hsk25_1929",
+    "hanzi": "整个",
+    "pinyin": "zhěnggè",
+    "pos_hsk": "形",
+    "meaning_vi": "toàn bộ; nguyên"
+  },
+  {
+    "id": "v_hsk25_1931",
+    "hanzi": "证",
+    "pinyin": "zhèng",
+    "pos_hsk": "名",
+    "meaning_vi": "giấy chứng nhận; chứng chỉ; giấy tờ, bằng chứng"
+  },
+  {
+    "id": "v_hsk25_1933",
+    "hanzi": "正好",
+    "pinyin": "zhènghǎo",
+    "pos_hsk": "形、副",
+    "meaning_vi": "vừa đúng lúc; vừa hay; vừa vặn"
+  },
+  {
+    "id": "v_hsk25_1936",
+    "hanzi": "正确",
+    "pinyin": "zhèngquè",
+    "pos_hsk": "形",
+    "meaning_vi": "đúng; chính xác"
+  },
+  {
+    "id": "v_hsk25_1938",
+    "hanzi": "之",
+    "pinyin": "zhī",
+    "pos_hsk": "助",
+    "meaning_vi": "trợ từ văn viết tương đương 的; của"
+  },
+  {
+    "id": "v_hsk25_1942",
+    "hanzi": "之间",
+    "pinyin": "zhījiān",
+    "pos_hsk": "名",
+    "meaning_vi": "giữa; ở giữa"
+  },
+  {
+    "id": "v_hsk25_1944",
+    "hanzi": "知识",
+    "pinyin": "zhīshi",
+    "pos_hsk": "名",
+    "meaning_vi": "tri thức; kiến thức"
+  },
+  {
+    "id": "v_hsk25_1945",
+    "hanzi": "之中",
+    "pinyin": "zhīzhōng",
+    "pos_hsk": "名",
+    "meaning_vi": "trong; trong số; ở giữa"
+  },
+  {
+    "id": "v_hsk25_1946",
+    "hanzi": "值",
+    "pinyin": "zhí",
+    "pos_hsk": "动、形",
+    "meaning_vi": "đáng giá; xứng đáng; có giá; trực (phiên)"
+  },
+  {
+    "id": "v_hsk25_1947",
+    "hanzi": "值得",
+    "pinyin": "zhídé",
+    "pos_hsk": "动",
+    "meaning_vi": "đáng; đáng để; xứng đáng"
+  },
+  {
+    "id": "v_hsk25_1949",
+    "hanzi": "植物",
+    "pinyin": "zhíwù",
+    "pos_hsk": "名",
+    "meaning_vi": "thực vật; cây cối"
+  },
+  {
+    "id": "v_hsk25_1951",
+    "hanzi": "指",
+    "pinyin": "zhǐ",
+    "pos_hsk": "动",
+    "meaning_vi": "ngón tay; chỉ; chỉ vào; đề cập đến"
+  },
+  {
+    "id": "v_hsk25_1954",
+    "hanzi": "纸巾",
+    "pinyin": "zhǐjīn",
+    "pos_hsk": "名",
+    "meaning_vi": "khăn giấy; giấy lau"
+  },
+  {
+    "id": "v_hsk25_1956",
+    "hanzi": "至少",
+    "pinyin": "zhìshǎo",
+    "pos_hsk": "副",
+    "meaning_vi": "ít nhất; tối thiểu"
+  },
+  {
+    "id": "v_hsk25_1957",
+    "hanzi": "中餐",
+    "pinyin": "zhōngcān",
+    "pos_hsk": "名",
+    "meaning_vi": "món ăn Trung Quốc; bữa ăn kiểu Trung; bữa trưa"
+  },
+  {
+    "id": "v_hsk25_1961",
+    "hanzi": "重点",
+    "pinyin": "zhòngdiǎn",
+    "pos_hsk": "名、副",
+    "meaning_vi": "trọng tâm; điểm chính; điểm quan trọng"
+  },
+  {
+    "id": "v_hsk25_1963",
+    "hanzi": "周围",
+    "pinyin": "zhōuwéi",
+    "pos_hsk": "名",
+    "meaning_vi": "xung quanh; vùng lân cận"
+  },
+  {
+    "id": "v_hsk25_1965",
+    "hanzi": "祝",
+    "pinyin": "zhù",
+    "pos_hsk": "动",
+    "meaning_vi": "chúc; cầu chúc; gửi lời chúc tốt đẹp"
+  },
+  {
+    "id": "v_hsk25_1968",
+    "hanzi": "专门",
+    "pinyin": "zhuānmén",
+    "pos_hsk": "副、形",
+    "meaning_vi": "chuyên; đặc biệt dành cho; chuyên biệt"
+  },
+  {
+    "id": "v_hsk25_1970",
+    "hanzi": "转",
+    "pinyin": "zhuǎn",
+    "pos_hsk": "动",
+    "meaning_vi": "quay; rẽ; chuyển; chuyển giao"
+  },
+  {
+    "id": "v_hsk25_1971",
+    "hanzi": "转发",
+    "pinyin": "zhuǎnfā",
+    "pos_hsk": "动",
+    "meaning_vi": "chuyển tiếp; chia sẻ lại tin nhắn hoặc thông tin"
+  },
+  {
+    "id": "v_hsk25_1973",
+    "hanzi": "赚",
+    "pinyin": "zhuàn",
+    "pos_hsk": "动",
+    "meaning_vi": "kiếm (tiền); thu lợi"
+  },
+  {
+    "id": "v_hsk25_1975",
+    "hanzi": "准",
+    "pinyin": "zhǔn",
+    "pos_hsk": "形、（副）",
+    "meaning_vi": "chính xác; chuẩn; chắc chắn"
+  },
+  {
+    "id": "v_hsk25_1976",
+    "hanzi": "准确",
+    "pinyin": "zhǔnquè",
+    "pos_hsk": "形",
+    "meaning_vi": "chính xác; chuẩn xác"
+  },
+  {
+    "id": "v_hsk25_1977",
+    "hanzi": "准时",
+    "pinyin": "zhǔnshí",
+    "pos_hsk": "形",
+    "meaning_vi": "đúng giờ; đúng lịch"
+  },
+  {
+    "id": "v_hsk25_1980",
+    "hanzi": "自",
+    "pinyin": "zì",
+    "pos_hsk": "介",
+    "meaning_vi": "từ; kể từ (giới từ)"
+  },
+  {
+    "id": "v_hsk25_1981",
+    "hanzi": "自然",
+    "pinyin": "zìrán",
+    "pos_hsk": "名、形、副",
+    "meaning_vi": "thiên nhiên; tự nhiên; đương nhiên"
+  },
+  {
+    "id": "v_hsk25_1986",
+    "hanzi": "租",
+    "pinyin": "zū",
+    "pos_hsk": "动",
+    "meaning_vi": "thuê; cho thuê"
+  },
+  {
+    "id": "v_hsk25_1987",
+    "hanzi": "组",
+    "pinyin": "zǔ",
+    "pos_hsk": "名、（动、量）",
+    "meaning_vi": "nhóm; tổ; bộ; tổ chức, thành lập (nhóm)"
+  },
+  {
+    "id": "v_hsk25_1988",
+    "hanzi": "最终",
+    "pinyin": "zuìzhōng",
+    "pos_hsk": "名",
+    "meaning_vi": "cuối cùng; sau cùng"
+  },
+  {
+    "id": "v_hsk25_1990",
+    "hanzi": "左右",
+    "pinyin": "zuǒyòu",
+    "pos_hsk": "名、（动）",
+    "meaning_vi": "khoảng; chừng; xấp xỉ; trái phải"
+  },
+  {
+    "id": "v_hsk25_1992",
+    "hanzi": "做法",
+    "pinyin": "zuòfǎ",
+    "pos_hsk": "名",
+    "meaning_vi": "cách làm; phương pháp thực hiện"
+  },
+  {
+    "id": "v_hsk25_1994",
+    "hanzi": "做梦",
+    "pinyin": "zuòmèng",
+    "pos_hsk": "动",
+    "meaning_vi": "nằm mơ; mơ (nghĩa bóng: mơ tưởng)"
+  },
+  {
+    "id": "v_hsk25_1996",
+    "hanzi": "作为",
+    "pinyin": "zuòwéi",
+    "pos_hsk": "动、介",
+    "meaning_vi": "với tư cách; là; coi như"
+  }
+]

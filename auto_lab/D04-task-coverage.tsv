@@ -1,0 +1,31 @@
+task_id	official_title_zh	label_vi	printed_page	lookup_row_ids	primary_lessons	secondary_lessons	adjacent_only_lessons	coverage	native_reviewed
+T01	谈论某个人物	Nói về một người	18	245,246,247,248,249	25			primary_present	false
+T02	交流、处理日常事务	Xử lý việc thường ngày, yêu cầu hỗ trợ	18	250,251,252,253,254	28,32,61,62,63,70	2,5,33	13,38	primary_present	false
+T03	日常言语交往	Giao tiếp xã giao	18	255,256,257,258	24	7,12,15,31,43,53,54,61,63,72		primary_present	false
+T04	谈论情感话题	Trao đổi cảm xúc, tình cảm	19	259,260,261,262,263	29,58	24,55,60		primary_present	false
+T05	介绍饮食情况	Giới thiệu ăn uống	19	264,265,266,267,268	8,16,46	31,44		primary_present	false
+T06	谈论交通出行	Trao đổi giao thông, đi lại	19	269,270,271,272,273	3,13,18,49,50,76	32	4	primary_present	false
+T07	交流购物体验、商业活动内容	Trải nghiệm mua sắm và thương mại	20	274,275,276,277,278	5,27,47,48,73	68	1	primary_present	false
+T08	谈论就医情况、健康生活	Khám bệnh, sống khỏe	20	279,280,281,282,283	2,26,42,43,44,68	21,36		primary_present	false
+T09	交流业余爱好、休闲度假	Sở thích và nghỉ ngơi	20	284,285,286,287,288	11,23,31,65,71	26,56,57,64		primary_present	false
+T10	交流居住情况、社区情况	Nhà ở và cộng đồng	21	289,290,291,292,293	4,33,45,72	9		primary_present	false
+T11	交流家庭生活情况	Cuộc sống gia đình	21	294,295,296,297,298	10,19,59	16,25,46		primary_present	false
+T12	谈论教学、学习情况	Dạy và học	21	299,300,301,302,303	7,14,20,51,53,69,74	40		primary_present	false
+T13	交流校园生活	Sinh hoạt trường học	22	304,305,306,307,308	52,54	14,15		primary_present	false
+T14	谈论教育现象、观念	Quan điểm, hiện tượng giáo dục	22	309,310,311,312,313			14,29,40,51,69	adjacent_only	false
+T15	谈论工作情况与表现	Công việc và biểu hiện	23	314,315,316,317,318	1,12,22,34,35,36,37,38,40,41,66,67,75,77	6,39,50,62		primary_present	false
+T16	介绍职业经历与单位情况	Kinh nghiệm nghề, đơn vị làm việc	23	319,320,321,322,323	6,39	77	29	primary_present	false
+T17	谈论自然情况	Thiên nhiên	23	324,325,326,327,328	21,57,64	11,23,65	36	primary_present	false
+T18	谈论生活中的环保情况	Bảo vệ môi trường trong đời sống	24	329,330,331,332,333	9	64	23,27,67	primary_present	false
+T19	介绍新技术应用及科技成果	Ứng dụng công nghệ mới	24	334,335,336,337,338			22,27,30,69	adjacent_only	false
+T20	介绍中国的主要省市、民族	Tỉnh/thành và dân tộc Trung Quốc	24	339,340,341			3,59,76	adjacent_only	false
+T21	谈论经济现象	Hiện tượng kinh tế	25	342,343,344,345,346	30		10,34,48	primary_present	false
+T22	谈论社会现象	Hiện tượng xã hội	25	347,348,349,350,351		10,48,58,73	5,30,43,68	secondary_only	false
+T23	介绍文艺形式、活动、作品	Văn nghệ, hoạt động và tác phẩm	26	352,353,354,355,356	17,60			primary_present	false
+T24	谈论体育项目及比赛	Thể thao, thi đấu	26	357,358,359,360,361	15,55,56			primary_present	false
+T25	讲述中外友好故事	Câu chuyện hữu nghị Trung-ngoại	26	362,363,364,365			54	adjacent_only	false
+T26	介绍常见俗语、名言	Tục ngữ, danh ngôn thường gặp	27	366,367,368				no_evidence	false
+T27	介绍传统饮食文化	Văn hóa ẩm thực truyền thống	27	369,370,371,372			16,46,47	adjacent_only	false
+T28	介绍风俗传统	Phong tục, truyền thống	27	373,374,375,376		19	17,59	secondary_only	false
+T29	介绍名胜古迹	Danh thắng, di tích	27	377,378,379,380			23,71,76	adjacent_only	false
+T30	介绍历史人物、历史事件	Nhân vật và sự kiện lịch sử	28	381,382,383			71	adjacent_only	false

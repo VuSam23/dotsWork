@@ -1,0 +1,23 @@
+// Bounded evaluator only for eight existing contextual pinyin probes. It does not
+// generalize free-form sentences, infer missing tones, or invent gloss synonyms.
+function contextualPinyinFeedback(d,input){
+ if(!/^v11_probe_(06|07|15|25|26|31|32|33)$/.test(d.id))return null
+ const forms=(d.accepted_zh||[]).map(s=>String(s).normalize('NFKC').toLowerCase().trim().split(/\s*[,，]\s*/u));
+ const marked=String(d.answer_zh).normalize('NFKC').toLowerCase().split(/\s*[,，]\s*/u)[0];
+ const numbered=forms.map(a=>a[0]).find(s=>/^[a-z]+[1-5]$/.test(s));if(!numbered)return null
+ const expectedBase=numbered.slice(0,-1),expectedTone=Number(numbered.at(-1));const raw=String(input||'').normalize('NFKC').toLowerCase().trim();
+ const m=raw.match(/^([\p{Script=Latin}\p{M}]+[0-5]?)(?:[\s,，:：\-–—]+(.+))?$/u);if(!m)return null
+ const word=m[1],gloss=m[2]||'',num=word.match(/[0-5]$/u),chars=word.replace(/[0-5]$/u,'').normalize('NFD');
+ const tones={'\u0304':1,'\u0301':2,'\u030c':3,'\u0300':4};let base='',tone=0,last='';
+ for(const c of chars){if(/^[a-z]$/u.test(c)){base+=c;last=c}else if(tones[c]&&/^[aeiou]$/.test(last)&&!tone){tone=tones[c];last=''}else return null}
+ if(num){if(tone)return null;tone=Number(num[0]);if(tone===0)tone=5}
+ const explain=d.reason_vi||'';
+ if(!tone)return {status:'review',message:'Thiếu thanh điệu. Hãy nhập dấu thanh hoặc số 1–4 theo ngữ cảnh. '+explain}
+ if(base!==expectedBase||tone!==expectedTone)return {status:'incorrect',message:'Âm hoặc thanh điệu chưa đúng trong câu này. '+explain}
+ if(word!==marked&&word!==numbered)return {status:'review',message:'Hãy kiểm tra vị trí dấu thanh, hoặc nhập pinyin kèm số. '+explain}
+ const normalizeGloss=s=>String(s).normalize('NFKC').toLowerCase().replace(/\s+/gu,'').trim();
+ const meanings=forms.filter(a=>a.length>1).map(a=>normalizeGloss(a.slice(1).join(',')));
+ if(meanings.length){if(!gloss)return {status:'review',message:'Âm đọc đúng; còn thiếu nghĩa tiếng Việt trong câu này. '+explain};if(!meanings.includes(normalizeGloss(gloss)))return {status:'review',message:'Âm đọc đúng; hãy đối chiếu nghĩa tiếng Việt theo câu này. '+explain}}
+ else if(gloss)return {status:'review',message:'Đề chỉ yêu cầu pinyin. Hãy nhập riêng âm đọc. '+explain}
+ return {status:'variant',message:'Âm và yêu cầu của đề khớp. '+explain}
+}

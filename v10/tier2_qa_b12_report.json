@@ -1,0 +1,53 @@
+{
+  "method": "Stratified deterministic even-spacing by 10 polyphone, 10 external pair, 10 regular; all flagged additional. AI linguistic QA only.",
+  "batch1": {
+    "sampled": 30,
+    "flagged": 5,
+    "reviewed": 35,
+    "corrected_ids": [
+      "v_hsk25_1001",
+      "v_hsk25_1078",
+      "v_hsk25_1088",
+      "v_hsk25_1131",
+      "v_hsk25_1041",
+      "v_hsk25_1056",
+      "v_hsk25_1086",
+      "v_hsk25_1139",
+      "v_hsk25_1246"
+    ],
+    "corrections_file": "qa_batch1.json",
+    "note": "Patch only; source tier2_1.json untouched."
+  },
+  "batch2": {
+    "sampled": 30,
+    "flagged": 2,
+    "reviewed": 32,
+    "corrected_ids": [
+      "v_hsk25_1348",
+      "v_hsk25_1359",
+      "v_hsk25_1366",
+      "v_hsk25_1428",
+      "v_hsk25_1493"
+    ],
+    "changes": {
+      "v_hsk25_1348": [
+        "collocations"
+      ],
+      "v_hsk25_1359": [
+        "collocations"
+      ],
+      "v_hsk25_1366": [
+        "collocations"
+      ],
+      "v_hsk25_1428": [
+        "collocations"
+      ],
+      "v_hsk25_1493": [
+        "vn_trap",
+        "polyphone_vi"
+      ]
+    },
+    "note": "Updated tier2_2.json; flags 浪漫、帽子 remain."
+  },
+  "native_verified": false
+}

@@ -1,0 +1,219 @@
+{
+  "data_version": "0.8 draft AI original",
+  "packs": 12,
+  "totals": {
+    "lines": 96,
+    "lexical_tokens": 1098,
+    "matched_hsk_1_4_tokens": 1091,
+    "hsk4_tokens": 312
+  },
+  "coverage": 0.9936,
+  "hsk4_exposure": 0.2842,
+  "coverage_method": "Manual lexical segmentation including grammatical words, retaining unknown lexicalized compounds and proper nouns as whole tokens. Punctuation excluded. Repeated occurrences count individually. Exact word ID and form matched; homographs resolved by context. Speaking examples and rewrite prompts excluded from dialogue coverage. Not a guarantee of learner comprehension.",
+  "native_reviewed": false,
+  "audio_native_available": false,
+  "schema_method": "v0.3 baseline projection plus separately asserted v0.8 extensions",
+  "packs_detail": [
+    {
+      "pack_id": "ctx_shipment_008",
+      "topic": "Kho hàng: tiến độ giao hàng",
+      "lines": 8,
+      "lexical_tokens": 88,
+      "matched_hsk_1_4_tokens": 87,
+      "hsk4_tokens": 28,
+      "hsk4_unique_ids": 25,
+      "coverage": 0.9886,
+      "hsk4_exposure": 0.3182,
+      "unknown_tokens": [
+        {
+          "t": "赶不上",
+          "p": "gǎnbushàng"
+        }
+      ],
+      "speaking_model_hanzi_chars": 94,
+      "baseline_schema_valid": true
+    },
+    {
+      "pack_id": "ctx_clinic_008",
+      "topic": "Đi khám: thay đổi lịch khám và chăm sóc sức khỏe",
+      "lines": 8,
+      "lexical_tokens": 90,
+      "matched_hsk_1_4_tokens": 90,
+      "hsk4_tokens": 32,
+      "hsk4_unique_ids": 30,
+      "coverage": 1.0,
+      "hsk4_exposure": 0.3556,
+      "unknown_tokens": [],
+      "speaking_model_hanzi_chars": 92,
+      "baseline_schema_valid": true
+    },
+    {
+      "pack_id": "ctx_train_008",
+      "topic": "Đi tàu: mua vé và nối chuyến",
+      "lines": 8,
+      "lexical_tokens": 86,
+      "matched_hsk_1_4_tokens": 84,
+      "hsk4_tokens": 23,
+      "hsk4_unique_ids": 18,
+      "coverage": 0.9767,
+      "hsk4_exposure": 0.2674,
+      "unknown_tokens": [
+        {
+          "t": "南京",
+          "p": "Nánjīng"
+        },
+        {
+          "t": "上海",
+          "p": "Shànghǎi"
+        }
+      ],
+      "speaking_model_hanzi_chars": 97,
+      "baseline_schema_valid": true
+    },
+    {
+      "pack_id": "ctx_rental_008",
+      "topic": "Thuê nhà: xem phòng và cân nhắc chi phí",
+      "lines": 8,
+      "lexical_tokens": 85,
+      "matched_hsk_1_4_tokens": 83,
+      "hsk4_tokens": 20,
+      "hsk4_unique_ids": 19,
+      "coverage": 0.9765,
+      "hsk4_exposure": 0.2353,
+      "unknown_tokens": [
+        {
+          "t": "一方面",
+          "p": "yìfāngmiàn"
+        },
+        {
+          "t": "另一方面",
+          "p": "lìng yì fāngmiàn"
+        }
+      ],
+      "speaking_model_hanzi_chars": 101,
+      "baseline_schema_valid": true
+    },
+    {
+      "pack_id": "ctx_online_008",
+      "topic": "Mua sắm trực tuyến: kiểm tra đơn và đổi hàng",
+      "lines": 8,
+      "lexical_tokens": 97,
+      "matched_hsk_1_4_tokens": 97,
+      "hsk4_tokens": 28,
+      "hsk4_unique_ids": 23,
+      "coverage": 1.0,
+      "hsk4_exposure": 0.2887,
+      "unknown_tokens": [],
+      "speaking_model_hanzi_chars": 107,
+      "baseline_schema_valid": true
+    },
+    {
+      "pack_id": "ctx_interview_008",
+      "topic": "Phỏng vấn tuyển dụng: nói về năng lực",
+      "lines": 8,
+      "lexical_tokens": 96,
+      "matched_hsk_1_4_tokens": 96,
+      "hsk4_tokens": 26,
+      "hsk4_unique_ids": 23,
+      "coverage": 1.0,
+      "hsk4_exposure": 0.2708,
+      "unknown_tokens": [],
+      "speaking_model_hanzi_chars": 107,
+      "baseline_schema_valid": true
+    },
+    {
+      "pack_id": "ctx_exam_008",
+      "topic": "Ôn thi: sắp xếp kế hoạch học",
+      "lines": 8,
+      "lexical_tokens": 91,
+      "matched_hsk_1_4_tokens": 91,
+      "hsk4_tokens": 25,
+      "hsk4_unique_ids": 23,
+      "coverage": 1.0,
+      "hsk4_exposure": 0.2747,
+      "unknown_tokens": [],
+      "speaking_model_hanzi_chars": 113,
+      "baseline_schema_valid": true
+    },
+    {
+      "pack_id": "ctx_meal_008",
+      "topic": "Ăn ngoài: gọi món và thanh toán",
+      "lines": 8,
+      "lexical_tokens": 109,
+      "matched_hsk_1_4_tokens": 108,
+      "hsk4_tokens": 24,
+      "hsk4_unique_ids": 20,
+      "coverage": 0.9908,
+      "hsk4_exposure": 0.2202,
+      "unknown_tokens": [
+        {
+          "t": "瓶",
+          "p": "píng"
+        }
+      ],
+      "speaking_model_hanzi_chars": 107,
+      "baseline_schema_valid": true
+    },
+    {
+      "pack_id": "ctx_environment_008",
+      "topic": "Khu dân cư: hoạt động bảo vệ môi trường",
+      "lines": 8,
+      "lexical_tokens": 87,
+      "matched_hsk_1_4_tokens": 87,
+      "hsk4_tokens": 23,
+      "hsk4_unique_ids": 20,
+      "coverage": 1.0,
+      "hsk4_exposure": 0.2644,
+      "unknown_tokens": [],
+      "speaking_model_hanzi_chars": 108,
+      "baseline_schema_valid": true
+    },
+    {
+      "pack_id": "ctx_budget_008",
+      "topic": "Gia đình: cân đối thu nhập và chi tiêu",
+      "lines": 8,
+      "lexical_tokens": 91,
+      "matched_hsk_1_4_tokens": 91,
+      "hsk4_tokens": 33,
+      "hsk4_unique_ids": 27,
+      "coverage": 1.0,
+      "hsk4_exposure": 0.3626,
+      "unknown_tokens": [],
+      "speaking_model_hanzi_chars": 112,
+      "baseline_schema_valid": true
+    },
+    {
+      "pack_id": "ctx_weekend_008",
+      "topic": "Cuối tuần: điều chỉnh kế hoạch du lịch vì thời tiết",
+      "lines": 8,
+      "lexical_tokens": 91,
+      "matched_hsk_1_4_tokens": 90,
+      "hsk4_tokens": 23,
+      "hsk4_unique_ids": 21,
+      "coverage": 0.989,
+      "hsk4_exposure": 0.2527,
+      "unknown_tokens": [
+        {
+          "t": "雨伞",
+          "p": "yǔsǎn"
+        }
+      ],
+      "speaking_model_hanzi_chars": 111,
+      "baseline_schema_valid": true
+    },
+    {
+      "pack_id": "ctx_deadline_008",
+      "topic": "Công sở: trao đổi khi công việc chậm tiến độ",
+      "lines": 8,
+      "lexical_tokens": 87,
+      "matched_hsk_1_4_tokens": 87,
+      "hsk4_tokens": 27,
+      "hsk4_unique_ids": 22,
+      "coverage": 1.0,
+      "hsk4_exposure": 0.3103,
+      "unknown_tokens": [],
+      "speaking_model_hanzi_chars": 115,
+      "baseline_schema_valid": true
+    }
+  ]
+}

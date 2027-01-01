@@ -1,0 +1,481 @@
+[
+  {
+    "item_id": "D02-B04-001",
+    "status": "PASS",
+    "changes": {},
+    "reason": "幽默 là lý do thích trò chuyện với Tiểu Lý, âm huan trong 喜欢 đọc nhẹ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-002",
+    "status": "PASS",
+    "changes": {},
+    "reason": "得 đọc děi khi nêu việc phải xếp hàng trước khi gọi trà sữa.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-003",
+    "status": "PASS",
+    "changes": {},
+    "reason": "冷死了 là lối nói phóng đại trong khẩu ngữ. 不 trong 冷不冷 đọc nhẹ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-004",
+    "status": "PASS",
+    "changes": {},
+    "reason": "干 đọc gān chỉ trạng thái áo đã khô sau khi phơi, khác gàn chỉ làm.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-005",
+    "status": "FIXED",
+    "changes": {
+      "usage_note_vi": "两分钟 trong lời xin chờ có thể hiểu là chừng hai phút. Người nói chỉ xin thêm một lát."
+    },
+    "reason": "两 thuộc ID chỉ lượng ước chừng. Bỏ chỉ dẫn quản lý ID khỏi lời giải cho người học.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-006",
+    "status": "FIXED",
+    "changes": {
+      "question_vi": "Bạn đã mua những loại rau củ gì?"
+    },
+    "reason": "等 khép danh sách rau củ, phân biệt với động từ chờ. Dịch rộng hơn để bao gồm khoai tây.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-007",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hỏi thăm nghề nghiệp của em gái bạn"
+    },
+    "reason": "Câu hỏi hỏi về em gái của người nghe. Điều chỉnh tên bối cảnh cho đúng người được nhắc đến.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-008",
+    "status": "PASS",
+    "changes": {},
+    "reason": "种 đọc zhòng khi chỉ hành động trồng ớt, 棵 là lượng từ cho cây.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-009",
+    "status": "PASS",
+    "changes": {},
+    "reason": "活着 nêu trạng thái còn sống của cả đàn cá. 着 đọc nhẹ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-010",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Tìm người giúp đỡ trên đường",
+      "model_vi": "Bạn có thể nhờ cảnh sát. Ngay giao lộ phía trước có cảnh sát đấy."
+    },
+    "reason": "Câu đáp chỉ cảnh sát đang ở giao lộ. Sửa bối cảnh không nhắc đến đồn và làm rõ chủ ngữ lời Việt.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-011",
+    "status": "PASS",
+    "changes": {},
+    "reason": "这才放下心来 thể hiện chỉ yên lòng sau khi mẹ về đến nhà.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-012",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Chuyện sinh hoạt của hai anh em",
+      "usage_note_vi": "兄弟俩 là hai anh em trai. 俩 đọc liǎ, đã có nghĩa là hai người."
+    },
+    "reason": "Đổi tên bối cảnh vì hai anh em cùng nấu ăn, bỏ ghi chú dữ liệu. Giữ dì cho nghĩa hai anh em trai.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-013",
+    "status": "PASS",
+    "changes": {},
+    "reason": "一盘棋 nói về ván cờ, lời đáp nêu cả người thắng 赢 và người thua 输.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-014",
+    "status": "PASS",
+    "changes": {},
+    "reason": "队 dùng để giới thiệu nhóm phụ trách một việc ở công viên, khác đội thi đấu.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-015",
+    "status": "FIXED",
+    "changes": {
+      "model_vi": "Cụm từ đó nghĩa là “tấm vé này”. Cách nói này thường gặp trong văn viết."
+    },
+    "reason": "此票 chuyển từ văn viết sang 这张票. Dùng dấu câu tiếng Việt tự nhiên hơn trong lời giải nghĩa.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-016",
+    "status": "PASS",
+    "changes": {},
+    "reason": "美 khen cảnh hoàng hôn trong ảnh. 真 thể hiện cảm thán.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-017",
+    "status": "PASS",
+    "changes": {},
+    "reason": "甚至 đẩy mức độ cay tới mức không nói nên lời. 不 trong 说不出 đọc nhẹ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-018",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hỏi dự định nghề nghiệp sau này"
+    },
+    "reason": "Bỏ giả định đang đổi nghề. Câu chỉ nêu mong muốn tự mở cửa hàng trong tương lai.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-019",
+    "status": "PASS",
+    "changes": {},
+    "reason": "无 trong 无糖 cho phép luyện cách chuyển nhãn ngắn sang lời nói 没有糖.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-020",
+    "status": "FIXED",
+    "changes": {
+      "question_vi": "Sao họ hỏi người dân quanh đây nhiều câu thế?"
+    },
+    "reason": "附近 là khu vực xung quanh, đổi cách diễn đạt tiếng Việt để tránh hiểu là khoảng thời gian gần đây.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-021",
+    "status": "FIXED",
+    "changes": {
+      "usage_note_vi": "我有个主意 nghĩa là “Tôi có ý này”. Dùng câu này trước khi đề xuất một cách làm."
+    },
+    "reason": "有个主意 là có một ý, chưa tự đánh giá ý đó hay. Phân biệt với 好主意.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-022",
+    "status": "PASS",
+    "changes": {},
+    "reason": "有生命 dùng cho cây. Người nói vận dụng từ vào lý do bảo vệ cây xanh.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-023",
+    "status": "PASS",
+    "changes": {},
+    "reason": "指的是 giải nghĩa ký hiệu bản đồ. Câu trả lời xác định vị trí hiện tại.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-024",
+    "status": "PASS",
+    "changes": {},
+    "reason": "装进盒子里 nêu động tác bỏ vào hộp trước khi mang về nhà.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-025",
+    "status": "FIXED",
+    "changes": {
+      "model_vi": "Tiếng động bên ngoài khiến tôi rất khó ngủ."
+    },
+    "reason": "声音 là âm thanh nói chung. Điều chỉnh lời Việt để giữ ý khó đi vào giấc ngủ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-026",
+    "status": "PASS",
+    "changes": {},
+    "reason": "一生 đọc yìshēng, nhấn mạnh thời gian tận tâm làm việc trong lời tri ân.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-027",
+    "status": "PASS",
+    "changes": {},
+    "reason": "闻到 nhấn mạnh kết quả ngửi thấy hương trà. 一 trước 股 đọc yì.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-028",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Phối hợp với đồng nghiệp khi thuyết trình",
+      "question_zh": "你怎么知道该换下一张图片了？",
+      "question_pinyin": "Nǐ zěnme zhīdào gāi huàn xià yì zhāng túpiàn le?",
+      "question_vi": "Sao bạn biết đến lúc phải chuyển sang hình tiếp theo?",
+      "model_zh": "同事给了我一个信号，我就换了。",
+      "model_pinyin": "Tóngshì gěi le wǒ yí ge xìnhào, wǒ jiù huàn le.",
+      "model_vi": "Đồng nghiệp ra hiệu cho tôi nên tôi chuyển hình.",
+      "usage_note_vi": "给某人一个信号 là ra hiệu cho ai đó. 信号 cũng có thể chỉ tín hiệu điện thoại."
+    },
+    "reason": "Câu gốc đã dùng mất sóng để giải thích chậm xem tin. Dùng tín hiệu trong một cuộc họp để tạo tình huống mới.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-029",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "这个钟显示的时间跟手机上的一样吗？",
+      "question_pinyin": "Zhè ge zhōng xiǎnshì de shíjiān gēn shǒujī shang de yíyàng ma?",
+      "model_vi": "Giống nhau, đồng hồ này chạy rất chuẩn."
+    },
+    "reason": "So sánh hai mốc giờ thay vì đồng hồ với thời gian. 走得很准 dùng cho đồng hồ chạy chính xác.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-030",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Sắp thứ tự xử lý đơn hàng"
+    },
+    "reason": "排在前面 là đưa lên trước theo độ gấp. Dùng đúng đối tượng là đơn hàng, không thêm phiếu công việc.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-031",
+    "status": "PASS",
+    "changes": {},
+    "reason": "选择职业 nêu định hướng công việc sau tốt nghiệp, 跟…有关 giới hạn lĩnh vực máy tính.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-032",
+    "status": "PASS",
+    "changes": {},
+    "reason": "赚 đọc zhuàn khi chỉ kiếm tiền, 一点儿 đọc yì diǎnr.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-033",
+    "status": "PASS",
+    "changes": {},
+    "reason": "目的是 dẫn mục tiêu kiểm tra chất lượng trước khi sản xuất nhiều.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-034",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Sửa đi sửa lại một biểu mẫu"
+    },
+    "reason": "Bỏ nguyên nhân sai số chưa xuất hiện trong câu. 烦 diễn tả sự bực mình khi sửa bảng nhiều lần.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-035",
+    "status": "PASS",
+    "changes": {},
+    "reason": "小伙子 chỉ chàng trai đã giúp lấy tài liệu, âm zi đọc nhẹ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-036",
+    "status": "FIXED",
+    "changes": {
+      "model_zh": "因为上面压着几本书。",
+      "model_pinyin": "Yīnwèi shàngmian yāzhe jǐ běn shū.",
+      "model_vi": "Vì có mấy cuốn sách đè lên trên."
+    },
+    "reason": "压着 nêu trạng thái bị đè. Đổi lượng từ ít gặp 摞 sang 几本 để người học tập trung vào động từ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-037",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "你的维修技术是在哪儿学的？",
+      "question_pinyin": "Nǐ de wéixiū jìshù shì zài nǎr xué de?",
+      "question_vi": "Bạn học kỹ thuật sửa chữa ở đâu?",
+      "model_zh": "我在技术学校学的，三年前就从那儿毕业了。",
+      "model_pinyin": "Wǒ zài jìshù xuéxiào xué de, sān nián qián jiù cóng nàr bìyè le.",
+      "model_vi": "Tôi học ở trường kỹ thuật và đã tốt nghiệp ở đó từ ba năm trước."
+    },
+    "reason": "Câu gốc đã nói tốt nghiệp năm ngoái. Chuyển sang hỏi nơi học nghề để luyện 从…毕业 trong cuộc trò chuyện với đồng nghiệp.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-038",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "七十五件合格，五件不合格，今天检查了多少件？",
+      "question_pinyin": "Qīshíwǔ jiàn hégé, wǔ jiàn bù hégé, jīntiān jiǎnchá le duōshao jiàn?",
+      "question_vi": "Bảy mươi lăm sản phẩm đạt, năm sản phẩm không đạt. Hôm nay kiểm tra tất cả bao nhiêu sản phẩm?"
+    },
+    "reason": "Thêm hai nhóm sản phẩm để người học phải hiểu và tính tổng, không lặp sẵn 共 trong câu hỏi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-039",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Đọc biển nội quy trong xưởng"
+    },
+    "reason": "Bối cảnh hỏi nội quy tại xưởng. Bỏ giả định đang tìm nơi khác để hút thuốc.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-040",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Hỏi đường từ kho đến văn phòng",
+      "usage_note_vi": "距离 là khoảng cách. 只有五百米 nhấn mạnh quãng đường chỉ dài năm trăm mét."
+    },
+    "reason": "Kho và văn phòng chưa chắc là hai chi nhánh. Đặt lại tình huống và nêu đúng vai trò danh từ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-041",
+    "status": "PASS",
+    "changes": {},
+    "reason": "指示牌 chỉ biển dẫn đường, câu đáp giải thích cách tìm đúng phòng thi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-042",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Giới thiệu giảng viên môn ngôn ngữ"
+    },
+    "reason": "Bài hỏi người dạy môn học, không nêu hoạt động hướng dẫn nghiên cứu. Danh từ 教授 đọc jiàoshòu, động từ 教 đọc jiāo.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-043",
+    "status": "PASS",
+    "changes": {},
+    "reason": "吸引我 cho biết sức hút của chủ đề đối với người thuyết trình.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-044",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "小林在中文写作比赛中得了什么？",
+      "question_pinyin": "Xiǎo Lín zài Zhōngwén xiězuò bǐsài zhōng dé le shénme?",
+      "question_vi": "Tiểu Lâm đã nhận được gì trong cuộc thi viết tiếng Trung?",
+      "model_zh": "他得了二等奖，还收到了一本书。",
+      "model_pinyin": "Tā dé le èr děng jiǎng, hái shōudào le yì běn shū.",
+      "model_vi": "Bạn ấy đoạt giải nhì và còn nhận được một cuốn sách.",
+      "usage_note_vi": "二等奖 là giải nhì. 得奖 là đoạt giải, 得 đọc dé."
+    },
+    "reason": "Thay phần thưởng chung chung bằng giải cụ thể. Câu mới buộc phân biệt loại giải với phần quà kèm theo.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-045",
+    "status": "PASS",
+    "changes": {},
+    "reason": "之中 giới hạn phạm vi so sánh trong ba cách học, 第二种 nêu lựa chọn.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-046",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Phát biểu trước khán giả",
+      "model_vi": "Trông thì có vẻ bình tĩnh, chứ thật ra trong lòng tôi hồi hộp lắm.",
+      "usage_note_vi": "表面上 nói về điều người khác nhìn thấy. 内心 nói về cảm xúc thật bên trong."
+    },
+    "reason": "Chỉnh lời dịch cho rõ sự đối lập giữa biểu hiện và cảm giác thực khi lên sân khấu.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-047",
+    "status": "FIXED",
+    "changes": {
+      "model_zh": "这是一篇优秀的作文，内容清楚，例子也很好。",
+      "model_pinyin": "Zhè shì yì piān yōuxiù de zuòwén, nèiróng qīngchu, lìzi yě hěn hǎo.",
+      "model_vi": "Đây là một bài văn xuất sắc. Nội dung rõ ràng, ví dụ cũng rất hay."
+    },
+    "reason": "Dùng 优秀 trước 作文 cho tự nhiên khi đánh giá bài văn, nêu lý do về nội dung và ví dụ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-048",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Phân công đọc bài ngắn để thảo luận"
+    },
+    "reason": "短文 là bài văn ngắn. Sửa tiêu đề tránh tự thu hẹp thành bài báo.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-049",
+    "status": "PASS",
+    "changes": {},
+    "reason": "二零零二 đọc từng chữ số khi chỉ năm. 二十一世纪 xác định đúng thế kỷ, 一 giữ thanh một.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B04-050",
+    "status": "PASS",
+    "changes": {},
+    "reason": "达到 đi cùng tốc độ đọc đích. 一百 đọc yìbǎi, chỉ là mục tiêu tự đặt.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  }
+]

@@ -1,0 +1,585 @@
+{
+  "source_sha256": "21ae812b4448a90c30d48b1d56c6fb845654eb6e99d799c1580b37e76a879d8a",
+  "changes": [
+    {
+      "pack_id": "ctx_airport_010",
+      "path": "title",
+      "before": "Sân bay: thông báo đổi cổng nối chuyến",
+      "after": "Sân bay: thông báo đổi giờ lên máy bay và nối chuyến"
+    },
+    {
+      "pack_id": "ctx_airport_010",
+      "path": "topic",
+      "before": "Sân bay: thông báo đổi cổng nối chuyến",
+      "after": "Sân bay: thông báo đổi giờ lên máy bay và nối chuyến"
+    },
+    {
+      "pack_id": "ctx_coldweather_010",
+      "path": "items[0].tokens",
+      "before": [
+        {
+          "t": "明天",
+          "p": "míngtiān",
+          "v_id": "v_hsk25_0129"
+        },
+        {
+          "t": "北部",
+          "p": "běibù",
+          "v_id": "v_hsk25_1022"
+        },
+        {
+          "t": "的",
+          "p": "de",
+          "v_id": "v_hsk25_0030"
+        },
+        {
+          "t": "气温",
+          "p": "qìwēn",
+          "v_id": "v_hsk25_1573"
+        },
+        {
+          "t": "会",
+          "p": "huì",
+          "v_id": "v_hsk25_0082"
+        },
+        {
+          "t": "下降",
+          "p": "xiàjiàng",
+          "v_id": "v_hsk25_1793"
+        },
+        {
+          "t": "到",
+          "p": "dào",
+          "v_id": "v_hsk25_0029"
+        },
+        {
+          "t": "零下",
+          "p": "língxià",
+          "v_id": "v_hsk25_1476"
+        },
+        {
+          "t": "五",
+          "p": "wǔ",
+          "v_id": "v_hsk25_0223"
+        },
+        {
+          "t": "摄氏度",
+          "p": "shèshìdù",
+          "v_id": "v_hsk25_1640"
+        },
+        {
+          "t": "，",
+          "p": "",
+          "v_id": null
+        },
+        {
+          "t": "气候",
+          "p": "qìhòu",
+          "v_id": "v_hsk25_1571"
+        },
+        {
+          "t": "比",
+          "p": "bǐ",
+          "v_id": "v_hsk25_0309"
+        },
+        {
+          "t": "今天",
+          "p": "jīntiān",
+          "v_id": "v_hsk25_0094"
+        },
+        {
+          "t": "更加",
+          "p": "gèngjiā",
+          "v_id": "v_hsk25_1249"
+        },
+        {
+          "t": "寒冷",
+          "p": "hánlěng",
+          "v_id": "v_hsk25_1286"
+        },
+        {
+          "t": "。",
+          "p": "",
+          "v_id": null
+        }
+      ],
+      "after": [
+        {
+          "t": "明天",
+          "p": "míngtiān",
+          "v_id": "v_hsk25_0129"
+        },
+        {
+          "t": "北部",
+          "p": "běibù",
+          "v_id": "v_hsk25_1022"
+        },
+        {
+          "t": "的",
+          "p": "de",
+          "v_id": "v_hsk25_0030"
+        },
+        {
+          "t": "气温",
+          "p": "qìwēn",
+          "v_id": "v_hsk25_1573"
+        },
+        {
+          "t": "会",
+          "p": "huì",
+          "v_id": "v_hsk25_0082"
+        },
+        {
+          "t": "下降",
+          "p": "xiàjiàng",
+          "v_id": "v_hsk25_1793"
+        },
+        {
+          "t": "到",
+          "p": "dào",
+          "v_id": "v_hsk25_0029"
+        },
+        {
+          "t": "零下",
+          "p": "língxià",
+          "v_id": "v_hsk25_1476"
+        },
+        {
+          "t": "五",
+          "p": "wǔ",
+          "v_id": "v_hsk25_0223"
+        },
+        {
+          "t": "摄氏度",
+          "p": "shèshìdù",
+          "v_id": "v_hsk25_1640"
+        },
+        {
+          "t": "，",
+          "p": "",
+          "v_id": null
+        },
+        {
+          "t": "天气",
+          "p": "tiānqì",
+          "v_id": "v_hsk25_0208"
+        },
+        {
+          "t": "比",
+          "p": "bǐ",
+          "v_id": "v_hsk25_0309"
+        },
+        {
+          "t": "今天",
+          "p": "jīntiān",
+          "v_id": "v_hsk25_0094"
+        },
+        {
+          "t": "更加",
+          "p": "gèngjiā",
+          "v_id": "v_hsk25_1249"
+        },
+        {
+          "t": "寒冷",
+          "p": "hánlěng",
+          "v_id": "v_hsk25_1286"
+        },
+        {
+          "t": "。",
+          "p": "",
+          "v_id": null
+        }
+      ]
+    },
+    {
+      "pack_id": "ctx_coldweather_010",
+      "path": "items[0].zh",
+      "before": "明天北部的气温会下降到零下五摄氏度，气候比今天更加寒冷。",
+      "after": "明天北部的气温会下降到零下五摄氏度，天气比今天更加寒冷。"
+    },
+    {
+      "pack_id": "ctx_coldweather_010",
+      "path": "items[0].vocab_ids",
+      "before": [
+        "v_hsk25_0129",
+        "v_hsk25_1022",
+        "v_hsk25_0030",
+        "v_hsk25_1573",
+        "v_hsk25_0082",
+        "v_hsk25_1793",
+        "v_hsk25_0029",
+        "v_hsk25_1476",
+        "v_hsk25_0223",
+        "v_hsk25_1640",
+        "v_hsk25_1571",
+        "v_hsk25_0309",
+        "v_hsk25_0094",
+        "v_hsk25_1249",
+        "v_hsk25_1286"
+      ],
+      "after": [
+        "v_hsk25_0129",
+        "v_hsk25_1022",
+        "v_hsk25_0030",
+        "v_hsk25_1573",
+        "v_hsk25_0082",
+        "v_hsk25_1793",
+        "v_hsk25_0029",
+        "v_hsk25_1476",
+        "v_hsk25_0223",
+        "v_hsk25_1640",
+        "v_hsk25_0208",
+        "v_hsk25_0309",
+        "v_hsk25_0094",
+        "v_hsk25_1249",
+        "v_hsk25_1286"
+      ]
+    },
+    {
+      "pack_id": "ctx_bank_010",
+      "path": "reading_questions[0].options_zh",
+      "before": [
+        "身份、国籍和工作单位等信息",
+        "最近三个月的消费记录",
+        "本人和家人的住址"
+      ],
+      "after": [
+        "身份证、国籍和工作单位等信息",
+        "最近三个月的消费记录",
+        "本人和家人的住址"
+      ]
+    },
+    {
+      "pack_id": "ctx_bank_010",
+      "path": "reading_questions[0].options_vi",
+      "before": [
+        "Danh tính, quốc tịch, đơn vị công tác",
+        "Lịch sử chi tiêu ba tháng gần đây",
+        "Địa chỉ bản thân và gia đình"
+      ],
+      "after": [
+        "Căn cước, quốc tịch, đơn vị công tác và các thông tin khác",
+        "Lịch sử chi tiêu ba tháng gần đây",
+        "Địa chỉ bản thân và gia đình"
+      ]
+    },
+    {
+      "pack_id": "ctx_bank_010",
+      "path": "reading_questions[0].explanation_vi",
+      "before": "Lá thư nêu các thông tin nhận dạng và công tác.",
+      "after": "Dòng thứ hai yêu cầu cung cấp căn cước (身份证), quốc tịch và thông tin đơn vị công tác; 身份 chỉ danh tính/thân phận, không phải giấy tờ."
+    },
+    {
+      "pack_id": "ctx_bank_010",
+      "path": "items[0].vi",
+      "before": "Chào quý vị, về đơn quý vị gửi hôm qua, chúng tôi đã nhận được.",
+      "after": "Chào quý vị, về đơn quý vị nộp hôm qua, chúng tôi đã nhận được tài liệu quý vị gửi."
+    },
+    {
+      "pack_id": "ctx_bank_010",
+      "path": "speaking.model_zh",
+      "before": "我最近需要办理银行手续，昨天已经发送了部分资料。工作人员回信说，我还需要提供身份、国籍和工作单位等信息。这次申请由他们的工作人员负责，我不用再到其他部门。接下来我想确认怎样办理存钱和取钱的业务，如果对费用有问题，我会直接回信询问。",
+      "after": "我最近需要办理银行手续，昨天已经发送了部分资料。工作人员回信说，我还需要提供身份证、国籍和工作单位等信息。这次申请由他们的工作人员负责，我不用再到其他部门。接下来我想确认怎样办理存钱和取钱的业务，如果对费用有问题，我会直接回信询问。"
+    },
+    {
+      "pack_id": "ctx_bank_010",
+      "path": "speaking.model_vi",
+      "before": "Gần đây tôi cần làm thủ tục ngân hàng, hôm qua đã gửi một phần hồ sơ. Nhân viên hồi âm rằng còn cần thông tin danh tính, quốc tịch và đơn vị công tác. Đơn do nhân viên họ phụ trách nên tôi không phải đi bộ phận khác. Tiếp đó tôi sẽ xác nhận cách gửi, rút tiền và gửi thư hỏi nếu có thắc mắc phí.",
+      "after": "Gần đây tôi cần làm thủ tục ngân hàng, hôm qua đã gửi một phần hồ sơ. Nhân viên hồi âm rằng còn cần căn cước, quốc tịch và đơn vị công tác. Đơn do nhân viên họ phụ trách nên tôi không phải đi bộ phận khác. Tiếp đó tôi sẽ xác nhận cách gửi, rút tiền và gửi thư hỏi nếu có thắc mắc phí."
+    },
+    {
+      "pack_id": "ctx_theater_010",
+      "path": "reading_questions[1].question_zh",
+      "before": "观众参观大厅里的作品需要做什么？",
+      "after": "关于参观大厅里的作品，哪项正确？"
+    },
+    {
+      "pack_id": "ctx_theater_010",
+      "path": "reading_questions[1].question_vi",
+      "before": "Khán giả xem tác phẩm trong sảnh cần làm gì?",
+      "after": "Điều nào đúng về việc xem các tác phẩm trong sảnh?"
+    },
+    {
+      "pack_id": "ctx_sports_010",
+      "path": "speaking.model_zh",
+      "before": "昨天我和同学参加了学校的排球比赛。比赛开始以前，我因为对方很强而感到紧张。尽管我们有些担心，但是队长和教练一直鼓励大家。最后我们取得了好成绩，老师也表扬了大家的表现。这次经历让我知道，同学之间的帮助很重要，我也更加有信心参加下一次比赛。",
+      "after": "昨天学校举行了排球比赛，我和同学一起参赛。比赛开始以前，我因为对方很强而感到紧张。尽管我们有些担心，但是队长和教练一直鼓励大家。最后，大家互相帮助，终于赢得比赛，还受到了老师的表扬。这次经历让我知道互相帮助很重要，也给了我参加下一次比赛的信心。"
+    },
+    {
+      "pack_id": "ctx_sports_010",
+      "path": "speaking.model_vi",
+      "before": "Hôm qua tôi cùng bạn tham gia giải bóng chuyền trường. Trước trận tôi lo vì đối phương mạnh. Dù hơi lo, đội trưởng và huấn luyện viên luôn động viên chúng tôi. Cuối cùng nhóm đạt thành tích tốt, thầy khen phần thể hiện. Tôi hiểu giúp đỡ nhau quan trọng và tự tin hơn cho lần thi tới.",
+      "after": "Hôm qua trường tổ chức giải bóng chuyền, tôi cùng các bạn tham gia thi đấu. Trước trận tôi căng thẳng vì đối phương mạnh. Dù hơi lo nhưng đội trưởng và huấn luyện viên luôn động viên mọi người. Cuối cùng, chúng tôi hỗ trợ lẫn nhau và đã thắng trận, còn được thầy khen ngợi. Trải nghiệm này giúp tôi hiểu rằng hỗ trợ lẫn nhau rất quan trọng, đồng thời tiếp thêm tự tin cho tôi tham gia trận sau."
+    },
+    {
+      "pack_id": "ctx_family_010",
+      "path": "speaking.model_zh",
+      "before": "我有一个亲戚的女儿，她性格很害羞，平常不太敢跟别人打招呼。她的母亲却既活泼又友好。有一次我和父亲到她家看望她们，我们一起教这个小姑娘弹琴。她开始有点紧张，后来因为弹得越来越好而高兴起来。我们离开时，她还主动邀请我们下次再来。",
+      "after": "我的一个亲戚有个女儿，她性格很害羞，平常不太敢跟别人打招呼。她的母亲却既活泼又友好。有一次我和父亲到她家看望她们，我们一起教这个小姑娘弹琴。母亲很会和人交流，女儿做事很认真，母女俩各有自己的优点。后来小姑娘慢慢有了信心，还邀请我们下次再来。"
+    },
+    {
+      "pack_id": "ctx_family_010",
+      "path": "speaking.model_vi",
+      "before": "Tôi có một cô bé họ hàng khá nhút nhát, thường không dám chào hỏi. Mẹ bé lại vừa hoạt bát vừa thân thiện. Một lần tôi và bố đến thăm, chúng tôi cùng dạy bé chơi đàn. Ban đầu bé căng thẳng, sau chơi tốt dần nên vui hẳn. Khi chúng tôi đi, em còn chủ động mời lần sau đến.",
+      "after": "Tôi có một cô bé họ hàng khá nhút nhát, thường ít dám chào hỏi người khác. Mẹ em lại vừa hoạt bát vừa thân thiện. Một lần tôi và bố đến thăm nhà họ, chúng tôi cùng dạy cô bé chơi đàn. Mẹ của em giỏi giao tiếp, cô bé thì làm việc rất chăm chú; hai mẹ con đều có ưu điểm riêng. Sau đó cô bé dần tự tin hơn, còn mời chúng tôi lần sau lại đến."
+    },
+    {
+      "pack_id": "ctx_goals_010",
+      "path": "speaking.model_zh",
+      "before": "小时候我的理想是当一名作家，现在我更加喜欢教育工作。我希望将来能够成为一名优秀的教师，所以正在努力学习。我的目标不是马上获得成功，而是每天提高自己的能力。无论面对什么困难，我都不会轻易放弃。我相信只要有信心、耐心和实际行动，就有机会实现自己的梦想。",
+      "after": "小时候我的理想是当一名作家，现在我更加喜欢教育工作。我希望将来能够成为一名优秀的教师，所以正在努力学习。我的目标不是马上获得成功，而是每天提高自己的能力。学习中即使遇到失败，我也要认真总结经验。无论面对什么困难，我都不会轻易放弃。只要有信心、耐心和实际行动，我就有机会实现梦想。"
+    },
+    {
+      "pack_id": "ctx_goals_010",
+      "path": "speaking.model_vi",
+      "before": "Khi nhỏ tôi muốn làm nhà văn, nay tôi thích giáo dục hơn. Tôi mong trở thành giáo viên giỏi nên đang học chăm chỉ. Mục tiêu không phải thành công ngay mà là nâng năng lực mỗi ngày. Dù khó khăn gì tôi cũng không dễ bỏ cuộc. Tôi tin có tự tin, kiên nhẫn và hành động thực tế sẽ có cơ hội đạt ước mơ.",
+      "after": "Khi nhỏ lý tưởng của tôi là trở thành nhà văn, nay tôi thích công việc giáo dục hơn. Tôi mong sau này trở thành một giáo viên giỏi nên đang cố gắng học. Mục tiêu không phải thành công ngay mà là nâng cao năng lực mỗi ngày. Trong học tập, dù gặp thất bại, tôi cũng phải nghiêm túc rút kinh nghiệm. Dù gặp khó khăn gì, tôi đều không bỏ cuộc dễ dàng. Chỉ cần có niềm tin, sự kiên nhẫn và hành động thực tế, tôi sẽ có cơ hội thực hiện ước mơ."
+    },
+    {
+      "pack_id": "ctx_birthday_010",
+      "path": "reading_questions[0].question_zh",
+      "before": "这次聚会为什么举行？",
+      "after": "关于聚会的安排，哪项正确？"
+    },
+    {
+      "pack_id": "ctx_birthday_010",
+      "path": "reading_questions[0].question_vi",
+      "before": "Buổi gặp mặt tổ chức vì sao?",
+      "after": "Điều nào đúng về lịch trình buổi gặp mặt?"
+    },
+    {
+      "pack_id": "ctx_birthday_010",
+      "path": "reading_questions[0].options_zh",
+      "before": [
+        "庆祝小李的生日",
+        "祝贺朋友大学毕业",
+        "庆祝学校的比赛"
+      ],
+      "after": [
+        "先去餐厅吃饭，再回家听音乐",
+        "在家里活动，晚餐也在家里吃",
+        "先在家里活动，晚上去附近的餐厅吃饭"
+      ]
+    },
+    {
+      "pack_id": "ctx_birthday_010",
+      "path": "reading_questions[0].options_vi",
+      "before": [
+        "Mừng sinh nhật Tiểu Lý",
+        "Chúc mừng bạn tốt nghiệp",
+        "Mừng cuộc thi ở trường"
+      ],
+      "after": [
+        "Đến nhà hàng ăn trước rồi về nhà nghe nhạc",
+        "Hoạt động ở nhà và ăn tối ở nhà",
+        "Hoạt động ở nhà trước, tối đến nhà hàng gần đó ăn"
+      ]
+    },
+    {
+      "pack_id": "ctx_birthday_010",
+      "path": "reading_questions[0].answer_index",
+      "before": 0,
+      "after": 2
+    },
+    {
+      "pack_id": "ctx_birthday_010",
+      "path": "reading_questions[0].explanation_vi",
+      "before": "Ngay câu đầu nói rõ sinh nhật.",
+      "after": "Dòng 2 nêu hoạt động ban đầu trong phòng khách; dòng 3 nói bữa tối ở nhà hàng gần đó. Tiêu đề không cho biết trình tự hay nơi ăn."
+    },
+    {
+      "pack_id": "ctx_lostbag_010",
+      "path": "reading_questions[0].question_zh",
+      "before": "旅客主要要查找的是什么包？",
+      "after": "旅客把东西忘在了哪里？"
+    },
+    {
+      "pack_id": "ctx_lostbag_010",
+      "path": "reading_questions[0].question_vi",
+      "before": "Chiếc túi chính mà khách cần tìm là gì?",
+      "after": "Hành khách để quên đồ ở đâu?"
+    },
+    {
+      "pack_id": "ctx_lostbag_010",
+      "path": "reading_questions[0].options_zh",
+      "before": [
+        "一个手提包",
+        "一个背包",
+        "一个行李箱"
+      ],
+      "after": [
+        "车站的候车室里",
+        "动车的行李架上",
+        "动车的座位上"
+      ]
+    },
+    {
+      "pack_id": "ctx_lostbag_010",
+      "path": "reading_questions[0].options_vi",
+      "before": [
+        "Một túi xách tay",
+        "Một ba lô",
+        "Một va-li"
+      ],
+      "after": [
+        "Trong phòng chờ ở ga",
+        "Trên giá để hành lý của tàu cao tốc",
+        "Trên ghế của tàu cao tốc"
+      ]
+    },
+    {
+      "pack_id": "ctx_lostbag_010",
+      "path": "reading_questions[0].answer_index",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "pack_id": "ctx_lostbag_010",
+      "path": "reading_questions[0].explanation_vi",
+      "before": "Khách nói trực tiếp bỏ quên ba lô trên ghế; kính và từ điển là đồ bên trong.",
+      "after": "Dòng đầu có câu 把背包忘在座位上了: để quên ba lô trên ghế tàu. Tiêu đề chỉ cho biết có ba lô bị mất, không cho biết nơi bỏ quên."
+    },
+    {
+      "pack_id": "ctx_market_010",
+      "path": "reading_questions[1].options_zh",
+      "before": [
+        "进一步降低商品价格",
+        "加强技术学习",
+        "先扩大公司规模，再考虑学习"
+      ],
+      "after": [
+        "进一步降低商品价格",
+        "怎么加强技术学习",
+        "先扩大公司规模，再考虑学习"
+      ]
+    },
+    {
+      "pack_id": "ctx_market_010",
+      "path": "reading_questions[1].options_vi",
+      "before": [
+        "Tiếp tục giảm giá hàng",
+        "Tăng cường học kỹ thuật",
+        "Mở rộng quy mô công ty trước rồi mới học"
+      ],
+      "after": [
+        "Tiếp tục giảm giá hàng",
+        "Tăng cường việc học kỹ thuật như thế nào",
+        "Mở rộng quy mô công ty trước rồi mới học"
+      ]
+    },
+    {
+      "pack_id": "ctx_market_010",
+      "path": "reading_questions[1].explanation_vi",
+      "before": "Câu năm chỉ rõ tăng cường học kỹ thuật.",
+      "after": "Dòng 5 nêu 怎么加强技术学习是解决问题的关键: cách tăng cường học kỹ thuật là mấu chốt giải quyết vấn đề."
+    },
+    {
+      "pack_id": "ctx_bank_010",
+      "path": "reading",
+      "before": {
+        "question_zh": "办理手续前需要提供什么？",
+        "question_vi": "Trước thủ tục cần cung cấp gì?",
+        "options_zh": [
+          "身份、国籍和工作单位等信息",
+          "最近三个月的消费记录",
+          "本人和家人的住址"
+        ],
+        "options_vi": [
+          "Danh tính, quốc tịch, đơn vị công tác",
+          "Lịch sử chi tiêu ba tháng gần đây",
+          "Địa chỉ bản thân và gia đình"
+        ],
+        "answer_index": 0,
+        "explanation_vi": "Lá thư nêu các thông tin nhận dạng và công tác."
+      },
+      "after": {
+        "question_zh": "办理手续前需要提供什么？",
+        "question_vi": "Trước thủ tục cần cung cấp gì?",
+        "options_zh": [
+          "身份证、国籍和工作单位等信息",
+          "最近三个月的消费记录",
+          "本人和家人的住址"
+        ],
+        "options_vi": [
+          "Căn cước, quốc tịch, đơn vị công tác và các thông tin khác",
+          "Lịch sử chi tiêu ba tháng gần đây",
+          "Địa chỉ bản thân và gia đình"
+        ],
+        "answer_index": 0,
+        "explanation_vi": "Dòng thứ hai yêu cầu cung cấp căn cước (身份证), quốc tịch và thông tin đơn vị công tác; 身份 chỉ danh tính/thân phận, không phải giấy tờ."
+      }
+    },
+    {
+      "pack_id": "ctx_birthday_010",
+      "path": "reading",
+      "before": {
+        "question_zh": "这次聚会为什么举行？",
+        "question_vi": "Buổi gặp mặt tổ chức vì sao?",
+        "options_zh": [
+          "庆祝小李的生日",
+          "祝贺朋友大学毕业",
+          "庆祝学校的比赛"
+        ],
+        "options_vi": [
+          "Mừng sinh nhật Tiểu Lý",
+          "Chúc mừng bạn tốt nghiệp",
+          "Mừng cuộc thi ở trường"
+        ],
+        "answer_index": 0,
+        "explanation_vi": "Ngay câu đầu nói rõ sinh nhật."
+      },
+      "after": {
+        "question_zh": "关于聚会的安排，哪项正确？",
+        "question_vi": "Điều nào đúng về lịch trình buổi gặp mặt?",
+        "options_zh": [
+          "先去餐厅吃饭，再回家听音乐",
+          "在家里活动，晚餐也在家里吃",
+          "先在家里活动，晚上去附近的餐厅吃饭"
+        ],
+        "options_vi": [
+          "Đến nhà hàng ăn trước rồi về nhà nghe nhạc",
+          "Hoạt động ở nhà và ăn tối ở nhà",
+          "Hoạt động ở nhà trước, tối đến nhà hàng gần đó ăn"
+        ],
+        "answer_index": 2,
+        "explanation_vi": "Dòng 2 nêu hoạt động ban đầu trong phòng khách; dòng 3 nói bữa tối ở nhà hàng gần đó. Tiêu đề không cho biết trình tự hay nơi ăn."
+      }
+    },
+    {
+      "pack_id": "ctx_lostbag_010",
+      "path": "reading",
+      "before": {
+        "question_zh": "旅客主要要查找的是什么包？",
+        "question_vi": "Chiếc túi chính mà khách cần tìm là gì?",
+        "options_zh": [
+          "一个手提包",
+          "一个背包",
+          "一个行李箱"
+        ],
+        "options_vi": [
+          "Một túi xách tay",
+          "Một ba lô",
+          "Một va-li"
+        ],
+        "answer_index": 1,
+        "explanation_vi": "Khách nói trực tiếp bỏ quên ba lô trên ghế; kính và từ điển là đồ bên trong."
+      },
+      "after": {
+        "question_zh": "旅客把东西忘在了哪里？",
+        "question_vi": "Hành khách để quên đồ ở đâu?",
+        "options_zh": [
+          "车站的候车室里",
+          "动车的行李架上",
+          "动车的座位上"
+        ],
+        "options_vi": [
+          "Trong phòng chờ ở ga",
+          "Trên giá để hành lý của tàu cao tốc",
+          "Trên ghế của tàu cao tốc"
+        ],
+        "answer_index": 2,
+        "explanation_vi": "Dòng đầu có câu 把背包忘在座位上了: để quên ba lô trên ghế tàu. Tiêu đề chỉ cho biết có ba lô bị mất, không cho biết nơi bỏ quên."
+      }
+    }
+  ]
+}

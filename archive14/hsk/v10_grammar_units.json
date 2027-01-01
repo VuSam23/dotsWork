@@ -1,0 +1,104 @@
+{
+  "g_hsk4_2025_p392_08": [
+    {
+      "title": "按时 / 从来 / 从",
+      "name_vi": "Đúng giờ và kinh nghiệm trước nay",
+      "formula": "按时 + V; 从来 + 没(有) + V + 过 / 不 + V; 从 + thời điểm + bắt đầu/đến nay",
+      "note_vi": "按时 = theo thời hạn; 从来 thường nói thói quen/kinh nghiệm suốt thời gian, 从 mới dẫn mốc bắt đầu như 从今天起. Không lấy 从来 làm giới từ chỉ mốc.",
+      "drills": [
+        {
+          "focus": "按时",
+          "prompt_vi": "Chúng tôi phải nộp báo cáo đúng hạn.",
+          "reference_zh": "我们必须按时交报告。",
+          "hint_vi": "按时 đứng trước động từ 交; khác 及时 xử lý kịp lúc."
+        },
+        {
+          "focus": "从来",
+          "prompt_vi": "Tôi chưa từng đến thành phố này.",
+          "reference_zh": "我从来没来过这个城市。",
+          "hint_vi": "从来没(有)…过; 去过 cũng phù hợp nếu người nói ở nơi khác."
+        },
+        {
+          "focus": "从",
+          "prompt_vi": "Từ hôm nay trở đi tôi sẽ học mỗi ngày.",
+          "reference_zh": "从今天起，我每天都学习。",
+          "hint_vi": "从 + thời điểm + 起, không dùng 从来今天。"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    },
+    {
+      "title": "赶紧 / 赶快",
+      "name_vi": "Giục thực hiện nhanh",
+      "formula": "赶紧 / 赶快 + động từ",
+      "note_vi": "Cả hai có thể gần nghĩa khi giục mau làm; 赶紧 thiên về phải làm ngay vì tình hình cấp thiết, 赶快 thường dùng lời thúc giục. Không phải tính từ mô tả tốc độ.",
+      "drills": [
+        {
+          "focus": "赶紧",
+          "prompt_vi": "Sắp muộn rồi, mau lên xe đi.",
+          "reference_zh": "快迟到了，赶紧上车吧。",
+          "hint_vi": "赶紧 + hành động cần làm ngay."
+        },
+        {
+          "focus": "赶快",
+          "prompt_vi": "Bạn mau về đi, mọi người đang đợi.",
+          "reference_zh": "你赶快回来吧，大家都在等你。",
+          "hint_vi": "赶快 + V; 赶紧 cũng có thể phù hợp tùy sắc thái."
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    },
+    {
+      "title": "已 / 将 / 将要",
+      "name_vi": "Đã xảy ra và sắp xảy ra",
+      "formula": "已 + V (văn viết); 将 + V (tương lai, văn viết); 将要 + V (điều sắp xảy ra)",
+      "note_vi": "Đã hoàn tất thì dùng 已/已经; 将/将要 hướng đến tương lai hoặc tương lai tính từ mốc kể, không dùng để khẳng định việc đã hoàn tất. 将要 có thể đi với 了 cuối câu chỉ tình thế sắp đổi.",
+      "drills": [
+        {
+          "focus": "已",
+          "prompt_vi": "Thông báo đã được gửi.",
+          "reference_zh": "通知已发出。",
+          "hint_vi": "已 = 已经 trong thông báo văn viết."
+        },
+        {
+          "focus": "将",
+          "prompt_vi": "Công ty sẽ công bố kết quả vào thứ Hai tới.",
+          "reference_zh": "公司将于下周一公布结果。",
+          "hint_vi": "将 + hành động tương lai; 于 dẫn thời điểm trang trọng."
+        },
+        {
+          "focus": "将要",
+          "prompt_vi": "Cuộc họp sắp bắt đầu.",
+          "reference_zh": "会议将要开始了。",
+          "hint_vi": "将要…了 cuối câu diễn tả sự kiện sắp đến, không phải đã hoàn thành."
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    },
+    {
+      "title": "忽然 / 本来",
+      "name_vi": "Bất ngờ và tình trạng ban đầu",
+      "formula": "忽然 + V/vị ngữ; 本来 + tình trạng/kế hoạch ban đầu",
+      "note_vi": "忽然 báo sự việc bất ngờ (gần 突然); 本来 nêu tình trạng hoặc dự định trước đó, thường mở đường cho thay đổi. Hai từ không thay nhau.",
+      "drills": [
+        {
+          "focus": "忽然",
+          "prompt_vi": "Đang họp thì đột nhiên mất điện.",
+          "reference_zh": "正在开会的时候，忽然停电了。",
+          "hint_vi": "忽然 báo sự kiện đến bất ngờ."
+        },
+        {
+          "focus": "本来",
+          "prompt_vi": "Tôi vốn định đi siêu thị, nhưng hôm nay trời mưa.",
+          "reference_zh": "我本来打算去超市，但是今天下雨了。",
+          "hint_vi": "本来 + dự định ban đầu, sau đó nêu thay đổi."
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    }
+  ]
+}

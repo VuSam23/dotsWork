@@ -1,0 +1,78 @@
+{
+  "type": "object",
+  "required": [
+    "collocations",
+    "vn_trap",
+    "confusing_pairs",
+    "review_status",
+    "native_reviewed"
+  ],
+  "properties": {
+    "collocations": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "zh",
+          "pinyin",
+          "vi"
+        ],
+        "properties": {
+          "zh": {
+            "type": "string",
+            "minLength": 1
+          },
+          "pinyin": {
+            "type": "string",
+            "minLength": 1
+          },
+          "vi": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "vn_trap": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "confusing_pairs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "target_id",
+          "target_word",
+          "distinction_note"
+        ],
+        "properties": {
+          "target_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "target_word": {
+            "type": "string",
+            "minLength": 1
+          },
+          "distinction_note": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "review_status": {
+      "const": "ai_reviewed"
+    },
+    "native_reviewed": {
+      "const": false
+    }
+  }
+}

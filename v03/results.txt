@@ -1,0 +1,11 @@
+PASS: intervals, early answers, 5 leech scenarios, separation, recovery, caps, day rollover, v0.2 migration, JSON round trips and 6 invalid inputs
+┌─────────┬──────┬──────┬───────┬─────────────┬─────────┬───────┬─────────┬──────┬─────────┬────────┬─────────┐
+│ (index) │ N    │ days │ pause │ alternating │ started │ count │ peakDue │ peak │ maxLate │ paused │ backlog │
+├─────────┼──────┼──────┼───────┼─────────────┼─────────┼───────┼─────────┼──────┼─────────┼────────┼─────────┤
+│ 0       │ 21   │ 30   │ true  │ false       │ 21      │ 236   │ 14      │ 17   │ 5       │ 5      │ 0       │
+│ 1       │ 21   │ 30   │ false │ true        │ 21      │ 252   │ 20      │ 24   │ 0       │ 42     │ 0       │
+│ 2       │ 100  │ 60   │ true  │ false       │ 100     │ 1235  │ 50      │ 35   │ 5       │ 16     │ 0       │
+│ 3       │ 1728 │ 365  │ true  │ false       │ 519     │ 11309 │ 50      │ 35   │ 5       │ 167    │ 5       │
+└─────────┴──────┴──────┴───────┴─────────────┴─────────┴───────┴─────────┴──────┴─────────┴────────┴─────────┘
+Passed 2000 entries + 1096 Hanzi + local review and restore
+PASS, all 21 items, 4 modes, 110 clips, 7 checks, isolated progress

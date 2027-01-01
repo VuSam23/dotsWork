@@ -1,0 +1,1905 @@
+{
+  "schema": "hanzi-lab-content-proposals-v1",
+  "round": 23,
+  "base_commit": "f54ffef1afae31738dceef72174c6c488894f835",
+  "scope": {
+    "first": 68,
+    "last": 75
+  },
+  "native_reviewed": false,
+  "status": "proposal_only_not_applied",
+  "lessons": [
+    {
+      "lesson": 68,
+      "pack_id": "ctx_x_skin_health_011",
+      "topic": "Sức khỏe: phân biệt kích ứng da",
+      "grammar_id": "g_hsk4_2025_p394_02",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 140,
+        "dialogue_lines": 6,
+        "hsk4_ids": 18,
+        "passage": "l06 羡慕别人用什么 diễn đạt ý không cần ao ước dùng theo người khác; VI 'ngưỡng mộ người khác dùng gì' gượng và dễ sai ý. Lời khuyên của bác sĩ là trong bài, không áp dụng cho mọi người.",
+        "reading_questions": 2,
+        "reading": "Q1 khóa dài hơn, nhiễu có triệu chứng khác; Q2 nhiều nhiễu vô lý như mua thêm hoặc dùng nhiều. Chỉ thay bằng chi tiết lời trao đổi, không coi nhiễu là hướng dẫn sức khỏe.",
+        "listening": "Nhiễu cùng tình huống, sai dữ kiện cụ thể.",
+        "cloze": "Gợi nghĩa khôi phục từ nguồn; ví dụ khác không phải khóa.",
+        "reorder": "5 cụm → 6 cụm; giữ mẫu.",
+        "writing": "Đầu ra tình huống và ngữ pháp cụ thể, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_skin_health_011_l03",
+            "zh": "跟之前用的商品相比，这种商品的味道更浓。",
+            "vi": "So với sản phẩm dùng trước đây, sản phẩm này có mùi nồng hơn."
+          },
+          "after": {
+            "line_id": "ctx_x_skin_health_011_l03",
+            "options_vi": [
+              "So với sản phẩm dùng trước đây, sản phẩm này có mùi nhẹ hơn.",
+              "So với sản phẩm dùng trước đây, sản phẩm này có mùi nồng hơn.",
+              "So với sản phẩm dùng trước đây, sản phẩm này có mùi giống hệt."
+            ],
+            "correct_index": 1,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "更浓 là nồng hơn, không phải nhẹ.",
+              "1": "Khớp nguồn.",
+              "2": "相比…更浓 là so sánh khác biệt, không nói giống nhau."
+            }
+          },
+          "reason_vi": "Nhiễu sát câu nguồn, kiểm nghe dữ kiện.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_skin_health_011_l03"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_skin_health_011_l01",
+            "target_id": "v_hsk25_1486",
+            "zh": "我以前用过一种很流行的洗脸用的商品，后来皮肤开始不舒服。",
+            "answer": "流行",
+            "cloze_zh": "我以前用过一种很 ___ 的洗脸用的商品，后来皮肤开始不舒服。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: thịnh hành, phổ biến theo thời điểm). Từ khác có thể phù hợp ngữ pháp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1486",
+            "answer": "流行",
+            "possible_other_fill_example": "受欢迎",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Phân biệt phục hồi từ đích với mọi câu đúng.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_skin_health_011_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p394_02",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 跟……相比. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "的商品相比",
+              "的味道更",
+              "跟之前用",
+              "这种商品",
+              "浓"
+            ],
+            "answer_zh": "跟之前用的商品相比，这种商品的味道更浓。",
+            "answer_vi": "So với sản phẩm dùng trước đây, sản phẩm này có mùi nồng hơn."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p394_02",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 跟……相比. Có thể thêm dấu câu. 跟…相比 nêu đối tượng đối chiếu; 更 bổ nghĩa cho 浓.",
+            "chunks_zh": [
+              "之前用的商品",
+              "这种商品的味道",
+              "浓",
+              "跟",
+              "相比",
+              "更"
+            ],
+            "answer_zh": "跟之前用的商品相比，这种商品的味道更浓。",
+            "answer_vi": "So với sản phẩm dùng trước đây, sản phẩm này có mùi nồng hơn."
+          },
+          "reason_vi": "Tách theo ranh giới cú pháp, giữ đáp án mẫu.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_02",
+            "answer_order_indices": [
+              3,
+              0,
+              4,
+              1,
+              5,
+              2
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Sức khỏe: phân biệt kích ứng da",
+            "example_vocab_ids": [
+              "v_hsk25_1486",
+              "v_hsk25_1630",
+              "v_hsk25_1551",
+              "v_hsk25_1872"
+            ],
+            "grammar_id": "g_hsk4_2025_p394_02",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu thuật lại tình huống hư cấu trong bài: trải nghiệm hai sản phẩm, khác nhau ở đâu và quyết định của nhân vật. Dùng 跟…相比, ít nhất hai từ gợi ý. Không tự đưa chẩn đoán/hướng dẫn điều trị.",
+            "grammar_id": "g_hsk4_2025_p394_02",
+            "suggested_vocab_ids": [
+              "v_hsk25_1486",
+              "v_hsk25_1630",
+              "v_hsk25_1551",
+              "v_hsk25_1872"
+            ],
+            "self_check_vi": [
+              "3–5 câu có ý nối nhau đúng tình huống",
+              "Ít nhất hai từ đích dùng đúng nghĩa",
+              "Ngữ pháp đúng chức năng và sắc thái",
+              "Tự đối chiếu trật tự, chữ và nghĩa; không tính điểm tự động"
+            ]
+          },
+          "reason_vi": "Đầu ra theo ngữ cảnh, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_02"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[0]",
+          "before": {
+            "question_zh": "说话人为什么去看医生？",
+            "question_vi": "Vì sao người kể đi khám?",
+            "options_zh": [
+              "使用以前的商品后发烧",
+              "皮肤在运动后受伤",
+              "闻到商品的味道以后头晕",
+              "洗脸后眼睛开始疼",
+              "使用新的商品以后皮肤不舒服"
+            ],
+            "options_vi": [
+              "Sốt sau khi dùng sản phẩm cũ",
+              "Da bị thương sau vận động",
+              "Choáng sau khi ngửi mùi sản phẩm",
+              "Mắt đau sau khi rửa mặt",
+              "Da khó chịu sau dùng sản phẩm mới"
+            ],
+            "answer_index": 4,
+            "explanation_vi": "Dòng 1 nêu vấn đề về da sau khi sử dụng sản phẩm."
+          },
+          "after": {
+            "question_zh": "说话人为什么去看医生？",
+            "question_vi": "Vì sao người kể đi khám?",
+            "options_zh": [
+              "使用旧商品以后皮肤不舒服",
+              "运动以后皮肤不舒服",
+              "闻到商品味道以后觉得头晕",
+              "使用新商品以后眼睛不舒服",
+              "使用新的商品以后皮肤不舒服"
+            ],
+            "options_vi": [
+              "Da khó chịu sau khi dùng sản phẩm cũ",
+              "Da khó chịu sau vận động",
+              "Choáng sau khi ngửi mùi sản phẩm",
+              "Mắt khó chịu sau dùng sản phẩm mới",
+              "Da khó chịu sau dùng sản phẩm mới"
+            ],
+            "answer_index": 4,
+            "explanation_vi": "Dòng 1 nêu vấn đề về da sau khi sử dụng sản phẩm."
+          },
+          "reason_vi": "Nhiễu cùng tình huống và sai chi tiết trực tiếp; giữ khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": true
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[1]",
+          "before": {
+            "question_zh": "医生现在建议做什么？",
+            "question_vi": "Bác sĩ hiện khuyên làm gì?",
+            "options_zh": [
+              "只看广告决定",
+              "把旧商品全部扔掉",
+              "马上买更多商品",
+              "先停止使用这个商品",
+              "继续每天多用"
+            ],
+            "options_vi": [
+              "Chỉ xem quảng cáo quyết định",
+              "Vứt hết đồ cũ",
+              "Mua thêm ngay",
+              "Ngừng dùng sản phẩm trước",
+              "Dùng nhiều mỗi ngày"
+            ],
+            "answer_index": 3,
+            "explanation_vi": "Dòng 5 nêu lời khuyên ngừng sử dụng trước."
+          },
+          "after": {
+            "question_zh": "医生现在建议做什么？",
+            "question_vi": "Bác sĩ hiện khuyên làm gì?",
+            "options_zh": [
+              "先比较两种商品的广告",
+              "先记录商品的使用时间",
+              "先确认商品的价格",
+              "先停止使用这个商品",
+              "先预约下次检查的时间"
+            ],
+            "options_vi": [
+              "Trước tiên so sánh quảng cáo hai sản phẩm",
+              "Trước tiên ghi thời gian dùng sản phẩm",
+              "Trước tiên xác nhận giá sản phẩm",
+              "Ngừng dùng sản phẩm trước",
+              "Trước tiên đặt giờ kiểm tra lần sau"
+            ],
+            "answer_index": 3,
+            "explanation_vi": "Dòng 5 nêu lời khuyên ngừng sử dụng trước."
+          },
+          "reason_vi": "Nhiễu cùng tình huống và sai chi tiết trực tiếp; giữ khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": false
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "items[5].vi",
+          "before": "Tôi thấy không phải tất cả sản phẩm thịnh hành đều hợp với mình, không cần ngưỡng mộ người khác dùng gì.",
+          "after": "Tôi thấy không phải sản phẩm thịnh hành nào cũng phù hợp với mình; không cần ao ước dùng theo những thứ người khác đang dùng.",
+          "reason_vi": "羡慕 trong câu gắn việc dùng đồ theo người khác, không phải ngưỡng mộ hành động dùng gì. Không phải lời khuyên điều trị.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_skin_health_011_l06"
+            ],
+            "zh_original": "我觉得不是所有流行的商品都适合自己，不必羡慕别人用什么。"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 69,
+      "pack_id": "ctx_x_online_course_011",
+      "topic": "Học tập: chọn lớp trực tuyến hay trực tiếp",
+      "grammar_id": "g_hsk4_2025_p394_06",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 146,
+        "dialogue_lines": 6,
+        "hsk4_ids": 19,
+        "passage": "l02 用于 là dùng nhằm, nghe giảng tại nhà; l03 专门 không nhất thiết là chỉ có một cách học. l06 không suy ra khóa nào tốt hơn cho mọi người.",
+        "reading_questions": 2,
+        "reading": "Q1 khóa duy nhất tên loại khóa và dài 4 chữ, nhiễu dài 9–14. Cần cùng dạng tên lớp. Q2 lý do đi lại và sở thích rõ, giữ.",
+        "listening": "Nhiễu cùng tình huống, sai dữ kiện cụ thể.",
+        "cloze": "Gợi nghĩa khôi phục từ nguồn; ví dụ khác không phải khóa.",
+        "reorder": "7 cụm → 7 cụm; giữ mẫu.",
+        "writing": "Đầu ra tình huống và ngữ pháp cụ thể, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_online_course_011_l06",
+            "zh": "最终我报名了线下班，她选择了线上班，我们都觉得很合适。",
+            "vi": "Cuối cùng tôi đăng ký lớp trực tiếp, cô chọn lớp trực tuyến; cả hai đều thấy phù hợp."
+          },
+          "after": {
+            "line_id": "ctx_x_online_course_011_l06",
+            "options_vi": [
+              "Cuối cùng tôi đăng ký lớp trực tuyến, cô chọn lớp trực tiếp; cả hai đều thấy phù hợp.",
+              "Cuối cùng tôi và cô đều đăng ký lớp trực tiếp, cả hai đều thấy phù hợp.",
+              "Cuối cùng tôi đăng ký lớp trực tiếp, cô chọn lớp trực tuyến; cả hai đều thấy phù hợp."
+            ],
+            "correct_index": 2,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "我报名了线下班，她选择了线上班, hai lựa chọn bị đảo.",
+              "1": "Một người chọn trực tiếp, một người chọn online, không cùng lớp.",
+              "2": "Khớp nguồn."
+            }
+          },
+          "reason_vi": "Nhiễu sát câu nguồn, kiểm nghe dữ kiện.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_online_course_011_l06"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_online_course_011_l01",
+            "target_id": "v_hsk25_1757",
+            "zh": "今年一家学校推出了新的汉语课程，分为线上和线下两种。",
+            "answer": "推出",
+            "cloze_zh": "今年一家学校 ___ 了新的汉语课程，分为线上和线下两种。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: ra mắt, đưa ra (khóa học mới)). Từ khác có thể phù hợp ngữ pháp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1757",
+            "answer": "推出",
+            "possible_other_fill_example": "开设",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Phân biệt phục hồi từ đích với mọi câu đúng.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_online_course_011_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p394_06",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 一方面……，另一方面……. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "练习说话",
+              "我觉得",
+              "却希望",
+              "一方面",
+              "有更多机会",
+              "另一方面",
+              "线上比较方便"
+            ],
+            "answer_zh": "一方面我觉得线上比较方便，另一方面却希望有更多机会练习说话。",
+            "answer_vi": "Một mặt tôi thấy học online thuận tiện, mặt khác lại muốn thêm cơ hội luyện nói."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p394_06",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 一方面……，另一方面……. Có thể thêm dấu câu. 一方面/另一方面 nêu hai cân nhắc, 却 thể hiện đối lập.",
+            "chunks_zh": [
+              "我觉得",
+              "另一方面",
+              "有更多机会",
+              "一方面",
+              "线上比较方便",
+              "却希望",
+              "练习说话"
+            ],
+            "answer_zh": "一方面我觉得线上比较方便，另一方面却希望有更多机会练习说话。",
+            "answer_vi": "Một mặt tôi thấy học online thuận tiện, mặt khác lại muốn thêm cơ hội luyện nói."
+          },
+          "reason_vi": "Tách theo ranh giới cú pháp, giữ đáp án mẫu.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_06",
+            "answer_order_indices": [
+              3,
+              0,
+              4,
+              1,
+              5,
+              2,
+              6
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Học tập: chọn lớp trực tuyến hay trực tiếp",
+            "example_vocab_ids": [
+              "v_hsk25_1757",
+              "v_hsk25_1431",
+              "v_hsk25_1202",
+              "v_hsk25_1799"
+            ],
+            "grammar_id": "g_hsk4_2025_p394_06",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu so sánh hai cách học và chọn cách phù hợp với thời gian, cơ hội luyện nói. Dùng 一方面…另一方面…, ít nhất hai từ gợi ý.",
+            "grammar_id": "g_hsk4_2025_p394_06",
+            "suggested_vocab_ids": [
+              "v_hsk25_1757",
+              "v_hsk25_1431",
+              "v_hsk25_1202",
+              "v_hsk25_1799"
+            ],
+            "self_check_vi": [
+              "3–5 câu có ý nối nhau đúng tình huống",
+              "Ít nhất hai từ đích dùng đúng nghĩa",
+              "Ngữ pháp đúng chức năng và sắc thái",
+              "Tự đối chiếu trật tự, chữ và nghĩa; không tính điểm tự động"
+            ]
+          },
+          "reason_vi": "Đầu ra theo ngữ cảnh, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_06"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[0]",
+          "before": {
+            "question_zh": "哪种课程主要提供面对面交流？",
+            "question_vi": "Khóa nào chủ yếu cung cấp giao tiếp trực tiếp?",
+            "options_zh": [
+              "只允许在家里学习的课程",
+              "学校还没推出的课程",
+              "两种课程都提供相同的交流方式",
+              "专门播放视频的课程",
+              "线下课程"
+            ],
+            "options_vi": [
+              "Khóa chỉ cho học tại nhà",
+              "Khóa trường chưa mở",
+              "Hai khóa cung cấp cách giao tiếp giống nhau",
+              "Khóa chuyên phát video",
+              "Khóa trực tiếp"
+            ],
+            "answer_index": 4,
+            "explanation_vi": "Dòng 3 nêu lớp trực tiếp có trao đổi mặt đối mặt."
+          },
+          "after": {
+            "question_zh": "哪种课程主要提供面对面交流？",
+            "question_vi": "Khóa nào chủ yếu cung cấp giao tiếp trực tiếp?",
+            "options_zh": [
+              "线上课程",
+              "自学课程",
+              "两种课程",
+              "视频课程",
+              "线下课程"
+            ],
+            "options_vi": [
+              "Khóa trực tuyến",
+              "Khóa tự học",
+              "Cả hai loại khóa",
+              "Khóa học qua video",
+              "Khóa trực tiếp"
+            ],
+            "answer_index": 4,
+            "explanation_vi": "Dòng 3 nêu lớp trực tiếp có trao đổi mặt đối mặt."
+          },
+          "reason_vi": "Nhiễu cùng tình huống và sai chi tiết trực tiếp; giữ khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": true
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 70,
+      "pack_id": "ctx_x_embassy_form_011",
+      "topic": "Thủ tục: làm giấy tờ tại cơ quan lãnh sự",
+      "grammar_id": "g_hsk4_2025_p392_02",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 130,
+        "dialogue_lines": 6,
+        "hsk4_ids": 18,
+        "passage": "使馆 là đại sứ quán; 证 là giấy/chứng nhận không rõ loại, không dịch thành visa. l05 nói quy định theo tình huống, không có căn cứ dùng như thủ tục thật của mọi quốc gia.",
+        "reading_questions": 2,
+        "reading": "Q1 có nhiễu 'chỉ ghi số/quốc tịch' không cùng yêu cầu ký; thay nhiễu về người ký. Q2 các mốc thời gian hợp lý, giữ.",
+        "listening": "Nhiễu cùng tình huống, sai dữ kiện cụ thể.",
+        "cloze": "Gợi nghĩa khôi phục từ nguồn; ví dụ khác không phải khóa.",
+        "reorder": "5 cụm → 6 cụm; giữ mẫu.",
+        "writing": "Đầu ra tình huống và ngữ pháp cụ thể, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_embassy_form_011_l06",
+            "zh": "我把表填写好之后交给他，他让我一周后再来取证。",
+            "vi": "Tôi điền xong biểu mẫu rồi giao cho anh, anh bảo tôi một tuần sau quay lại lấy giấy."
+          },
+          "after": {
+            "line_id": "ctx_x_embassy_form_011_l06",
+            "options_vi": [
+              "Tôi điền xong biểu mẫu rồi giao cho anh, anh bảo tôi một tuần sau quay lại lấy giấy.",
+              "Tôi điền xong biểu mẫu rồi giao cho anh, anh bảo chiều hôm đó quay lại lấy giấy.",
+              "Tôi điền xong biểu mẫu rồi mang về nhà, anh bảo một tuần sau quay lại nộp."
+            ],
+            "correct_index": 0,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "Khớp nguồn.",
+              "1": "一周后 là một tuần sau, không phải chiều hôm đó.",
+              "2": "交给他 rồi 再来取证 là nộp rồi quay lại nhận giấy, không đem về nộp sau."
+            }
+          },
+          "reason_vi": "Nhiễu sát câu nguồn, kiểm nghe dữ kiện.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_embassy_form_011_l06"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_embassy_form_011_l01",
+            "target_id": "v_hsk25_1667",
+            "zh": "我到使馆办一个证，工作人员请我先填写一张表。",
+            "answer": "使馆",
+            "cloze_zh": "我到 ___ 办一个证，工作人员请我先填写一张表。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: cơ quan đại sứ quán). Từ khác có thể phù hợp ngữ pháp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1667",
+            "answer": "使馆",
+            "possible_other_fill_example": "大使馆",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Phân biệt phục hồi từ đích với mọi câu đúng.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_embassy_form_011_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p392_02",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 各、各位、各种、任何、此. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "自己签名任何",
+              "可以替你",
+              "此表需要",
+              "人都不",
+              "签名"
+            ],
+            "answer_zh": "此表需要自己签名，任何人都不可以替你签名。",
+            "answer_vi": "Biểu mẫu này cần chính người khai ký tên, bất kỳ ai cũng không thể ký thay."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p392_02",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 各、各位、各种、任何、此. Có thể thêm dấu câu. 此表 mở yêu cầu, 任何人都不可以 phủ định toàn bộ người khác; không thay quy trình thật.",
+            "chunks_zh": [
+              "需要",
+              "任何人",
+              "替你签名",
+              "此表",
+              "自己签名",
+              "都不可以"
+            ],
+            "answer_zh": "此表需要自己签名，任何人都不可以替你签名。",
+            "answer_vi": "Biểu mẫu này cần chính người khai ký tên, bất kỳ ai cũng không thể ký thay."
+          },
+          "reason_vi": "Tách theo ranh giới cú pháp, giữ đáp án mẫu.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_02",
+            "answer_order_indices": [
+              3,
+              0,
+              4,
+              1,
+              5,
+              2
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Thủ tục: làm giấy tờ tại cơ quan lãnh sự",
+            "example_vocab_ids": [
+              "v_hsk25_1667",
+              "v_hsk25_1931",
+              "v_hsk25_1612",
+              "v_hsk25_1735"
+            ],
+            "grammar_id": "g_hsk4_2025_p392_02",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu tường thuật một lần làm giấy tờ hư cấu theo bài: việc cần điền, hỏi một mục chưa hiểu, yêu cầu chữ ký và hẹn lấy giấy. Dùng 此 và 任何, ít nhất hai từ gợi ý. Không ghi số giấy tờ thật hoặc suy ra quy trình lãnh sự thực tế.",
+            "grammar_id": "g_hsk4_2025_p392_02",
+            "suggested_vocab_ids": [
+              "v_hsk25_1667",
+              "v_hsk25_1931",
+              "v_hsk25_1612",
+              "v_hsk25_1735"
+            ],
+            "self_check_vi": [
+              "3–5 câu có ý nối nhau đúng tình huống",
+              "Ít nhất hai từ đích dùng đúng nghĩa",
+              "Ngữ pháp đúng chức năng và sắc thái",
+              "Tự đối chiếu trật tự, chữ và nghĩa; không tính điểm tự động"
+            ]
+          },
+          "reason_vi": "Đầu ra theo ngữ cảnh, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_02"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[0]",
+          "before": {
+            "question_zh": "签字有什么要求？",
+            "question_vi": "Chữ ký có yêu cầu gì?",
+            "options_zh": [
+              "必须本人签字",
+              "由工作人员签字",
+              "只需要写一个数字",
+              "任何朋友可以代签",
+              "只需要填写国籍"
+            ],
+            "options_vi": [
+              "Chính người khai phải ký",
+              "Nhân viên ký",
+              "Chỉ ghi một con số",
+              "Bạn bè nào cũng ký hộ được",
+              "Chỉ cần ghi quốc tịch"
+            ],
+            "answer_index": 0,
+            "explanation_vi": "Dòng 4 yêu cầu本人 ký, không được thay."
+          },
+          "after": {
+            "question_zh": "签字有什么要求？",
+            "question_vi": "Chữ ký có yêu cầu gì?",
+            "options_zh": [
+              "必须本人签字",
+              "必须由工作人员签字",
+              "可以由家人签字",
+              "任何朋友可以代签",
+              "本人和家人都要签字"
+            ],
+            "options_vi": [
+              "Chính người khai phải ký",
+              "Nhân viên phải ký thay",
+              "Có thể để người nhà ký",
+              "Bất kỳ bạn bè nào cũng ký hộ được",
+              "Cả chính người khai và người nhà đều phải ký"
+            ],
+            "answer_index": 0,
+            "explanation_vi": "Dòng 4 yêu cầu本人 ký, không được thay."
+          },
+          "reason_vi": "Nhiễu cùng tình huống và sai chi tiết trực tiếp; giữ khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": true
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 71,
+      "pack_id": "ctx_x_museum_history_011",
+      "topic": "Văn hóa: đi bảo tàng và nghe giới thiệu",
+      "grammar_id": "g_hsk4_2025_p392_21",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 147,
+        "dialogue_lines": 6,
+        "hsk4_ids": 18,
+        "passage": "l03 牌 là biển/bảng, không phải mọi nghĩa thẻ; l04 之一 là một trong nhóm thú vị nhất, không phải duy nhất. Nguồn hơi lặp nhưng không trau chuốt văn phong.",
+        "reading_questions": 2,
+        "reading": "Q1 nhiễu cũ không cạnh tranh như 'mọi nước/thời tiết', thay chức năng biển cửa hàng. Q2 khóa dài nhất và nhiễu vô lý như mang hiện vật về nhà; dùng cách tham quan hợp tình huống nhưng sai dữ kiện.",
+        "listening": "Nhiễu cùng tình huống, sai dữ kiện cụ thể.",
+        "cloze": "Gợi nghĩa khôi phục từ nguồn; ví dụ khác không phải khóa.",
+        "reorder": "5 cụm → 5 cụm; giữ mẫu.",
+        "writing": "Đầu ra tình huống và ngữ pháp cụ thể, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_museum_history_011_l03",
+            "zh": "介绍牌说它原来用来说明商店的名字，今天这种牌已经很少见了。",
+            "vi": "Bảng giới thiệu nói ngày trước nó dùng để ghi tên cửa hàng, ngày nay loại biển này đã rất hiếm."
+          },
+          "after": {
+            "line_id": "ctx_x_museum_history_011_l03",
+            "options_vi": [
+              "Bảng giới thiệu nói trước đây tấm biển dùng ghi số người tới cửa hàng, nay vẫn rất thường gặp.",
+              "Bảng giới thiệu nói ngày trước nó dùng để ghi tên cửa hàng, ngày nay loại biển này đã rất hiếm.",
+              "Bảng giới thiệu nói ngày trước nó dùng ghi tên cửa hàng, ngày nay kiểu biển này rất phổ biến."
+            ],
+            "correct_index": 1,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "说明商店的名字 là ghi tên cửa hàng, không phải số người; 很少见 là hiếm.",
+              "1": "Khớp nguồn.",
+              "2": "很少见 là hiếm thấy, không phải phổ biến."
+            }
+          },
+          "reason_vi": "Nhiễu sát câu nguồn, kiểm nghe dữ kiện.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_museum_history_011_l03"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_museum_history_011_l01",
+            "target_id": "v_hsk25_1836",
+            "zh": "星期天我去了一家博物馆，那里有许多来自亚洲不同国家的东西。",
+            "answer": "许多",
+            "cloze_zh": "星期天我去了一家博物馆，那里有 ___ 来自亚洲不同国家的东西。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: nhiều (số lượng lớn)). Từ khác có thể phù hợp ngữ pháp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1836",
+            "answer": "许多",
+            "possible_other_fill_example": "很多",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Phân biệt phục hồi từ đích với mọi câu đúng.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_museum_history_011_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p392_21",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 等、者、之、就是. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "这块牌",
+              "的东西之",
+              "这些东西之中",
+              "是最有意思",
+              "一"
+            ],
+            "answer_zh": "这些东西之中，这块牌是最有意思的东西之一。",
+            "answer_vi": "Trong những hiện vật này, tấm biển là một trong những hiện vật thú vị nhất."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p392_21",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 等、者、之、就是. Có thể thêm dấu câu. Giữ 之中 và 之一 nguyên cụm; phân biệt trong nhóm và một trong số đó.",
+            "chunks_zh": [
+              "这块牌",
+              "最有意思的东西",
+              "这些东西之中",
+              "是",
+              "之一"
+            ],
+            "answer_zh": "这些东西之中，这块牌是最有意思的东西之一。",
+            "answer_vi": "Trong những hiện vật này, tấm biển là một trong những hiện vật thú vị nhất."
+          },
+          "reason_vi": "Tách theo ranh giới cú pháp, giữ đáp án mẫu.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_21",
+            "answer_order_indices": [
+              2,
+              0,
+              3,
+              1,
+              4
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Văn hóa: đi bảo tàng và nghe giới thiệu",
+            "example_vocab_ids": [
+              "v_hsk25_1836",
+              "v_hsk25_1842",
+              "v_hsk25_1568",
+              "v_hsk25_1672"
+            ],
+            "grammar_id": "g_hsk4_2025_p392_21",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu kể một chuyến xem hiện vật hư cấu: vật nào, mục đích ngày trước, hiện nay và cảm nhận. Dùng 之中 và 之一, ít nhất hai từ gợi ý. Không bịa lịch sử cụ thể ngoài tình huống.",
+            "grammar_id": "g_hsk4_2025_p392_21",
+            "suggested_vocab_ids": [
+              "v_hsk25_1836",
+              "v_hsk25_1842",
+              "v_hsk25_1568",
+              "v_hsk25_1672"
+            ],
+            "self_check_vi": [
+              "3–5 câu có ý nối nhau đúng tình huống",
+              "Ít nhất hai từ đích dùng đúng nghĩa",
+              "Ngữ pháp đúng chức năng và sắc thái",
+              "Tự đối chiếu trật tự, chữ và nghĩa; không tính điểm tự động"
+            ]
+          },
+          "reason_vi": "Đầu ra theo ngữ cảnh, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_21"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[0]",
+          "before": {
+            "question_zh": "那块牌原来用来做什么？",
+            "question_vi": "Tấm biển ngày trước dùng làm gì?",
+            "options_zh": [
+              "记录参观人数",
+              "显示当天的天气",
+              "作为门票使用",
+              "介绍所有国家",
+              "说明商店的名字"
+            ],
+            "options_vi": [
+              "Ghi số khách tham quan",
+              "Hiển thị thời tiết hôm đó",
+              "Dùng làm vé",
+              "Giới thiệu mọi nước",
+              "Ghi tên cửa hàng"
+            ],
+            "answer_index": 4,
+            "explanation_vi": "Dòng 3 ghi dùng để说明商店的名字."
+          },
+          "after": {
+            "question_zh": "那块牌原来用来做什么？",
+            "question_vi": "Tấm biển ngày trước dùng làm gì?",
+            "options_zh": [
+              "记录商店的收入",
+              "显示商品的价格",
+              "说明商店的地址",
+              "说明商店的营业时间",
+              "说明商店的名字"
+            ],
+            "options_vi": [
+              "Ghi doanh thu cửa hàng",
+              "Hiển thị giá hàng",
+              "Ghi địa chỉ cửa hàng",
+              "Ghi giờ mở cửa hàng",
+              "Ghi tên cửa hàng"
+            ],
+            "answer_index": 4,
+            "explanation_vi": "Dòng 3 ghi dùng để说明商店的名字."
+          },
+          "reason_vi": "Nhiễu cùng tình huống và sai chi tiết trực tiếp; giữ khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": true
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[1]",
+          "before": {
+            "question_zh": "参观者可以怎样了解物品？",
+            "question_vi": "Khách có thể tìm hiểu hiện vật thế nào?",
+            "options_zh": [
+              "把物品带回家研究",
+              "只通过购买介绍的书",
+              "只看门口的介绍牌",
+              "必须先参加统一讲座",
+              "看图片或请工作人员介绍"
+            ],
+            "options_vi": [
+              "Mang hiện vật về nhà nghiên cứu",
+              "Chỉ bằng cách mua sách giới thiệu",
+              "Chỉ xem bảng giới thiệu ở cửa",
+              "Phải dự buổi giảng chung trước",
+              "Xem ảnh hoặc nhờ nhân viên giới thiệu"
+            ],
+            "answer_index": 4,
+            "explanation_vi": "Dòng 5 nêu hai cách."
+          },
+          "after": {
+            "question_zh": "参观者可以怎样了解物品？",
+            "question_vi": "Khách có thể tìm hiểu hiện vật thế nào?",
+            "options_zh": [
+              "看介绍牌或向其他参观者提问",
+              "看宣传片或购买物品介绍书",
+              "看门口的地图或听广播介绍",
+              "看其他参观者的笔记或参加讲座",
+              "看图片或请工作人员介绍"
+            ],
+            "options_vi": [
+              "Xem bảng giới thiệu hoặc hỏi khách khác",
+              "Xem phim giới thiệu hoặc mua sách về hiện vật",
+              "Xem sơ đồ ở cửa hoặc nghe phát thanh giới thiệu",
+              "Xem ghi chép của khách khác hoặc tham dự buổi giảng",
+              "Xem ảnh hoặc nhờ nhân viên giới thiệu"
+            ],
+            "answer_index": 4,
+            "explanation_vi": "Dòng 5 nêu hai cách."
+          },
+          "reason_vi": "Nhiễu cùng tình huống và sai chi tiết trực tiếp; giữ khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": false
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 72,
+      "pack_id": "ctx_x_late_evening_011",
+      "topic": "Sinh hoạt: gọi cửa và chăm sóc giấc ngủ",
+      "grammar_id": "g_hsk4_2025_p393_19",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 120,
+        "dialogue_lines": 6,
+        "hsk4_ids": 13,
+        "passage": "l04 困死了 cường điệu khẩu ngữ; l05 并不讨厌 nhấn mạnh thực ra không ghét, không chỉ phủ định đơn. Không đổi mẫu.",
+        "reading_questions": 2,
+        "reading": "Q1 nhiễu đều lý do đến nhà, giữ. Q2 khóa dài hơn, nhiễu cực đoan chỉ ghét/đòi dọn đi. Cần nhiều phương án hai vế thái độ.",
+        "listening": "Nhiễu cùng tình huống, sai dữ kiện cụ thể.",
+        "cloze": "Gợi nghĩa khôi phục từ nguồn; ví dụ khác không phải khóa.",
+        "reorder": "6 cụm → 6 cụm; giữ mẫu.",
+        "writing": "Đầu ra tình huống và ngữ pháp cụ thể, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_late_evening_011_l05",
+            "zh": "我并不讨厌邻居，但是希望大家注意时间，晚上不要太晚打扰别人。",
+            "vi": "Tôi không ghét hàng xóm, nhưng mong mọi người để ý thời gian, đừng làm phiền người khác quá muộn vào buổi tối."
+          },
+          "after": {
+            "line_id": "ctx_x_late_evening_011_l05",
+            "options_vi": [
+              "Tôi rất ghét hàng xóm, nên mong anh ấy đừng bao giờ đến gặp tôi.",
+              "Tôi không ghét hàng xóm, nhưng mong mọi người cứ đến hỏi mượn đồ bất kể lúc nào.",
+              "Tôi không ghét hàng xóm, nhưng mong mọi người để ý thời gian, đừng làm phiền người khác quá muộn vào buổi tối."
+            ],
+            "correct_index": 2,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "并不讨厌 là không hề ghét; không cấm đến mãi mãi.",
+              "1": "不要太晚打扰别人 là đừng làm phiền quá muộn, không phải bất kể giờ.",
+              "2": "Khớp nguồn."
+            }
+          },
+          "reason_vi": "Nhiễu sát câu nguồn, kiểm nghe dữ kiện.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_late_evening_011_l05"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_late_evening_011_l01",
+            "target_id": "v_hsk25_1334",
+            "zh": "昨天我加班到很晚，回家后很困，想早一点儿睡觉。",
+            "answer": "加班",
+            "cloze_zh": "昨天我 ___ 到很晚，回家后很困，想早一点儿睡觉。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: làm thêm giờ, tăng ca). Từ khác có thể phù hợp ngữ pháp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1334",
+            "answer": "加班",
+            "possible_other_fill_example": "工作",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Phân biệt phục hồi từ đích với mọi câu đúng.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_late_evening_011_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p393_19",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 形容词/心理动词 + 死了/厉害. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "后我",
+              "了赶紧",
+              "睡觉",
+              "邻居走",
+              "困死",
+              "关灯"
+            ],
+            "answer_zh": "邻居走后我困死了，赶紧关灯睡觉。",
+            "answer_vi": "Hàng xóm đi rồi tôi buồn ngủ muốn chết, vội tắt đèn ngủ."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p393_19",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 形容词/心理动词 + 死了/厉害. Có thể thêm dấu câu. 困死了 là bổ ngữ mức độ khẩu ngữ (rất buồn ngủ), không dịch nghĩa chết thật.",
+            "chunks_zh": [
+              "我",
+              "赶紧",
+              "睡觉",
+              "邻居走后",
+              "困死了",
+              "关灯"
+            ],
+            "answer_zh": "邻居走后我困死了，赶紧关灯睡觉。",
+            "answer_vi": "Hàng xóm đi rồi tôi buồn ngủ muốn chết, vội tắt đèn ngủ."
+          },
+          "reason_vi": "Tách theo ranh giới cú pháp, giữ đáp án mẫu.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p393_19",
+            "answer_order_indices": [
+              3,
+              0,
+              4,
+              1,
+              5,
+              2
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Sinh hoạt: gọi cửa và chăm sóc giấc ngủ",
+            "example_vocab_ids": [
+              "v_hsk25_1334",
+              "v_hsk25_1445",
+              "v_hsk25_1298",
+              "v_hsk25_1808"
+            ],
+            "grammar_id": "g_hsk4_2025_p393_19",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu kể một tối về muộn và sự việc bất ngờ; nói cách bạn phản ứng/lời nhắc lịch sự. Dùng 困死了 hoặc 累死了, ít nhất hai từ gợi ý.",
+            "grammar_id": "g_hsk4_2025_p393_19",
+            "suggested_vocab_ids": [
+              "v_hsk25_1334",
+              "v_hsk25_1445",
+              "v_hsk25_1298",
+              "v_hsk25_1808"
+            ],
+            "self_check_vi": [
+              "3–5 câu có ý nối nhau đúng tình huống",
+              "Ít nhất hai từ đích dùng đúng nghĩa",
+              "Ngữ pháp đúng chức năng và sắc thái",
+              "Tự đối chiếu trật tự, chữ và nghĩa; không tính điểm tự động"
+            ]
+          },
+          "reason_vi": "Đầu ra theo ngữ cảnh, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p393_19"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[1]",
+          "before": {
+            "question_zh": "说话人对邻居是什么态度？",
+            "question_vi": "Người kể có thái độ gì với hàng xóm?",
+            "options_zh": [
+              "已经不愿意见他",
+              "想每天晚上找他",
+              "不讨厌，但希望别太晚打扰",
+              "要求邻居搬走",
+              "不愿意借给他任何东西"
+            ],
+            "options_vi": [
+              "Không muốn gặp",
+              "Muốn đến mỗi tối",
+              "Không ghét, nhưng mong đừng làm phiền quá muộn",
+              "Yêu cầu dọn đi",
+              "Không chịu cho mượn gì"
+            ],
+            "answer_index": 2,
+            "explanation_vi": "Dòng 5 nói rõ hai vế thái độ."
+          },
+          "after": {
+            "question_zh": "说话人对邻居是什么态度？",
+            "question_vi": "Người kể có thái độ gì với hàng xóm?",
+            "options_zh": [
+              "不讨厌，但希望别再来借东西",
+              "很喜欢，希望每天晚上都见面",
+              "不讨厌，但希望别太晚打扰",
+              "不讨厌，但希望邻居早点搬走",
+              "有些讨厌，但仍然愿意借盐"
+            ],
+            "options_vi": [
+              "Không ghét, nhưng mong đừng đến mượn đồ nữa",
+              "Rất thích, mong mỗi tối đều gặp nhau",
+              "Không ghét, nhưng mong đừng làm phiền quá muộn",
+              "Không ghét, nhưng mong hàng xóm dọn đi sớm",
+              "Hơi ghét, nhưng vẫn sẵn lòng cho mượn muối"
+            ],
+            "answer_index": 2,
+            "explanation_vi": "Dòng 5 nói rõ hai vế thái độ."
+          },
+          "reason_vi": "Nhiễu cùng tình huống và sai chi tiết trực tiếp; giữ khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": false
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 73,
+      "pack_id": "ctx_x_careful_choices_011",
+      "topic": "Chi tiêu: giới hạn và so sánh giá trị",
+      "grammar_id": "g_hsk4_2025_p392_07",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 137,
+        "dialogue_lines": 6,
+        "hsk4_ids": 21,
+        "passage": "l01 花光 là tiêu hết, l03 仅仅 là chỉ, l04 至少 là ngưỡng tối thiểu; VI đủ ý. Q2 số ngưỡng đúng, không suy ra giá máy hay tiền lương.",
+        "reading_questions": 2,
+        "reading": "Q1 khóa cùng mục đích sử dụng nhưng nhiễu dài hơn; cân ngắn. Q2 các số cùng độ dài, giữ.",
+        "listening": "Nhiễu cùng tình huống, sai dữ kiện cụ thể.",
+        "cloze": "Gợi nghĩa khôi phục từ nguồn; ví dụ khác không phải khóa.",
+        "reorder": "5 cụm → 7 cụm; giữ mẫu.",
+        "writing": "Đầu ra tình huống và ngữ pháp cụ thể, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_careful_choices_011_l04",
+            "zh": "不管买哪一台，我至少要留一千元用来交房租。",
+            "vi": "Dù mua chiếc nào, tôi phải giữ lại ít nhất một nghìn tệ để trả tiền thuê nhà."
+          },
+          "after": {
+            "line_id": "ctx_x_careful_choices_011_l04",
+            "options_vi": [
+              "Dù mua chiếc nào, tôi phải giữ lại ít nhất một nghìn tệ để trả tiền thuê nhà.",
+              "Dù mua chiếc nào, tôi phải giữ lại tối đa một nghìn tệ để trả tiền thuê nhà.",
+              "Dù mua chiếc nào, tôi phải giữ lại ít nhất một nghìn tệ để mua điện thoại."
+            ],
+            "correct_index": 0,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "Khớp nguồn.",
+              "1": "至少 là ít nhất, không phải tối đa.",
+              "2": "交房租 là trả tiền thuê nhà, không phải mua điện thoại."
+            }
+          },
+          "reason_vi": "Nhiễu sát câu nguồn, kiểm nghe dữ kiện.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_careful_choices_011_l04"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_careful_choices_011_l01",
+            "target_id": "v_hsk25_1257",
+            "zh": "我想买一台新电脑，但不想花光这个月的工资，就先算了算钱。",
+            "answer": "工资",
+            "cloze_zh": "我想买一台新电脑，但不想花光这个月的 ___ ，就先算了算钱。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: tiền lương). Từ khác có thể phù hợp ngữ pháp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1257",
+            "answer": "工资",
+            "possible_other_fill_example": "收入",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Phân biệt phục hồi từ đích với mọi câu đúng.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_careful_choices_011_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p392_07",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 共、全、光、仅、仅仅、至少. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "一台我",
+              "一千元",
+              "不管买哪",
+              "至少要留",
+              "用来交房租"
+            ],
+            "answer_zh": "不管买哪一台，我至少要留一千元用来交房租。",
+            "answer_vi": "Dù mua chiếc nào, tôi phải giữ lại ít nhất một nghìn tệ để trả tiền thuê nhà."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p392_07",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 共、全、光、仅、仅仅、至少. Có thể thêm dấu câu. 不管…，至少… nêu giới hạn không đổi, 至少 không phải đúng bằng.",
+            "chunks_zh": [
+              "买哪一台",
+              "至少",
+              "一千元",
+              "不管",
+              "我",
+              "要留",
+              "用来交房租"
+            ],
+            "answer_zh": "不管买哪一台，我至少要留一千元用来交房租。",
+            "answer_vi": "Dù mua chiếc nào, tôi phải giữ lại ít nhất một nghìn tệ để trả tiền thuê nhà."
+          },
+          "reason_vi": "Tách theo ranh giới cú pháp, giữ đáp án mẫu.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_07",
+            "answer_order_indices": [
+              3,
+              0,
+              4,
+              1,
+              5,
+              2,
+              6
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Chi tiêu: giới hạn và so sánh giá trị",
+            "example_vocab_ids": [
+              "v_hsk25_1714",
+              "v_hsk25_1274",
+              "v_hsk25_1257",
+              "v_hsk25_1708"
+            ],
+            "grammar_id": "g_hsk4_2025_p392_07",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu nói về quyết định mua đồ trong ví dụ hư cấu: nhu cầu, lý do không chọn đắt nhất, số tiền tối thiểu giữ lại. Dùng 仅仅 và 至少, ít nhất hai từ gợi ý. Đây là luyện ngôn ngữ, không khuyên mua máy thật.",
+            "grammar_id": "g_hsk4_2025_p392_07",
+            "suggested_vocab_ids": [
+              "v_hsk25_1714",
+              "v_hsk25_1274",
+              "v_hsk25_1257",
+              "v_hsk25_1708"
+            ],
+            "self_check_vi": [
+              "3–5 câu có ý nối nhau đúng tình huống",
+              "Ít nhất hai từ đích dùng đúng nghĩa",
+              "Ngữ pháp đúng chức năng và sắc thái",
+              "Tự đối chiếu trật tự, chữ và nghĩa; không tính điểm tự động"
+            ]
+          },
+          "reason_vi": "Đầu ra theo ngữ cảnh, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_07"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[0]",
+          "before": {
+            "question_zh": "说话人买电脑的主要用途是什么？",
+            "question_vi": "Người kể mua máy chủ yếu để làm gì?",
+            "options_zh": [
+              "制作很多复杂的图片",
+              "学习和写文件",
+              "处理网上的商品订单",
+              "看视频和玩游戏",
+              "在家和朋友进行视频交流"
+            ],
+            "options_vi": [
+              "Tạo nhiều hình ảnh phức tạp",
+              "Học và viết tài liệu",
+              "Xử lý đơn hàng online",
+              "Xem video và chơi trò chơi",
+              "Trao đổi video tại nhà với bạn"
+            ],
+            "answer_index": 1,
+            "explanation_vi": "Dòng 3 nêu hai mục đích học và viết tài liệu."
+          },
+          "after": {
+            "question_zh": "说话人买电脑的主要用途是什么？",
+            "question_vi": "Người kể mua máy chủ yếu để làm gì?",
+            "options_zh": [
+              "编辑图片和视频",
+              "学习和写文件",
+              "处理网上订单",
+              "看视频和玩游戏",
+              "和朋友视频聊天"
+            ],
+            "options_vi": [
+              "Chỉnh sửa ảnh và video",
+              "Học và viết tài liệu",
+              "Xử lý đơn hàng online",
+              "Xem video và chơi trò chơi",
+              "Trò chuyện video với bạn"
+            ],
+            "answer_index": 1,
+            "explanation_vi": "Dòng 3 nêu hai mục đích học và viết tài liệu."
+          },
+          "reason_vi": "Nhiễu cùng tình huống và sai chi tiết trực tiếp; giữ khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": true
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 74,
+      "pack_id": "ctx_x_radio_episode_011",
+      "topic": "Học qua đài: nghe và trao đổi lại",
+      "grammar_id": "g_hsk4_2025_p392_22",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 134,
+        "dialogue_lines": 6,
+        "hsk4_ids": 9,
+        "passage": "l05 他开玩笑说…那我… là lời đùa của bạn ở ngôi thứ nhất; VI không đặt lời trực tiếp khiến 'tôi' dễ bị hiểu là người kể. Nên dẫn lời rõ, không đổi chữ Trung. l06 十分钟 là ví dụ của nhân vật, không chứng minh hiệu quả thực tế.",
+        "reading_questions": 2,
+        "reading": "Q1 khóa ngắn, nhiễu đều phương pháp học, cân lại các bước nghe/nói. Q2 khóa rõ; nhiễu chọn độ dài/độ khó sai nguồn, giữ.",
+        "listening": "Nhiễu cùng tình huống, sai dữ kiện cụ thể.",
+        "cloze": "Gợi nghĩa khôi phục từ nguồn; ví dụ khác không phải khóa.",
+        "reorder": "4 cụm → 6 cụm; giữ mẫu.",
+        "writing": "Đầu ra tình huống và ngữ pháp cụ thể, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_radio_episode_011_l03",
+            "zh": "听众可以根据自己的水平选择短句子，听一次后跟着读一次。",
+            "vi": "Thính giả có thể chọn câu ngắn theo trình độ, nghe một lần rồi đọc theo một lần."
+          },
+          "after": {
+            "line_id": "ctx_x_radio_episode_011_l03",
+            "options_vi": [
+              "Thính giả có thể chọn câu dài theo trình độ, nghe hai lần rồi đọc theo một lần.",
+              "Thính giả có thể chọn câu ngắn theo trình độ, nghe một lần rồi đọc theo một lần.",
+              "Thính giả có thể chọn câu ngắn bất kể trình độ, đọc trước rồi mới nghe câu gốc."
+            ],
+            "correct_index": 1,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "短句子 là câu ngắn, 听一次 là nghe một lần.",
+              "1": "Khớp nguồn.",
+              "2": "根据自己的水平, 听一次后跟着读一次 là theo trình độ, nghe trước rồi đọc."
+            }
+          },
+          "reason_vi": "Nhiễu sát câu nguồn, kiểm nghe dữ kiện.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_radio_episode_011_l03"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_radio_episode_011_l01",
+            "target_id": "v_hsk25_1680",
+            "zh": "今天我收听了一个节目，这是关于语言学习的第三期节目。",
+            "answer": "收听",
+            "cloze_zh": "今天我 ___ 了一个节目，这是关于语言学习的第三期节目。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: nghe chương trình phát thanh/âm thanh). Từ khác có thể phù hợp ngữ pháp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1680",
+            "answer": "收听",
+            "possible_other_fill_example": "听",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Phân biệt phục hồi từ đích với mọi câu đúng.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_radio_episode_011_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p392_22",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 啊、嗯. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "我的建议",
+              "这个方法不错",
+              "朋友听了",
+              "点头说嗯"
+            ],
+            "answer_zh": "朋友听了我的建议，点头说：“嗯，这个方法不错。”",
+            "answer_vi": "Bạn nghe gợi ý của tôi, gật đầu nói: “Ừ, phương pháp này khá tốt.”"
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p392_22",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 啊、嗯. Có thể thêm dấu câu. 嗯 là tiếng đáp, đi sau lời dẫn 点头说; không coi như từ mang nghĩa độc lập bắt buộc trong mọi câu.",
+            "chunks_zh": [
+              "听了我的建议",
+              "嗯",
+              "不错",
+              "朋友",
+              "点头说",
+              "这个方法"
+            ],
+            "answer_zh": "朋友听了我的建议，点头说：“嗯，这个方法不错。”",
+            "answer_vi": "Bạn nghe gợi ý của tôi, gật đầu nói: “Ừ, phương pháp này khá tốt.”"
+          },
+          "reason_vi": "Tách theo ranh giới cú pháp, giữ đáp án mẫu.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_22",
+            "answer_order_indices": [
+              3,
+              0,
+              4,
+              1,
+              5,
+              2
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Học qua đài: nghe và trao đổi lại",
+            "example_vocab_ids": [
+              "v_hsk25_1680",
+              "v_hsk25_1564",
+              "v_hsk25_1187",
+              "v_hsk25_1378"
+            ],
+            "grammar_id": "g_hsk4_2025_p392_22",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu kể mình nghe một chương trình học ngôn ngữ, mô tả cách luyện và phản ứng của bạn khi nghe gợi ý. Dùng 嗯 trong lời thoại và ít nhất hai từ gợi ý.",
+            "grammar_id": "g_hsk4_2025_p392_22",
+            "suggested_vocab_ids": [
+              "v_hsk25_1680",
+              "v_hsk25_1564",
+              "v_hsk25_1187",
+              "v_hsk25_1378"
+            ],
+            "self_check_vi": [
+              "3–5 câu có ý nối nhau đúng tình huống",
+              "Ít nhất hai từ đích dùng đúng nghĩa",
+              "Ngữ pháp đúng chức năng và sắc thái",
+              "Tự đối chiếu trật tự, chữ và nghĩa; không tính điểm tự động"
+            ]
+          },
+          "reason_vi": "Đầu ra theo ngữ cảnh, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_22"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[0]",
+          "before": {
+            "question_zh": "节目介绍的是哪一种学习方法？",
+            "question_vi": "Chương trình giới thiệu phương pháp nào?",
+            "options_zh": [
+              "先看完中文再听录音",
+              "每天把长句子写很多遍",
+              "听一遍后跟着读",
+              "先自己说一句再听原句",
+              "听完节目后查所有生词"
+            ],
+            "options_vi": [
+              "Đọc tiếng Trung xong mới nghe",
+              "Mỗi ngày viết câu dài nhiều lần",
+              "Nghe một lần rồi đọc theo",
+              "Tự nói một câu rồi nghe câu gốc",
+              "Nghe xong tra hết từ mới"
+            ],
+            "answer_index": 2,
+            "explanation_vi": "Dòng 2–3 giới thiệu phương pháp 跟读 và cách thực hiện."
+          },
+          "after": {
+            "question_zh": "节目介绍的是哪一种学习方法？",
+            "question_vi": "Chương trình giới thiệu phương pháp nào?",
+            "options_zh": [
+              "看中文再听录音",
+              "听一句就写一遍",
+              "听一遍后跟着读",
+              "先说一句再听",
+              "听一遍就查词"
+            ],
+            "options_vi": [
+              "Xem chữ Trung rồi nghe bản thu",
+              "Nghe một câu rồi viết một lần",
+              "Nghe một lần rồi đọc theo",
+              "Nói một câu trước rồi nghe",
+              "Nghe một lần rồi tra từ"
+            ],
+            "answer_index": 2,
+            "explanation_vi": "Dòng 2–3 giới thiệu phương pháp 跟读 và cách thực hiện."
+          },
+          "reason_vi": "Nhiễu cùng tình huống và sai chi tiết trực tiếp; giữ khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": true
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "items[4].vi",
+          "before": "Anh đùa rằng nếu chỉ một ngày học được tiếng Trung thì tôi cũng chẳng cần lên lớp nữa.",
+          "after": "Anh nói đùa: “Nếu chỉ một ngày đã học được tiếng Trung thì tôi cũng chẳng cần lên lớp nữa.”",
+          "reason_vi": "Đặt rõ lời đùa của bạn, tránh nhầm 我 với người kể. Không đổi câu Trung.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_radio_episode_011_l05"
+            ],
+            "zh_original": "他开玩笑说，如果一天就能学会汉语，那我也不用再上课了。"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 75,
+      "pack_id": "ctx_x_factory_stock_011",
+      "topic": "Xưởng: quản lý vật tư thiếu hụt",
+      "grammar_id": "g_hsk4_2025_p394_32",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 139,
+        "dialogue_lines": 6,
+        "hsk4_ids": 24,
+        "passage": "l02 số 200 vs 100, thiếu 100; l03 đúng gấp đôi; VI 'món vật liệu' thiếu tự nhiên nhưng ý đếm vẫn rõ, không trau chuốt. Không suy ra nguyên nhân sai là thùng đè nếu l06 không nêu.",
+        "reading_questions": 2,
+        "reading": "Q1 đúng 100, nhiễu 200 là số trên bảng, giữ. Q2 khóa duy nhất ghi chuẩn; nhiễu phải cùng kết quả ghi chênh lệch, thay các lựa chọn phi thực tế.",
+        "listening": "Nhiễu cùng tình huống, sai dữ kiện cụ thể.",
+        "cloze": "Gợi nghĩa khôi phục từ nguồn; ví dụ khác không phải khóa.",
+        "reorder": "5 cụm → 7 cụm; giữ mẫu.",
+        "writing": "Đầu ra tình huống và ngữ pháp cụ thể, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_factory_stock_011_l02",
+            "zh": "今天表上写的数是两百，但是我们实际只有一百件，还缺一百件。",
+            "vi": "Hôm nay con số ghi trên bảng là hai trăm, nhưng thực tế chúng tôi chỉ có một trăm món, còn thiếu một trăm."
+          },
+          "after": {
+            "line_id": "ctx_x_factory_stock_011_l02",
+            "options_vi": [
+              "Bảng ghi một trăm, thực tế hai trăm đơn vị, thừa một trăm.",
+              "Bảng ghi hai trăm, thực tế chỉ một trăm đơn vị, thiếu hai trăm.",
+              "Hôm nay con số ghi trên bảng là hai trăm, nhưng thực tế chúng tôi chỉ có một trăm món, còn thiếu một trăm."
+            ],
+            "correct_index": 2,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "表上两百、实际一百、缺一百: đảo hai con số và thừa/thiếu.",
+              "1": "还缺一百件 là thiếu 100, không phải 200.",
+              "2": "Khớp nguồn."
+            }
+          },
+          "reason_vi": "Nhiễu sát câu nguồn, kiểm nghe dữ kiện.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_factory_stock_011_l02"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_factory_stock_011_l01",
+            "target_id": "v_hsk25_1815",
+            "zh": "我管着三个小组，每月末都要检查剩下的材料。",
+            "answer": "小组",
+            "cloze_zh": "我管着三个 ___ ，每月末都要检查剩下的材料。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: nhóm nhỏ, tổ công tác). Từ khác có thể phù hợp ngữ pháp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1815",
+            "answer": "小组",
+            "possible_other_fill_example": "团队",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Phân biệt phục hồi từ đích với mọi câu đúng.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_factory_stock_011_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p394_32",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 小数、分数、百分数、倍数. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "数正好是",
+              "两倍必须",
+              "表上的",
+              "实际数量的",
+              "查清楚原因"
+            ],
+            "answer_zh": "表上的数正好是实际数量的两倍，必须查清楚原因。",
+            "answer_vi": "Con số trên bảng vừa đúng gấp đôi số lượng thực tế, phải tra rõ nguyên nhân."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p394_32",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 小数、分数、百分数、倍数. Có thể thêm dấu câu. A是B的两倍 = A bằng hai lần B; phân biệt với 多了一倍, không hiểu là tăng thêm hai lần.",
+            "chunks_zh": [
+              "正好",
+              "实际数量的",
+              "必须",
+              "表上的数",
+              "是",
+              "两倍",
+              "查清楚原因"
+            ],
+            "answer_zh": "表上的数正好是实际数量的两倍，必须查清楚原因。",
+            "answer_vi": "Con số trên bảng vừa đúng gấp đôi số lượng thực tế, phải tra rõ nguyên nhân."
+          },
+          "reason_vi": "Tách theo ranh giới cú pháp, giữ đáp án mẫu.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_32",
+            "answer_order_indices": [
+              3,
+              0,
+              4,
+              1,
+              5,
+              2,
+              6
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Xưởng: quản lý vật tư thiếu hụt",
+            "example_vocab_ids": [
+              "v_hsk25_1272",
+              "v_hsk25_1815",
+              "v_hsk25_1513",
+              "v_hsk25_1651"
+            ],
+            "grammar_id": "g_hsk4_2025_p394_32",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu báo cáo kiểm kê hư cấu: số trên bảng, số thực tế, chênh lệch, hành động tiếp. Dùng 倍数 và 正好, ít nhất hai từ gợi ý. Không tạo số liệu ca làm thật.",
+            "grammar_id": "g_hsk4_2025_p394_32",
+            "suggested_vocab_ids": [
+              "v_hsk25_1272",
+              "v_hsk25_1815",
+              "v_hsk25_1513",
+              "v_hsk25_1651"
+            ],
+            "self_check_vi": [
+              "3–5 câu có ý nối nhau đúng tình huống",
+              "Ít nhất hai từ đích dùng đúng nghĩa",
+              "Ngữ pháp đúng chức năng và sắc thái",
+              "Tự đối chiếu trật tự, chữ và nghĩa; không tính điểm tự động"
+            ]
+          },
+          "reason_vi": "Đầu ra theo ngữ cảnh, không tự chấm.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p394_32"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[1]",
+          "before": {
+            "question_zh": "另外两组的检查结果怎么样？",
+            "question_vi": "Kết quả kiểm tra hai nhóm khác ra sao?",
+            "options_zh": [
+              "两个小组都停止工作",
+              "都缺全部材料",
+              "都没有完成检查",
+              "都多写了一百件",
+              "都写得很准"
+            ],
+            "options_vi": [
+              "Hai nhóm đều dừng việc",
+              "Đều thiếu toàn bộ",
+              "Đều chưa kiểm tra",
+              "Đều ghi thừa 100",
+              "Đều ghi chính xác"
+            ],
+            "answer_index": 4,
+            "explanation_vi": "Dòng 4 nói kết quả ghi rất chuẩn."
+          },
+          "after": {
+            "question_zh": "另外两组的检查结果怎么样？",
+            "question_vi": "Kết quả kiểm tra hai nhóm khác ra sao?",
+            "options_zh": [
+              "都写少了五十件",
+              "一组写得很准",
+              "都还没写完表",
+              "都多写了一百件",
+              "都写得很准"
+            ],
+            "options_vi": [
+              "Đều ghi thiếu 50 đơn vị",
+              "Một nhóm ghi rất chính xác",
+              "Đều chưa ghi xong bảng",
+              "Đều ghi thừa 100 đơn vị",
+              "Đều ghi chính xác"
+            ],
+            "answer_index": 4,
+            "explanation_vi": "Dòng 4 nói kết quả ghi rất chuẩn."
+          },
+          "reason_vi": "Nhiễu cùng tình huống và sai chi tiết trực tiếp; giữ khóa song ngữ.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": false
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    }
+  ]
+}

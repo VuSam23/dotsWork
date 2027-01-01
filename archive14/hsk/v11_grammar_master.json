@@ -1,0 +1,3787 @@
+[
+  {
+    "id": "g_jishi_ye_01",
+    "pattern": "即使……也……",
+    "name_vi": "cho dù… vẫn…",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "即使 + giả định bất lợi，chủ ngữ + 也 + kết quả không đổi",
+      "when_to_use": "Nói kết quả vẫn giữ nguyên dù giả định bất lợi xảy ra.",
+      "vn_trap": "即使…也… chủ yếu biểu thị nhượng bộ giả định, vẫn có thể dùng với hoàn cảnh được thừa nhận tùy ngữ cảnh. Khác 虽然…但是 ở trọng tâm; không ghép 但是 thay 也 một cách máy móc.",
+      "contrast_pair": {
+        "wrong_zh": "即使下雨，我们但是会按时到。",
+        "right_zh": "即使下雨，我们也会按时到。",
+        "why_vi": "Mẫu ở đây là 即使…也…; 也 trước 会 thể hiện kết quả vẫn không thay đổi. Câu ghép 但是 không phải cặp chuẩn đang luyện."
+      }
+    },
+    "audit": {
+      "source": [
+        "base-v0.1",
+        "draft-v0.2",
+        "hsk30-2025",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "base-v0.1",
+            "draft-v0.2",
+            "hsk30-2025",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_zhiyou_cai_01",
+    "pattern": "只有……才……",
+    "name_vi": "chỉ khi… thì mới…",
+    "hsk30_level": 3,
+    "tier2": {
+      "formula": "只有 + điều kiện cần，chủ ngữ + 才 + kết quả",
+      "when_to_use": "Nêu điều kiện cần cho một hành động.",
+      "vn_trap": "Không nhầm 只要…就… (chỉ cần… thì…) là điều kiện đủ.",
+      "contrast_pair": {
+        "wrong_zh": "只有检查合格，就能出厂。",
+        "right_zh": "只有检查合格，才能出厂。",
+        "why_vi": "Để diễn đạt chỉ khi đạt chuẩn mới được xuất xưởng, dùng 只有…才…. Cặp 只要…就… diễn đạt điều kiện đủ."
+      }
+    },
+    "audit": {
+      "source": [
+        "base-v0.1",
+        "draft-v0.2",
+        "hsk30-2025"
+      ],
+      "verified": false,
+      "review_note": "Chờ duyệt ví dụ đối chiếu.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "base-v0.1",
+            "draft-v0.2",
+            "hsk30-2025"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_xian_zai_01",
+    "pattern": "先……再……",
+    "name_vi": "trước tiên… rồi…",
+    "hsk30_level": 3,
+    "tier2": {
+      "formula": "先 + hành động 1，再 + hành động 2",
+      "when_to_use": "Nêu hai hành động tiếp nối theo trình tự.",
+      "vn_trap": "再 chỉ hành động tiếp theo; không tự động thay bằng 又.",
+      "contrast_pair": {
+        "wrong_zh": "明天请先检查，又交货。",
+        "right_zh": "明天请先检查，再交货。",
+        "why_vi": "Khi dặn việc cho ngày mai, dùng 再 để nối bước giao hàng sau bước kiểm tra."
+      }
+    },
+    "audit": {
+      "source": [
+        "base-v0.1",
+        "draft-v0.2",
+        "hsk30-2025"
+      ],
+      "verified": false,
+      "review_note": "Chờ duyệt ví dụ đối chiếu.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "base-v0.1",
+            "draft-v0.2",
+            "hsk30-2025"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_ba_result_01",
+    "pattern": "把 + O + V + 结果补语",
+    "name_vi": "Câu chữ 把 với bổ ngữ kết quả",
+    "hsk30_level": 3,
+    "tier2": {
+      "formula": "S + 把 + O + V + bổ ngữ kết quả",
+      "when_to_use": "Nhấn mạnh kết quả của hành động đối với một đối tượng đã xác định.",
+      "vn_trap": "我检查了质量 là câu có thể dùng được. Để nhấn mạnh đã kiểm tra xong lô hàng này, có thể nói 我把这批货检查完了。",
+      "contrast_pair": {
+        "wrong_zh": "请你把今天的工作安排。",
+        "right_zh": "请你把今天的工作安排好。",
+        "why_vi": "Trong lời nhờ này, 好 diễn đạt yêu cầu bố trí công việc cho ổn thỏa. 一下 làm nhẹ lời nhờ và không biểu đạt cùng kết quả."
+      }
+    },
+    "audit": {
+      "source": [
+        "user-v0.2",
+        "draft-v0.2",
+        "hsk30-2025"
+      ],
+      "verified": false,
+      "review_note": "ID nội bộ, tách riêng mẫu chỉ kết quả.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "user-v0.2",
+            "draft-v0.2",
+            "hsk30-2025"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_01",
+    "pattern": "敢",
+    "name_vi": "Dám làm",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "S + 敢 / 不敢 + V",
+      "when_to_use": "Nêu sự can đảm hoặc ngần ngại trước hành động.",
+      "vn_trap": "Không thêm 得 giữa 敢 và động từ.",
+      "contrast_pair": {
+        "wrong_zh": "我敢得试一次。",
+        "right_zh": "我敢试一次。",
+        "why_vi": "敢 là động từ năng nguyện, đứng trực tiếp trước động từ chính."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_02",
+    "pattern": "各、各位、各种、任何、此",
+    "name_vi": "Chỉ định từng đối tượng",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "各 + N / 各 + lượng từ + N / 各位 + （người được xưng gọi） / 各种 + N / 任何 + N / 此 + N",
+      "when_to_use": "各 phân phối về từng thành viên; 各位 xưng gọi nhiều người một cách lịch sự; 各种 chỉ nhiều loại; 任何 bao quát bất kỳ thành viên nào; 此 chỉ đối tượng này, thiên văn viết. Ví dụ: 各部门都准备好了; 各位请坐; 各种办法; 任何人都可以参加; 此事.",
+      "vn_trap": "各位 dành cho người trong lời gọi; 任何 không cần đi với 们.",
+      "contrast_pair": {
+        "wrong_zh": "各位产品都要检查。",
+        "right_zh": "各种产品都要检查。",
+        "why_vi": "各种 phân loại sản phẩm, còn 各位 xưng gọi người."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ. Lưu ý: Nhóm danh từ chỉ định có nhiều cách dùng cụ thể; độ phủ từng nghĩa phụ thuộc bài mở rộng.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_03",
+    "pattern": "打、袋、棵、台、幅",
+    "name_vi": "Lượng từ chuyên dụng",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "Số + 打/袋/棵/台/幅 + danh từ",
+      "when_to_use": "打 đếm tá, 袋 đếm túi, 棵 đếm cây, 台 đếm máy, 幅 đếm tranh. 一打纸杯 (một tá cốc giấy); 一袋米 (một túi gạo); 一棵树 (một cây); 一台电脑 (một máy tính); 一幅画 (một bức tranh).",
+      "vn_trap": "Không dịch cứng mọi lượng từ là 个.",
+      "contrast_pair": {
+        "wrong_zh": "两棵机器坏了。",
+        "right_zh": "两台机器坏了。",
+        "why_vi": "Máy thường đếm bằng 台, 棵 dùng cho cây."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_04",
+    "pattern": "脸、手、盒、屋子、桌子",
+    "name_vi": "Danh từ làm lượng từ",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "一 + 脸/手/盒/屋子/桌子 + N",
+      "when_to_use": "Diễn tả lượng chứa hoặc phủ đầy một bề mặt hay vật chứa. 一脸汗 (mồ hôi đầy mặt); 一手油 (tay dính đầy dầu); 一盒饼干 (một hộp bánh quy); 一屋子人 (người đầy phòng); 一桌子菜 (một bàn đầy món ăn).",
+      "vn_trap": "Không lấy danh từ chỉ vật chứa làm lượng từ ngẫu nhiên; 一脸汗 là mồ hôi đầy mặt.",
+      "contrast_pair": {
+        "wrong_zh": "他一桌子汗。",
+        "right_zh": "他一脸汗。",
+        "why_vi": "脸 mô tả vị trí mồ hôi trên mặt, không phải 桌子."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_05",
+    "pattern": "场、顿、趟",
+    "name_vi": "Lượng từ động tác",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "V + số + 场/顿/趟",
+      "when_to_use": "场 đếm sự kiện; 顿 đếm bữa ăn hay trận trách mắng; 趟 đếm lượt đi. 看一场比赛 (xem một trận đấu); 吃一顿饭 (ăn một bữa); 跑一趟银行 (đi ngân hàng một chuyến).",
+      "vn_trap": "Không dùng 遍 cho một chuyến đi chỉ vì tiếng Việt nói một lần.",
+      "contrast_pair": {
+        "wrong_zh": "我昨天去了一顿医院。",
+        "right_zh": "我昨天去了一趟医院。",
+        "why_vi": "趟 đếm lượt đi tới một địa điểm."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_06",
+    "pattern": "十分、更加、稍、稍微、尤其、多么",
+    "name_vi": "Phó từ mức độ",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "十分/更加/稍/稍微 + mức độ hoặc vị ngữ; 尤其 + phần được nhấn; 多么 + tính từ/vị ngữ cảm thán",
+      "when_to_use": "十分 nhấn độ cao; 更加 so sánh mức độ; 稍 và 稍微 làm nhẹ; 尤其 chọn một trường hợp đặc biệt; 多么 nhấn cảm thán. Ví dụ: 十分重要；更加方便；稍等；稍微小一点儿；尤其喜欢游泳；多么漂亮啊！",
+      "vn_trap": "稍微 biểu thị mức thay đổi nhỏ, không ghép thêm 很 ngay sau nó.",
+      "contrast_pair": {
+        "wrong_zh": "请稍微很慢一点儿。",
+        "right_zh": "请稍微慢一点儿。",
+        "why_vi": "稍微 và 一点儿 làm nhẹ yêu cầu, không cần 很."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_07",
+    "pattern": "共、全、光、仅、仅仅、至少",
+    "name_vi": "Phó từ phạm vi",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "共 + số; 全 + V; 光/仅/仅仅 + phạm vi; 至少 + lượng tối thiểu",
+      "when_to_use": "共 cộng tổng, 全 bao quát, 光/仅 giới hạn, 至少 nêu mức tối thiểu. 共十位 (tổng mười người); 全到了 (đều đến rồi); 光看不练 (chỉ xem không luyện); 仅三次 (chỉ ba lần); 仅仅五分钟 (chỉ vỏn vẹn năm phút); 至少三天 (ít nhất ba ngày).",
+      "vn_trap": "Không hiểu 至少 thành số chính xác.",
+      "contrast_pair": {
+        "wrong_zh": "我们至少正好需要三个人才够。",
+        "right_zh": "我们至少需要三个人才够。",
+        "why_vi": "至少 chỉ cận dưới, chính xác ba người mới dùng 正好 trong ngữ cảnh khác."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_08",
+    "pattern": "按时、从来、赶紧、赶快、已、忽然、将、将要、从、本来",
+    "name_vi": "Phó từ thời gian",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "Phó từ + V/cụm vị ngữ; 从来 + 不/没 + V; 将/将要 + V",
+      "when_to_use": "Dùng cho đúng giờ, trải nghiệm từ trước, thúc giục, đã xảy ra, bất ngờ, tương lai, trước đây. 按时完成 (hoàn thành đúng giờ); 从来没迟到过 (chưa từng đến muộn); 赶紧走 (mau đi); 赶快回来 (mau về); 已确认 (đã xác nhận); 忽然停电 (đột nhiên mất điện); 将公布 (sẽ công bố); 将要开始 (sắp bắt đầu); 从不迟到 (chưa bao giờ muộn); 本来很安静 (vốn rất yên).",
+      "vn_trap": "Với 将要, không dùng 了 để báo hoàn tất cùng hành động nếu chưa xảy ra.",
+      "contrast_pair": {
+        "wrong_zh": "会议昨天将要结束了。",
+        "right_zh": "会议昨天已经结束了。",
+        "why_vi": "Trong ngữ cảnh xác nhận cuộc họp thực tế đã kết thúc hôm qua, dùng 已经. Câu với 将要 có thể xuất hiện khi kể từ góc nhìn quá khứ rằng sắp kết thúc, nhưng không khẳng định đã kết thúc."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ. Lưu ý: HSK liệt kê cả phó từ riêng và dạng có nhiều phân tích; 将要 ở góc nhìn quá khứ có thể đúng ngữ cảnh; cần người duyệt phân biệt tất cả nghĩa thời.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_09",
+    "pattern": "重新、往往、偶尔、再次、老",
+    "name_vi": "Phó từ tần suất",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "重新/往往/偶尔/再次/老 + V",
+      "when_to_use": "重新 làm lại từ đầu; 往往 thường có quy luật; 偶尔 thỉnh thoảng; 再次 lần nữa; 老 hay lặp lại. 重新检查 (kiểm tra lại); 往往很忙 (thường bận); 偶尔去 (thỉnh thoảng đi); 再次确认 (xác nhận lần nữa); 老忘记 (hay quên).",
+      "vn_trap": "往往 không diễn đạt một lần duy nhất ở tương lai.",
+      "contrast_pair": {
+        "wrong_zh": "我明天往往去上班一次。",
+        "right_zh": "我下班以后往往去运动。",
+        "why_vi": "往往 diễn tả xu hướng lặp lại trong hoàn cảnh tương tự."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_10",
+    "pattern": "故意、互相、相互",
+    "name_vi": "Phó từ cách thức",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "S + 故意 + V; chủ thể nhiều bên + 互相/相互 + V",
+      "when_to_use": "故意 cố ý; 互相 và 相互 nói tác động giữa các bên. 故意迟到 (cố tình đến muộn); 互相帮助 (giúp nhau); 相互理解 (hiểu nhau).",
+      "vn_trap": "互相 cần quan hệ hai chiều, không phù hợp hành động cá nhân lên một vật.",
+      "contrast_pair": {
+        "wrong_zh": "我互相打开了门。",
+        "right_zh": "两位同事互相帮助。",
+        "why_vi": "Hành động giúp đỡ diễn ra giữa hai đồng nghiệp."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_11",
+    "pattern": "却",
+    "name_vi": "Trái với kỳ vọng",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "Mệnh đề A，S + 却 + vị ngữ",
+      "when_to_use": "Nêu kết quả đối lập với thông tin hoặc kỳ vọng trước đó.",
+      "vn_trap": "却 thường đứng sau chủ ngữ, trước vị ngữ; không đặt ở cuối câu.",
+      "contrast_pair": {
+        "wrong_zh": "他很忙，却他来帮我了。",
+        "right_zh": "他很忙，他却来帮我了。",
+        "why_vi": "Khi dùng 却 làm phó từ với chủ ngữ hiện rõ ở vế sau, đặt 却 sau chủ ngữ; nếu cùng chủ ngữ có thể viết 却来帮我了."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_12",
+    "pattern": "也许、恐怕",
+    "name_vi": "Phỏng đoán",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "也许/恐怕 + mệnh đề; S + 也许/恐怕 + V",
+      "when_to_use": "也许 nêu một khả năng; 恐怕 thường kèm lo ngại hoặc lời từ chối uyển chuyển. 也许会来 (có thể sẽ tới); 恐怕来不了 (e không đến được).",
+      "vn_trap": "Không đồng nhất 恐怕 với động từ sợ một sự vật.",
+      "contrast_pair": {
+        "wrong_zh": "我恐怕这只狗。",
+        "right_zh": "我恐怕不能按时到了。",
+        "why_vi": "Sợ chó nói 我怕狗; 恐怕 nêu dự đoán không thuận lợi."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_13",
+    "pattern": "才、就、并、还、竟然、究竟、正好、到底、难道、千万、确实、只好、差（一）点儿",
+    "name_vi": "Sắc thái và thái độ người nói",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "才/就/并/还/竟然/正好/千万/确实/只好/差点儿 + vị ngữ; 究竟/到底 + phần nghi vấn; 难道 + mệnh đề nghi vấn",
+      "when_to_use": "才 và 就 nhấn sắc thái thời điểm, lượng hoặc lập trường; 并 phủ định kỳ vọng; 还 cũng/còn/khá; 竟然 bất ngờ; 究竟, 到底 truy hỏi; 正好 đúng lúc; 难道 phản vấn; 千万 nhắc mạnh; 确实 xác nhận; 只好 bất đắc dĩ; 差点儿 suýt. 这么多钱才够 (nhiều tiền thế mới đủ); 我就不去 (tôi nhất quyết không đi); 并不容易 (thực ra không dễ); 她还不错 (cô ấy khá tốt); 竟然成功了 (không ngờ đã thành công); 究竟怎么办 (rốt cuộc làm sao); 正好有空 (vừa đúng lúc rảnh); 到底去哪儿 (rốt cuộc đi đâu); 难道你不懂吗 (chẳng lẽ bạn không hiểu); 千万别迟到 (nhất định đừng muộn); 确实方便 (quả thật tiện); 只好等待 (đành chờ); 差点儿忘了 (suýt quên).",
+      "vn_trap": "Đây là nhóm nhiều phó từ, không đồng nghĩa và không thay thế tự do. 只好 = đành phải, không phải 最好; 千万 đặt trước điều nhắc nhở (千万别…); 究竟、到底 thường nhấn truy hỏi. Các nghĩa có số thứ tự 才4、就5、并1、还4 trong bảng cần đối chiếu từ loại/nghĩa riêng.",
+      "contrast_pair": {
+        "wrong_zh": "没带伞，我竟然等雨停。",
+        "right_zh": "没带伞，我只好等雨停。",
+        "why_vi": "只好 cho thấy buộc phải chờ vì không mang ô."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ. Lưu ý: Nhóm 13 mục có số hiệu homograph trong nguồn, chưa tách theo mục từ chính thức; cần giảng riêng nghĩa 才4、就5、并1、还4.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_14",
+    "pattern": "自、当、由、随着、等",
+    "name_vi": "Giới từ dẫn thời gian hoặc nơi chốn",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "自/由 + mốc/địa điểm; 当 + sự việc/thời gian + （时）; 随着 + diễn biến; 等 + sự việc + （再/就）+ kết quả",
+      "when_to_use": "Dẫn mốc bắt đầu, thời điểm đồng thời, diễn tiến hoặc lúc sự việc xảy ra. 自去年起 (từ năm ngoái); 当春天来临时 (khi xuân tới); 由此进入 (đi vào từ đây); 随着气温升高 (cùng với việc nhiệt độ tăng); 等天亮 (đợi trời sáng).",
+      "vn_trap": "随着 thường mở đầu một diễn biến có tác động sang vế chính. Đừng dùng để thay 以后 trước một mốc giờ; 等 ở mẫu chờ một sự kiện còn có cách phân tích là động từ/liên kết thời gian tùy ngữ cảnh.",
+      "contrast_pair": {
+        "wrong_zh": "随着三点，我去开会。",
+        "right_zh": "随着天气变冷，店里的顾客多了。",
+        "why_vi": "随着 nối biến đổi thời tiết với thay đổi lượng khách."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ. Lưu ý: 等1/由1 có thể phân tích khác theo ngữ cảnh; cần đối chiếu phân loại chi tiết.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_15",
+    "pattern": "将、由、叫、让",
+    "name_vi": "Giới từ dẫn đối tượng, tác nhân",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "将 + O + V; 由 + tác nhân + V; 叫/让 + tác nhân + V + kết quả",
+      "when_to_use": "将 tương tự 把 trong văn viết; 由 giới thiệu người phụ trách; 叫/让 có thể dẫn tác nhân bị động. 将文件存好 (cất kỹ tài liệu); 由小李负责 (do Tiểu Lý phụ trách); 手机叫人拿走了 (điện thoại bị người ta lấy đi); 雨伞让他拿走了 (ô bị anh ấy lấy mất).",
+      "vn_trap": "Khi dùng 将 để xử lý đối tượng, không nhầm với 将 chỉ tương lai.",
+      "contrast_pair": {
+        "wrong_zh": "请由这些文件整理好。",
+        "right_zh": "请将这些文件整理好。",
+        "why_vi": "将 dẫn đối tượng được xử lý; 由 dẫn tác nhân."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ. Lưu ý: 将、由2、叫、让 phân loại đa chức năng; cần đối chiếu cách phân loại giới từ/cấu trúc bị động.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_16",
+    "pattern": "由于",
+    "name_vi": "Giới từ chỉ nguyên nhân",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "由于 + nguyên nhân（danh từ/cụm từ），kết quả",
+      "when_to_use": "Giới thiệu nguyên nhân, thường trung tính hoặc thiên văn viết.",
+      "vn_trap": "Không đứng sau vị ngữ theo trật tự Việt nếu muốn dẫn nguyên nhân.",
+      "contrast_pair": {
+        "wrong_zh": "航班取消由于大雨了。",
+        "right_zh": "由于大雨，航班取消了。",
+        "why_vi": "Cụm 由于 đặt trước kết quả, 了 ở vị ngữ."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_17",
+    "pattern": "对于、与",
+    "name_vi": "Giới từ dẫn đối tượng",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "对于 + N，S + nhận xét; 与 + N + V",
+      "when_to_use": "对于 nêu đối tượng bàn luận hoặc thái độ; 与 giới thiệu người/vật liên hệ. 对于这个问题 (đối với vấn đề này); 与同事商量 (bàn với đồng nghiệp).",
+      "vn_trap": "Không thay 与 bằng 对于 trước động từ chỉ hợp tác giữa hai bên.",
+      "contrast_pair": {
+        "wrong_zh": "我对于老师合作。",
+        "right_zh": "我与老师合作。",
+        "why_vi": "与 dẫn đối tác của hành động 合作."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_18",
+    "pattern": "作为、按、按照",
+    "name_vi": "Giới từ vai trò và căn cứ",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "作为 + vai trò; 按/按照 + quy định/căn cứ + V",
+      "when_to_use": "作为 giới thiệu thân phận hoặc chức năng; 按, 按照 nêu căn cứ thực hiện. 作为负责人 (với tư cách người phụ trách); 按规定操作 (thao tác theo quy định); 按照要求完成 (hoàn thành đúng yêu cầu).",
+      "vn_trap": "Không dùng 作为 khi ý là tuân theo tiêu chuẩn.",
+      "contrast_pair": {
+        "wrong_zh": "请作为标准检查产品。",
+        "right_zh": "请按照标准检查产品。",
+        "why_vi": "按照 nêu căn cứ kiểm tra, 作为 nêu tư cách hoặc vai trò."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_19",
+    "pattern": "并、而、与",
+    "name_vi": "Liên từ nối từ/cụm",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "A 并 B; A 而 B; A 与 B",
+      "when_to_use": "并 nối hành động hay đặc điểm; 而 có thể nối đặc điểm có quan hệ; 与 nối thành phần đồng cấp. 检查并记录 (kiểm tra và ghi lại); 短小而实用 (nhỏ gọn và hữu ích); 质量与安全 (chất lượng và an toàn).",
+      "vn_trap": "与 không mặc nhiên nối nguyên hai câu như một liên từ kết quả.",
+      "contrast_pair": {
+        "wrong_zh": "这个房间与宽敞与明亮。",
+        "right_zh": "这个房间宽敞而明亮。",
+        "why_vi": "而 nối hai tính chất trong mẫu này. 与 có thể nối danh từ/cụm đồng chức năng, nhưng không dùng lặp 与…与… như cặp vừa…vừa… ở trước hai tính từ."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ. Lưu ý: 而/与 có nhiều cách nối khác nhau; cần duyệt cụ thể theo ngữ cảnh.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_20",
+    "pattern": "此外、而、既然、甚至、不过、并且、不光、不仅、另外、要是、因此、由于、加上",
+    "name_vi": "Liên từ nối mệnh đề hoặc câu",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "A，此外/而/甚至/不过/并且/另外/因此 + B; 既然/要是/由于 + A + B; 不光/不仅 + A + B; 加上 + lý do bổ sung",
+      "when_to_use": "Phân biệt bổ sung, đối lập, nhân quả, giả định, tăng tiến và cộng dồn nguyên nhân. 此外还有一项任务 (ngoài ra còn một nhiệm vụ); 他很忙，而我有空 (anh ấy bận, còn tôi rảnh); 既然来了，就听听吧 (đã đến thì nghe thử); 甚至笑出了声 (thậm chí bật cười thành tiếng); 不过时间不多 (nhưng thời gian không nhiều); 并且已经确认 (và đã xác nhận); 不光要看，还要练 (không chỉ xem mà còn luyện); 不仅便宜，而且好用 (không chỉ rẻ mà còn dễ dùng); 另外还有费用 (ngoài ra còn chi phí); 要是下雨，就别出门 (nếu mưa thì đừng ra ngoài); 因此没能赶上 (vì thế không kịp); 由于下雨，比赛取消了 (do mưa, trận đấu bị hủy); 加上他经验丰富 (thêm vào đó anh ấy giàu kinh nghiệm).",
+      "vn_trap": "Mỗi liên từ dẫn một quan hệ khác nhau: 因此 nêu kết quả, 由于 giới thiệu nguyên nhân; 既然 nêu tiền đề được thừa nhận; 要是 nêu giả định; 不仅/不光 thường cần vế bổ sung như 还. Không hoán đổi các nhóm.",
+      "contrast_pair": {
+        "wrong_zh": "他生病了，由于没来上班。",
+        "right_zh": "他生病了，因此没来上班。",
+        "why_vi": "Vế không đến làm là kết quả, dùng 因此."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ. Lưu ý: Nhóm 13 liên từ bao quát nhưng chưa đủ bài tập tách từng liên từ và số hiệu đa nghĩa.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_21",
+    "pattern": "等、者、之、就是",
+    "name_vi": "Trợ từ khác",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "N + 等; V/Adj + 者; X + 之 + Y; 就是 + ý nhấn mạnh",
+      "when_to_use": "等 đứng sau mục liệt kê như 米、面等食品; 者 tạo danh từ chỉ người như 参赛者; 之 nối thành phần định ngữ trong lối viết như 成功之路; 就是 dùng để nhấn/giải thích như 就是他. Cần lưu ý 就是 có nhiều phân tích từ loại theo ngữ cảnh, không đồng nhất chức năng trợ từ với hệ từ/lời giải thích.",
+      "vn_trap": "者 chỉ người theo đặc điểm, không thêm 人 sau 者 khi không cần.",
+      "contrast_pair": {
+        "wrong_zh": "参加比赛的参赛者人有二十位。",
+        "right_zh": "参加比赛的参赛者有二十位。",
+        "why_vi": "参赛者 đã mang nghĩa người dự thi, không thêm 人."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ. Lưu ý: 就是 có nhiều chức năng cú pháp, ví dụ hiện chỉ minh họa một số cách dùng; cần đối chiếu đúng số hiệu trong nguồn.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_22",
+    "pattern": "啊、嗯",
+    "name_vi": "Thán từ",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "啊 / 嗯，+ mệnh đề",
+      "when_to_use": "啊 bộc lộ ngạc nhiên hay nhận ra; 嗯 đáp lời hoặc suy nghĩ. 啊，原来如此！(à, thì ra vậy!); 嗯，我同意 (ừ, tôi đồng ý).",
+      "vn_trap": "Không dùng 嗯 thay cho 是 trong vị ngữ khi cần khẳng định danh tính.",
+      "contrast_pair": {
+        "wrong_zh": "我是你的新同事嗯。",
+        "right_zh": "嗯，我是你的新同事。",
+        "why_vi": "嗯 ở đầu lượt nói báo xác nhận; 是 mới là vị ngữ nhận diện."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_23",
+    "pattern": "数词 + 形容词 + 量词",
+    "name_vi": "Số + tính từ + lượng từ",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "số + tính từ + lượng từ + N",
+      "when_to_use": "Dùng trong một số tổ hợp tự nhiên để nhấn quy mô như 一大箱、两小杯.",
+      "vn_trap": "Không áp dụng tự do mọi tính từ hoặc đặt lượng từ trước tính từ khi cần mẫu này.",
+      "contrast_pair": {
+        "wrong_zh": "我搬了一箱大书。",
+        "right_zh": "我搬了一大箱书。",
+        "why_vi": "Cả hai đều có thể đúng nhưng khác phạm vi bổ nghĩa: 一箱大书 là một thùng sách khổ lớn; 一大箱书 là một thùng lớn đầy sách. Mục đích ở đây là nói quy mô thùng, nên dùng câu sau."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ. Lưu ý: Cặp đối chiếu đều có thể đúng, khác phạm vi bổ nghĩa; label ngữ cảnh cần hiển thị rõ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_24",
+    "pattern": "一A一B",
+    "name_vi": "Thành ngữ song song 一A一B",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "一 + A + 一 + B",
+      "when_to_use": "Cặp cân xứng diễn tả trạng thái hoặc nhịp xen kẽ như 一心一意、一举一动.",
+      "vn_trap": "Không tách và lặp 一 tùy ý; học theo cụm cố định.",
+      "contrast_pair": {
+        "wrong_zh": "他一意一心地学中文。",
+        "right_zh": "他一心一意地学中文。",
+        "why_vi": "一心一意 là trật tự thành ngữ thông dụng. Dạng đảo không phải cách học chuẩn của cụm này, dù có thể gặp biến thể văn chương."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ. Lưu ý: Thành ngữ biến thể có thể gặp; dùng cụm chuẩn thông dụng, không phủ định mọi biến thể.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_25",
+    "pattern": "无A无B",
+    "name_vi": "Thành ngữ song song 无A无B",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "无 + A + 无 + B",
+      "when_to_use": "Diễn tả thiếu cả hai yếu tố, trạng thái không ràng buộc như 无声无息、无忧无虑.",
+      "vn_trap": "Không đổi chỗ tự do các yếu tố của cụm cố định.",
+      "contrast_pair": {
+        "wrong_zh": "孩子过着无虑无忧的生活。",
+        "right_zh": "孩子过着无忧无虑的生活。",
+        "why_vi": "无忧无虑 là trật tự dùng phổ biến; câu đầu là biến thể ít điển hình chứ không phải lỗi logic bắt buộc. Học cụm cố định chuẩn thông dụng."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ. Lưu ý: Thành ngữ biến thể có thể gặp; dùng cụm chuẩn thông dụng.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_26",
+    "pattern": "有A有B",
+    "name_vi": "Thành ngữ song song 有A有B",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "有 + A + 有 + B",
+      "when_to_use": "Diễn tả có đầy đủ các nét tương ứng như 有说有笑、有条有理.",
+      "vn_trap": "Không hoán đổi thứ tự của cụm đã quy ước.",
+      "contrast_pair": {
+        "wrong_zh": "他们一路有笑有说。",
+        "right_zh": "他们一路有说有笑。",
+        "why_vi": "有说有笑 là cụm quen dùng để diễn tả vừa nói vừa cười. Dạng đảo có thể hiểu được nhưng không phải thứ tự chuẩn cần ghi nhớ."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ. Lưu ý: Thành ngữ biến thể có thể gặp; dùng cụm chuẩn thông dụng.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_27",
+    "pattern": "来得及/来不及",
+    "name_vi": "Kịp/không kịp",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "来得及/来不及 (+ V)",
+      "when_to_use": "Nêu còn/không còn đủ thời gian thực hiện hành động; có thể đứng riêng khi hành động đã rõ trong ngữ cảnh, như 我们来得及。",
+      "vn_trap": "Dạng phủ định là 来不及 (không dùng 得); V có thể có hoặc không khi hành động đã rõ.",
+      "contrast_pair": {
+        "wrong_zh": "我来不得及吃早饭。",
+        "right_zh": "我来不及吃早饭。",
+        "why_vi": "Dạng phủ định đã cố định là 来不及."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_28",
+    "pattern": "有的是",
+    "name_vi": "Có rất nhiều",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "有的是 + N",
+      "when_to_use": "Nói một nguồn lực rất dồi dào, thường trong khẩu ngữ.",
+      "vn_trap": "Không đảo là 是有的 khi muốn nhấn nhiều.",
+      "contrast_pair": {
+        "wrong_zh": "我们的时间是有的。",
+        "right_zh": "我们有的是时间。",
+        "why_vi": "有的是 nhấn số lượng rất nhiều, khác xác nhận đơn thuần 是有的."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_29",
+    "pattern": "说不定",
+    "name_vi": "Biết đâu",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "说不定 + mệnh đề",
+      "when_to_use": "Nêu khả năng chưa chắc, giống biết đâu/có khi. Khác 说不清、说不上来 nói không thể giải thích rõ hoặc không biết diễn đạt thế nào.",
+      "vn_trap": "Không dịch thành hành động nói không xác định một vật.",
+      "contrast_pair": {
+        "wrong_zh": "我说不定这个词的意思。",
+        "right_zh": "说不定他已经到家了。",
+        "why_vi": "说不定 là phó ngữ chỉ khả năng; không biết nghĩa từ là 说不清/不知道."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_30",
+    "pattern": "不怎么",
+    "name_vi": "Không...lắm",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "S + 不怎么 + V/Adj",
+      "when_to_use": "Giảm mức độ hoặc tần suất, thường dùng lời đánh giá nhẹ.",
+      "vn_trap": "Không đặt hai phủ định liền nhau nếu ý chỉ không thích lắm.",
+      "contrast_pair": {
+        "wrong_zh": "我不怎么不喜欢咖啡。",
+        "right_zh": "我不怎么喜欢咖啡。",
+        "why_vi": "不怎么 tự nó phủ định ở mức nhẹ."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p392_31",
+    "pattern": "就是说/这就是说",
+    "name_vi": "Nói cách khác",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "A，就是说/这就是说 + B",
+      "when_to_use": "Đổi cách diễn đạt, giải thích hệ quả hoặc nội dung vừa nói.",
+      "vn_trap": "Không dùng như câu dẫn phát ngôn trực tiếp của một nhân vật mới.",
+      "contrast_pair": {
+        "wrong_zh": "明天休息，是就说明天不用上班。",
+        "right_zh": "明天休息，就是说我们不用上班。",
+        "why_vi": "就是说/这就是说 là cụm nối lời giải thích. Không đảo 就是 thành 是就 khi muốn dùng đúng mẫu này."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=395",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_01",
+    "pattern": "一 + 量词 + 比 + 一 + 量词",
+    "name_vi": "Mỗi lúc một hơn",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "一 + lượng từ + 比 + 一 + lượng từ + Adj",
+      "when_to_use": "So sánh nhiều thành viên hoặc giai đoạn liên tiếp theo xu hướng tăng/giảm, như 一天比一天好.",
+      "vn_trap": "Không lược 比 nếu muốn diễn tả xu hướng so sánh.",
+      "contrast_pair": {
+        "wrong_zh": "这里一天一天热。",
+        "right_zh": "这里一天比一天热。",
+        "why_vi": "比 nối hai đơn vị ngày để nói ngày càng nóng."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_02",
+    "pattern": "在……方面",
+    "name_vi": "Về phương diện",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "在 + lĩnh vực + 方面，nhận xét",
+      "when_to_use": "Khoanh vùng phương diện đánh giá, khả năng hoặc vấn đề.",
+      "vn_trap": "Đặt cụm giới từ trước nhận xét, không chèn 在 vào sau danh từ.",
+      "contrast_pair": {
+        "wrong_zh": "他中文在方面很有经验。",
+        "right_zh": "他在中文教学方面很有经验。",
+        "why_vi": "Cụm cố định 在…方面 bao quanh lĩnh vực được nói đến."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_03",
+    "pattern": "够……的",
+    "name_vi": "Khá là, thật là",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "S + （可）+ 够 + tính từ/cụm biểu thị mức độ + 的",
+      "when_to_use": "Lời nhận xét khẩu ngữ nhấn mức độ, thường mang cảm xúc hoặc đánh giá.",
+      "vn_trap": "够 + Adj có thể tự đứng với nghĩa đủ; 够…的 là lời đánh giá mức độ mạnh trong khẩu ngữ. Không phải kiểu nào cũng bắt buộc có 的 nếu cấu trúc/ý nghĩa đổi.",
+      "contrast_pair": {
+        "wrong_zh": "今天够累了的。",
+        "right_zh": "今天可够累的。",
+        "why_vi": "够…的 biểu thị ấn tượng mức độ trong lời nhận xét."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ. Lưu ý: 够…的 có sắc thái khẩu ngữ; điều kiện dùng với VP cần thêm ngữ cảnh.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_04",
+    "pattern": "拿……来说",
+    "name_vi": "Lấy...mà nói",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "拿 + ví dụ/đối tượng + 来说，nhận xét",
+      "when_to_use": "Giới thiệu ví dụ cụ thể minh họa cho một nhận định chung.",
+      "vn_trap": "Không dùng 拿…说 khi ý là lấy trường hợp làm minh họa, cần 来说 trong mẫu.",
+      "contrast_pair": {
+        "wrong_zh": "拿我说，我每天练习听力。",
+        "right_zh": "拿我来说，我每天练习听力。",
+        "why_vi": "拿…来说 là cụm dẫn trường hợp cụ thể."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_05",
+    "pattern": "再也不/没……",
+    "name_vi": "Không còn bao giờ",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "S + 再也 + 不/没 + V",
+      "when_to_use": "不 diễn tả ý định hoặc tình huống tương lai; 没 diễn tả việc từ mốc đó chưa tái diễn.",
+      "vn_trap": "Không đặt 也 sau động từ như trật tự dịch từng chữ.",
+      "contrast_pair": {
+        "wrong_zh": "我再不去也那里了。",
+        "right_zh": "我再也不去那里了。",
+        "why_vi": "再也 không tách trong kết cấu phủ định này."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_06",
+    "pattern": "怎么都/也 + 不/没……",
+    "name_vi": "Thế nào cũng không",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "S + 怎么 + 都/也 + 不/没 + V",
+      "when_to_use": "Nêu mọi nỗ lực đều không làm được hoặc không đổi kết quả.",
+      "vn_trap": "这里 怎么 không phải câu hỏi cách làm; không thêm 吗 cuối câu trần thuật.",
+      "contrast_pair": {
+        "wrong_zh": "我怎么不懂都这句话？",
+        "right_zh": "我怎么也听不懂这句话。",
+        "why_vi": "怎么也 đứng trước phủ định, biểu thị dù thử thế nào vẫn không hiểu."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_07",
+    "pattern": "为了……而……",
+    "name_vi": "Vì mục đích mà",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "（S +）为了 + mục tiêu + 而 + hành động",
+      "when_to_use": "Nêu mục đích cho một hành động, thường trong lời giải thích trang trọng.",
+      "vn_trap": "Phân biệt mục đích (为了) với nguyên nhân (因为/由于). Mẫu dùng 而 thường gắn động từ vào một chủ thể đã rõ; có thể dùng 为了…，S… không cần 而 khi cấu trúc là hai vế.",
+      "contrast_pair": {
+        "wrong_zh": "为了提高质量而我们检查材料。",
+        "right_zh": "我们为了提高质量而检查材料。",
+        "why_vi": "而 nối mục tiêu với hành động, không chen chủ ngữ sau 而 ở cấu trúc này."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_08",
+    "pattern": "动词 + 一X是一X",
+    "name_vi": "Làm đến đâu tính đến đó",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "V + 一 + đơn vị + 是 + 一 + đơn vị",
+      "when_to_use": "Nói làm được từng đơn vị cũng có ích, thường khi không chắc đạt hết mục tiêu, như 看一页是一页.",
+      "vn_trap": "Không nhầm với mẫu 一A一B mô tả đối lập; lặp cùng một đơn vị.",
+      "contrast_pair": {
+        "wrong_zh": "时间不多，看一页是两页。",
+        "right_zh": "时间不多，看一页是一页。",
+        "why_vi": "Một trang đọc được cũng là tiến triển, hai đơn vị phải tương ứng."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_09",
+    "pattern": "（没）有什么（好）X的",
+    "name_vi": "Có gì đáng... đâu",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "（没）有 + 什么 + （好）+ V/Adj + 的",
+      "when_to_use": "Hỏi tu từ hoặc phủ định lý do đáng lo, đáng làm; thường dùng để trấn an.",
+      "vn_trap": "好 ở đây nghĩa đáng/phải, không phải tính từ tốt bổ nghĩa danh từ.",
+      "contrast_pair": {
+        "wrong_zh": "这件事没什么担心好。",
+        "right_zh": "这件事没什么好担心的。",
+        "why_vi": "好 đứng trước động từ 担心, 的 kết thúc cụm."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_10",
+    "pattern": "X是X，Y是Y",
+    "name_vi": "Việc nào ra việc ấy",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "X 是 X，Y 是 Y",
+      "when_to_use": "Tách rạch ròi hai phạm trù, không đánh đồng hay trộn lẫn chúng.",
+      "vn_trap": "Không hiểu là nhượng bộ; khác X是X，就是… ở chỗ có hai đối tượng song song.",
+      "contrast_pair": {
+        "wrong_zh": "工作是生活，生活是工作。",
+        "right_zh": "工作是工作，生活是生活。",
+        "why_vi": "Câu đầu không nhất thiết sai ngữ pháp nhưng khẳng định đồng nhất hai phạm trù. Khi muốn nói hai phạm trù tách biệt, lặp chính X và Y như câu sau."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ. Lưu ý: Cặp đối chiếu đều đúng ngữ pháp, khác nghĩa theo ngữ cảnh.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_11",
+    "pattern": "X也得X，不X也得X",
+    "name_vi": "Dù muốn hay không vẫn phải",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "X + 也得 + X，不 + X + 也得 + X",
+      "when_to_use": "Nhấn không có lựa chọn khác, phải thực hiện hành động dù ý muốn thế nào.",
+      "vn_trap": "得 đọc děi, nghĩa phải; không nhầm de bổ ngữ.",
+      "contrast_pair": {
+        "wrong_zh": "你去也得去，不去也得不去。",
+        "right_zh": "你去也得去，不去也得去。",
+        "why_vi": "Cả hai tình huống cuối cùng đều phải đi."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_12",
+    "pattern": "X就是了",
+    "name_vi": "Cứ...là được",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "V/Adj + 就是了",
+      "when_to_use": "Chỉ cách giải quyết đủ đơn giản hoặc kết thúc tranh luận; khẩu ngữ.",
+      "vn_trap": "Không hiểu 就是 là động từ hệ từ và thêm đối tượng sau 了 tùy ý.",
+      "contrast_pair": {
+        "wrong_zh": "你等就是了我。",
+        "right_zh": "你耐心等就是了。",
+        "why_vi": "Đối với mẫu này, cứ thực hiện hành động là được."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_13",
+    "pattern": "还X呢",
+    "name_vi": "Vậy mà còn...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "还 + X + 呢",
+      "when_to_use": "Nhấn trạng thái vẫn đang tiếp diễn hoặc điều trái với kỳ vọng, tùy ngữ điệu.",
+      "vn_trap": "Không đặt 呢 trước vị ngữ; 还 cần đi với nội dung được nhấn.",
+      "contrast_pair": {
+        "wrong_zh": "都十点了，他还呢睡觉。",
+        "right_zh": "都十点了，他还睡觉呢。",
+        "why_vi": "呢 đặt cuối, 还 đánh dấu hành động vẫn tiếp diễn."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_14",
+    "pattern": "你X你的吧",
+    "name_vi": "Bạn cứ việc...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "你 + V + 你的 + 吧",
+      "when_to_use": "Cho phép hoặc yêu cầu người kia tập trung làm việc của mình; khẩu ngữ.",
+      "vn_trap": "你的 ở mẫu này chỉ việc của bạn, không nhất thiết có danh từ sở hữu đứng sau. Cách nói có thể khá trực tiếp; dùng với người thân hoặc ngữ cảnh phù hợp.",
+      "contrast_pair": {
+        "wrong_zh": "你忙吧你的。",
+        "right_zh": "你忙你的吧，我自己来。",
+        "why_vi": "你的 theo sau động từ, 吧 ở cuối lời nhắc."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_15",
+    "pattern": "让/叫你X你就X",
+    "name_vi": "Bảo làm gì thì làm vậy",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "让/叫 + 你 + X， 你 + 就 + X",
+      "when_to_use": "Nhắc, ra lệnh hoặc nhận xét ai làm đúng điều được bảo, đôi khi có sắc thái chất vấn.",
+      "vn_trap": "Không dịch 就 ở đây thành vừa mới, nó nối hành động theo chỉ dẫn.",
+      "contrast_pair": {
+        "wrong_zh": "叫你等，你等就，别着急。",
+        "right_zh": "叫你等，你就等，别着急。",
+        "why_vi": "Trong vế đáp ứng yêu cầu, 就 đứng trước động từ lặp để chỉ thực hiện theo lời bảo."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_16",
+    "pattern": "说什么/怎么（着）也得X",
+    "name_vi": "Dù thế nào cũng phải",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "说什么/怎么（着） + 也得 + V",
+      "when_to_use": "Biểu thị quyết tâm hoặc nghĩa vụ không đổi dù người khác nói gì hay tình huống thế nào.",
+      "vn_trap": "得 mang nghĩa phải, đọc děi; 说什么 ở đây không phải câu hỏi nội dung.",
+      "contrast_pair": {
+        "wrong_zh": "我说什么也得不完成任务。",
+        "right_zh": "我说什么也得完成任务。",
+        "why_vi": "Nếu ý định là quyết tâm hoàn thành, không phủ định động từ sau 得. Câu có 不 đổi nghĩa sang không hoàn thành, mâu thuẫn với mục tiêu."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_17",
+    "pattern": "X就X（点儿）吧",
+    "name_vi": "...thì cứ...một chút vậy",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "X + 就 + X + （点儿）+ 吧",
+      "when_to_use": "Chấp nhận một tình huống chưa lý tưởng hoặc nhượng bộ nhẹ trong khẩu ngữ.",
+      "vn_trap": "Trong mẫu nhượng bộ khẩu ngữ, lặp cùng một X; 点儿 giảm mức độ. Dùng 吧 làm lời chấp nhận nhẹ, không dùng để áp đặt sự việc nguy hiểm.",
+      "contrast_pair": {
+        "wrong_zh": "晚就早一点儿吧。",
+        "right_zh": "晚就晚一点儿吧，安全第一。",
+        "why_vi": "Lặp 晚 để chấp nhận việc muộn một chút."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_18",
+    "pattern": "X是X",
+    "name_vi": "Đúng là...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "X + 是 + X",
+      "when_to_use": "Thừa nhận một đặc điểm bằng X是X, thường mở đầu nhận xét nhượng bộ, theo sau có lời bổ sung hoặc sự đối lập; trong hội thoại có thể thừa nhận rồi ngừng nếu đã rõ phần sau.",
+      "vn_trap": "Nhấn sự thừa nhận, không phải so sánh với hai phạm trù X是X，Y是Y.",
+      "contrast_pair": {
+        "wrong_zh": "贵是便宜，可是质量好。",
+        "right_zh": "贵是贵，可是质量好。",
+        "why_vi": "Lặp 贵 mới thừa nhận giá đắt trước khi bổ sung ưu điểm."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_19",
+    "pattern": "形容词/心理动词 + 死了/厉害",
+    "name_vi": "Bổ ngữ mức độ mạnh",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "Adj/V tâm lý + 死了; Adj/V + 得 + 厉害",
+      "when_to_use": "Nhấn mức độ rất cao của mệt, lo, đau; khẩu ngữ. 急死了 (sốt ruột chết đi được); 头疼得厉害 (đau đầu dữ dội).",
+      "vn_trap": "死了 thường là cường điệu trong khẩu ngữ; có trường hợp chết thật tùy ngữ cảnh. Dùng 得厉害 khi 厉害 làm bổ ngữ mức độ. Không ghép cả hai cách vô cớ.",
+      "contrast_pair": {
+        "wrong_zh": "我累得死了厉害。",
+        "right_zh": "我今天累死了。",
+        "why_vi": "累死了 là cách nói mức độ cực cao; không ghép thêm 厉害."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_20",
+    "pattern": "动词 + 得/不 + 了",
+    "name_vi": "Có thể/không thể làm được",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "V + 得了 / V + 不了",
+      "when_to_use": "Nêu khả năng chịu đựng, thực hiện hoặc hoàn tất trong điều kiện cụ thể. 吃得了 (ăn nổi); 吃不了 (không ăn nổi).",
+      "vn_trap": "了 đọc liǎo ở bổ ngữ này, không phải trợ từ thời thái le.",
+      "contrast_pair": {
+        "wrong_zh": "这么多东西，我一个人搬得不。",
+        "right_zh": "这么多东西，我一个人搬不了。",
+        "why_vi": "不了 là dạng khả năng phủ định, đứng sau động từ."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_21",
+    "pattern": "难道……吗？",
+    "name_vi": "Chẳng lẽ...sao?",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "难道 + mệnh đề + 吗？",
+      "when_to_use": "Hỏi tu từ thể hiện ngạc nhiên, bất đồng hoặc hàm ý câu trả lời trái với hình thức câu hỏi. 难道你不想试试吗？(chẳng lẽ bạn không muốn thử sao?)",
+      "vn_trap": "Không coi đây luôn là câu hỏi trung tính; đọc giọng phản vấn.",
+      "contrast_pair": {
+        "wrong_zh": "难道你不知道呢吗？",
+        "right_zh": "难道你不知道这件事吗？",
+        "why_vi": "吗 đủ để kết thúc câu; 难道 báo phản vấn."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_22",
+    "pattern": "由疑问代词构成的反问句",
+    "name_vi": "Phản vấn bằng đại từ nghi vấn",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "谁/哪/怎么/什么 + vị ngữ？",
+      "when_to_use": "Dùng câu hỏi tu từ với đại từ nghi vấn để bác bỏ, khẳng định hoặc chất vấn. 怎么会这样？(sao lại có thể như vậy?); 谁不希望成功？(ai mà chẳng mong thành công?).",
+      "vn_trap": "Không thêm 吗 vào mẫu hỏi có đại từ nghi vấn theo cách máy móc.",
+      "contrast_pair": {
+        "wrong_zh": "谁愿意白白浪费时间吗？",
+        "right_zh": "谁愿意白白浪费时间？",
+        "why_vi": "谁 hàm ý không ai, câu không cần 吗."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_23",
+    "pattern": "把 + O + V（+一/了）+ V",
+    "name_vi": "Câu 把 với động từ lặp",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "S + 把 + O xác định + VV / V一V / V了V",
+      "when_to_use": "Nêu xử lý/tiến hành đối với đối tượng cụ thể, thường qua động tác ngắn hoặc thử. Các dạng lặp tùy động từ; không áp dụng V一V máy móc cho mọi động từ nhiều âm tiết.",
+      "vn_trap": "Không dùng đồng thời 一 và 了 trong mọi dạng lặp một cách máy móc.",
+      "contrast_pair": {
+        "wrong_zh": "请你把这条消息看看了看。",
+        "right_zh": "请你把这条消息看一看。",
+        "why_vi": "看一看 là dạng lặp chuẩn biểu thị xem qua."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_24",
+    "pattern": "把 + O + V + 了",
+    "name_vi": "Câu 把 kết thúc bằng 了",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "S + 把 + O + V + 了",
+      "when_to_use": "Nêu việc xử lý hoàn tất đối tượng cụ thể; động từ phù hợp ngữ cảnh kết thúc như 吃、卖、忘.",
+      "vn_trap": "把 dẫn đối tượng thường xác định hoặc đã biết. Dạng chỉ V了 không hợp mọi động từ; phải đủ thông tin xử lý/hoàn thành như 扔了、卖了. 不/没 thường đứng trước 把.",
+      "contrast_pair": {
+        "wrong_zh": "我把了那张旧票扔。",
+        "right_zh": "我把那张旧票扔了。",
+        "why_vi": "了 theo sau hành động, không theo sau 把."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_25",
+    "pattern": "把 + O + V + 动量/时量补语",
+    "name_vi": "Câu 把 với bổ ngữ số lần/thời lượng",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "S + 把 + O + V + （了） + bổ ngữ số lần/thời lượng",
+      "when_to_use": "Nêu mức tác động đo bằng số lần hay thời gian đối với đối tượng cụ thể.",
+      "vn_trap": "Đặt lượng bổ ngữ sau V. Khi dùng số lần, phân biệt 遍 (trọn lượt có đầu cuối) và 次 (lần) theo ngữ cảnh; thời lượng không phải lượng từ đếm vật.",
+      "contrast_pair": {
+        "wrong_zh": "我把这份报告三遍读了。",
+        "right_zh": "我把这份报告读了三遍。",
+        "why_vi": "三遍 theo sau động từ để đo số lần đọc."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_26",
+    "pattern": "把 + O + 状语 + V",
+    "name_vi": "Câu 把 có trạng ngữ",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "S + 把 + O + trạng ngữ + V",
+      "when_to_use": "Đặt thành phần chỉ cách thực hiện/nhấn mạnh sau đối tượng khi phù hợp; thường có kết quả hành động.",
+      "vn_trap": "Không đặt 把 ngay trước trạng ngữ làm mất đối tượng của 把.",
+      "contrast_pair": {
+        "wrong_zh": "我把认真这份报告检查完了。",
+        "right_zh": "我把这份报告认真检查完了。",
+        "why_vi": "Sau 把 phải có đối tượng; 认真 bổ nghĩa động từ 检查."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_27",
+    "pattern": "叫/让 + 宾语 + V",
+    "name_vi": "Câu bị động với 叫/让",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "S + 叫/让 + tác nhân + V + thành phần bổ sung",
+      "when_to_use": "Diễn tả chủ ngữ chịu tác động, thường trong khẩu ngữ, nhiều tình huống bất lợi.",
+      "vn_trap": "叫/让 cũng có nghĩa sai khiến, cho phép; phải xem chủ ngữ chịu tác động hay chủ động gây tác động. Câu bị động khẩu ngữ thường có tác nhân sau 叫/让 và thông tin kết quả.",
+      "contrast_pair": {
+        "wrong_zh": "我的自行车让偷走了那个人。",
+        "right_zh": "我的自行车让那个人偷走了。",
+        "why_vi": "那个人 là tác nhân sau 让; 自行车 chịu tác động."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_28",
+    "pattern": "表扬/批评 + 人 + V + O",
+    "name_vi": "Kiêm ngữ chỉ khen, chê",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "S + 表扬/批评 + người + VP",
+      "when_to_use": "Tân ngữ chỉ người cũng là chủ thể của VP nói nguyên nhân khen/chê; có thể dùng cấu trúc rõ hơn với 因为 nếu cần. Trong nhiều ngữ cảnh phân tích VP là nội dung đánh giá, không cần buộc người học một nhãn phân tích cú pháp duy nhất.",
+      "vn_trap": "Không hiểu người đứng giữa là chủ thể khen/chê; VP phải gắn với người ấy.",
+      "contrast_pair": {
+        "wrong_zh": "经理批评迟到了小李。",
+        "right_zh": "经理批评小李上班迟到。",
+        "why_vi": "小李 là tân ngữ của 批评 và chủ thể của 上班迟到."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ. Lưu ý: Cấu trúc 表扬/批评 + NP + VP có thể phân tích theo nhiều trường phái ngữ pháp; ví dụ dùng ngữ cảnh rõ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_29",
+    "pattern": "收/选 + 人 + 做/当/为 + 身份",
+    "name_vi": "Kiêm ngữ chỉ nhận hoặc bầu chọn",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "S + 收/选 + người + 做/当/为 + vai trò",
+      "when_to_use": "Nêu một người được nhận hoặc chọn làm một vai trò nào đó.",
+      "vn_trap": "Không đảo người và vai trò; tránh thiếu dấu hiệu làm/đảm nhiệm khi dùng mẫu này.",
+      "contrast_pair": {
+        "wrong_zh": "大家选班长为他。",
+        "right_zh": "大家选他当班长。",
+        "why_vi": "他 là người được chọn, 班长 là vai trò đảm nhiệm."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p393_30",
+    "pattern": "使/让 + 人称代词 + VP",
+    "name_vi": "Kiêm ngữ gây khiến",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "S + 使/让 + người + V/Adj",
+      "when_to_use": "Nêu sự vật/hành động gây biến đổi hoặc làm người khác thực hiện việc gì.",
+      "vn_trap": "Không thêm cấu trúc bị động nếu muốn nói người chịu ảnh hưởng trực tiếp.",
+      "contrast_pair": {
+        "wrong_zh": "这个消息让我被高兴。",
+        "right_zh": "这个消息让我很高兴。",
+        "why_vi": "我 vừa là đối tượng của 让, vừa là chủ thể cảm thấy vui."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=396",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_01",
+    "pattern": "A不如B（+形容词）",
+    "name_vi": "A không bằng B",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "A + 不如 + B + （Adj）",
+      "when_to_use": "So sánh A kém B ở một khía cạnh hoặc nói B là lựa chọn tốt hơn.",
+      "vn_trap": "Không thêm 比 trước 不如; nếu tính từ đã rõ có thể lược.",
+      "contrast_pair": {
+        "wrong_zh": "这个办法比不如那个好。",
+        "right_zh": "这个办法不如那个好。",
+        "why_vi": "不如 đã biểu thị kém hơn, không cần 比."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_02",
+    "pattern": "跟……相比",
+    "name_vi": "So với...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "跟 + đối tượng + 相比，S + nhận xét",
+      "when_to_use": "Lấy một đối tượng làm mốc so sánh, thường dùng ở đầu câu.",
+      "vn_trap": "Không đặt 相比 sau toàn bộ câu đánh giá mà thiếu cấu trúc so sánh.",
+      "contrast_pair": {
+        "wrong_zh": "跟去年，我们的成绩相比好多了。",
+        "right_zh": "跟去年相比，我们的成绩好多了。",
+        "why_vi": "Cụm 跟…相比 phải khép trước mệnh đề chính."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_03",
+    "pattern": "双重否定",
+    "name_vi": "Phủ định kép nhấn mạnh",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "不是不/没有不 + V; 不得不 + V; 不能不 + V",
+      "when_to_use": "Hai phủ định tạo hàm ý khẳng định hoặc bắt buộc trong ngữ cảnh, không phải mọi hai chữ 不 đều tương đương.",
+      "vn_trap": "Phủ định kép có thể khẳng định, nhấn bất đắc dĩ hoặc sắc thái uyển chuyển. 不得不 = buộc phải; 不能不 = không thể không; 不是不… thường là thừa nhận giảm nhẹ. Không ấn định hai 不 ở mọi cấu trúc đều khử nhau.",
+      "contrast_pair": {
+        "wrong_zh": "为了安全，我们不得去检查设备。",
+        "right_zh": "为了安全，我们不得不检查设备。",
+        "why_vi": "不得 có thể nghĩa không được phép; 不得不 mới biểu thị bắt buộc."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_04",
+    "pattern": "不是……，而是……",
+    "name_vi": "Không phải...mà là...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "不是 + A，而是 + B",
+      "when_to_use": "Bác bỏ cách hiểu A rồi khẳng định hoặc sửa thành B.",
+      "vn_trap": "而是 nối hai phương án thay thế, không dùng 而且 như tăng tiến.",
+      "contrast_pair": {
+        "wrong_zh": "他不是生气，而且太累了。",
+        "right_zh": "他不是生气，而是太累了。",
+        "why_vi": "Câu sửa nguyên nhân nhầm lẫn, dùng 不是…而是…."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_05",
+    "pattern": "既……，又/也……",
+    "name_vi": "Vừa...vừa...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "S + 既 + A，又/也 + B",
+      "when_to_use": "Liệt kê hai đặc tính, hành động đồng tồn tại của một đối tượng.",
+      "vn_trap": "既 + 又/也 là cặp nối; không nhầm với 既然 chỉ tiền đề nhân quả.",
+      "contrast_pair": {
+        "wrong_zh": "她既聪明，却努力。",
+        "right_zh": "她既聪明，又努力。",
+        "why_vi": "Hai đặc điểm đều được khẳng định, dùng 又 để nối song song."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_06",
+    "pattern": "一方面……，另一方面……",
+    "name_vi": "Một mặt...mặt khác...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "一方面 + A，另一方面 + B",
+      "when_to_use": "Nêu hai phương diện cùng tồn tại, có thể cùng chiều hoặc đối lập.",
+      "vn_trap": "Không dịch là đầu tiên, tiếp theo nếu nói hai mặt song song.",
+      "contrast_pair": {
+        "wrong_zh": "一方面价格低，第二方面质量也好。",
+        "right_zh": "一方面价格低，另一方面质量也好。",
+        "why_vi": "Câu đầu có thể hiểu nhưng không giữ cặp hai phương diện cố định. Dùng 一方面…另一方面… để hai vế cân xứng."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ. Lưu ý: Câu đầu có thể chấp nhận, khác tính quy ước đối xứng của mẫu.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_07",
+    "pattern": "首先……，其次……",
+    "name_vi": "Thứ nhất...thứ hai...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "首先 + A，其次 + B",
+      "when_to_use": "Sắp xếp luận điểm, yếu tố ưu tiên hoặc trình tự trình bày. 其次 cũng có thể chỉ bước kế tiếp trong một số trình tự trình bày; 然后 thường tự nhiên hơn khi kể sự kiện xảy ra theo thời gian.",
+      "vn_trap": "其次 không tự nhiên khi chỉ nói hành động kế tiếp theo thời gian thuần túy, dùng 然后 phù hợp hơn.",
+      "contrast_pair": {
+        "wrong_zh": "首先要安全，因为要考虑成本。",
+        "right_zh": "首先要安全，其次要考虑成本。",
+        "why_vi": "Hai ý ưu tiên được liệt kê, không phải quan hệ nguyên nhân."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_08",
+    "pattern": "首先……，然后……",
+    "name_vi": "Trước hết...sau đó...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "首先 + V1，然后 + V2",
+      "when_to_use": "Nêu bước kế tiếp trong một quy trình hoặc chuỗi sự kiện.",
+      "vn_trap": "Không dùng 因此 nếu vế sau chỉ là bước tiếp theo chứ không phải kết quả nguyên nhân.",
+      "contrast_pair": {
+        "wrong_zh": "首先洗手，所以穿工作服。",
+        "right_zh": "首先洗手，然后穿工作服。",
+        "why_vi": "然后 đánh dấu trình tự hai bước."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_09",
+    "pattern": "……，于是……",
+    "name_vi": "Thế là...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "A，于是 + B",
+      "when_to_use": "Diễn tả tình huống trước dẫn đến hành động hay sự việc sau, thường trong kể chuyện.",
+      "vn_trap": "于是 khác 然后 ở chỗ có quan hệ tình huống thúc đẩy kết quả.",
+      "contrast_pair": {
+        "wrong_zh": "外面下雨了，于是因为我们改了计划。",
+        "right_zh": "外面下雨了，于是我们改了计划。",
+        "why_vi": "于是 nêu sự việc tiếp theo có quan hệ kết quả; không đặt 因为 sau 于是 khi vế sau là hệ quả chứ không phải nguyên nhân."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_10",
+    "pattern": "……，甚至……",
+    "name_vi": "Thậm chí...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "A，甚至 + B",
+      "when_to_use": "Đẩy thông tin tới trường hợp mạnh hơn, ngoài mức thông thường.",
+      "vn_trap": "Vế sau phải hợp lý như một mức tăng, tránh ngẫu nhiên đảo mức thấp/cao.",
+      "contrast_pair": {
+        "wrong_zh": "他会用中文写报告，甚至只会认几个汉字。",
+        "right_zh": "他会用中文聊天，甚至会用中文写报告。",
+        "why_vi": "Trong ngữ cảnh tăng tiến về năng lực, vế sau phải mạnh hoặc ngoài dự kiến; chỉ biết vài chữ không hợp nếu đã viết báo cáo. Câu sau nêu mức độ cao hơn."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_11",
+    "pattern": "不仅/不光……，还/而且……",
+    "name_vi": "Không chỉ...mà còn...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "S + 不仅/不光 + A，还/而且 + B",
+      "when_to_use": "Bổ sung và thường nhấn vế sau, dùng 不光 khẩu ngữ nhiều hơn.",
+      "vn_trap": "Không phối với 都 như kết cấu điều kiện 不管…都….",
+      "contrast_pair": {
+        "wrong_zh": "她不仅会唱歌，都很会跳舞。",
+        "right_zh": "她不仅会唱歌，还很会跳舞。",
+        "why_vi": "还 bổ sung khả năng thứ hai, hợp cặp 不仅."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_12",
+    "pattern": "……，并且……",
+    "name_vi": "Và hơn nữa...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "A，并且 + B",
+      "when_to_use": "Nối hai thông tin hoặc hành động bổ sung cùng hướng.",
+      "vn_trap": "并且 không phù hợp khi vế sau phủ định đối lập với vế trước.",
+      "contrast_pair": {
+        "wrong_zh": "天气很好，并且我们并不想出门。",
+        "right_zh": "天气很好，并且空气也很清新。",
+        "why_vi": "并且 thường bổ sung thông tin cùng hướng; câu đầu có thể đúng ngữ pháp trong ngữ cảnh khác, nhưng khi muốn nói trái kỳ vọng như trời đẹp mà không đi, 可是/却 tự nhiên hơn."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ. Lưu ý: 并且 có thể nối các thông tin không đối lập trực tiếp; lỗi phụ thuộc ý định truyền đạt.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_13",
+    "pattern": "连……也/都……，……更……",
+    "name_vi": "Ngay cả...thì càng...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "连 + trường hợp được cho là dễ/khó hơn + 也/都 + vị ngữ，B + 更 + vị ngữ",
+      "when_to_use": "Suy ra trường hợp thứ hai mạnh hơn từ một trường hợp đã đủ gây chú ý.",
+      "vn_trap": "Không dùng 连 ở cả hai vế nếu cần vế thứ hai có 更 biểu thị suy rộng.",
+      "contrast_pair": {
+        "wrong_zh": "连老师也不懂，连学生不懂。",
+        "right_zh": "连老师也不懂，学生就更不懂了。",
+        "why_vi": "更 đẩy mức độ không hiểu của học sinh cao hơn."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_14",
+    "pattern": "不是……，就是……",
+    "name_vi": "Hoặc...hoặc...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "不是 + A，就是 + B",
+      "when_to_use": "Nêu hai khả năng hoặc lựa chọn thường xuyên, không xác định chính xác cái nào.",
+      "vn_trap": "Không nhầm với 不是…而是… khi người nói sửa lại một đối tượng xác định.",
+      "contrast_pair": {
+        "wrong_zh": "他上班不是坐地铁，而且骑车。",
+        "right_zh": "他上班不是坐地铁，就是骑车。",
+        "why_vi": "Nếu muốn nêu hai khả năng thay thế nhau, dùng 就是 ở vế sau; 而且 chỉ bổ sung/tăng tiến chứ không biểu thị lựa chọn."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_15",
+    "pattern": "尽管……，但是/可是……",
+    "name_vi": "Mặc dù...nhưng...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "尽管 + sự thật/hoàn cảnh， 但是/可是 + kết quả",
+      "when_to_use": "Thừa nhận hoàn cảnh trước nhưng nêu tình huống đối lập, khác 即使 thiên về giả định.",
+      "vn_trap": "Không ghép 尽管 với 因此 nếu muốn diễn đạt ý chuyển ngoặt.",
+      "contrast_pair": {
+        "wrong_zh": "尽管路很远，因此他还是来了。",
+        "right_zh": "尽管路很远，可是他还是来了。",
+        "why_vi": "既 có trở ngại nhưng kết quả trái kỳ vọng, dùng 可是."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_16",
+    "pattern": "……，然而……",
+    "name_vi": "Tuy nhiên...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "A，然而 + B",
+      "when_to_use": "Nối sự tương phản, thường gặp văn viết hoặc lập luận có sắc thái trang trọng hơn 可是.",
+      "vn_trap": "然而 không dùng giới thiệu lý do như 因为.",
+      "contrast_pair": {
+        "wrong_zh": "价格降低了，因此顾客并没有增加。",
+        "right_zh": "价格降低了，然而顾客并没有增加。",
+        "why_vi": "Khi ý định là giảm giá nhưng khách không tăng trái dự kiến, 然而 hợp ngữ nghĩa; 因此 lại khẳng định nguyên nhân-kết quả, có thể dùng trong ngữ cảnh giải thích khác."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ. Lưu ý: Hai từ nối khác quan hệ; câu đầu có thể hợp nếu nguyên nhân thực sự dẫn đến hệ quả.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_17",
+    "pattern": "……，不过……",
+    "name_vi": "Nhưng, có điều...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "A，不过 + B",
+      "when_to_use": "Thêm giới hạn, điểm lưu ý hoặc ý chuyển nhẹ trong lời nói.",
+      "vn_trap": "不过 ở đây là liên từ chuyển ý, không phải nghĩa chỉ có (不过三个人).",
+      "contrast_pair": {
+        "wrong_zh": "这家店很方便，不过所以离我家远。",
+        "right_zh": "这家店很方便，不过离我家有点儿远。",
+        "why_vi": "不过 chuyển ý từ tiện lợi sang điểm bất lợi."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_18",
+    "pattern": "X是X，就是/不过……",
+    "name_vi": "Đúng là...chỉ có điều...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "X 是 X，就是/不过 + B",
+      "when_to_use": "Thừa nhận ưu điểm/nhược điểm rồi nêu khía cạnh khiến đánh giá thay đổi.",
+      "vn_trap": "Hai X phải cùng đặc điểm, không tùy tiện đảo thành trái nghĩa.",
+      "contrast_pair": {
+        "wrong_zh": "好是坏，不过价格高。",
+        "right_zh": "好是好，就是价格太高。",
+        "why_vi": "Thừa nhận đồ tốt rồi nêu nhược điểm giá cao."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_19",
+    "pattern": "……，否则……",
+    "name_vi": "Nếu không thì...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "A（điều kiện cần/lời khuyên），否则 + hệ quả",
+      "when_to_use": "Nêu hậu quả nếu điều vừa nói không được thực hiện.",
+      "vn_trap": "否则 hàm ý phủ định tiền đề, không đặt thêm 不然 cùng chức năng ngay sau.",
+      "contrast_pair": {
+        "wrong_zh": "快一点儿，否则不然就迟到了。",
+        "right_zh": "快一点儿，否则我们就要迟到了。",
+        "why_vi": "否则 và 不然 đều mang nghĩa nếu không; không cần lặp hai từ có cùng chức năng. Câu sau rõ và tự nhiên hơn."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_20",
+    "pattern": "要是……，就……",
+    "name_vi": "Nếu...thì...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "要是 + giả thiết，S + 就 + kết quả",
+      "when_to_use": "Nêu điều kiện giả định, thường dùng khẩu ngữ.",
+      "vn_trap": "Không thêm 但 ở ngay trước 就 khi chỉ nối điều kiện bình thường.",
+      "contrast_pair": {
+        "wrong_zh": "要是你有空，但是就来我家吧。",
+        "right_zh": "要是你有空，就来我家吧。",
+        "why_vi": "就 nối trực tiếp kết quả với giả thiết."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_21",
+    "pattern": "要是……，（就）……，否则……",
+    "name_vi": "Nếu...thì..., nếu không...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "要是 + A，（就）+ B，否则 + C",
+      "when_to_use": "Nêu hai hướng xử lý tùy điều kiện giả định đúng hay sai.",
+      "vn_trap": "否则 chỉ điều kiện ngược, không lặp lại kết quả B nếu muốn phân nhánh.",
+      "contrast_pair": {
+        "wrong_zh": "要是下雨，就坐车，否则也坐车。",
+        "right_zh": "要是下雨，我们就坐车，否则就走路。",
+        "why_vi": "Câu đầu không sai cấu trúc nhưng mất tác dụng phân nhánh vì hai kết quả giống nhau. Nếu mục đích là chọn cách đi khác nhau theo thời tiết, dùng hai kết quả khác nhau."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ. Lưu ý: Câu đầu đúng ngữ pháp, không thực hiện chức năng hai nhánh khác nhau.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_22",
+    "pattern": "不管……，都/也……",
+    "name_vi": "Bất kể...vẫn...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "不管 + các khả năng / đại từ nghi vấn，S + 都/也 + kết quả",
+      "when_to_use": "Nêu điều kiện thay đổi nhưng kết quả không đổi, thường dùng khẩu ngữ.",
+      "vn_trap": "Không nhầm 不管 + 就 với điều kiện cụ thể 要是…就….",
+      "contrast_pair": {
+        "wrong_zh": "不管天气怎么样，我们就去。",
+        "right_zh": "不管天气怎么样，我们都去。",
+        "why_vi": "都 bao quát mọi khả năng thời tiết."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_23",
+    "pattern": "无论……，都/也……",
+    "name_vi": "Dù...đều...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "无论 + khả năng/đại từ nghi vấn，S + 都/也 + kết quả",
+      "when_to_use": "Diễn đạt nhượng bộ phổ quát, thường trang trọng hơn 不管.",
+      "vn_trap": "Không dùng 无论 trước một điều kiện khẳng định duy nhất không hàm khả năng thay đổi.",
+      "contrast_pair": {
+        "wrong_zh": "无论他来了，我们就开始。",
+        "right_zh": "无论谁来，我们都欢迎。",
+        "why_vi": "谁 mở phạm vi bất kỳ ai, 都 áp dụng cùng kết quả."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_24",
+    "pattern": "既然……，就……",
+    "name_vi": "Đã...thì...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "既然 + tiền đề đã chấp nhận，S + 就 + kết luận/hành động",
+      "when_to_use": "Nêu kết luận hoặc lời khuyên suy ra từ sự thật hay tiền đề đã thừa nhận.",
+      "vn_trap": "既然 không tương đương 要是 nếu sự việc vẫn chưa chắc.",
+      "contrast_pair": {
+        "wrong_zh": "要是你决定了，就努力去做吧。",
+        "right_zh": "既然你已经决定了，就努力去做吧。",
+        "why_vi": "Cả hai đúng về ngữ pháp nhưng khác tiền đề: 要是 giả định việc quyết định còn chưa chắc; 既然 dùng nếu đã biết và chấp nhận rằng người đó quyết định rồi."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ. Lưu ý: Cả hai câu đúng ngữ pháp; khác tiền đề giả định hay sự thật.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_25",
+    "pattern": "（由于）……，因此……",
+    "name_vi": "Do...cho nên...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "（由于）+ nguyên nhân，S + 因此 + kết quả; 因此 + mệnh đề nếu chủ ngữ đặt sau phù hợp",
+      "when_to_use": "Từ nguyên nhân thực tế suy ra kết quả, phù hợp văn viết.",
+      "vn_trap": "由于 giới thiệu nguyên nhân; 因此 dẫn kết quả, thường đứng trước vị ngữ hoặc đầu vế. Có thể lược một từ nối nếu quan hệ vẫn rõ.",
+      "contrast_pair": {
+        "wrong_zh": "因此设备坏了，由于我们停工。",
+        "right_zh": "由于设备坏了，我们因此暂时停工。",
+        "why_vi": "由于 dẫn lý do; 因此 dẫn hệ quả, có thể lược một trong hai dấu hiệu nếu rõ."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_26",
+    "pattern": "……，好……",
+    "name_vi": "...để tiện...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "A，好 + mục đích B",
+      "when_to_use": "Thực hiện một hành động tạo thuận lợi cho mục đích kế tiếp, thường khẩu ngữ.",
+      "vn_trap": "好 ở đây chỉ mục đích, không phải tính từ đứng sau danh từ.",
+      "contrast_pair": {
+        "wrong_zh": "请你提前告诉我，好我安排一下。",
+        "right_zh": "请你提前告诉我，好让我安排一下。",
+        "why_vi": "好让我… chỉ mục đích tạo điều kiện cho tôi sắp xếp."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_27",
+    "pattern": "就是……，也……",
+    "name_vi": "Dù có...cũng...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "就是 + giả định bất lợi，S + 也 + kết quả không đổi",
+      "when_to_use": "Nêu nhượng bộ giả định như 即使, khẩu ngữ hơn.",
+      "vn_trap": "就是 ở đây là liên từ, không phải 是 khẳng định danh tính.",
+      "contrast_pair": {
+        "wrong_zh": "就是很贵，我们就是买。",
+        "right_zh": "就是很贵，我们也要买。",
+        "why_vi": "也 đánh dấu kết quả vẫn không đổi khi giả thiết đắt."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_28",
+    "pattern": "无标记紧缩复句",
+    "name_vi": "Câu ghép rút gọn không liên từ",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "（điều kiện/hoàn cảnh rút gọn）VP + （đáp ứng/hệ quả）VP, không có từ nối-hiệu dấu quan hệ",
+      "when_to_use": "Câu ghép rút gọn không dùng liên từ, quan hệ tương ứng, điều kiện hay thời gian suy ra từ ngữ cảnh. Ví dụ: 有事找我 (có việc thì tìm tôi), 想家打电话 (nhớ nhà thì gọi điện).",
+      "vn_trap": "Không lược tùy tiện chủ ngữ hoặc thành phần thiết yếu khi quan hệ không rõ; đôi khi dùng dạng đầy đủ 有事就找我 để tránh mơ hồ. 無标记 không nghĩa là cấm dấu phẩy trong mọi ngữ cảnh.",
+      "contrast_pair": {
+        "wrong_zh": "有事找。",
+        "right_zh": "有事找我。",
+        "why_vi": "Trong ngữ cảnh muốn mời người kia liên hệ chính mình khi có việc, phải giữ 我 là đối tượng của 找. Có thể lược 就 vì điều kiện và hành động đã rõ."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ. Lưu ý: Phân loại câu rút gọn và ranh giới ngữ dụng cần đối chiếu bản ngữ/giáo viên.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_29",
+    "pattern": "不……也……",
+    "name_vi": "Không...cũng...",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "不 + VP + 也 + VP/Adj",
+      "when_to_use": "Câu rút gọn biểu thị kết quả vẫn xảy ra dù không có hành động/điều kiện trước.",
+      "vn_trap": "Không hiểu 也 là cũng không; 也 theo sau cụm phủ định có thể dẫn kết quả khẳng định.",
+      "contrast_pair": {
+        "wrong_zh": "你不说，也我知道。",
+        "right_zh": "你不说我也知道。",
+        "why_vi": "也 đứng sau chủ ngữ 我 của vế sau, nối kết quả dù không nói."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_30",
+    "pattern": "数词 + 来 + 量词",
+    "name_vi": "Số lượng xấp xỉ với 来",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "số tròn thích hợp + 来 + lượng từ + N; một số đơn vị đo còn có số + lượng từ + 来 + tính chất",
+      "when_to_use": "Ước lượng quanh một con số, thường nói 十来个人、二十来块钱, hoặc 三米来长.",
+      "vn_trap": "来 báo xấp xỉ, thường sau hàng chục/hàng trăm tròn như 十来个、三十来块, hoặc sau đơn vị đo trong một số biểu thức như 三米来长. Không ấn định các số lẻ khác đều sai tuyệt đối; sắc thái vùng/ngữ cảnh có thể khác.",
+      "contrast_pair": {
+        "wrong_zh": "这里有十二来个人。",
+        "right_zh": "这里有十来个人。",
+        "why_vi": "十来个人 nêu khoảng mười người, phù hợp ước lượng khẩu ngữ."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ. Lưu ý: Độ tự nhiên của số + 来 phụ thuộc loại số và khu vực; không bác bỏ tuyệt đối.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_31",
+    "pattern": "大约、左右、前后",
+    "name_vi": "Diễn đạt xấp xỉ",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "大约 + số; số + 左右; mốc thời gian + 前后",
+      "when_to_use": "大约 hoặc 左右 làm lượng gần đúng; 前后 đặc biệt thường nói quanh một thời điểm.",
+      "vn_trap": "Không đặt 左右 trước số; tránh tích lũy nhiều dấu hiệu xấp xỉ khi không cần.",
+      "contrast_pair": {
+        "wrong_zh": "我们左右五点到。",
+        "right_zh": "我们五点左右到。",
+        "why_vi": "左右 đứng sau mốc thời gian 五点."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  },
+  {
+    "id": "g_hsk4_2025_p394_32",
+    "pattern": "小数、分数、百分数、倍数",
+    "name_vi": "Thập phân, phân số, phần trăm, bội số",
+    "hsk30_level": 4,
+    "tier2": {
+      "formula": "số整数 + 点 + số từng chữ; mẫu số + 分之 + tử số; 百分之 + trị số; N + 倍",
+      "when_to_use": "Đọc số thập phân theo từng chữ số, phân số nêu mẫu trước, phần trăm dùng 百分之, 倍 nêu bội số. 三点五 = 3,5; 四分之三 = 3/4; 百分之六十 = 60%; 两倍 = gấp đôi.",
+      "vn_trap": "Phân số tiếng Trung ngược thứ tự diễn đạt Việt: 1/3 là 三分之一; phân biệt 增加到两倍 với 增加了两倍.",
+      "contrast_pair": {
+        "wrong_zh": "一分之三的员工通过了考试。",
+        "right_zh": "三分之一的员工通过了考试。",
+        "why_vi": "Nếu ý là một phần ba nhân viên thì mẫu số phải trước tử số: 三分之一 = 1/3. 一分之三 = 3/1, không khớp ý và không hợp nếu nói tỷ lệ người đỗ trong một nhóm."
+      }
+    },
+    "audit": {
+      "source": [
+        "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+        "ai-authored-v0.5",
+        "ai-linguistic-review-v0.7"
+      ],
+      "verified": false,
+      "review_note": "AI rà soát v0.7/v0.9: công thức, điều kiện, bẫy dịch, câu đối chiếu và hai bài tập riêng đã được kiểm tra ngôn ngữ. Không thay thế giáo viên/bản ngữ. Lưu ý: Đối chiếu sai nghĩa tỷ lệ, không phải phân số 3/1 sai cú pháp.",
+      "fields": {
+        "grammar": {
+          "verified": false,
+          "source": [
+            "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf#page=397",
+            "ai-authored-v0.5",
+            "ai-linguistic-review-v0.7"
+          ]
+        },
+        "native_review": {
+          "verified": false,
+          "source": []
+        }
+      }
+    }
+  }
+]

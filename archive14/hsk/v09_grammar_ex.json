@@ -1,0 +1,972 @@
+{
+  "g_jishi_ye_01": {
+    "listening": {
+      "text_zh": "即使客户改变要求，我们也会认真处理。",
+      "reference_vi": "Cho dù khách hàng thay đổi yêu cầu, chúng tôi vẫn sẽ xử lý nghiêm túc."
+    },
+    "production": {
+      "prompt_vi": "Cho dù rất mệt, tôi vẫn tiếp tục học.",
+      "reference_zh": "即使很累，我也会继续学习。"
+    }
+  },
+  "g_zhiyou_cai_01": {
+    "listening": {
+      "text_zh": "只有努力练习，才能提高水平。",
+      "reference_vi": "Chỉ khi cố gắng luyện tập thì mới nâng cao trình độ."
+    },
+    "production": {
+      "prompt_vi": "Chỉ khi đạt chuẩn thì mới có thể tiếp tục.",
+      "reference_zh": "只有合格，才能继续。"
+    }
+  },
+  "g_xian_zai_01": {
+    "listening": {
+      "text_zh": "先看说明，再开始做。",
+      "reference_vi": "Xem hướng dẫn trước, rồi bắt đầu làm."
+    },
+    "production": {
+      "prompt_vi": "Trước tiên xem kế hoạch, rồi sắp xếp công việc.",
+      "reference_zh": "先看计划，再安排工作。"
+    }
+  },
+  "g_ba_result_01": {
+    "listening": {
+      "text_zh": "你已经把今天的检查工作安排好了吗？",
+      "reference_vi": "Bạn đã bố trí xong công việc kiểm tra hôm nay chưa?"
+    },
+    "production": {
+      "prompt_vi": "Bạn hãy bố trí công việc hôm nay cho ổn thỏa.",
+      "reference_zh": "请你把今天的工作安排好。"
+    }
+  },
+  "g_hsk4_2025_p392_01": {
+    "listening": {
+      "text_zh": "他敢在大家面前提出自己的意见。",
+      "reference_vi": "Anh ấy dám nêu ý kiến của mình trước mọi người."
+    },
+    "production": {
+      "prompt_vi": "Bạn có dám đi một mình không?",
+      "reference_zh": "你敢一个人去吗？"
+    }
+  },
+  "g_hsk4_2025_p392_02": {
+    "listening": {
+      "text_zh": "各部门需要提交自己的报告。",
+      "reference_vi": "Mỗi bộ phận cần nộp báo cáo của mình."
+    },
+    "production": {
+      "prompt_vi": "Xin mời quý vị đứng lên.",
+      "reference_zh": "各位请起立。"
+    }
+  },
+  "g_hsk4_2025_p392_03": {
+    "listening": {
+      "text_zh": "门口种了两棵树。",
+      "reference_vi": "Ở cửa ra vào có trồng hai cây."
+    },
+    "production": {
+      "prompt_vi": "Chúng tôi mua ba chiếc máy tính.",
+      "reference_zh": "我们买了三台电脑。"
+    }
+  },
+  "g_hsk4_2025_p392_04": {
+    "listening": {
+      "text_zh": "孩子手里拿着一盒铅笔。",
+      "reference_vi": "Đứa trẻ đang cầm một hộp bút chì trên tay."
+    },
+    "production": {
+      "reference_zh": "他们准备了一桌子菜。",
+      "prompt_vi": "Họ chuẩn bị một bàn đầy món ăn."
+    }
+  },
+  "g_hsk4_2025_p392_05": {
+    "listening": {
+      "text_zh": "昨晚我们一起吃了一顿饭。",
+      "reference_vi": "Tối qua chúng tôi đã cùng ăn một bữa cơm."
+    },
+    "production": {
+      "prompt_vi": "Chiều mai tôi đi bưu điện một chuyến.",
+      "reference_zh": "明天下午我去一趟邮局。"
+    }
+  },
+  "g_hsk4_2025_p392_06": {
+    "listening": {
+      "text_zh": "请把声音稍微调小一点儿。",
+      "reference_vi": "Xin hãy giảm âm lượng xuống một chút."
+    },
+    "production": {
+      "prompt_vi": "Vấn đề này đặc biệt quan trọng.",
+      "reference_zh": "这个问题尤其重要。"
+    }
+  },
+  "g_hsk4_2025_p392_07": {
+    "listening": {
+      "text_zh": "今天只有五位客人预订座位。经理说至少需要十位才不亏。",
+      "reference_vi": "Hôm nay chỉ có năm khách đặt chỗ. Quản lý nói cần ít nhất mười khách mới không bị lỗ."
+    },
+    "production": {
+      "prompt_vi": "Cả lớp có tổng cộng hai mươi học sinh.",
+      "reference_zh": "全班共有二十名学生。"
+    }
+  },
+  "g_hsk4_2025_p392_08": {
+    "listening": {
+      "text_zh": "他平时从来不抽烟。",
+      "reference_vi": "Bình thường anh ấy không bao giờ hút thuốc."
+    },
+    "production": {
+      "prompt_vi": "Tôi chưa từng đến thành phố này.",
+      "reference_zh": "我从来没来过这个城市。"
+    }
+  },
+  "g_hsk4_2025_p392_09": {
+    "listening": {
+      "text_zh": "这种错误往往出现在第一步。",
+      "reference_vi": "Lỗi kiểu này thường xuất hiện ở bước đầu tiên."
+    },
+    "production": {
+      "prompt_vi": "Xin kiểm tra dữ liệu lại một lần nữa.",
+      "reference_zh": "请重新检查一遍数据。"
+    }
+  },
+  "g_hsk4_2025_p392_10": {
+    "listening": {
+      "text_zh": "她不是故意弄坏你的手机的。",
+      "reference_vi": "Cô ấy không cố tình làm hỏng điện thoại của bạn."
+    },
+    "production": {
+      "prompt_vi": "Hai anh em luôn thông cảm cho nhau.",
+      "reference_zh": "两兄弟总是相互理解。"
+    }
+  },
+  "g_hsk4_2025_p392_11": {
+    "listening": {
+      "text_zh": "大家以为他不会来，他却第一个到了。",
+      "reference_vi": "Mọi người tưởng anh ấy sẽ không đến, vậy mà anh ấy lại đến đầu tiên."
+    },
+    "production": {
+      "prompt_vi": "Trời rất lạnh, anh ấy lại mặc rất ít.",
+      "reference_zh": "天气很冷，他却穿得很少。"
+    }
+  },
+  "g_hsk4_2025_p392_12": {
+    "listening": {
+      "text_zh": "今天雾很大，飞机恐怕要晚点儿。",
+      "reference_vi": "Hôm nay sương mù dày, e là máy bay sẽ bị trễ."
+    },
+    "production": {
+      "prompt_vi": "Có lẽ ngày mai cô ấy sẽ gọi điện.",
+      "reference_zh": "也许她明天会打电话。"
+    }
+  },
+  "g_hsk4_2025_p392_13": {
+    "listening": {
+      "text_zh": "我本以为来不及了，没想到竟然赶上了最后一班车。",
+      "reference_vi": "Tôi vốn tưởng không còn kịp, không ngờ lại bắt được chuyến xe cuối."
+    },
+    "production": {
+      "prompt_vi": "Tôi suýt quên cuộc họp chiều nay.",
+      "reference_zh": "我差点儿忘了今天下午的会议。"
+    }
+  },
+  "g_hsk4_2025_p392_14": {
+    "listening": {
+      "text_zh": "等雨停了，我们再出发。",
+      "reference_vi": "Đợi mưa tạnh rồi chúng ta hãy xuất phát."
+    },
+    "production": {
+      "prompt_vi": "Cùng với sự phát triển của công nghệ, việc học trở nên tiện lợi hơn.",
+      "reference_zh": "随着科技的发展，学习变得更加方便了。"
+    }
+  },
+  "g_hsk4_2025_p392_15": {
+    "listening": {
+      "text_zh": "这个项目由王经理统一安排。",
+      "reference_vi": "Dự án này do quản lý Vương sắp xếp thống nhất."
+    },
+    "production": {
+      "prompt_vi": "Công việc này do tôi phụ trách.",
+      "reference_zh": "这项工作由我负责。"
+    }
+  },
+  "g_hsk4_2025_p392_16": {
+    "listening": {
+      "text_zh": "由于天气不好，我们取消了户外活动。",
+      "reference_vi": "Do thời tiết xấu, chúng tôi đã hủy hoạt động ngoài trời."
+    },
+    "production": {
+      "prompt_vi": "Vì lý do sức khỏe, anh ấy không tham gia được cuộc thi.",
+      "reference_zh": "由于健康原因，他不能参加比赛。"
+    }
+  },
+  "g_hsk4_2025_p392_17": {
+    "listening": {
+      "text_zh": "他正在与客户讨论新的计划。",
+      "reference_vi": "Anh ấy đang bàn về kế hoạch mới với khách hàng."
+    },
+    "production": {
+      "prompt_vi": "Đối với việc này, tôi có ý kiến khác.",
+      "reference_zh": "对于这件事，我有不同的看法。"
+    }
+  },
+  "g_hsk4_2025_p392_18": {
+    "listening": {
+      "text_zh": "按公司的要求，大家必须戴好安全帽。",
+      "reference_vi": "Theo yêu cầu của công ty, mọi người phải đội mũ bảo hộ đúng cách."
+    },
+    "production": {
+      "prompt_vi": "Là người phụ trách, tôi phải giải quyết vấn đề này.",
+      "reference_zh": "作为负责人，我必须解决这个问题。"
+    }
+  },
+  "g_hsk4_2025_p392_19": {
+    "listening": {
+      "text_zh": "这份材料篇幅不长而内容丰富。",
+      "reference_vi": "Tài liệu này không dài mà nội dung phong phú."
+    },
+    "production": {
+      "reference_zh": "她的解释简短而清楚。",
+      "prompt_vi": "Lời giải thích của cô ấy ngắn gọn mà rõ ràng."
+    }
+  },
+  "g_hsk4_2025_p392_20": {
+    "listening": {
+      "text_zh": "我们提前出发，因此没有迟到。",
+      "reference_vi": "Chúng tôi xuất phát sớm, vì thế không đến muộn."
+    },
+    "production": {
+      "prompt_vi": "Ngoài ra, chúng tôi còn phải chuẩn bị tài liệu.",
+      "reference_zh": "此外，我们还得准备材料。"
+    }
+  },
+  "g_hsk4_2025_p392_21": {
+    "listening": {
+      "text_zh": "桌上有苹果、香蕉等水果。",
+      "reference_vi": "Trên bàn có các loại trái cây như táo, chuối."
+    },
+    "production": {
+      "prompt_vi": "Người thắng cuộc sẽ nhận được phần thưởng.",
+      "reference_zh": "获胜者将获得奖励。"
+    }
+  },
+  "g_hsk4_2025_p392_22": {
+    "listening": {
+      "text_zh": "啊，原来你也会说中文！",
+      "reference_vi": "A, thì ra bạn cũng biết nói tiếng Trung!"
+    },
+    "production": {
+      "prompt_vi": "À, thì ra bạn ở đây!",
+      "reference_zh": "啊，原来你在这儿！"
+    }
+  },
+  "g_hsk4_2025_p392_23": {
+    "listening": {
+      "text_zh": "我带了一大包衣服来。",
+      "reference_vi": "Tôi mang tới một túi quần áo to."
+    },
+    "production": {
+      "prompt_vi": "Cho tôi một cốc nhỏ nước trái cây.",
+      "reference_zh": "请给我一小杯果汁。"
+    }
+  },
+  "g_hsk4_2025_p392_24": {
+    "listening": {
+      "text_zh": "她对这个项目一心一意，一点儿也没分心。",
+      "reference_vi": "Cô ấy hết lòng với dự án này, hoàn toàn không bị phân tâm."
+    },
+    "production": {
+      "prompt_vi": "Mỗi cử chỉ của ông ấy đều khiến người khác chú ý.",
+      "reference_zh": "他的一举一动都引起了别人的注意。"
+    }
+  },
+  "g_hsk4_2025_p392_25": {
+    "listening": {
+      "text_zh": "这段音乐结束以后，房间里无声无息。",
+      "reference_vi": "Sau khi đoạn nhạc kết thúc, căn phòng im phăng phắc."
+    },
+    "production": {
+      "prompt_vi": "Con mèo biến mất mà không gây một tiếng động nào.",
+      "reference_zh": "那只猫无声无息地消失了。"
+    }
+  },
+  "g_hsk4_2025_p392_26": {
+    "listening": {
+      "text_zh": "大家在聚会上有说有笑。",
+      "reference_vi": "Mọi người cười nói vui vẻ tại buổi gặp mặt."
+    },
+    "production": {
+      "reference_zh": "他说话有条有理。",
+      "prompt_vi": "Anh ấy nói chuyện rất mạch lạc."
+    }
+  },
+  "g_hsk4_2025_p392_27": {
+    "listening": {
+      "text_zh": "火车还有十分钟才开，我们来得及。",
+      "reference_vi": "Còn mười phút nữa tàu mới chạy, chúng ta vẫn kịp."
+    },
+    "production": {
+      "prompt_vi": "Vẫn còn kịp mua vé.",
+      "reference_zh": "还来得及买票。"
+    }
+  },
+  "g_hsk4_2025_p392_28": {
+    "listening": {
+      "text_zh": "不用担心，这里有的是空位。",
+      "reference_vi": "Đừng lo, ở đây có rất nhiều chỗ trống."
+    },
+    "production": {
+      "prompt_vi": "Bạn cứ từ từ, tôi có rất nhiều thời gian.",
+      "reference_zh": "你慢慢来，我有的是时间。"
+    }
+  },
+  "g_hsk4_2025_p392_29": {
+    "listening": {
+      "text_zh": "说不定这次你能考得比上次还好。",
+      "reference_vi": "Biết đâu lần này bạn thi còn tốt hơn lần trước."
+    },
+    "production": {
+      "prompt_vi": "Biết đâu ngày mai trời nắng.",
+      "reference_zh": "说不定明天是晴天。"
+    }
+  },
+  "g_hsk4_2025_p392_30": {
+    "listening": {
+      "text_zh": "这个字他不怎么认识。",
+      "reference_vi": "Anh ấy không rõ chữ này lắm."
+    },
+    "production": {
+      "prompt_vi": "Gần đây tôi không xem ti vi nhiều lắm.",
+      "reference_zh": "最近我不怎么看电视。"
+    }
+  },
+  "g_hsk4_2025_p392_31": {
+    "listening": {
+      "text_zh": "本店周一休息，这就是说星期一不能来取货。",
+      "reference_vi": "Cửa hàng này nghỉ vào thứ Hai, nghĩa là thứ Hai không thể đến lấy hàng."
+    },
+    "production": {
+      "prompt_vi": "Từ tuần sau không cần đi học vào thứ Bảy, nói cách khác cuối tuần được nghỉ.",
+      "reference_zh": "下周开始星期六不用上课，也就是说周末可以休息。"
+    }
+  },
+  "g_hsk4_2025_p393_01": {
+    "listening": {
+      "text_zh": "随着练习的增加，他一次比一次做得好。",
+      "reference_vi": "Nhờ luyện tập nhiều hơn, anh ấy làm lần sau tốt hơn lần trước."
+    },
+    "production": {
+      "prompt_vi": "Sức khỏe của mẹ tôi ngày một tốt hơn.",
+      "reference_zh": "我妈妈的身体一天比一天好。"
+    }
+  },
+  "g_hsk4_2025_p393_02": {
+    "listening": {
+      "text_zh": "我在计算机方面的知识不太多。",
+      "reference_vi": "Kiến thức của tôi về máy tính không nhiều lắm."
+    },
+    "production": {
+      "prompt_vi": "Cô ấy rất có năng khiếu về âm nhạc.",
+      "reference_zh": "她在音乐方面很有天赋。"
+    }
+  },
+  "g_hsk4_2025_p393_03": {
+    "listening": {
+      "text_zh": "这几天可够忙的，连午饭都没时间吃。",
+      "reference_vi": "Mấy ngày nay đúng là bận thật, đến cơm trưa cũng không có thời gian ăn."
+    },
+    "production": {
+      "prompt_vi": "Cách giải quyết này thật là tiện.",
+      "reference_zh": "这个办法可够方便的。"
+    }
+  },
+  "g_hsk4_2025_p393_04": {
+    "listening": {
+      "text_zh": "拿这家工厂来说，它去年就换了新设备。",
+      "reference_vi": "Lấy nhà máy này mà nói, từ năm ngoái họ đã thay thiết bị mới rồi."
+    },
+    "production": {
+      "reference_zh": "拿我学中文的经历来说，坚持每天练习很重要。",
+      "prompt_vi": "Lấy kinh nghiệm học tiếng Trung của tôi mà nói, kiên trì luyện tập mỗi ngày rất quan trọng."
+    }
+  },
+  "g_hsk4_2025_p393_05": {
+    "listening": {
+      "text_zh": "知道后果以后，他再也没做过这样的事。",
+      "reference_vi": "Sau khi biết hậu quả, anh ấy không còn làm việc như vậy nữa."
+    },
+    "production": {
+      "prompt_vi": "Từ hôm đó, tôi không còn gặp anh ấy nữa.",
+      "reference_zh": "从那天起，我再也没见过他。"
+    }
+  },
+  "g_hsk4_2025_p393_06": {
+    "listening": {
+      "text_zh": "密码输错了以后，我怎么也进不去。",
+      "reference_vi": "Sau khi nhập sai mật khẩu, tôi thử thế nào cũng không vào được."
+    },
+    "production": {
+      "prompt_vi": "Tôi nghĩ thế nào cũng không ra câu trả lời.",
+      "reference_zh": "我怎么也想不出答案。"
+    }
+  },
+  "g_hsk4_2025_p393_07": {
+    "listening": {
+      "text_zh": "他们为了按时交货而一起加班。",
+      "reference_vi": "Họ cùng nhau làm thêm giờ để giao hàng đúng hạn."
+    },
+    "production": {
+      "prompt_vi": "Anh ấy luyện tập mỗi ngày nhằm nâng cao trình độ tiếng Trung.",
+      "reference_zh": "他为了提高中文水平而每天练习。"
+    }
+  },
+  "g_hsk4_2025_p393_08": {
+    "listening": {
+      "text_zh": "离考试还有一天，背一个词是一个词。",
+      "reference_vi": "Chỉ còn một ngày nữa là thi, thuộc được từ nào hay từ ấy."
+    },
+    "production": {
+      "prompt_vi": "Hôm nay bận, học được từ nào hay từ ấy.",
+      "reference_zh": "今天很忙，学一个词是一个词。"
+    }
+  },
+  "g_hsk4_2025_p393_09": {
+    "listening": {
+      "text_zh": "这个问题没什么好争论的。",
+      "reference_vi": "Vấn đề này chẳng có gì đáng tranh cãi."
+    },
+    "production": {
+      "prompt_vi": "Chẳng có gì đáng ngạc nhiên cả.",
+      "reference_zh": "没什么好惊讶的。"
+    }
+  },
+  "g_hsk4_2025_p393_10": {
+    "listening": {
+      "text_zh": "公司是公司，家庭是家庭，不能混在一起。",
+      "reference_vi": "Công ty là công ty, gia đình là gia đình, không thể lẫn lộn."
+    },
+    "production": {
+      "prompt_vi": "Bạn bè là bạn bè, nguyên tắc là nguyên tắc.",
+      "reference_zh": "朋友是朋友，原则是原则。"
+    }
+  },
+  "g_hsk4_2025_p393_11": {
+    "listening": {
+      "text_zh": "这个规定，你接受也得接受，不接受也得接受。",
+      "reference_vi": "Quy định này, dù bạn muốn chấp nhận hay không cũng phải chấp nhận."
+    },
+    "production": {
+      "prompt_vi": "Dù bạn muốn học hay không vẫn phải học.",
+      "reference_zh": "你学也得学，不学也得学。"
+    }
+  },
+  "g_hsk4_2025_p393_12": {
+    "listening": {
+      "text_zh": "这点儿小事告诉负责人就是了。",
+      "reference_vi": "Việc nhỏ này cứ báo cho người phụ trách là được."
+    },
+    "production": {
+      "prompt_vi": "Nếu không hiểu thì cứ hỏi là được.",
+      "reference_zh": "不懂就问就是了。"
+    }
+  },
+  "g_hsk4_2025_p393_13": {
+    "listening": {
+      "text_zh": "已经下课了，她还在教室里写字呢。",
+      "reference_vi": "Đã tan học mà cô ấy vẫn đang viết trong lớp."
+    },
+    "production": {
+      "prompt_vi": "Trời đã tối mà họ vẫn còn làm việc.",
+      "reference_zh": "天已经黑了，他们还在工作呢。"
+    }
+  },
+  "g_hsk4_2025_p393_14": {
+    "listening": {
+      "text_zh": "我来收拾房间，你忙你的吧。",
+      "reference_vi": "Tôi sẽ dọn phòng, bạn cứ lo việc của mình đi."
+    },
+    "production": {
+      "prompt_vi": "Bạn cứ đọc sách của bạn đi.",
+      "reference_zh": "你看你的书吧。"
+    }
+  },
+  "g_hsk4_2025_p393_15": {
+    "listening": {
+      "text_zh": "老师让你读你就读，别不好意思。",
+      "reference_vi": "Cô bảo bạn đọc thì bạn cứ đọc, đừng ngại."
+    },
+    "production": {
+      "prompt_vi": "Bảo bạn làm gì thì cứ làm nấy đi.",
+      "reference_zh": "让你做什么你就做什么吧。"
+    }
+  },
+  "g_hsk4_2025_p393_16": {
+    "listening": {
+      "text_zh": "这件事说什么也得在星期五以前解决。",
+      "reference_vi": "Dù thế nào đi nữa, việc này cũng phải giải quyết trước thứ Sáu."
+    },
+    "production": {
+      "prompt_vi": "Dù thế nào tôi cũng phải đến kịp.",
+      "reference_zh": "我怎么着也得按时赶到。"
+    }
+  },
+  "g_hsk4_2025_p393_17": {
+    "listening": {
+      "text_zh": "慢就慢一点儿吧，不要把东西弄坏了。",
+      "reference_vi": "Chậm thì chậm một chút vậy, đừng làm hỏng đồ."
+    },
+    "production": {
+      "prompt_vi": "Đắt thì đắt một chút vậy.",
+      "reference_zh": "贵就贵一点儿吧。"
+    }
+  },
+  "g_hsk4_2025_p393_18": {
+    "listening": {
+      "text_zh": "容易是容易，不过需要花很多时间。",
+      "reference_vi": "Dễ thì đúng là dễ, có điều cần tốn nhiều thời gian."
+    },
+    "production": {
+      "prompt_vi": "Xa thì đúng là xa, nhưng đi lại thuận tiện.",
+      "reference_zh": "远是远，可是交通方便。"
+    }
+  },
+  "g_hsk4_2025_p393_19": {
+    "listening": {
+      "text_zh": "想到妈妈一个人在医院，他急死了。",
+      "reference_vi": "Nghĩ đến chuyện mẹ ở bệnh viện một mình, anh ấy sốt ruột khủng khiếp."
+    },
+    "production": {
+      "prompt_vi": "Tôi đói chết đi được.",
+      "reference_zh": "我饿死了。"
+    }
+  },
+  "g_hsk4_2025_p393_20": {
+    "listening": {
+      "text_zh": "这么多饭我实在吃不了。",
+      "reference_vi": "Nhiều cơm thế này tôi thực sự ăn không nổi."
+    },
+    "production": {
+      "reference_zh": "这个行李箱太重了，我提不了。",
+      "prompt_vi": "Cái vali này quá nặng, tôi không nhấc nổi."
+    }
+  },
+  "g_hsk4_2025_p393_21": {
+    "listening": {
+      "text_zh": "难道这么重要的事情就不用商量吗？",
+      "reference_vi": "Chẳng lẽ chuyện quan trọng thế này lại không cần bàn bạc sao?"
+    },
+    "production": {
+      "prompt_vi": "Chẳng lẽ anh ấy chưa đến sao?",
+      "reference_zh": "难道他还没来吗？"
+    }
+  },
+  "g_hsk4_2025_p393_22": {
+    "listening": {
+      "text_zh": "谁不想过得更好呢？",
+      "reference_vi": "Ai mà chẳng muốn sống tốt hơn?"
+    },
+    "production": {
+      "prompt_vi": "Sao tôi có thể quên ngày sinh nhật của bạn được?",
+      "reference_zh": "我怎么会忘记你的生日呢？"
+    }
+  },
+  "g_hsk4_2025_p393_23": {
+    "listening": {
+      "text_zh": "请把你刚写的字读一读。",
+      "reference_vi": "Hãy đọc qua chữ mà bạn vừa viết."
+    },
+    "production": {
+      "reference_zh": "请把这些文件看一看。",
+      "prompt_vi": "Xin hãy xem qua những tài liệu này."
+    }
+  },
+  "g_hsk4_2025_p393_24": {
+    "listening": {
+      "text_zh": "她把桌上的旧报纸扔了。",
+      "reference_vi": "Cô ấy đã vứt những tờ báo cũ trên bàn."
+    },
+    "production": {
+      "prompt_vi": "Anh ấy đã bán chiếc xe cũ rồi.",
+      "reference_zh": "他把那辆旧车卖了。"
+    }
+  },
+  "g_hsk4_2025_p393_25": {
+    "listening": {
+      "text_zh": "我把这段话念了两遍。",
+      "reference_vi": "Tôi đã đọc thành tiếng đoạn này hai lần."
+    },
+    "production": {
+      "prompt_vi": "Tôi đã nghe đoạn ghi âm này hai lần.",
+      "reference_zh": "我把这段录音听了两遍。"
+    }
+  },
+  "g_hsk4_2025_p393_26": {
+    "listening": {
+      "text_zh": "请你把这个消息及时告诉大家。",
+      "reference_vi": "Bạn hãy báo tin này cho mọi người kịp thời nhé."
+    },
+    "production": {
+      "prompt_vi": "Bạn hãy viết cẩn thận tên mình cho rõ.",
+      "reference_zh": "请你把自己的名字认真写清楚。"
+    }
+  },
+  "g_hsk4_2025_p393_27": {
+    "listening": {
+      "text_zh": "我的钥匙叫孩子藏起来了。",
+      "reference_vi": "Chìa khóa của tôi bị đứa trẻ giấu đi mất rồi."
+    },
+    "production": {
+      "prompt_vi": "Chiếc máy ảnh bị bạn cùng phòng làm hỏng.",
+      "reference_zh": "照相机让室友弄坏了。"
+    }
+  },
+  "g_hsk4_2025_p393_28": {
+    "listening": {
+      "text_zh": "老板表扬小陈主动发现了问题。",
+      "reference_vi": "Ông chủ khen Tiểu Trần vì chủ động phát hiện ra vấn đề."
+    },
+    "production": {
+      "prompt_vi": "Giáo viên khen Tiểu Vương vì đã chủ động giúp các bạn.",
+      "reference_zh": "老师表扬小王主动帮助同学。"
+    }
+  },
+  "g_hsk4_2025_p393_29": {
+    "listening": {
+      "text_zh": "他收了一个年轻人做徒弟。",
+      "reference_vi": "Ông ấy nhận một người trẻ tuổi làm học trò."
+    },
+    "production": {
+      "prompt_vi": "Cả nhóm chọn cô ấy làm tổ trưởng.",
+      "reference_zh": "全组人选她当组长。"
+    }
+  },
+  "g_hsk4_2025_p393_30": {
+    "listening": {
+      "text_zh": "那本书使我明白了学习的重要性。",
+      "reference_vi": "Cuốn sách ấy khiến tôi hiểu được tầm quan trọng của việc học."
+    },
+    "production": {
+      "prompt_vi": "Câu chuyện ấy khiến tôi rất cảm động.",
+      "reference_zh": "那个故事使我很感动。"
+    }
+  },
+  "g_hsk4_2025_p394_01": {
+    "listening": {
+      "text_zh": "我觉得坐公交车不如骑车快。",
+      "reference_vi": "Tôi thấy đi xe buýt không nhanh bằng đi xe đạp."
+    },
+    "production": {
+      "prompt_vi": "Tiếng Trung của tôi không giỏi bằng em gái.",
+      "reference_zh": "我的中文不如妹妹好。"
+    }
+  },
+  "g_hsk4_2025_p394_02": {
+    "listening": {
+      "text_zh": "跟这座城市相比，我的家乡安静多了。",
+      "reference_vi": "So với thành phố này, quê tôi yên tĩnh hơn nhiều."
+    },
+    "production": {
+      "prompt_vi": "So với trước đây, môi trường làm việc giờ thoải mái hơn.",
+      "reference_zh": "跟以前相比，现在的工作环境更舒服了。"
+    }
+  },
+  "g_hsk4_2025_p394_03": {
+    "listening": {
+      "text_zh": "这个问题我们不得不重新考虑。",
+      "reference_vi": "Vấn đề này chúng ta buộc phải cân nhắc lại."
+    },
+    "production": {
+      "prompt_vi": "Chúng tôi không thể không thay đổi kế hoạch.",
+      "reference_zh": "我们不能不改变计划。"
+    }
+  },
+  "g_hsk4_2025_p394_04": {
+    "listening": {
+      "text_zh": "他来这儿不是为了旅游，而是为了见客户。",
+      "reference_vi": "Anh ấy tới đây không phải để du lịch mà là để gặp khách hàng."
+    },
+    "production": {
+      "prompt_vi": "Đây không phải vấn đề về giá mà là vấn đề về chất lượng.",
+      "reference_zh": "这不是价格问题，而是质量问题。"
+    }
+  },
+  "g_hsk4_2025_p394_05": {
+    "listening": {
+      "text_zh": "新办公室既宽敞又明亮。",
+      "reference_vi": "Văn phòng mới vừa rộng rãi vừa sáng sủa."
+    },
+    "production": {
+      "prompt_vi": "Nơi này vừa yên tĩnh vừa thuận tiện.",
+      "reference_zh": "这里既安静，又方便。"
+    }
+  },
+  "g_hsk4_2025_p394_06": {
+    "listening": {
+      "text_zh": "一方面时间很紧，另一方面大家还没有准备好。",
+      "reference_vi": "Một mặt thời gian rất gấp, mặt khác mọi người vẫn chưa chuẩn bị xong."
+    },
+    "production": {
+      "prompt_vi": "Một mặt tôi muốn đổi việc, mặt khác tôi lo về thu nhập.",
+      "reference_zh": "一方面我想换工作，另一方面我担心收入。"
+    }
+  },
+  "g_hsk4_2025_p394_07": {
+    "listening": {
+      "text_zh": "我选择这份工作的原因，首先是环境好，其次是工资高。",
+      "reference_vi": "Lý do tôi chọn công việc này: thứ nhất là môi trường tốt, thứ hai là lương cao."
+    },
+    "production": {
+      "prompt_vi": "Thứ nhất phải xem chất lượng, tiếp theo xem giá.",
+      "reference_zh": "首先要看质量，其次要看价格。"
+    }
+  },
+  "g_hsk4_2025_p394_08": {
+    "listening": {
+      "text_zh": "首先把杯子洗干净，然后再倒茶。",
+      "reference_vi": "Trước hết rửa cốc cho sạch, sau đó mới rót trà."
+    },
+    "production": {
+      "prompt_vi": "Trước hết đọc hướng dẫn rồi bật máy.",
+      "reference_zh": "首先看说明，然后打开机器。"
+    }
+  },
+  "g_hsk4_2025_p394_09": {
+    "listening": {
+      "text_zh": "工厂停电了，于是大家提前下班。",
+      "reference_vi": "Nhà máy bị mất điện, thế là mọi người tan ca sớm."
+    },
+    "production": {
+      "prompt_vi": "Điện thoại hết pin, thế là tôi mượn điện thoại của bạn.",
+      "reference_zh": "手机没电了，于是我借用了朋友的手机。"
+    }
+  },
+  "g_hsk4_2025_p394_10": {
+    "listening": {
+      "text_zh": "这部电影很有名，甚至连小孩子都听说过。",
+      "reference_vi": "Bộ phim này rất nổi tiếng, thậm chí đến trẻ con cũng từng nghe nói."
+    },
+    "production": {
+      "reference_zh": "他非常忙，甚至忘了吃午饭。",
+      "prompt_vi": "Anh ấy rất bận, thậm chí quên cả ăn trưa."
+    }
+  },
+  "g_hsk4_2025_p394_11": {
+    "listening": {
+      "text_zh": "这条路不光很近，而且很安全。",
+      "reference_vi": "Đường này không chỉ gần mà còn rất an toàn."
+    },
+    "production": {
+      "prompt_vi": "Công việc này không chỉ thú vị mà còn có ý nghĩa.",
+      "reference_zh": "这份工作不仅有趣，而且有意义。"
+    }
+  },
+  "g_hsk4_2025_p394_12": {
+    "listening": {
+      "text_zh": "他接受了我们的意见，并且立刻修改了计划。",
+      "reference_vi": "Anh ấy tiếp nhận ý kiến của chúng tôi và lập tức sửa lại kế hoạch."
+    },
+    "production": {
+      "prompt_vi": "Anh ấy đã sửa xong máy và kiểm tra lại một lượt.",
+      "reference_zh": "他修好了机器，并且又检查了一遍。"
+    }
+  },
+  "g_hsk4_2025_p394_13": {
+    "listening": {
+      "text_zh": "连最熟练的工人都需要两个小时，新工人就更慢了。",
+      "reference_vi": "Ngay cả công nhân thành thạo nhất cũng cần hai tiếng, công nhân mới lại càng chậm hơn."
+    },
+    "production": {
+      "prompt_vi": "Ngay cả người lớn cũng thấy việc này khó, trẻ con lại càng thấy khó.",
+      "reference_zh": "连大人都觉得这件事难，孩子就更觉得难了。"
+    }
+  },
+  "g_hsk4_2025_p394_14": {
+    "listening": {
+      "text_zh": "她休息时不是听音乐，就是看书。",
+      "reference_vi": "Lúc nghỉ ngơi cô ấy hoặc nghe nhạc, hoặc đọc sách."
+    },
+    "production": {
+      "prompt_vi": "Cuối tuần cô ấy hoặc đi chạy bộ, hoặc ở nhà đọc sách.",
+      "reference_zh": "周末她不是去跑步，就是在家看书。"
+    }
+  },
+  "g_hsk4_2025_p394_15": {
+    "listening": {
+      "text_zh": "尽管已经很晚了，但是大家还没有离开。",
+      "reference_vi": "Mặc dù đã rất muộn, nhưng mọi người vẫn chưa rời đi."
+    },
+    "production": {
+      "prompt_vi": "Mặc dù bị ốm nhưng anh ấy vẫn đến dự họp.",
+      "reference_zh": "尽管生病了，可是他还是来开会了。"
+    }
+  },
+  "g_hsk4_2025_p394_16": {
+    "listening": {
+      "text_zh": "我们准备得很充分，然而结果并不理想。",
+      "reference_vi": "Chúng tôi chuẩn bị rất đầy đủ, tuy nhiên kết quả không lý tưởng."
+    },
+    "production": {
+      "prompt_vi": "Kế hoạch trông có vẻ đơn giản, tuy nhiên thực hiện lại không hề dễ.",
+      "reference_zh": "计划看起来很简单，然而执行起来并不容易。"
+    }
+  },
+  "g_hsk4_2025_p394_17": {
+    "listening": {
+      "text_zh": "这辆二手车价格不高，不过需要维修。",
+      "reference_vi": "Chiếc xe cũ này không đắt, có điều cần sửa chữa."
+    },
+    "production": {
+      "prompt_vi": "Tôi thích căn phòng này, có điều nó hơi nhỏ.",
+      "reference_zh": "我喜欢这个房间，不过它有点儿小。"
+    }
+  },
+  "g_hsk4_2025_p394_18": {
+    "listening": {
+      "text_zh": "新手机轻是轻，就是电池不太耐用。",
+      "reference_vi": "Điện thoại mới nhẹ thì đúng là nhẹ, chỉ có điều pin không bền lắm."
+    },
+    "production": {
+      "prompt_vi": "Tiện thì đúng là tiện, chỉ có điều hơi đắt.",
+      "reference_zh": "方便是方便，就是有点儿贵。"
+    }
+  },
+  "g_hsk4_2025_p394_19": {
+    "listening": {
+      "text_zh": "开会以前请把报告准备好，否则时间就不够了。",
+      "reference_vi": "Hãy chuẩn bị báo cáo xong trước khi họp, nếu không thời gian sẽ không đủ."
+    },
+    "production": {
+      "prompt_vi": "Nhớ sao lưu dữ liệu, nếu không có thể mất kết quả.",
+      "reference_zh": "记得备份数据，否则可能会丢失结果。"
+    }
+  },
+  "g_hsk4_2025_p394_20": {
+    "listening": {
+      "text_zh": "要是有什么问题，就直接问我。",
+      "reference_vi": "Nếu có vấn đề gì thì cứ hỏi thẳng tôi."
+    },
+    "production": {
+      "prompt_vi": "Nếu ngày mai có thời gian, tôi sẽ tới thăm bạn.",
+      "reference_zh": "要是明天有时间，我就来看你。"
+    }
+  },
+  "g_hsk4_2025_p394_21": {
+    "listening": {
+      "text_zh": "要是老板同意，我们就按这个计划做，否则再修改一下。",
+      "reference_vi": "Nếu ông chủ đồng ý, chúng ta sẽ làm theo kế hoạch này; nếu không thì sửa lại một chút."
+    },
+    "production": {
+      "prompt_vi": "Nếu còn vé, chúng ta sẽ đi xem phim, nếu không thì ăn tối cùng nhau.",
+      "reference_zh": "要是还有票，我们就去看电影，否则就一起吃晚饭。"
+    }
+  },
+  "g_hsk4_2025_p394_22": {
+    "listening": {
+      "text_zh": "不管路有多远，我们都要按时到。",
+      "reference_vi": "Dù đường có xa bao nhiêu thì chúng tôi vẫn phải tới đúng giờ."
+    },
+    "production": {
+      "prompt_vi": "Bất kể gặp khó khăn gì, tôi cũng không bỏ cuộc.",
+      "reference_zh": "不管遇到什么困难，我都不会放弃。"
+    }
+  },
+  "g_hsk4_2025_p394_23": {
+    "listening": {
+      "text_zh": "无论发生什么事情，你都不要着急。",
+      "reference_vi": "Dù xảy ra chuyện gì, bạn cũng đừng vội."
+    },
+    "production": {
+      "prompt_vi": "Dù lúc nào cần giúp, bạn cũng có thể gọi cho tôi.",
+      "reference_zh": "无论什么时候需要帮助，你都可以给我打电话。"
+    }
+  },
+  "g_hsk4_2025_p394_24": {
+    "listening": {
+      "text_zh": "既然这条路不安全，我们就换一条吧。",
+      "reference_vi": "Đã biết đường này không an toàn thì chúng ta đổi sang đường khác nhé."
+    },
+    "production": {
+      "prompt_vi": "Đã có cơ hội này thì đừng bỏ lỡ.",
+      "reference_zh": "既然有这个机会，就别错过。"
+    }
+  },
+  "g_hsk4_2025_p394_25": {
+    "listening": {
+      "text_zh": "昨天机器突然出了故障，因此我们下班晚了。",
+      "reference_vi": "Hôm qua máy đột nhiên gặp trục trặc, vì thế chúng tôi tan ca muộn."
+    },
+    "production": {
+      "reference_zh": "由于材料不足，我们不得不推迟生产。",
+      "prompt_vi": "Do thiếu nguyên liệu, chúng tôi buộc phải hoãn sản xuất."
+    }
+  },
+  "g_hsk4_2025_p394_26": {
+    "listening": {
+      "text_zh": "把地址发给我，好让我知道怎么走。",
+      "reference_vi": "Hãy gửi địa chỉ cho tôi để tôi biết đường đi."
+    },
+    "production": {
+      "prompt_vi": "Hãy gửi ảnh trước để chúng tôi tiện xác nhận.",
+      "reference_zh": "请先发照片，好让我们确认。"
+    }
+  },
+  "g_hsk4_2025_p394_27": {
+    "listening": {
+      "text_zh": "就是再难的工作，我也愿意试一试。",
+      "reference_vi": "Cho dù công việc có khó hơn nữa, tôi vẫn sẵn lòng thử một lần."
+    },
+    "production": {
+      "prompt_vi": "Dù chỉ có một người nghe, tôi cũng sẽ nói hết.",
+      "reference_zh": "就是只有一个人听，我也会讲完。"
+    }
+  },
+  "g_hsk4_2025_p394_28": {
+    "listening": {
+      "text_zh": "有困难打电话，我马上过来。",
+      "reference_vi": "Có khó khăn thì gọi điện, tôi sẽ sang ngay."
+    },
+    "production": {
+      "reference_zh": "有问题问老师。",
+      "prompt_vi": "Có thắc mắc thì hỏi giáo viên."
+    }
+  },
+  "g_hsk4_2025_p394_29": {
+    "listening": {
+      "text_zh": "不用你提醒，我也记得检查设备。",
+      "reference_vi": "Không cần bạn nhắc, tôi cũng nhớ kiểm tra thiết bị."
+    },
+    "production": {
+      "prompt_vi": "Không cần bạn giải thích, tôi cũng hiểu.",
+      "reference_zh": "你不解释我也明白。"
+    }
+  },
+  "g_hsk4_2025_p394_30": {
+    "listening": {
+      "text_zh": "这件衣服才花了我三十来块钱。",
+      "reference_vi": "Bộ quần áo này chỉ tốn của tôi khoảng ba mươi tệ."
+    },
+    "production": {
+      "prompt_vi": "Trong phòng có khoảng hai mươi người.",
+      "reference_zh": "屋里有二十来个人。"
+    }
+  },
+  "g_hsk4_2025_p394_31": {
+    "listening": {
+      "text_zh": "他大约下午两点到公司。",
+      "reference_vi": "Anh ấy đến công ty vào khoảng hai giờ chiều."
+    },
+    "production": {
+      "prompt_vi": "Anh ấy đến đây vào khoảng mười giờ sáng.",
+      "reference_zh": "他上午十点左右来到这里。"
+    }
+  },
+  "g_hsk4_2025_p394_32": {
+    "listening": {
+      "text_zh": "这瓶饮料一点五升，够我们四个人喝了。",
+      "reference_vi": "Chai đồ uống này có một lít rưỡi, đủ để bốn người chúng ta uống."
+    },
+    "production": {
+      "prompt_vi": "Hơn tám mươi phần trăm số người đã hoàn thành nhiệm vụ.",
+      "reference_zh": "百分之八十以上的人完成了任务。"
+    }
+  }
+}

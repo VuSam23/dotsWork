@@ -1,0 +1,712 @@
+{
+  "schema_version": "1.1",
+  "target_level": "HSK 4 (HSK 3.0 Nov 2025) / HSKK Intermediate",
+  "items_count": 20,
+  "distribution": {
+    "work": 8,
+    "life": 12
+  },
+  "note": "Unified 20-item HSK 4 / HSKK speaking bank (schema 1.1). AI-authored, independent from Hanzi Lab v1.2 context packs; not native-reviewed. Intended to be hidden before recording/answering.",
+  "items": [
+    {
+      "id": "sp_01",
+      "category": "work",
+      "task_type": "short_opinion",
+      "prompt_zh": "遇到产品质量问题时，你怎么处理？",
+      "prompt_vi": "Khi gặp vấn đề chất lượng sản phẩm, bạn xử lý thế nào?",
+      "target_seconds": 60,
+      "keywords_hsk4": [
+        "质量",
+        "检查",
+        "原因",
+        "及时",
+        "解决"
+      ],
+      "connector_frames_zh": [
+        "首先……",
+        "接着……",
+        "最后……"
+      ],
+      "outline_vi": [
+        "Bước 1 (Dừng & báo): Tạm dừng lô hàng nghi lỗi và báo ngay cho quản lý/QA.",
+        "Bước 2 (Tìm nguyên nhân): Kiểm tra lại số lượng, công đoạn nào phát sinh lỗi.",
+        "Bước 3 (Phòng ngừa): Ghi lại biên bản và nhắc đồng nghiệp để không lặp lại."
+      ],
+      "sample_zh": "如果发现产品质量有问题，我首先会把这批货分开，不让它发给客户，然后马上通知班长和质量部门。接着，我会跟同事一起仔细检查，找出问题出在哪个环节，是因为材料还是操作不当。找到原因以后，我们会及时调整并重新测试，确保完全合格。最后，我会把这次情况记录下来，提醒大家下次更细心，尽量避免同样的错误再次发生。",
+      "sample_vi": "Nếu phát hiện sản phẩm có vấn đề chất lượng, trước tiên tôi sẽ tách riêng lô hàng này ra để không giao cho khách, sau đó báo ngay cho tổ trưởng và bộ phận chất lượng. Tiếp theo, tôi sẽ cùng đồng nghiệp kiểm tra kỹ xem lỗi nằm ở khâu nào, do vật liệu hay thao tác chưa đúng. Sau khi tìm ra nguyên nhân, chúng tôi sẽ kịp thời điều chỉnh và kiểm tra lại để đảm bảo đạt chuẩn hoàn toàn. Cuối cùng, tôi sẽ ghi chép lại tình huống này, nhắc mọi người lần sau cẩn thận hơn để cố gắng tránh lặp lại lỗi tương tự.",
+      "follow_up_zh": "如果客户非常着急催货，你会怎么解释？",
+      "follow_up_vi": "Nếu khách hàng rất gấp giục giao hàng, bạn sẽ giải thích thế nào?",
+      "vn_trap_note": "Người Việt hay dịch thẳng 'tìm ra lỗi ở đâu' thành 找错误在哪里 (cứng). Tự nhiên hơn: 找出问题出在哪个环节.",
+      "self_check_vi": [
+        "Nêu đủ 3 bước: tách hàng & báo quản lý → tìm nguyên nhân → ghi nhận phòng ngừa.",
+        "Dùng tự nhiên 找出问题出在哪个环节 thay vì dịch cứng từng chữ.",
+        "Phát âm đúng 质量 (zhìliàng) và 及时 (jíshí)."
+      ]
+    },
+    {
+      "id": "sp_02",
+      "category": "work",
+      "task_type": "short_opinion",
+      "prompt_zh": "如果同事的工作习惯影响你，你会怎么沟通？",
+      "prompt_vi": "Nếu thói quen làm việc của đồng nghiệp ảnh hưởng đến bạn, bạn sẽ trao đổi thế nào?",
+      "target_seconds": 60,
+      "keywords_hsk4": [
+        "习惯",
+        "影响",
+        "沟通",
+        "态度",
+        "配合"
+      ],
+      "connector_frames_zh": [
+        "我觉得最重要的是……",
+        "先……再……",
+        "只要……一般都能……"
+      ],
+      "outline_vi": [
+        "Bước 1 (Chọn lúc & thái độ): Nói riêng khi cả hai không vội, giữ giọng bình tĩnh.",
+        "Bước 2 (Nói sự việc): Nêu ảnh hưởng cụ thể đến tiến độ chung, không công kích cá nhân.",
+        "Bước 3 (Đề xuất chung): Cùng thống nhất cách làm thuận tiện cho cả hai bên."
+      ],
+      "sample_zh": "我觉得遇到这种情况，最重要的是保持冷静，不要当着大家的面直接批评对方。我会找一个大家都比较空闲的时间，私下跟他好好沟通。说话的时候态度要友好，先说明他的做法具体怎么影响了我的工作进度，而不是只怪他不好。然后，我会跟他商量一个双方都能接受的解决办法，比如提前交接或者按时整理工具。只要真诚交流，一般都能顺利配合。",
+      "sample_vi": "Tôi thấy khi gặp tình huống này, quan trọng nhất là giữ bình tĩnh, đừng phê bình thẳng mặt đối phương trước đám đông. Tôi sẽ chọn lúc cả hai đều rảnh rồi nói chuyện riêng cho tử tế. Khi nói giữ thái độ thân thiện, trước tiên giải thích rõ cách làm của anh ấy ảnh hưởng cụ thể thế nào đến tiến độ công việc của tôi, chứ không chỉ trách anh ấy làm dở. Sau đó tôi sẽ bàn một cách giải quyết cả hai bên đều chấp nhận được, ví dụ bàn giao sớm hơn hoặc dọn dụng cụ đúng giờ. Chỉ cần trao đổi chân thành thì thường sẽ phối hợp thuận lợi.",
+      "follow_up_zh": "如果沟通以后对方还是不改，你会怎么办？",
+      "follow_up_vi": "Nếu trao đổi xong mà đối phương vẫn không sửa, bạn sẽ làm gì?",
+      "vn_trap_note": "Tránh dùng 交流 (giao lưu văn hóa/kiến thức) khi ý là 'trao đổi để giải quyết vấn đề công việc' — dùng 沟通.",
+      "self_check_vi": [
+        "Có nêu rõ nói riêng, giữ thái độ bình tĩnh và đề xuất giải pháp chung.",
+        "Dùng đúng 沟通 cho trao đổi công việc (không nhầm 交流).",
+        "Phát âm rõ 批评 (pīpíng) và 配合 (pèihé)."
+      ]
+    },
+    {
+      "id": "sp_03",
+      "category": "work",
+      "task_type": "compare_choice",
+      "prompt_zh": "你更喜欢白班还是夜班？为什么？",
+      "prompt_vi": "Bạn thích ca ngày hay ca đêm hơn? Vì sao?",
+      "target_seconds": 60,
+      "keywords_hsk4": [
+        "适合",
+        "身体",
+        "收入",
+        "精神",
+        "休息"
+      ],
+      "connector_frames_zh": [
+        "相比之下……",
+        "虽然……但是……",
+        "对我来说……"
+      ],
+      "outline_vi": [
+        "Bước 1 (Chọn rõ): Khẳng định thích ca ngày hay ca đêm ngay câu đầu.",
+        "Bước 2 (2 lý do chính): Sức khỏe/giờ sinh hoạt + hiệu quả công việc (hoặc thu nhập).",
+        "Bước 3 (Thừa nhận mặt kia): Dù ca kia lương cao hơn/yên tĩnh hơn nhưng không hợp lâu dài."
+      ],
+      "sample_zh": "相比之下，我更喜欢白班。虽然夜班的工资通常会高一些，车间里也比较安静，但是长期上夜班对身体不太好，白天在家里睡觉也很容易被吵醒。上白班的时候，我的作息时间跟家人和朋友差不多，晚上可以好好休息，第二天精神也更好，工作不容易出错。对我来说，健康和稳定比多赚一点钱更重要，所以我觉得白班更适合我。",
+      "sample_vi": "So ra thì tôi thích ca ngày hơn. Tuy lương ca đêm thường cao hơn một chút và trong xưởng cũng yên tĩnh hơn, nhưng làm ca đêm lâu dài không tốt cho sức khỏe, ban ngày ngủ ở nhà cũng rất dễ bị đánh thức. Khi làm ca ngày, giờ giấc sinh hoạt của tôi gần giống gia đình và bạn bè, buổi tối có thể nghỉ ngơi đàng hoàng, hôm sau tinh thần cũng tốt hơn, làm việc ít sai sót. Với tôi, sức khỏe và sự ổn định quan trọng hơn kiếm thêm một ít tiền, nên tôi thấy ca ngày hợp với mình hơn.",
+      "follow_up_zh": "如果夜班工资高很多，你会不会改变选择？",
+      "follow_up_vi": "Nếu lương ca đêm cao hơn nhiều, bạn có đổi lựa chọn không?",
+      "vn_trap_note": "Cấu trúc 'quan trọng hơn kiếm thêm chút tiền' dùng 比 + cụm động từ: 健康比多赚一点钱更重要.",
+      "self_check_vi": [
+        "Chọn rõ 1 ca ngay câu đầu và nêu đủ 2 lý do chính.",
+        "Dùng đúng cấu trúc so sánh 健康比多赚一点钱更重要.",
+        "Ghi âm nghe lại phần nối 虽然……但是……."
+      ]
+    },
+    {
+      "id": "sp_04",
+      "category": "work",
+      "task_type": "short_opinion",
+      "prompt_zh": "工作中出现紧急任务，你一般怎么安排时间？",
+      "prompt_vi": "Khi có nhiệm vụ khẩn cấp trong công việc, bạn thường sắp xếp thời gian thế nào?",
+      "target_seconds": 60,
+      "keywords_hsk4": [
+        "紧急",
+        "安排",
+        "计划",
+        "优先",
+        "按时"
+      ],
+      "connector_frames_zh": [
+        "遇到……时，我不会……而是……",
+        "如果……我会提前……",
+        "既……又……"
+      ],
+      "outline_vi": [
+        "Bước 1 (Phân loại): Liệt kê việc đang làm, xem việc nào gấp và quan trọng nhất.",
+        "Bước 2 (Báo trước): Nếu việc cũ có nguy cơ trễ, báo sớm cho sếp/đồng nghiệp.",
+        "Bước 3 (Tập trung làm xong): Tạm gác việc nhỏ, đảm bảo chất lượng trước hạn."
+      ],
+      "sample_zh": "遇到紧急任务时，我不会马上慌张，而是先花几分钟重新安排一下手上的工作。我会把所有任务列出来，分清楚哪件事最紧急、哪件事可以稍微往后推。如果原定的工作可能来不及完成，我会提前跟领导或者同事说清楚，以免耽误大家的安排。接着我会集中精力先处理急事，尽量减少被打扰，保证既能按时交差，又不影响质量。",
+      "sample_vi": "Khi gặp nhiệm vụ khẩn cấp, tôi sẽ không hoảng ngay mà dành vài phút sắp xếp lại công việc đang làm. Tôi sẽ liệt kê tất cả đầu việc, phân rõ việc nào gấp nhất, việc nào có thể lùi lại một chút. Nếu việc dự kiến ban đầu có nguy cơ không kịp xong, tôi sẽ báo trước với cấp trên hoặc đồng nghiệp để tránh làm lỡ sắp xếp của mọi người. Tiếp theo tôi sẽ tập trung xử lý việc gấp trước, hạn chế bị làm phiền để đảm bảo vừa giao đúng hạn vừa không ảnh hưởng chất lượng.",
+      "follow_up_zh": "同时来了两件急事，你怎么决定先做哪件？",
+      "follow_up_vi": "Nếu hai việc gấp ập đến cùng lúc, bạn quyết định làm việc nào trước?",
+      "vn_trap_note": "Phân biệt 按时 (đúng giờ/đúng hạn theo lịch: 按时交差) và 及时 (kịp thời khi sự việc xảy ra).",
+      "self_check_vi": [
+        "Phân biệt rõ 按时 (đúng hạn theo lịch) và 及时 (kịp thời).",
+        "Nêu rõ việc báo trước để không làm lỡ tiến độ người khác.",
+        "Nói liền mạch 50–70 giây không đọc theo giấy."
+      ]
+    },
+    {
+      "id": "sp_05",
+      "category": "life",
+      "task_type": "personal_experience",
+      "prompt_zh": "你周末一般怎么放松自己？",
+      "prompt_vi": "Cuối tuần bạn thường thư giãn thế nào?",
+      "target_seconds": 60,
+      "keywords_hsk4": [
+        "放松",
+        "压力",
+        "坚持",
+        "散步",
+        "心情"
+      ],
+      "connector_frames_zh": [
+        "平时……所以周末……",
+        "下午我会……",
+        "这样过完……就……"
+      ],
+      "outline_vi": [
+        "Bước 1 (Mở đầu): Bình thường cả tuần đi làm khá căng thẳng, cuối tuần ưu tiên nghỉ ngơi.",
+        "Bước 2 (Hoạt động cụ thể): Ngủ bù một chút, vận động/đi dạo, gặp bạn hoặc nấu ăn.",
+        "Bước 3 (Kết quả): Đầu óc thoải mái hơn để bắt đầu tuần mới."
+      ],
+      "sample_zh": "平时上班节奏比较快，压力也有点大，所以周末我最喜欢把时间留给自己，好好放松一下。星期六早上我通常会睡个懒觉，吃一顿简单的早饭，然后把房间收拾干净。下午我会去公园散散步或者打打球，出点汗以后心情会好很多。星期天晚上我会早点在家做顿饭，顺便听听中文节目或者看看电影。这样过完周末，周一上班就更有精力了。",
+      "sample_vi": "Ngày thường nhịp đi làm khá nhanh, áp lực cũng hơi lớn, nên cuối tuần tôi thích nhất là dành thời gian cho bản thân để thư giãn hẳn. Sáng thứ Bảy tôi thường ngủ nướng một chút, ăn bữa sáng đơn giản rồi dọn phòng cho gọn gàng. Buổi chiều tôi đi dạo công viên hoặc chơi bóng, ra chút mồ hôi xong tâm trạng tốt hơn nhiều. Tối Chủ nhật tôi sẽ về nhà sớm nấu một bữa cơm, tiện thể nghe chương trình tiếng Trung hoặc xem phim. Qua cuối tuần như vậy thì thứ Hai đi làm có sức hơn hẳn.",
+      "follow_up_zh": "你更喜欢一个人休息还是跟朋友出去玩？",
+      "follow_up_vi": "Bạn thích nghỉ ngơi một mình hay đi chơi với bạn bè hơn?",
+      "vn_trap_note": "Cụm 'ngủ nướng' là 睡懒觉 (đừng dịch từng chữ).",
+      "self_check_vi": [
+        "Dùng tự nhiên cụm 睡懒觉 (ngủ nướng) và 放松一下.",
+        "Đủ 3 ý: áp lực ngày thường → hoạt động cuối tuần → kết quả đầu tuần.",
+        "Phát âm rõ 压力 (yālì) và 散步 (sànbù)."
+      ]
+    },
+    {
+      "id": "sp_06",
+      "category": "life",
+      "task_type": "compare_choice",
+      "prompt_zh": "在城市租房子时，你最看重哪些条件？",
+      "prompt_vi": "Khi thuê nhà ở thành phố, bạn coi trọng những điều kiện nào nhất?",
+      "target_seconds": 60,
+      "keywords_hsk4": [
+        "交通",
+        "方便",
+        "安全",
+        "房租",
+        "安静"
+      ],
+      "connector_frames_zh": [
+        "对我来说最重要的是……",
+        "首先……其次……最后……",
+        "免得……"
+      ],
+      "outline_vi": [
+        "Bước 1 (Chốt 2–3 tiêu chí): An toàn + gần chỗ làm/giao thông tiện + giá hợp lý.",
+        "Bước 2 (Giải thích lý do): Đỡ tốn thời gian đi lại, ngủ ngon, rõ ràng tiền điện nước.",
+        "Bước 3 (Mẹo nhỏ): Xem nhà trực tiếp và hỏi kỹ điều khoản hợp đồng."
+      ],
+      "sample_zh": "对我来说，租房子最重要的有三个条件：安全、交通方便和价格合理。首先，小区环境要安全，晚上回来路上最好有路灯，这样住着才放心。其次，房子最好离公司不太远，或者附近有公交站，每天上下班能省下不少时间。最后，房租要在自己的承受范围内，而且签约前一定要跟房东问清楚水电费怎么算，有没有其他费用，免得以后发生误会。",
+      "sample_vi": "Với tôi, thuê nhà có ba điều kiện quan trọng nhất: an toàn, đi lại thuận tiện và giá hợp lý. Trước tiên, khu nhà phải an toàn, đường về buổi tối tốt nhất có đèn đường thì ở mới yên tâm. Thứ hai, nhà tốt nhất đừng quá xa công ty hoặc gần bến xe buýt để mỗi ngày đi làm tiết kiệm được khá nhiều thời gian. Cuối cùng, tiền thuê phải nằm trong khả năng chi trả, và trước khi ký hợp đồng nhất định phải hỏi rõ chủ nhà tiền điện nước tính thế nào, còn khoản phí nào khác không để tránh hiểu lầm về sau.",
+      "follow_up_zh": "你更在意房租便宜还是离公司近？",
+      "follow_up_vi": "Bạn coi trọng tiền thuê rẻ hơn hay gần công ty hơn?",
+      "vn_trap_note": "Dùng 房东 (chủ nhà trọ) — tiền thuê là 房租, không nhầm với 工资 (lương).",
+      "self_check_vi": [
+        "Dùng đúng 房东 (chủ nhà) và 房租 (tiền thuê nhà).",
+        "Có nhắc tới hỏi rõ tiền điện nước/chi phí khác trước khi ký hợp đồng.",
+        "Phát âm chuẩn 合理 (hélǐ) và 交通 (jiāotōng)."
+      ]
+    },
+    {
+      "id": "sp_07",
+      "category": "life",
+      "task_type": "short_opinion",
+      "prompt_zh": "你觉得网购方便吗？网购时要注意什么？",
+      "prompt_vi": "Bạn thấy mua hàng online có tiện không? Cần chú ý gì khi mua?",
+      "target_seconds": 60,
+      "keywords_hsk4": [
+        "方便",
+        "比较",
+        "评价",
+        "质量",
+        "退货"
+      ],
+      "connector_frames_zh": [
+        "确实……不过……",
+        "比如……",
+        "特别是……"
+      ],
+      "outline_vi": [
+        "Bước 1 (Đánh giá chung): Rất tiện, tiết kiệm thời gian và dễ so sánh giá.",
+        "Bước 2 (Rủi ro): Hình ảnh khác hàng thật, dễ gặp hàng kém chất lượng.",
+        "Bước 3 (Cách phòng tránh): Xem đánh giá người mua trước, kiểm tra chính sách đổi trả."
+      ],
+      "sample_zh": "我觉得网购确实非常方便，下班太累不想出门的时候，动动手指就能买到需要的东西，而且还很容易比较不同店家的价格。不过，网购也有一些缺点，比如看不见实物，偶尔会遇到质量差或者跟照片差别很大的商品。所以我下单前一般会仔细看别人的评价，特别是带图的真实评价，同时确认能不能退货。买太贵的东西时，我还是会尽量选可靠的店铺。",
+      "sample_vi": "Tôi thấy mua hàng online đúng là rất tiện, lúc tan làm mệt không muốn ra ngoài chỉ cần bấm vài cái là mua được đồ mình cần, lại dễ so sánh giá giữa các cửa hàng. Tuy nhiên mua online cũng có nhược điểm, ví dụ không nhìn thấy hàng thật, thỉnh thoảng gặp hàng kém chất lượng hoặc khác xa ảnh. Vì thế trước khi đặt tôi thường đọc kỹ đánh giá của người khác, nhất là đánh giá thật có ảnh, đồng thời xem có được trả hàng không. Khi mua đồ đắt tiền, tôi vẫn cố gắng chọn cửa hàng đáng tin cậy.",
+      "follow_up_zh": "你在网上买到过不满意的东西吗？后来怎么处理的？",
+      "follow_up_vi": "Bạn từng mua phải đồ không ưng trên mạng chưa? Sau đó xử lý thế nào?",
+      "vn_trap_note": "Chú ý câu phủ định phòng ngừa: dùng 免得买到假货 hoặc 小心别买到假货, tránh nói 小心买到假货 (dễ hiểu nhầm).",
+      "self_check_vi": [
+        "Nêu cả ưu điểm, nhược điểm lẫn cách phòng tránh trước khi đặt.",
+        "Dùng đúng 小心别买到假货 hoặc 免得买到假货.",
+        "Phát âm đúng 退货 (tuìhuò) và 评价 (píngjià)."
+      ]
+    },
+    {
+      "id": "sp_08",
+      "category": "life",
+      "task_type": "personal_experience",
+      "prompt_zh": "请介绍一次让你印象很深的旅行。",
+      "prompt_vi": "Hãy kể về một chuyến du lịch để lại ấn tượng sâu sắc cho bạn.",
+      "target_seconds": 75,
+      "keywords_hsk4": [
+        "印象",
+        "风景",
+        "体验",
+        "当地",
+        "值得"
+      ],
+      "connector_frames_zh": [
+        "给我留下了很深的印象……",
+        "白天……晚上……",
+        "虽然……但……"
+      ],
+      "outline_vi": [
+        "Bước 1 (Thời gian & nơi chốn): Đi đâu, khi nào, đi cùng ai.",
+        "Bước 2 (Điểm nhớ nhất): Thời tiết/phong cảnh + 1 trải nghiệm ẩm thực hoặc đi cáp treo.",
+        "Bước 3 (Cảm xúc): Dù mệt nhưng rất đáng đi, muốn quay lại lần nữa."
+      ],
+      "sample_zh": "去年秋天，我和两个朋友去了一趟沙巴，那次旅行给我留下了很深的印象。我们周五晚上坐火车出发，周六一早就到了。那里山上的空气特别清新，早晨还能看到厚厚的云海，跟平时的城市生活完全不一样。白天我们坐索道上了山顶，晚上住在当地的小客栈里，尝了不少特色菜。虽然行程有点紧，走得脚也很累，但大家一路上聊得很开心，我觉得非常值得再去一次。",
+      "sample_vi": "Mùa thu năm ngoái, tôi cùng hai người bạn đi một chuyến Sapa, chuyến đi đó để lại cho tôi ấn tượng rất sâu sắc. Chúng tôi đi tàu hỏa tối thứ Sáu, sáng sớm thứ Bảy đã tới nơi. Không khí trên núi đặc biệt trong lành, buổi sáng còn thấy biển mây dày, hoàn toàn khác cuộc sống thành phố thường ngày. Ban ngày chúng tôi đi cáp treo lên đỉnh núi, buổi tối ở nhà nghỉ nhỏ của địa phương và nếm nhiều món đặc sản. Tuy lịch trình hơi dày, đi bộ cũng khá mỏi chân, nhưng suốt chuyến mọi người nói chuyện rất vui, tôi thấy rất đáng đi lại lần nữa.",
+      "follow_up_zh": "下次有机会，你最想带谁去那里？为什么？",
+      "follow_up_vi": "Lần sau có dịp, bạn muốn đưa ai tới đó nhất? Vì sao?",
+      "vn_trap_note": "Phân biệt rõ: 周五 = thứ Sáu, 周六 = thứ Bảy, 索道 = cáp treo.",
+      "self_check_vi": [
+        "Đọc chuẩn ngày thứ: 周五 = thứ Sáu, 周六 = thứ Bảy.",
+        "Dùng đúng 索道 (cáp treo) và 印象 (ấn tượng).",
+        "Kể đủ 3 phần: thời gian/nơi chốn → trải nghiệm đáng nhớ → cảm xúc."
+      ]
+    },
+    {
+      "id": "sp_09",
+      "category": "life",
+      "task_type": "personal_experience",
+      "prompt_zh": "学习中文的时候，你觉得哪方面最难？怎么练习？",
+      "prompt_vi": "Khi học tiếng Trung, bạn thấy phần nào khó nhất? Bạn luyện thế nào?",
+      "target_seconds": 60,
+      "keywords_hsk4": [
+        "坚持",
+        "听力",
+        "声调",
+        "习惯",
+        "进步"
+      ],
+      "connector_frames_zh": [
+        "最难的不是……而是……",
+        "为了改进……",
+        "只要……时间长了就……"
+      ],
+      "outline_vi": [
+        "Bước 1 (Điểm khó nhất): Nghe tốc độ thật + phân biệt thanh điệu/đa âm.",
+        "Bước 2 (Cách luyện mỗi ngày): Nghe đoạn ngắn không phụ đề, nhại theo câu (shadowing).",
+        "Bước 3 (Kết quả): Tuy tiến bộ chậm nhưng nghe rõ ý hơn trước."
+      ],
+      "sample_zh": "对我来说，学中文最难的不是背单词，而是听懂母语者平时说话的速度，还有分清楚一些容易混淆的声调。有时候一个字单独看我明明认识，但放到快一点的句子里就反应不过来。为了改进这个问题，我每天都会抽出十五到二十分钟练听力：先不看文字盲听两遍，猜出大概意思，再对照文本跟着读。只要每天坚持，时间长了就能感觉到自己在慢慢进步。",
+      "sample_vi": "Với tôi, khó nhất khi học tiếng Trung không phải học thuộc từ vựng, mà là nghe hiểu tốc độ nói bình thường của người bản ngữ và phân biệt một số thanh điệu dễ nhầm. Có lúc một chữ nhìn riêng tôi rõ ràng biết, nhưng đặt vào câu nói nhanh hơn thì không phản xạ kịp. Để cải thiện, mỗi ngày tôi đều dành 15 đến 20 phút luyện nghe: trước tiên nghe mù hai lần không nhìn chữ để đoán ý chính, sau đó đối chiếu văn bản rồi đọc theo. Chỉ cần kiên trì mỗi ngày, lâu dần sẽ thấy mình đang tiến bộ từ từ.",
+      "follow_up_zh": "你觉得看电影学中文有帮助吗？",
+      "follow_up_vi": "Bạn thấy xem phim để học tiếng Trung có giúp ích không?",
+      "vn_trap_note": "'Phản xạ không kịp' nói cực tự nhiên bằng 反应不过来.",
+      "self_check_vi": [
+        "Dùng được cấu trúc 最难的不是……而是…… và cụm 反应不过来.",
+        "Phát âm rõ 声调 (shēngdiào) và 混淆 (hùnxiáo).",
+        "Tập trả lời tiếp câu hỏi phụ trong 20–30 giây."
+      ]
+    },
+    {
+      "id": "sp_10",
+      "category": "life",
+      "task_type": "compare_choice",
+      "prompt_zh": "朋友向你借钱，你会答应吗？为什么？",
+      "prompt_vi": "Nếu bạn bè hỏi vay tiền, bạn có đồng ý không? Vì sao?",
+      "target_seconds": 60,
+      "keywords_hsk4": [
+        "借",
+        "情况",
+        "信任",
+        "能力",
+        "清楚"
+      ],
+      "connector_frames_zh": [
+        "要看具体情况……",
+        "如果是……我一般会……",
+        "毕竟……而不是……"
+      ],
+      "outline_vi": [
+        "Bước 1 (Không trả lời tuyệt đối): Tùy tình huống và mức độ thân thiết.",
+        "Bước 2 (Điều kiện đồng ý): Đúng lúc khó khăn thật, số tiền trong khả năng, hẹn rõ ngày trả.",
+        "Bước 3 (Cách từ chối khéo): Nếu vượt khả năng thì nói thẳng nhẹ nhàng để giữ tình bạn."
+      ],
+      "sample_zh": "我觉得这个问题要看具体情况，不能一概而论。如果是非常熟悉、平时也很信任的朋友，确实遇到了急事需要周转，而且金额在我能承受的范围内，我一般会愿意帮忙，不过也会把什么时候还说清楚，免得以后尴尬。如果对方借得太多，或者我自己的经济也挺紧张，我会诚实地说明原因，委婉地拒绝。毕竟真正的友谊，需要互相理解，而不是勉强自己。",
+      "sample_vi": "Tôi thấy vấn đề này phải xem tình huống cụ thể, không thể nói chung một kiểu. Nếu là bạn rất thân, bình thường cũng đáng tin, đúng là gặp việc gấp cần xoay xở và số tiền nằm trong khả năng của tôi thì tôi thường sẵn lòng giúp, nhưng vẫn nói rõ bao giờ trả để tránh ngại ngùng về sau. Nếu đối phương vay quá nhiều hoặc kinh tế của tôi cũng đang eo hẹp, tôi sẽ nói thật lý do và khéo léo từ chối. Dù sao tình bạn thật sự cũng cần hiểu cho nhau, chứ không phải gượng ép bản thân.",
+      "follow_up_zh": "如果朋友借了钱一直没还，你会怎么提醒他？",
+      "follow_up_vi": "Nếu bạn vay tiền mãi không trả, bạn sẽ nhắc khéo thế nào?",
+      "vn_trap_note": "Phân biệt: 借给我 (cho tôi vay) vs 向我借 (hỏi vay tôi). Đừng dùng sai hướng.",
+      "self_check_vi": [
+        "Phân biệt đúng hướng 向我借 (hỏi vay tôi) vs 借给我 (cho tôi vay).",
+        "Nêu rõ cả điều kiện đồng ý lẫn cách từ chối khéo.",
+        "Phát âm chuẩn 信任 (xìnrèn) và 勉强 (miǎnqiáng)."
+      ]
+    },
+    {
+      "id": "sp_11",
+      "category": "work",
+      "task_type": "short_opinion",
+      "prompt_zh": "工作中你犯了错误，你会怎么面对？",
+      "prompt_vi": "Khi mắc lỗi trong công việc, bạn đối mặt thế nào?",
+      "target_seconds": 60,
+      "keywords_hsk4": [
+        "错误",
+        "承认",
+        "负责",
+        "改正",
+        "经验"
+      ],
+      "connector_frames_zh": [
+        "首先……",
+        "然后……",
+        "更重要的是……"
+      ],
+      "outline_vi": [
+        "Bước 1 (Nhận lỗi thẳng): Không đổ lỗi, báo ngay cho người phụ trách để hạn chế hậu quả.",
+        "Bước 2 (Khắc phục): Đề xuất và thực hiện cách sửa cụ thể.",
+        "Bước 3 (Rút kinh nghiệm): Ghi lại nguyên nhân để lần sau không tái phạm."
+      ],
+      "sample_zh": "如果在工作中不小心犯了错误，我觉得逃避或者找借口只会让事情变得更糟。首先，我会第一时间主动承认错误，并告诉领导具体发生了什么，尽量减少对团队和客户的影响。然后，我会立刻想办法补救，必要的时候向有经验的同事请教，把问题尽快改正过来。更重要的是，事后我会认真总结原因，提醒自己下次操作更仔细。只要态度诚恳并愿意负责，错误也能变成宝贵的经验。",
+      "sample_vi": "Nếu lỡ mắc lỗi trong công việc, tôi thấy né tránh hay kiếm cớ chỉ làm mọi việc tệ hơn. Trước tiên, tôi sẽ chủ động nhận lỗi ngay lập tức và báo rõ cho cấp trên chuyện gì đã xảy ra để hạn chế ảnh hưởng đến đội nhóm và khách hàng. Sau đó, tôi sẽ lập tức tìm cách khắc phục, khi cần thì hỏi ý kiến đồng nghiệp có kinh nghiệm để sửa lại vấn đề sớm nhất. Quan trọng hơn là sau đó tôi sẽ nghiêm túc tổng kết nguyên nhân, nhắc mình lần sau thao tác cẩn thận hơn. Chỉ cần thái độ chân thành và chịu trách nhiệm, lỗi sai cũng có thể thành kinh nghiệm quý.",
+      "follow_up_zh": "如果这个错误是同事造成的，你会怎么跟他说？",
+      "follow_up_vi": "Nếu lỗi đó do đồng nghiệp gây ra, bạn sẽ nói với họ thế nào?",
+      "vn_trap_note": "Cụm 'kiếm cớ' dùng 找借口; 'tránh né' dùng 逃避. Tránh dịch từng chữ 'tìm lý do sai' thành 找错理由.",
+      "self_check_vi": [
+        "Đã dùng đủ 3 khung nối 首先 / 然后 / 更重要的是 chưa?",
+        "Phát âm đúng thanh 4 của 犯错误 (fàn cuòwù) và 负责 (fùzé) chưa?",
+        "Nói liền mạch 50–70 giây không dừng quá 3 giây không?"
+      ]
+    },
+    {
+      "id": "sp_12",
+      "category": "work",
+      "task_type": "compare_choice",
+      "prompt_zh": "你觉得工作经验重要，还是学历更重要？",
+      "prompt_vi": "Bạn thấy kinh nghiệm làm việc quan trọng hơn hay bằng cấp quan trọng hơn?",
+      "target_seconds": 70,
+      "keywords_hsk4": [
+        "经验",
+        "能力",
+        "基础",
+        "学习",
+        "机会"
+      ],
+      "connector_frames_zh": [
+        "一方面……",
+        "另一方面……",
+        "总的来说……"
+      ],
+      "outline_vi": [
+        "Bước 1 (Nhìn hai mặt): Bằng cấp giúp qua cửa đầu, kinh nghiệm quyết định làm được việc.",
+        "Bước 2 (Ví dụ thực tế): Trong môi trường kỹ thuật/xưởng, xử lý tình huống thật dựa nhiều vào kinh nghiệm.",
+        "Bước 3 (Kết luận): Hai thứ bổ sung cho nhau, quan trọng nhất vẫn là khả năng học hỏi."
+      ],
+      "sample_zh": "我觉得工作经验和学历都很重要，但在不同阶段的作用不太一样。一方面，学历代表你接受过系统的训练，刚找工作时更容易获得面试机会，学习新知识的基础也比较扎实。另一方面，进入岗位以后，能不能解决实际问题、会不会和别人配合，往往更需要靠工作经验来决定。总的来说，如果只能选一个，我更看重实际工作能力和不断学习的态度，因为行业变化很快，光靠过去的文凭是不够的。",
+      "sample_vi": "Tôi thấy kinh nghiệm làm việc và bằng cấp đều quan trọng, nhưng ở mỗi giai đoạn vai trò lại khác nhau. Một mặt, bằng cấp thể hiện bạn đã được đào tạo bài bản, khi mới tìm việc dễ có cơ hội phỏng vấn hơn và nền tảng tiếp thu kiến thức mới cũng vững hơn. Mặt khác, khi đã vào làm rồi, việc có giải quyết được vấn đề thực tế hay biết phối hợp với người khác không thường do kinh nghiệm quyết định. Nói chung, nếu chỉ được chọn một, tôi coi trọng năng lực làm việc thực tế và thái độ học hỏi liên tục hơn, vì ngành nghề thay đổi rất nhanh, chỉ dựa vào tấm bằng cũ là không đủ.",
+      "follow_up_zh": "你平时怎么积累自己的工作经验？",
+      "follow_up_vi": "Bình thường bạn tích lũy kinh nghiệm làm việc của mình bằng cách nào?",
+      "vn_trap_note": "Đừng nhầm 学历 (trình độ học vấn/bằng cấp) với 经历 (trải nghiệm đã qua).",
+      "self_check_vi": [
+        "Có chia rõ 2 vế 一方面…另一方面… và chốt bằng 总的来说 không?",
+        "Phân biệt rõ âm đọc 能力 (nénglì) và 经验 (jīngyàn) chưa?",
+        "Thử trả lời tiếp câu hỏi phụ trong 20–30 giây không nhìn mẫu."
+      ]
+    },
+    {
+      "id": "sp_13",
+      "category": "work",
+      "task_type": "short_opinion",
+      "prompt_zh": "你觉得开会效率低是什么原因？怎么改进？",
+      "prompt_vi": "Theo bạn vì sao họp hành kém hiệu quả? Nên cải thiện thế nào?",
+      "target_seconds": 65,
+      "keywords_hsk4": [
+        "效率",
+        "准备",
+        "重点",
+        "记录",
+        "按时"
+      ],
+      "connector_frames_zh": [
+        "主要原因有……",
+        "为了改进……",
+        "这样一来……"
+      ],
+      "outline_vi": [
+        "Bước 1 (Nguyên nhân): Không chuẩn bị nội dung trước, nói lan man, không chốt người phụ trách.",
+        "Bước 2 (Giải pháp): Gửi chủ đề trước, giới hạn giờ, cuối buổi chốt việc và hạn chót.",
+        "Bước 3 (Kết quả): Tiết kiệm thời gian và ai cũng biết việc mình cần làm."
+      ],
+      "sample_zh": "我觉得有些会议效率低，主要原因有两个：一是大家开会前没有做好准备，不知道今天要讨论什么重点；二是说话太散，经常跑题，开了很久还是没有结论。为了改进这个问题，主持人最好提前把议题发给所有人，让大家先思考好意见。开会的时候要控制时间，围绕主题发言，避免重复。最后一定要把决定、负责人和完成时间记录清楚。这样一来，会议既省时间又真正有用。",
+      "sample_vi": "Tôi thấy một số cuộc họp kém hiệu quả có hai nguyên nhân chính: thứ nhất là trước khi họp mọi người không chuẩn bị, không biết hôm nay cần bàn trọng tâm gì; thứ hai là nói lan man, hay lạc đề, họp rất lâu vẫn không có kết luận. Để cải thiện, người chủ trì nên gửi trước chủ đề cho tất cả mọi người để chuẩn bị ý kiến. Khi họp phải kiểm soát thời gian, phát biểu bám sát chủ đề, tránh lặp lại. Cuối buổi nhất định phải ghi rõ quyết định, người phụ trách và thời hạn hoàn thành. Làm vậy cuộc họp vừa tiết kiệm thời gian vừa thực sự có ích.",
+      "follow_up_zh": "你更喜欢线上开会还是面对面开会？",
+      "follow_up_vi": "Bạn thích họp online hay họp trực tiếp hơn?",
+      "vn_trap_note": "Cụm 'lạc đề' nói cực chuẩn bằng 跑题 (pǎotí).",
+      "self_check_vi": [
+        "Có nêu đủ 2 nguyên nhân và ít nhất 2 giải pháp cụ thể không?",
+        "Phát âm rõ 效率 (xiàolǜ — chú ý âm ü) và 重复 (chóngfù, KHÔNG đọc zhòngfù) chưa?",
+        "Trả lời mượt câu hỏi phụ về họp online/trực tiếp."
+      ]
+    },
+    {
+      "id": "sp_14",
+      "category": "work",
+      "task_type": "personal_experience",
+      "prompt_zh": "请介绍一个帮你提高工作效率的小习惯。",
+      "prompt_vi": "Hãy giới thiệu một thói quen nhỏ giúp bạn tăng hiệu quả công việc.",
+      "target_seconds": 60,
+      "keywords_hsk4": [
+        "习惯",
+        "列表",
+        "提前",
+        "检查",
+        "减少"
+      ],
+      "connector_frames_zh": [
+        "每天……",
+        "这样做的好处是……",
+        "坚持一段时间以后……"
+      ],
+      "outline_vi": [
+        "Bước 1 (Nêu thói quen): Viết danh sách việc cần làm và xếp thứ tự ưu tiên mỗi sáng.",
+        "Bước 2 (Lợi ích): Không quên việc nhỏ, giảm căng thẳng và bớt phải làm lại.",
+        "Bước 3 (Kết quả): Làm xong sớm hơn, tối nghỉ ngơi yên tâm hơn."
+      ],
+      "sample_zh": "有一个很简单但非常有用的习惯，就是每天上班前花五分钟写一份待办清单。我会把今天要做的事情按重要程度排好顺序，先完成最关键的任务，再处理一般性的工作。这样做的好处是脑袋不用一直记着太多零碎的事情，也不容易忘记重要细节，可以大大减少返工和出错。坚持一段时间以后，我发现自己很少加班了，下班以后心情也轻松了很多。",
+      "sample_vi": "Có một thói quen rất đơn giản nhưng cực kỳ hữu ích, đó là mỗi sáng trước khi làm dành năm phút viết danh sách việc cần làm. Tôi sẽ xếp thứ tự các việc hôm nay theo mức độ quan trọng, hoàn thành nhiệm vụ then chốt trước rồi mới xử lý việc thông thường. Lợi ích của cách này là đầu óc không phải nhớ mãi quá nhiều việc lặt vặt, cũng khó quên chi tiết quan trọng, giảm hẳn làm lại và sai sót. Kiên trì một thời gian, tôi thấy mình ít phải tăng ca hẳn, tan làm tâm trạng cũng nhẹ nhàng hơn nhiều.",
+      "follow_up_zh": "你通常用手机记录还是用本子写？",
+      "follow_up_vi": "Bạn thường ghi bằng điện thoại hay viết ra sổ?",
+      "vn_trap_note": "Cụm 'tăng ca' là 加班; 'làm lại vì lỗi' là 返工.",
+      "self_check_vi": [
+        "Đủ 3 bước: thói quen là gì → lợi ích → kết quả sau khi duy trì.",
+        "Phân biệt 重要 (zhòngyào) và 重复 (chóngfù) nếu có nhắc tới.",
+        "Ghi âm nghe lại xem có bị ậm ừ giữa các câu dài không."
+      ]
+    },
+    {
+      "id": "sp_15",
+      "category": "life",
+      "task_type": "short_opinion",
+      "prompt_zh": "你认为平时怎么保持身体健康？",
+      "prompt_vi": "Theo bạn ngày thường nên giữ gìn sức khỏe thế nào?",
+      "target_seconds": 60,
+      "keywords_hsk4": [
+        "健康",
+        "锻炼",
+        "饮食",
+        "睡眠",
+        "坚持"
+      ],
+      "connector_frames_zh": [
+        "其实……",
+        "除此之外……",
+        "最关键的是……"
+      ],
+      "outline_vi": [
+        "Bước 1 (Quan điểm): Không cần làm gì quá khó, quan trọng là 3 thói quen đều đặn.",
+        "Bước 2 (Ăn – ngủ – tập): Ăn bớt dầu mỡ/đồ ngọt, ngủ đủ 7–8 tiếng, vận động nhẹ mỗi ngày.",
+        "Bước 3 (Chốt): Duy trì lâu dài hơn là tập nặng vài hôm rồi bỏ."
+      ],
+      "sample_zh": "其实保持健康并不一定要花很多钱去健身房，最重要的还是把日常生活规律好。首先，饮食要均衡，多吃蔬菜和水果，少喝含糖高的饮料，晚上也不要吃得太晚或太油腻。除此之外，每星期最好抽出三四次时间锻炼，哪怕只是快走半个小时、拉拉筋，也比一直坐着强得多。最关键的是保证充足的睡眠，尽量少熬夜。把这些小事长期坚持下去，身体自然会越来越好。",
+      "sample_vi": "Thật ra giữ sức khỏe không nhất thiết phải tốn nhiều tiền đến phòng gym, quan trọng nhất vẫn là giữ sinh hoạt hàng ngày điều độ. Trước tiên, ăn uống phải cân bằng, ăn nhiều rau quả, ít uống nước ngọt, buổi tối cũng đừng ăn quá muộn hay nhiều dầu mỡ. Ngoài ra, mỗi tuần nên dành ba bốn buổi vận động, dù chỉ đi bộ nhanh nửa tiếng hay giãn cơ cũng tốt hơn ngồi yên mãi. Quan trọng nhất là ngủ đủ giấc, cố gắng bớt thức khuya. Kiên trì lâu dài những việc nhỏ này thì cơ thể tự nhiên sẽ khỏe dần lên.",
+      "follow_up_zh": "工作很忙的时候，你还有时间锻炼吗？",
+      "follow_up_vi": "Khi công việc rất bận, bạn vẫn có thời gian tập thể dục không?",
+      "vn_trap_note": "Cụm 'thức khuya' dùng 熬夜 (áoyè); 'ăn uống điều độ' dùng 饮食均衡 / 生活规律.",
+      "self_check_vi": [
+        "Nói được ít nhất 3 khía cạnh: 饮食, 锻炼, 睡眠.",
+        "Đọc chuẩn 熬夜 (áoyè) và 均衡 (jūnhéng).",
+        "Không lặp từ 很重要 quá 2 lần — thay bằng 最关键的是."
+      ]
+    },
+    {
+      "id": "sp_16",
+      "category": "life",
+      "task_type": "compare_choice",
+      "prompt_zh": "你更喜欢在家做饭还是去外面吃饭？",
+      "prompt_vi": "Bạn thích tự nấu ăn ở nhà hay đi ăn bên ngoài hơn?",
+      "target_seconds": 60,
+      "keywords_hsk4": [
+        "卫生",
+        "节约",
+        "方便",
+        "味道",
+        "偶尔"
+      ],
+      "connector_frames_zh": [
+        "平时……",
+        "虽然……但是……",
+        "偶尔……"
+      ],
+      "outline_vi": [
+        "Bước 1 (Chọn rõ): Ngày thường ưu tiên nấu ở nhà, cuối tuần thỉnh thoảng ra ngoài.",
+        "Bước 2 (Lý do nấu nhà): Sạch sẽ, kiểm soát được gia vị, tiết kiệm tiền hơn.",
+        "Bước 3 (Lý do ra ngoài): Tiện lợi khi bận và đổi vị cùng bạn bè."
+      ],
+      "sample_zh": "平时我更喜欢自己在家做饭。虽然买菜、洗菜和收拾厨房确实需要花一些时间，但是自己做的菜更卫生，也可以按照口味控制油和盐，吃起来更健康，而且每个月还能节约不少钱。当然，如果某天下班特别累，或者周末想跟朋友聚一聚，我也会偶尔去外面吃饭，尝尝平时自己做不出来的菜。对我来说，把这两种方式结合起来最舒服。",
+      "sample_vi": "Ngày thường tôi thích tự nấu ăn ở nhà hơn. Tuy đi chợ, rửa rau và dọn bếp đúng là tốn một ít thời gian, nhưng món tự làm sạch sẽ hơn, có thể tự điều chỉnh dầu và muối theo khẩu vị nên ăn lành mạnh hơn, mỗi tháng còn tiết kiệm được khá nhiều tiền. Tất nhiên, nếu hôm nào tan làm quá mệt hoặc cuối tuần muốn tụ tập bạn bè, tôi vẫn thỉnh thoảng ra ngoài ăn, nếm những món bình thường tự mình không nấu được. Với tôi, kết hợp hai cách này là thoải mái nhất.",
+      "follow_up_zh": "你最拿手的一道菜是什么？",
+      "follow_up_vi": "Món ăn tủ nhất của bạn là món gì?",
+      "vn_trap_note": "Cụm 'tiết kiệm tiền' dùng 省钱 / 节约钱; 'món ăn tủ' là 拿手菜.",
+      "self_check_vi": [
+        "Dùng trôi chảy cặp liên từ 虽然……但是…….",
+        "Phát âm đúng 卫生 (wèishēng) và 偶尔 (ǒu'ěr — biến điệu 3+3 đọc óu'ěr).",
+        "Tập trả lời câu hỏi phụ về 1 món tủ đơn giản."
+      ]
+    },
+    {
+      "id": "sp_17",
+      "category": "life",
+      "task_type": "short_opinion",
+      "prompt_zh": "现在很多人每天刷手机很久，你怎么看？",
+      "prompt_vi": "Bây giờ nhiều người lướt điện thoại rất lâu mỗi ngày, bạn nghĩ sao?",
+      "target_seconds": 65,
+      "keywords_hsk4": [
+        "手机",
+        "浪费",
+        "降低",
+        "影响",
+        "控制"
+      ],
+      "connector_frames_zh": [
+        "不可否认……",
+        "但是……",
+        "我觉得应该……"
+      ],
+      "outline_vi": [
+        "Bước 1 (Nhìn công bằng): Điện thoại rất tiện để liên lạc, học tập và giải trí.",
+        "Bước 2 (Tác hại nếu quá đà): Mất thời gian, mỏi mắt, giảm tập trung, khó ngủ.",
+        "Bước 3 (Cách tự kiểm soát): Tắt thông báo không cần thiết, đặt giờ cất điện thoại trước khi ngủ."
+      ],
+      "sample_zh": "不可否认，手机给我们带来了很多方便，不管是查资料、联系家人还是放松心情，都离不开它。但是，如果每天无节制地刷短视频，很容易浪费大量时间，不仅会降低工作和学习的效率，还会影响视力和睡眠质量。我觉得我们应该学会主动控制使用时间，比如关掉不重要的通知，或者规定睡前半小时把手机放到远一点的地方。手机应该是帮我们的工具，而不是控制我们的习惯。",
+      "sample_vi": "Không thể phủ nhận điện thoại mang lại cho chúng ta rất nhiều tiện lợi, dù là tra tài liệu, liên lạc gia đình hay thư giãn đều không thiếu nó được. Nhưng nếu mỗi ngày lướt video ngắn không kiểm soát thì rất dễ lãng phí rất nhiều thời gian, không chỉ làm giảm hiệu quả công việc và học tập mà còn ảnh hưởng thị lực và chất lượng giấc ngủ. Tôi thấy chúng ta nên học cách chủ động kiểm soát thời gian dùng, ví dụ tắt thông báo không quan trọng hoặc quy định nửa tiếng trước khi ngủ để điện thoại ra xa hơn một chút. Điện thoại nên là công cụ giúp mình, chứ không phải thói quen kiểm soát mình.",
+      "follow_up_zh": "你每天大概用手机多长时间？",
+      "follow_up_vi": "Mỗi ngày bạn dùng điện thoại khoảng bao lâu?",
+      "vn_trap_note": "Động từ 'lướt điện thoại/video' nói tự nhiên bằng 刷手机 / 刷短视频; 'giảm tần suất/hiệu suất' dùng 降低.",
+      "self_check_vi": [
+        "Dùng được câu 不仅……还…… hoặc 不可否认……但是…….",
+        "Phát âm chuẩn 降低 (jiàngdī) và 质量 (zhìliàng).",
+        "So sánh câu kết xem có nhấn đúng trọng âm vào 工具 vs 习惯 không."
+      ]
+    },
+    {
+      "id": "sp_18",
+      "category": "life",
+      "task_type": "compare_choice",
+      "prompt_zh": "你觉得住在大城市好，还是住在小城市好？",
+      "prompt_vi": "Bạn thấy sống ở thành phố lớn hay thành phố nhỏ tốt hơn?",
+      "target_seconds": 70,
+      "keywords_hsk4": [
+        "机会",
+        "压力",
+        "环境",
+        "交通",
+        "适合"
+      ],
+      "connector_frames_zh": [
+        "大城市的优点是……",
+        "相比之下……",
+        "对我自己来说……"
+      ],
+      "outline_vi": [
+        "Bước 1 (Thành phố lớn): Nhiều cơ hội việc làm, dịch vụ tốt nhưng đắt đỏ và áp lực.",
+        "Bước 2 (Thành phố nhỏ): Nhịp sống chậm, chi phí thấp, gần gia đình nhưng ít cơ hội lớn.",
+        "Bước 3 (Lựa chọn cá nhân): Tuổi trẻ thích đi làm thành phố lớn; sau này ổn định thích nơi yên tĩnh."
+      ],
+      "sample_zh": "大城市和小城市各有各的好处，很难说哪个绝对更好。大城市的优点是工作机会多、收入上限更高，医院和交通设施也很完善，非常适合刚毕业或者想多学本事的年轻人。相比之下，小城市的生活节奏更慢，房租和日常消费低得多，空气往往也更好，压力没那么大。对我自己来说，现阶段我愿意在大城市工作几年积累经验，等以后想要更稳定的生活时，再考虑回安静一点的小城市。",
+      "sample_vi": "Thành phố lớn và thành phố nhỏ đều có cái hay riêng, khó nói bên nào tuyệt đối tốt hơn. Ưu điểm của thành phố lớn là nhiều cơ hội việc làm, mức thu nhập tiềm năng cao hơn, bệnh viện và hạ tầng giao thông cũng đầy đủ, rất hợp với người trẻ mới ra trường hoặc muốn học thêm nhiều kỹ năng. So ra thì thành phố nhỏ có nhịp sống chậm hơn, tiền thuê nhà và chi phí sinh hoạt thấp hơn hẳn, không khí cũng thường trong lành hơn, áp lực không lớn bằng. Với bản thân tôi, giai đoạn này tôi sẵn sàng làm việc ở thành phố lớn vài năm tích lũy kinh nghiệm, đợi sau này muốn cuộc sống ổn định hơn sẽ cân nhắc về thành phố nhỏ yên tĩnh.",
+      "follow_up_zh": "大城市里你最受不了的是什么？",
+      "follow_up_vi": "Ở thành phố lớn, điều gì khiến bạn khó chịu nhất?",
+      "vn_trap_note": "Cụm 'có ưu điểm riêng' nói gọn bằng 各有各的好处; 'tích lũy kinh nghiệm' dùng 积累经验.",
+      "self_check_vi": [
+        "Cân đối độ dài khi nói về cả 2 lựa chọn (không chỉ khen 1 bên).",
+        "Đọc chuẩn 相比之下 (xiāngbǐ zhīxià) và 设施 (shèshī).",
+        "Trả lời câu hỏi phụ trong 20 giây (ví dụ kẹt xe 堵车 / tiền thuê nhà cao)."
+      ]
+    },
+    {
+      "id": "sp_19",
+      "category": "life",
+      "task_type": "personal_experience",
+      "prompt_zh": "如果你有一笔多余的钱，你会怎么使用？",
+      "prompt_vi": "Nếu có một khoản tiền dư ra, bạn sẽ dùng thế nào?",
+      "target_seconds": 60,
+      "keywords_hsk4": [
+        "打算",
+        "保存",
+        "投资",
+        "学习",
+        "旅行"
+      ],
+      "connector_frames_zh": [
+        "我会把它分成……",
+        "一部分……",
+        "剩下的……"
+      ],
+      "outline_vi": [
+        "Bước 1 (Chia tỷ lệ): Không tiêu hết một lần mà chia thành 3 phần.",
+        "Bước 2 (3 mục đích): Dự phòng an toàn + đầu tư học kỹ năng/ngoại ngữ + thưởng bản thân/gia đình.",
+        "Bước 3 (Kết): Vừa an toàn cho tương lai vừa có động lực sống."
+      ],
+      "sample_zh": "如果突然有一笔多余的钱，我不会立刻买很多贵重的东西，而是会把它分成三个部分合理安排。首先，我会把一半左右存起来，留作应急资金，这样家里遇到突发情况时就不会太慌。其次，我想拿出一部分用来投资自己，比如买好的学习资料或者报名提升语言和专业技能。剩下的小部分，我会用来带家人去旅行或者吃一顿大餐。这样既照顾了未来，也能让自己和家人感到开心。",
+      "sample_vi": "Nếu bất ngờ có một khoản tiền dư, tôi sẽ không lập tức mua thật nhiều đồ đắt tiền mà chia thành ba phần để sắp xếp hợp lý. Trước tiên, tôi sẽ gửi tiết kiệm khoảng một nửa làm quỹ dự phòng, để lỡ gia đình gặp việc đột xuất thì không quá hoang mang. Thứ hai, tôi muốn trích một phần đầu tư cho bản thân, ví dụ mua tài liệu học tốt hoặc đăng ký nâng cao ngoại ngữ và kỹ năng chuyên môn. Phần nhỏ còn lại tôi sẽ dùng đưa gia đình đi du lịch hoặc ăn một bữa ngon. Làm vậy vừa lo được cho tương lai vừa khiến bản thân và gia đình vui vẻ.",
+      "follow_up_zh": "你平时有记账的习惯吗？",
+      "follow_up_vi": "Bình thường bạn có thói quen ghi chép chi tiêu không?",
+      "vn_trap_note": "Cụm 'quỹ dự phòng' dùng 应急资金 hoặc 留作备用; 'ghi chép chi tiêu' là 记账.",
+      "self_check_vi": [
+        "Chia đúng 3 phần mạch lạc (一半 / 一部分 / 剩下的).",
+        "Đọc rõ 存起来 (cún qǐlái) và 投资 (tóuzī).",
+        "Có nhắc lý do chứ không chỉ liệt kê mua gì."
+      ]
+    },
+    {
+      "id": "sp_20",
+      "category": "life",
+      "task_type": "short_opinion",
+      "prompt_zh": "你觉得交新朋友最重要的是什么？",
+      "prompt_vi": "Theo bạn điều quan trọng nhất khi kết bạn mới là gì?",
+      "target_seconds": 60,
+      "keywords_hsk4": [
+        "真诚",
+        "信任",
+        "尊重",
+        "共同",
+        "理解"
+      ],
+      "connector_frames_zh": [
+        "在我看来……",
+        "如果……就很难……",
+        "只有……才……"
+      ],
+      "outline_vi": [
+        "Bước 1 (Tiêu chí số 1): Chân thành và đáng tin cậy.",
+        "Bước 2 (Tiêu chí số 2): Tôn trọng khác biệt và biết lắng nghe.",
+        "Bước 3 (Kết): Không cần quá nhiều bạn, chỉ cần vài người thực sự hiểu nhau."
+      ],
+      "sample_zh": "在我看来，交新朋友最重要的是真诚和互相尊重。两个人能不能长期相处，不在于认识多久或者经常一起玩，而在于彼此是否信任。如果一个人说话总是虚伪，或者从不考虑别人的感受，就算性格再外向也很难变成真正的朋友。当然，有共同的兴趣爱好会让聊天更轻松，但只有愿意在对方遇到困难时伸出援手、互相理解，这段友谊才能走得长远。",
+      "sample_vi": "Theo tôi, điều quan trọng nhất khi kết bạn mới là sự chân thành và tôn trọng lẫn nhau. Hai người có gắn bó lâu dài được không chẳng nằm ở quen bao lâu hay hay đi chơi cùng nhau, mà ở chỗ có tin tưởng nhau không. Nếu một người nói năng lúc nào cũng giả tạo hoặc chẳng bao giờ nghĩ đến cảm nhận người khác, dù tính cách hướng ngoại đến đâu cũng khó thành bạn thật sự. Tất nhiên có chung sở thích sẽ giúp nói chuyện dễ hơn, nhưng chỉ khi sẵn lòng giúp đỡ lúc đối phương gặp khó khăn và hiểu cho nhau thì tình bạn đó mới đi được đường dài.",
+      "follow_up_zh": "你觉得性格不同的人能成为好朋友吗？",
+      "follow_up_vi": "Bạn thấy hai người khác tính cách có thể thành bạn thân được không?",
+      "vn_trap_note": "Cặp cấu trúc ăn điểm B1: 不在于……而在于…… (không nằm ở… mà nằm ở…).",
+      "self_check_vi": [
+        "Dùng được ít nhất 1 cấu trúc nâng điểm (只有……才…… hoặc 不在于……而在于……).",
+        "Đọc rõ 真诚 (zhēnchéng) và 尊重 (zūnzhòng).",
+        "Thử trả lời tiếp câu hỏi phụ bằng 2–3 câu tự nhiên."
+      ]
+    }
+  ]
+}

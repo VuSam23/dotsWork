@@ -1,0 +1,439 @@
+[
+  {
+    "item_id": "D02-B01-001",
+    "status": "PASS",
+    "changes": {},
+    "reason": "啊 đọc ā để tỏ ý bất ngờ khi nhận ra món quà.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-002",
+    "status": "HOLD",
+    "changes": {},
+    "reason": "Câu hẹn giờ hợp ý, nhưng cách ghi ǹg khác en4/en5 trong nguồn đối chiếu. Cần xác nhận âm và nghĩa trước khi dùng.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-003",
+    "status": "FIXED",
+    "changes": {
+      "question_vi": "Bạn muốn mua chiếc áo nào?"
+    },
+    "reason": "件 chỉ từng chiếc, hỏi chọn áo để khớp cái màu xanh lam ở lời đáp đã chốt.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-004",
+    "status": "PASS",
+    "changes": {},
+    "reason": "一切 đi với 都 để xác nhận đã chuẩn bị đủ đồ, 一 đọc yí trước qiè.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-005",
+    "status": "PASS",
+    "changes": {},
+    "reason": "真棒 là lời khen trực tiếp hương vị món người kia nấu.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-006",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Gửi ảnh cho người khác"
+    },
+    "reason": "Đáp gián tiếp bằng lời nhờ chỉ cách làm, tình huống hỏi gửi ảnh chứ không phải tải ảnh.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-007",
+    "status": "PASS",
+    "changes": {},
+    "reason": "算一算 diễn tả tính thử, 一 ở giữa động từ lặp đọc nhẹ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-008",
+    "status": "PASS",
+    "changes": {},
+    "reason": "完全 bổ nghĩa cho 不一样, lời bác bỏ Bú shì và nghĩa phủ định đều rõ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-009",
+    "status": "FIXED",
+    "changes": {
+      "model_vi": "Tôi muốn biết rốt cuộc khi nào xe mới đến."
+    },
+    "reason": "到底 thể hiện sốt ruột. Đặt trạng từ nghi vấn trước động từ trong câu tiếng Việt cho thuận tai.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-010",
+    "status": "PASS",
+    "changes": {},
+    "reason": "永远 đi với 记得, câu hỏi gợi một kỷ niệm cụ thể.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-011",
+    "status": "PASS",
+    "changes": {},
+    "reason": "从来没…过 xác nhận chưa từng ăn món này, 过 đọc nhẹ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-012",
+    "status": "PASS",
+    "changes": {},
+    "reason": "Chưa nhận được tin là cách nói gián tiếp chưa biết giờ về. Không suy ra thời điểm cụ thể.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-013",
+    "status": "PASS",
+    "changes": {},
+    "reason": "确实 xác nhận so sánh hai đường, 一点儿 đọc yìdiǎnr.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-014",
+    "status": "PASS",
+    "changes": {},
+    "reason": "接受 nói lên sự tiếp nhận ý kiến, chưa khẳng định ý kiến hoàn toàn đúng. Giữ bản dịch đã chốt.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-015",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Kể lại lần lỡ xe"
+    },
+    "reason": "当时 xác định việc đang làm khi lỡ xe. Dùng tên tình huống tự nhiên hơn.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-016",
+    "status": "PASS",
+    "changes": {},
+    "reason": "至少 đặt cận dưới sáu quả, chấp nhận số lượng lớn hơn.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-017",
+    "status": "PASS",
+    "changes": {},
+    "reason": "猜一猜 mời đoán trước khi bật mí, âm yi nhẹ giữa hai động từ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-018",
+    "status": "PASS",
+    "changes": {},
+    "reason": "约会 nêu lý do từ chối đi xem phim, khác vai kể về cuộc hẹn của bạn trong bài gốc.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-019",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Cuối tuần ở nhà"
+    },
+    "reason": "待 đọc dāi chỉ ở lại. Câu hỏi nói về cuối tuần, không nhắc dịp lễ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-020",
+    "status": "PASS",
+    "changes": {},
+    "reason": "解释一下 là lời nhờ giải thích lịch sự về khoản tính trên hóa đơn.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-021",
+    "status": "PASS",
+    "changes": {},
+    "reason": "危险 đi cùng lời nhắc tránh mép nước, không suy diễn rằng mọi chỗ đều cấm chơi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-022",
+    "status": "PASS",
+    "changes": {},
+    "reason": "最讨厌 thể hiện mức độ ghét mạnh và trả lời rõ món không thích.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-023",
+    "status": "PASS",
+    "changes": {},
+    "reason": "就 nhấn việc tỉnh sớm từ bảy giờ, không hàm ý đã ra khỏi giường.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-024",
+    "status": "PASS",
+    "changes": {},
+    "reason": "故事很有趣 đánh giá nội dung phim, chú ý âm nhẹ trong gùshi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-025",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Về thăm gia đình"
+    },
+    "reason": "周末 hỏi đi thăm ai, không phải gọi điện.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-026",
+    "status": "PASS",
+    "changes": {},
+    "reason": "定在 cộng mốc ngày dùng để chốt lịch kiểm máy.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-027",
+    "status": "PASS",
+    "changes": {},
+    "reason": "管 nêu người phụ trách để người hỏi suy ra nên gặp ai, không bắt buộc đáp đúng một mẫu.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-028",
+    "status": "PASS",
+    "changes": {},
+    "reason": "出现了 giới thiệu hai vấn đề phát sinh sau khi kiểm tra.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-029",
+    "status": "PASS",
+    "changes": {},
+    "reason": "整个 dùng trước 计划 để chỉ trọn kế hoạch, không chỉ một phần.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-030",
+    "status": "FIXED",
+    "changes": {
+      "question_zh": "为什么两个班收到的消息不一样？",
+      "question_pinyin": "Wèishénme liǎng ge bān shōudào de xiāoxi bù yíyàng?",
+      "question_vi": "Vì sao hai ca nhận được thông tin khác nhau?",
+      "model_vi": "Hai ca chưa trao đổi đủ với nhau.",
+      "new_context_vi": "Trao đổi thông tin khi bàn giao ca"
+    },
+    "reason": "Dùng cách hỏi tự nhiên về việc hai ca nhận thông tin khác nhau, đáp nêu thiếu trao đổi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-031",
+    "status": "PASS",
+    "changes": {},
+    "reason": "作为 mở đầu tư cách của người kiểm hàng và dẫn lý do phải kiểm lại.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-032",
+    "status": "FIXED",
+    "changes": {
+      "model_zh": "我想提个建议，在表上加个日期吧。",
+      "model_pinyin": "Wǒ xiǎng tí ge jiànyì, zài biǎo shang jiā ge rìqī ba.",
+      "model_vi": "Tôi xin góp ý là nên thêm ngày tháng vào bảng."
+    },
+    "reason": "Bổ sung đề xuất ghi ngày để trả lời được câu hỏi xin ý kiến, giữ kết hợp 提个建议.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-033",
+    "status": "PASS",
+    "changes": {},
+    "reason": "目标是 nối mục tiêu với hành động giảm sai sót cụ thể.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-034",
+    "status": "PASS",
+    "changes": {},
+    "reason": "全部 đứng trước 看过 để xác nhận đã xem hết các bản ghi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-035",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Báo sản lượng khi bàn giao ca"
+    },
+    "reason": "Đổi tên tình huống cho khớp số sản phẩm vượt một trăm, không phải thời gian.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-036",
+    "status": "PASS",
+    "changes": {},
+    "reason": "生产过程 là đối tượng được kiểm tra lại để tìm nguyên nhân.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-037",
+    "status": "FIXED",
+    "changes": {
+      "question_pinyin": "Wèishénme dēnglù bu liǎo?"
+    },
+    "reason": "不 trong bổ ngữ khả năng 登录不了 đọc nhẹ, 了 đọc liǎo.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-038",
+    "status": "PASS",
+    "changes": {},
+    "reason": "货 thay cho vật liệu đã nhắc, 送到 nêu rõ điểm giao.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-039",
+    "status": "FIXED",
+    "changes": {
+      "question_pinyin": "Zhè fèn bàogào nǎlǐ bú duì?"
+    },
+    "reason": "行 đọc háng khi chỉ dòng trong báo cáo. 数字 là số bị ghi sai. Dùng nǎlǐ cho 哪里 để nhất quán với mục từ, cách ghi của CVDICT và các câu hỏi cùng từ. Giữ thanh từ vựng của hai âm tiết thanh ba.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-040",
+    "status": "PASS",
+    "changes": {},
+    "reason": "规定 dùng như động từ nêu giờ nghỉ, 十二 có dấu tách âm.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-041",
+    "status": "FIXED",
+    "changes": {
+      "usage_note_vi": "Sau 可以, 证明 là động từ “chứng minh”. Điều cần chứng minh đã có trong câu hỏi."
+    },
+    "reason": "证明 làm động từ khi nêu ảnh chứng minh lời nói. Bỏ chú thích kỹ thuật dành cho biên tập viên.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-042",
+    "status": "PASS",
+    "changes": {},
+    "reason": "研究 nhận cụm 学习习惯 làm tân ngữ, giải thích mục đích hỏi nhiều người.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-043",
+    "status": "PASS",
+    "changes": {},
+    "reason": "先…再… sắp xếp các bước tìm đáp án, dấu tách âm trong dá'àn phù hợp.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-044",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Trao đổi cách luyện nói",
+      "question_zh": "怎样才能说好汉语？",
+      "question_pinyin": "Zěnyàng cái néng shuō hǎo Hànyǔ?",
+      "question_vi": "Làm thế nào mới nói tốt tiếng Trung được?"
+    },
+    "reason": "Chuyển khỏi chủ đề học kỹ thuật vốn đã có ở bài gốc để luyện 关键 với kỹ năng nói.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-045",
+    "status": "PASS",
+    "changes": {},
+    "reason": "有点儿复杂 đánh giá mức độ khó hiểu khi nghe hướng dẫn viên, có âm uốn lưỡi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-046",
+    "status": "FIXED",
+    "changes": {
+      "new_context_vi": "Thảo luận lợi ích của việc theo dõi tin tức"
+    },
+    "reason": "Thay tên chủ đề vì hội thoại hỏi về tin tức, không nêu phương tiện tiếp cận.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-047",
+    "status": "PASS",
+    "changes": {},
+    "reason": "一位记者 trả lời rõ người tới đưa tin, 一 đọc yí trước wèi.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-048",
+    "status": "PASS",
+    "changes": {},
+    "reason": "比…更 cho biết người nói ưu tiên điều kiện làm việc hơn mức lương.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-049",
+    "status": "PASS",
+    "changes": {},
+    "reason": "产生…印象 phù hợp với hậu quả có thể xảy ra, giữ sắc thái khả năng của 可能.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  },
+  {
+    "item_id": "D02-B01-050",
+    "status": "PASS",
+    "changes": {},
+    "reason": "科学知识 là cụm danh từ chỉ kiến thức khoa học, âm tiết sau của 知识 đọc nhẹ.",
+    "ai_reviewed": true,
+    "native_reviewed": false
+  }
+]

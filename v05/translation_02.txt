@@ -1,0 +1,100 @@
+1101 Ngoài ra, tôi còn học toán.
+1102 Từ đó, anh ấy học tập chăm chỉ.
+1103 Anh ấy chưa bao giờ uống rượu.
+1104 Các bạn học đã học được rất nhiều điều từ đó.
+1105 Cánh tay anh ấy rất to.
+1106 Anh ấy làm việc rất cẩu thả.
+1107 Ngôi làng này rất yên tĩnh.
+1108 Anh ấy gửi tiền vào ngân hàng.
+1109 Chúng tôi đã lỡ chuyến tàu.
+1110 Trong bài tập có ba lỗi sai.
+1111 Anh ấy hứa ngày mai sẽ giúp tôi.
+1112 Anh ấy đã trả lời đúng câu hỏi này.
+1113 Đáp án nằm ở cuối quyển sách.
+1114 Kết quả đã đạt tiêu chuẩn của thầy cô.
+1115 Khi gặp nhau cần chào hỏi.
+1116 Đội chúng tôi đã đánh bại đội họ.
+1117 Cuối tuần anh ấy đi làm thêm ở quán ăn.
+1118 Xin lỗi, cho tôi làm phiền một chút.
+1119 Hãy giúp tôi in tài liệu này ra.
+1120 Máy in trong văn phòng bị hỏng.
+1121 Bộ quần áo này đang được giảm giá.
+1122 Tiêm hơi đau một chút.
+1123 Chúng tôi đi xe khách lớn đến sân bay.
+1124 Sự giúp đỡ của anh ấy đã tạo thuận lợi rất lớn cho chúng tôi.
+1125 Bác sĩ kê thuốc cho tôi.
+1126 Trong thư viện có rất nhiều sách.
+1127 Anh ấy đã tham gia cuộc thi tiếng Trung.
+1128 Trong sảnh có rất nhiều người.
+1129 Anh ấy trở về vào khoảng tám giờ.
+1130 Tôi thích thiên nhiên.
+1131 Anh ấy ở nhà cả ngày.
+1132 Mùa đông cần đội mũ.
+1133 Trong túi có hai quả táo.
+1134 Anh ấy làm việc tại một cơ quan lớn.
+1135 Anh ấy làm giáo viên nhiều năm rồi.
+1136 Lúc ấy trời đang mưa.
+1137 Trong bếp có một con dao.
+1138 Hướng dẫn viên đưa chúng tôi đi xem nhiều nơi.
+1139 Gió đã thổi đổ cây.
+1140 Đây là một câu hỏi rất khó.
+1141 Rốt cuộc bạn có đi hay không?
+1142 Mùa thu đến khiến mọi người rất vui.
+1143 Con đường này rất dài.
+1144 Anh ấy đã xin lỗi thầy cô.
+1145 Anh ấy thi được một trăm điểm, rất đắc ý.
+1146 Đến giờ lên máy bay rồi.
+1147 Các môn như tiếng Trung, toán đều rất khó.
+1148 Đợi đến kỳ nghỉ, chúng tôi sẽ đi du lịch.
+1149 Nhiệt độ mùa đông ở thành phố này rất thấp.
+1150 Cửa hàng này bán hàng giá rẻ.
+1151 Nhiệt độ thấp không tốt cho thực vật.
+1152 Nhiệt độ hôm nay thấp hơn hôm qua.
+1153 Dưới đáy cốc còn một ít nước.
+1154 Dưới gầm bàn có một con mèo.
+1155 Trái Đất là ngôi nhà của chúng ta.
+1156 Hãy cho tôi biết địa chỉ của bạn.
+1157 Thầy cô cần điểm danh khi lên lớp.
+1158 Anh ấy nghe hiểu rồi, gật đầu một cái.
+1159 Anh ấy đi xe điện đến chỗ làm. || Điện动车 có thể chỉ xe đạp điện hoặc xe máy điện tùy ngữ cảnh.
+1160 Bộ phim truyền hình này rất thú vị.
+1161 Điện thoại rơi xuống đất rồi.
+1162 Họ đã điều tra vụ việc này.
+1163 Tôi đã đặt hai vé máy bay.
+1164 Chúng tôi hẹn gặp nhau vào Chủ nhật.
+1165 Ở phía đông thành phố có một công viên.
+1166 Đi tàu cao tốc đến Thượng Hải rất nhanh.
+1167 Động tác của anh ấy rất nhanh.
+1168 Tờ báo này có nhiều độc giả.
+1169 Đường bị tắc nên tôi đến muộn.
+1170 Mùa hè chúng tôi đi nghỉ ở bờ biển.
+1171 Anh ấy ăn quá no nên bị đau bụng.
+1172 Tôi đã gửi cho anh ấy một tin nhắn.
+1173 Đội chúng tôi thắng trận đấu này.
+1174 Hãy ghi lại số điện thoại của bên kia.
+1175 Siêu thị ở ngay đối diện ngân hàng.
+1176 Về vấn đề này, anh ấy có cách nhìn khác.
+1177 Mỗi đội viên đều rất cố gắng.
+1178 Đội trưởng sắp xếp cho mọi người luyện tập.
+1179 Mỗi ngày chúng tôi ăn ba bữa.
+1180 Phong cảnh ở đây đẹp biết bao!
+1181 Phần lớn học sinh đều vượt qua kỳ thi.
+1182 Văn hóa của thành phố này rất đa dạng.
+1183 Không phải anh ấy không thích, mà là quá bận.
+1184 Trẻ em đều thích chơi trò chơi.
+1185 Văn phòng đã phát thông báo.
+1186 Hãy gửi tài liệu cho tôi.
+1187 Cách này rất tốt.
+1188 Mọi người cần tìm hiểu pháp luật.
+1189 Hãy giúp tôi dịch câu này.
+1190 Chuyện này làm anh ấy rất bực mình.
+1191 Đừng phiền lòng, vấn đề sẽ được giải quyết.
+1192 Tôi phản đối kế hoạch này.
+1193 Anh ấy rất cố gắng trong học tập.
+1194 Đây là một lối sống mới.
+1195 Chủ nhà đến thu tiền thuê nhà mỗi tháng.
+1196 Tiền thuê căn nhà này quá đắt.
+1197 Đừng bỏ cuộc, hãy tiếp tục cố gắng.
+1198 Nghe nhạc có thể giúp thư giãn.
+1199 Tiền điện thoại tháng này rất nhiều.
+1200 Chi phí du lịch không quá cao.

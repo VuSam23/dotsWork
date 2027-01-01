@@ -1,0 +1,2273 @@
+{
+  "commit": "eaecfaa001d9921ab086c6c77460146834f66579",
+  "method": "Actual public app JS handlers in independent Node VM; stub DOM/localStorage only memory, no profile/live access; replay existing prompts and adversarial equivalent forms. Linguistic judgments AI, not audio/human, not student memory.",
+  "stats": {
+    "orig_counts": {
+      "correct": 27,
+      "incorrect": 9,
+      "review": 3,
+      "variant": 7
+    },
+    "independent_counts": {
+      "review": 50,
+      "variant": 4
+    },
+    "challenge_by_truth": {
+      "equivalent": {
+        "review": 35,
+        "variant": 4
+      },
+      "invalid": {
+        "review": 11
+      },
+      "context_dependent": {
+        "review": 4
+      }
+    },
+    "passed_declared": 46,
+    "accepted_audit_answers": 89,
+    "fsrs_before": 0,
+    "fsrs_after": 0,
+    "record_count": 0,
+    "empty_draft_blocked": true
+  },
+  "original_46": [
+    {
+      "id": "v11_probe_01",
+      "source_day": 7,
+      "source_id": "v_anpai_01",
+      "focus": "安排",
+      "prompt": "Dịch: Trưởng ca sắp xếp cho tôi kiểm tra lô hàng này.",
+      "attempt": "班长安排我检查这批货。",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "安排+người+V; không dùng 整理 người.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "班长安排我检查这批货。",
+      "accepted_zh": [
+        "班长安排我检查这批货。",
+        "班长安排我检查这一批货。"
+      ]
+    },
+    {
+      "id": "v11_probe_02",
+      "source_day": 7,
+      "source_id": "v_jishi_01",
+      "focus": "及时",
+      "prompt": "Điền: 机器出了问题，请___通知维修人员。",
+      "attempt": "按时",
+      "expected": "incorrect",
+      "actual": "incorrect",
+      "actual_feedback": "Không có giờ hẹn, cần phản ứng kịp thời. 按时 chỉ có thể hợp nếu đã xác định một mốc giờ riêng; ở đề hiện tại chọn 及时.",
+      "ui_label": "Cần sửa theo mục tiêu",
+      "render_verified": true,
+      "answer_zh": "及时",
+      "accepted_zh": [
+        "及时"
+      ]
+    },
+    {
+      "id": "v11_probe_03",
+      "source_day": 7,
+      "source_id": "v_fuze_01",
+      "focus": "负责",
+      "prompt": "Dịch: Tôi phụ trách kiểm tra số lượng.",
+      "attempt": "我负责检查数量。",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "负责 có thể trực tiếp đi với cụm động từ + tân ngữ: 负责检查数量 (phụ trách việc kiểm tra số lượng).",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "我负责检查数量。",
+      "accepted_zh": [
+        "我负责检查数量。",
+        "我负责核对数量。"
+      ]
+    },
+    {
+      "id": "v11_probe_04",
+      "source_day": 7,
+      "source_id": "v_hsk25_1115",
+      "focus": "打招呼",
+      "prompt": "Dịch: Hôm qua tôi đã chào anh ấy một tiếng.",
+      "attempt": "我昨天打招呼了他。",
+      "expected": "incorrect",
+      "actual": "incorrect",
+      "actual_feedback": "Động từ ly hợp; người đi với 跟/向, không kéo tân ngữ trực tiếp ra sau.",
+      "ui_label": "Cần sửa theo mục tiêu",
+      "render_verified": true,
+      "answer_zh": "我昨天跟他打了个招呼。",
+      "accepted_zh": [
+        "我昨天跟他打了个招呼。"
+      ]
+    },
+    {
+      "id": "v11_probe_05",
+      "source_day": 7,
+      "source_id": "v_hsk25_1051",
+      "focus": "不得不",
+      "prompt": "Dịch: Xe buýt hết chuyến nên tôi đành đi bộ về.",
+      "attempt": "公交车没了，我不得不走回家。",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "Hoàn cảnh buộc phải làm.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "公交车没了，我不得不走回家。",
+      "accepted_zh": [
+        "公交车没了，我不得不走回家。",
+        "末班公交车已经开走了，我不得不走回家。"
+      ]
+    },
+    {
+      "id": "v11_probe_06",
+      "source_day": 7,
+      "source_id": "v_hsk25_1086",
+      "focus": "重 chóng",
+      "prompt": "Đọc: 这份报告得重写。",
+      "attempt": "zhòng",
+      "expected": "incorrect",
+      "actual": "incorrect",
+      "actual_feedback": "重写 = viết lại. Âm đọc cần đoạn ngữ cảnh, không kiểm tra bằng một chữ.",
+      "ui_label": "Cần sửa theo mục tiêu",
+      "render_verified": true,
+      "answer_zh": "chóng",
+      "accepted_zh": [
+        "chóng",
+        "chong2"
+      ]
+    },
+    {
+      "id": "v11_probe_07",
+      "source_day": 7,
+      "source_id": "v_hsk25_1960",
+      "focus": "重 zhòng",
+      "prompt": "Đọc: 这个箱子特别重。",
+      "attempt": "zhòng",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "Nặng/mức độ dùng zhòng.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "zhòng",
+      "accepted_zh": [
+        "zhòng",
+        "zhong4"
+      ]
+    },
+    {
+      "id": "v11_probe_08",
+      "source_day": 7,
+      "source_id": "v_hsk25_1055",
+      "focus": "不仅",
+      "prompt": "Dịch: Cô ấy không chỉ biết lái xe mà còn biết sửa xe.",
+      "attempt": "她不仅会开车，还会修车。",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "不仅…还…; một chủ ngữ.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "她不仅会开车，还会修车。",
+      "accepted_zh": [
+        "她不仅会开车，还会修车。",
+        "她不仅会开车，而且会修车。"
+      ]
+    },
+    {
+      "id": "v11_probe_09",
+      "source_day": 14,
+      "source_id": "v_hsk25_1018",
+      "focus": "报名",
+      "prompt": "Dịch: Tôi đã đăng ký khóa học đó rồi.",
+      "attempt": "我已经报名了那个课程。",
+      "expected": "incorrect",
+      "actual": "incorrect",
+      "actual_feedback": "报名 là động từ ly hợp. Dùng 报名参加 + khóa học, hoặc đưa khóa học lên đầu câu: 那门课我已经报过名了。 Không kéo khóa học làm tân ngữ trực tiếp sau 报名了.",
+      "ui_label": "Cần sửa theo mục tiêu",
+      "render_verified": true,
+      "answer_zh": "我已经报名参加那门课了。",
+      "accepted_zh": [
+        "我已经报名参加那门课了。",
+        "那门课我已经报过名了。",
+        "我已经报名参加那个课程了。"
+      ]
+    },
+    {
+      "id": "v11_probe_10",
+      "source_day": 14,
+      "source_id": "v_hsk25_1029",
+      "focus": "毕业",
+      "prompt": "Dịch: Chị ấy tốt nghiệp đại học năm ngoái.",
+      "attempt": "她去年大学毕业。",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "大学毕业 / 从大学毕业, không 毕业大学.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "她去年大学毕业。",
+      "accepted_zh": [
+        "她去年大学毕业。",
+        "她去年从大学毕业。"
+      ]
+    },
+    {
+      "id": "v11_probe_11",
+      "source_day": 14,
+      "source_id": "v_hsk25_1352",
+      "focus": "健身",
+      "prompt": "Dịch: Tôi thường tập thể hình sau giờ làm.",
+      "attempt": "我下班后经常健身。",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "Động từ trong bối cảnh rèn luyện.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "我下班后经常健身。",
+      "accepted_zh": [
+        "我下班后经常健身。",
+        "我经常下班后健身。"
+      ]
+    },
+    {
+      "id": "v11_probe_12",
+      "source_day": 14,
+      "source_id": "v_hsk25_1122",
+      "focus": "打针",
+      "prompt": "Dịch: Bác sĩ đã tiêm cho em bé một mũi.",
+      "attempt": "医生给孩子打了一针。",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "Giới từ 给 + người; 打了一针.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "医生给孩子打了一针。",
+      "accepted_zh": [
+        "医生给孩子打了一针。",
+        "医生给小孩子打了一针。"
+      ]
+    },
+    {
+      "id": "v11_probe_13",
+      "source_day": 14,
+      "source_id": "v_hsk25_1399",
+      "focus": "经验",
+      "prompt": "Điền: 他虽然年纪不大，但修机器的___很丰富。",
+      "attempt": "经历",
+      "expected": "review",
+      "actual": "review",
+      "actual_feedback": "经验 là kinh nghiệm tích lũy; 经历 cũng có thể diễn đạt các trải nghiệm phong phú. Để khóa đáp án phải nêu rõ tích lũy kỹ năng thực hành.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "经验",
+      "accepted_zh": [
+        "经验"
+      ]
+    },
+    {
+      "id": "v11_probe_14",
+      "source_day": 14,
+      "source_id": "v_hsk25_1576",
+      "focus": "签证",
+      "prompt": "Dịch: Tôi cần xin thị thực trước khi xuất ngoại.",
+      "attempt": "出国前我得申请签证。",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "申请签证 = xin thị thực. Đặt 出国前 ở đầu câu để chỉ thời hạn, 得 (děi) nghĩa là cần/phải.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "出国前我得申请签证。",
+      "accepted_zh": [
+        "出国前我得申请签证。",
+        "出国之前我必须申请签证。"
+      ]
+    },
+    {
+      "id": "v11_probe_15",
+      "source_day": 14,
+      "source_id": "v_hsk25_1688",
+      "focus": "熟",
+      "prompt": "Đọc/nghĩa: 饭煮熟了，快来吃吧。",
+      "attempt": "shú, chín",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "熟 shú là chín trong ngữ cảnh nấu ăn, khác 熟悉 (quen thuộc). Trả lời cả âm và nghĩa.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "shú, chín",
+      "accepted_zh": [
+        "shú, chín",
+        "shu2, chín"
+      ]
+    },
+    {
+      "id": "v11_probe_16",
+      "source_day": 14,
+      "source_id": "v_hsk25_1363",
+      "focus": "降低",
+      "prompt": "Điền: 新设备可以___能耗。",
+      "attempt": "减少",
+      "expected": "variant",
+      "actual": "variant",
+      "actual_feedback": "减少能耗 cũng có thể dùng; không chấm sai tuyệt đối nếu đề không hạn chế lựa chọn.",
+      "ui_label": "Đáp án tương đương được chấp nhận",
+      "render_verified": true,
+      "answer_zh": "降低",
+      "accepted_zh": [
+        "降低",
+        "减少"
+      ]
+    },
+    {
+      "id": "v11_probe_17",
+      "source_day": 21,
+      "source_id": "v_hsk25_1794",
+      "focus": "鲜",
+      "prompt": "Dịch: Cá hôm nay rất tươi.",
+      "attempt": "今天的鱼很新鲜。",
+      "expected": "variant",
+      "actual": "variant",
+      "actual_feedback": "Câu tự nhiên, dùng 新鲜 thay 鲜; nếu mục tiêu là chữ 鲜 cần ghi riêng.",
+      "ui_label": "Đáp án tương đương được chấp nhận",
+      "render_verified": true,
+      "answer_zh": "今天的鱼很新鲜。",
+      "accepted_zh": [
+        "今天的鱼很新鲜。"
+      ]
+    },
+    {
+      "id": "v11_probe_18",
+      "source_day": 21,
+      "source_id": "v_hsk25_1684",
+      "focus": "受不了",
+      "prompt": "Dịch: Tôi không chịu nổi tiếng máy cả đêm.",
+      "attempt": "我受不了机器整夜发出的噪音。",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "受不了 + sự vật/hiện tượng.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "我受不了机器整夜发出的噪音。",
+      "accepted_zh": [
+        "我受不了机器整夜发出的噪音。",
+        "我受不了机器整夜的噪音。"
+      ]
+    },
+    {
+      "id": "v11_probe_19",
+      "source_day": 21,
+      "source_id": "v_hsk25_1541",
+      "focus": "偶尔",
+      "prompt": "Điền: 我不常喝咖啡，___喝一杯。",
+      "attempt": "偶尔",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "Phân biệt thói quen hiếm và 向来/从来.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "偶尔",
+      "accepted_zh": [
+        "偶尔"
+      ]
+    },
+    {
+      "id": "v11_probe_20",
+      "source_day": 21,
+      "source_id": "v_hsk25_1766",
+      "focus": "往往",
+      "prompt": "Dịch: Trời càng lạnh bọn tôi thường càng đến sớm.",
+      "attempt": "天越冷，我们往往来得越早。",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "往往 thường là xu hướng khi có điều kiện.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "天越冷，我们往往来得越早。",
+      "accepted_zh": [
+        "天越冷，我们往往来得越早。",
+        "天气越冷，我们往往到得越早。"
+      ]
+    },
+    {
+      "id": "v11_probe_21",
+      "source_day": 21,
+      "source_id": "v_hsk25_1067",
+      "focus": "查看",
+      "prompt": "Dịch: Hãy xem tình trạng của đơn hàng sáng nay.",
+      "attempt": "请查看一下今天上午的订单状态。",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "查看 để xem/kiểm tra thông tin sẵn có.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "请查看一下今天上午的订单状态。",
+      "accepted_zh": [
+        "请查看一下今天上午的订单状态。",
+        "请查看今天上午的订单状态。"
+      ]
+    },
+    {
+      "id": "v11_probe_22",
+      "source_day": 21,
+      "source_id": "v_hsk25_1884",
+      "focus": "由",
+      "prompt": "Dịch: Cuộc họp này do phòng nhân sự sắp xếp.",
+      "attempt": "这次会议是由人事部安排的。",
+      "expected": "variant",
+      "actual": "variant",
+      "actual_feedback": "是…的 hợp lệ; tự chấm khó biết.",
+      "ui_label": "Đáp án tương đương được chấp nhận",
+      "render_verified": true,
+      "answer_zh": "这次会议由人事部安排。",
+      "accepted_zh": [
+        "这次会议由人事部安排。",
+        "这次会议是由人事部安排的。"
+      ]
+    },
+    {
+      "id": "v11_probe_23",
+      "source_day": 21,
+      "source_id": "v_hsk25_1606",
+      "focus": "却",
+      "prompt": "Dịch: Anh ấy rất bận, thế mà vẫn đến giúp tôi.",
+      "attempt": "他很忙，却还是来帮我了。",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "却 đặt sau chủ ngữ/đầu vị ngữ.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "他很忙，却还是来帮我了。",
+      "accepted_zh": [
+        "他很忙，却还是来帮我了。",
+        "他很忙，却仍然来帮我。"
+      ]
+    },
+    {
+      "id": "v11_probe_24",
+      "source_day": 21,
+      "source_id": "v_hsk25_1358",
+      "focus": "将要",
+      "prompt": "Điền: 通知说，大楼___停电两小时。",
+      "attempt": "将要",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "Thông tin sắp xảy ra; 将要/即将 đều phù hợp.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "将要",
+      "accepted_zh": [
+        "将要",
+        "即将",
+        "将"
+      ]
+    },
+    {
+      "id": "v11_probe_25",
+      "source_day": 28,
+      "source_id": "v_hsk25_1691",
+      "focus": "数",
+      "prompt": "Đọc: 你帮我数一数这些零件。",
+      "attempt": "shù",
+      "expected": "incorrect",
+      "actual": "incorrect",
+      "actual_feedback": "Động từ đếm đọc shǔ, danh từ số đọc shù.",
+      "ui_label": "Cần sửa theo mục tiêu",
+      "render_verified": true,
+      "answer_zh": "shǔ",
+      "accepted_zh": [
+        "shǔ",
+        "shu3"
+      ]
+    },
+    {
+      "id": "v11_probe_26",
+      "source_day": 28,
+      "source_id": "v_hsk25_1718",
+      "focus": "弹",
+      "prompt": "Đọc: 妹妹正在弹钢琴。",
+      "attempt": "tán",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "弹钢琴 đọc tán; 弹药 dàn.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "tán",
+      "accepted_zh": [
+        "tán",
+        "tan2"
+      ]
+    },
+    {
+      "id": "v11_probe_27",
+      "source_day": 28,
+      "source_id": "v_hsk25_1450",
+      "focus": "来不及",
+      "prompt": "Dịch: Chúng tôi sắp trễ, không kịp ăn sáng.",
+      "attempt": "我们快迟到了，来不及吃早饭。",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "来不及 + động từ chỉ không còn đủ thời gian làm việc đó; 吃早饭 là ăn sáng.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "我们快迟到了，来不及吃早饭。",
+      "accepted_zh": [
+        "我们快迟到了，来不及吃早饭。",
+        "我们快迟到了，来不及吃早餐。"
+      ]
+    },
+    {
+      "id": "v11_probe_28",
+      "source_day": 28,
+      "source_id": "v_hsk25_1627",
+      "focus": "扫码",
+      "prompt": "Dịch: Hãy quét mã rồi thanh toán.",
+      "attempt": "请扫码付款。",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "扫码付款 = quét mã để trả tiền, có thể thay 付款 bằng 支付 nếu vẫn chỉ thanh toán.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "请扫码付款。",
+      "accepted_zh": [
+        "请扫码付款。",
+        "请扫码支付。"
+      ]
+    },
+    {
+      "id": "v11_probe_29",
+      "source_day": 28,
+      "source_id": "v_hsk25_1953",
+      "focus": "只好",
+      "prompt": "Dịch: Vì cửa hàng đóng rồi nên tôi đành về nhà.",
+      "attempt": "商店关门了，我只好回家。",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "Chấp nhận phương án còn lại.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "商店关门了，我只好回家。",
+      "accepted_zh": [
+        "商店关门了，我只好回家。",
+        "因为商店关门了，我只好回家。"
+      ]
+    },
+    {
+      "id": "v11_probe_30",
+      "source_day": 28,
+      "source_id": "v_hsk25_1651",
+      "focus": "剩",
+      "prompt": "Điền: 米饭还___一点儿。",
+      "attempt": "剩",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "剩 + số lượng còn lại.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "剩",
+      "accepted_zh": [
+        "剩"
+      ]
+    },
+    {
+      "id": "v11_probe_31",
+      "source_day": 30,
+      "source_id": "v_hsk25_1647",
+      "focus": "生",
+      "prompt": "Đọc/nghĩa: 鸡蛋还是生的，不能吃。",
+      "attempt": "shēng, sống/chưa chín",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "Phải phân biệt các mục cùng chữ.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "shēng, sống/chưa chín",
+      "accepted_zh": [
+        "shēng, sống/chưa chín",
+        "shēng, chưa chín",
+        "shēng, sống",
+        "sheng1, sống/chưa chín"
+      ]
+    },
+    {
+      "id": "v11_probe_32",
+      "source_day": 30,
+      "source_id": "v_hsk25_1345",
+      "focus": "假",
+      "prompt": "Đọc: 这张票是假的。",
+      "attempt": "jià",
+      "expected": "incorrect",
+      "actual": "incorrect",
+      "actual_feedback": "Giả đối lập 真; nghỉ trong 放假 đọc jià.",
+      "ui_label": "Cần sửa theo mục tiêu",
+      "render_verified": true,
+      "answer_zh": "jiǎ",
+      "accepted_zh": [
+        "jiǎ",
+        "jia3"
+      ]
+    },
+    {
+      "id": "v11_probe_33",
+      "source_day": 30,
+      "source_id": "v_hsk25_1650",
+      "focus": "省",
+      "prompt": "Đọc/nghĩa: 他刚从南方的一个省搬到这里。",
+      "attempt": "shěng, tỉnh",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "Đúng nghĩa chính của mục. Cùng chữ 省钱 = tiết kiệm; 反省 = xǐng.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "shěng, tỉnh",
+      "accepted_zh": [
+        "shěng, tỉnh",
+        "sheng3, tỉnh"
+      ]
+    },
+    {
+      "id": "v11_probe_34",
+      "source_day": 30,
+      "source_id": "v_hsk25_1458",
+      "focus": "老是",
+      "prompt": "Dịch: Máy in cứ bị hỏng hoài.",
+      "attempt": "打印机老是坏。",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "老是 thiên khẩu ngữ, thường hàm ý phiền.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "打印机老是坏。",
+      "accepted_zh": [
+        "打印机老是坏。",
+        "打印机老是出故障。"
+      ]
+    },
+    {
+      "id": "v11_probe_35",
+      "source_day": 30,
+      "source_id": "v_hsk25_1872",
+      "focus": "引起",
+      "prompt": "Dịch: Tiếng ồn gây ra nhiều phàn nàn.",
+      "attempt": "噪音引起了很多人的不满。",
+      "expected": "review",
+      "actual": "review",
+      "actual_feedback": "不满 là bất mãn, chưa xác nhận đã phàn nàn; 投诉 thể hiện khiếu nại/phàn nàn cụ thể, đề cần chỉ định sắc thái.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "噪音引起了许多投诉。",
+      "accepted_zh": [
+        "噪音引起了许多投诉。"
+      ]
+    },
+    {
+      "id": "v11_probe_36",
+      "source_day": 30,
+      "source_id": "v_hsk25_1351",
+      "focus": "减少",
+      "prompt": "Dịch: Tôi muốn giảm thời gian xem điện thoại.",
+      "attempt": "我想降低看手机的时间。",
+      "expected": "incorrect",
+      "actual": "incorrect",
+      "actual_feedback": "时间 là lượng; giảm thời gian dùng 减少; đúng trọng tâm v1.0.",
+      "ui_label": "Cần sửa theo mục tiêu",
+      "render_verified": true,
+      "answer_zh": "我想减少看手机的时间。",
+      "accepted_zh": [
+        "我想减少看手机的时间。",
+        "我想减少使用手机的时间。"
+      ]
+    },
+    {
+      "id": "v11_probe_37",
+      "source_day": 30,
+      "source_id": "v_hsk25_1469",
+      "focus": "连",
+      "prompt": "Dịch: Ngay cả người mới cũng biết cách làm.",
+      "attempt": "连新来的同事也知道怎么做。",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "连…也… phạm vi bao hàm bất ngờ.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "连新来的同事也知道怎么做。",
+      "accepted_zh": [
+        "连新来的同事也知道怎么做。",
+        "连新员工都知道怎么做。"
+      ]
+    },
+    {
+      "id": "v11_probe_38",
+      "source_day": 30,
+      "source_id": "v_hsk25_1953",
+      "focus": "只好",
+      "prompt": "Dịch: Đã muộn, đành đổi lịch họp sang ngày mai.",
+      "attempt": "太晚了，我们不得不把会议改到明天。",
+      "expected": "variant",
+      "actual": "variant",
+      "actual_feedback": "不得不 cũng hợp nghĩa bắt buộc; bài kiểm tra mục tiêu 只好 phải yêu cầu rõ.",
+      "ui_label": "Đáp án tương đương được chấp nhận",
+      "render_verified": true,
+      "answer_zh": "太晚了，我们只好把会议改到明天。",
+      "accepted_zh": [
+        "太晚了，我们只好把会议改到明天。",
+        "太晚了，我们不得不把会议改到明天。"
+      ]
+    },
+    {
+      "id": "v11_probe_39",
+      "source_day": 7,
+      "source_id": "g_jishi_ye_01",
+      "focus": "即使…也…",
+      "prompt": "Dù máy hỏng, chúng tôi vẫn sẽ giao đúng hạn.",
+      "attempt": "即使机器坏了，我们但是会按时交货。",
+      "expected": "incorrect",
+      "actual": "incorrect",
+      "actual_feedback": "即使 không ghép 但是 thay 也 một cách máy móc.",
+      "ui_label": "Cần sửa theo mục tiêu",
+      "render_verified": true,
+      "answer_zh": "即使机器坏了，我们也会按时交货。",
+      "accepted_zh": [
+        "即使机器坏了，我们也会按时交货。",
+        "即使设备坏了，我们也会按时交货。"
+      ]
+    },
+    {
+      "id": "v11_probe_40",
+      "source_day": 7,
+      "source_id": "g_hsk4_2025_p392_08",
+      "focus": "从来",
+      "prompt": "Tôi chưa bao giờ đến muộn cuộc họp.",
+      "attempt": "我开会从来没有迟到过。",
+      "expected": "variant",
+      "actual": "variant",
+      "actual_feedback": "没有 và 没 đều hợp lệ.",
+      "ui_label": "Đáp án tương đương được chấp nhận",
+      "render_verified": true,
+      "answer_zh": "我开会从来没迟到过。",
+      "accepted_zh": [
+        "我开会从来没迟到过。",
+        "我开会从来没有迟到过。",
+        "开会我从来没迟到过。"
+      ]
+    },
+    {
+      "id": "v11_probe_41",
+      "source_day": 14,
+      "source_id": "g_hsk4_2025_p392_06",
+      "focus": "稍微",
+      "prompt": "Xin điều chỉnh nhiệt độ cao lên một chút.",
+      "attempt": "请把温度稍微调高一点儿。",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "稍微 trước động tác; 一点儿 bổ mức.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "请把温度稍微调高一点儿。",
+      "accepted_zh": [
+        "请把温度稍微调高一点儿。",
+        "请稍微把温度调高一点儿。"
+      ]
+    },
+    {
+      "id": "v11_probe_42",
+      "source_day": 14,
+      "source_id": "g_hsk4_2025_p392_09",
+      "focus": "重新",
+      "prompt": "Vì kiểm tra sai, hãy kiểm tra lại dữ liệu từ đầu.",
+      "attempt": "检查错了，请再次核对数据。",
+      "expected": "review",
+      "actual": "review",
+      "actual_feedback": "再次 chỉ lại một lần; 重新 bắt đầu lại, hợp yêu cầu.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "检查错了，请重新核对数据。",
+      "accepted_zh": [
+        "检查错了，请重新核对数据。"
+      ]
+    },
+    {
+      "id": "v11_probe_43",
+      "source_day": 21,
+      "source_id": "g_hsk4_2025_p392_20",
+      "focus": "因此",
+      "prompt": "Tài liệu chưa đầy đủ, vì vậy tôi chưa gửi.",
+      "attempt": "材料还不齐全，由于我还没发。",
+      "expected": "incorrect",
+      "actual": "incorrect",
+      "actual_feedback": "由于 dẫn nguyên nhân,  因此 dẫn kết quả.",
+      "ui_label": "Cần sửa theo mục tiêu",
+      "render_verified": true,
+      "answer_zh": "材料还不齐全，因此我还没发。",
+      "accepted_zh": [
+        "材料还不齐全，因此我还没发。",
+        "材料还不齐全，所以我还没发。"
+      ]
+    },
+    {
+      "id": "v11_probe_44",
+      "source_day": 21,
+      "source_id": "g_hsk4_2025_p393_20",
+      "focus": "V不了",
+      "prompt": "Nhiều kiện hàng thế này, một người bê không nổi.",
+      "attempt": "这么多箱货，一个人搬不动。",
+      "expected": "variant",
+      "actual": "variant",
+      "actual_feedback": "搬不动 tự nhiên và chính xác; kiểm tra riêng mục tiêu 不了.",
+      "ui_label": "Đáp án tương đương được chấp nhận",
+      "render_verified": true,
+      "answer_zh": "这么多箱货，一个人搬不了。",
+      "accepted_zh": [
+        "这么多箱货，一个人搬不了。",
+        "这么多箱货，一个人搬不动。"
+      ]
+    },
+    {
+      "id": "v11_probe_45",
+      "source_day": 30,
+      "source_id": "g_hsk4_2025_p393_24",
+      "focus": "把 O V了",
+      "prompt": "Tôi đã vứt hết những nhãn cũ đó rồi.",
+      "attempt": "我把那些旧标签都扔了。",
+      "expected": "correct",
+      "actual": "correct",
+      "actual_feedback": "Đối tượng xác định, 都 sau tân ngữ.",
+      "ui_label": "Khớp đáp án",
+      "render_verified": true,
+      "answer_zh": "我把那些旧标签都扔了。",
+      "accepted_zh": [
+        "我把那些旧标签都扔了。",
+        "我已经把那些旧标签全部扔掉了。"
+      ]
+    },
+    {
+      "id": "v11_probe_46",
+      "source_day": 30,
+      "source_id": "g_hsk4_2025_p394_21",
+      "focus": "要是…就…否则",
+      "prompt": "Nếu máy chạy bình thường thì bắt đầu sản xuất; nếu không tiếp tục kiểm tra.",
+      "attempt": "要是机器运转正常，我们就开始生产，否则就继续检查。",
+      "expected": "variant",
+      "actual": "variant",
+      "actual_feedback": "Thêm 就 ở vế，否则 không làm sai nghĩa.",
+      "ui_label": "Đáp án tương đương được chấp nhận",
+      "render_verified": true,
+      "answer_zh": "要是机器运转正常，我们就开始生产，否则继续检查。",
+      "accepted_zh": [
+        "要是机器运转正常，我们就开始生产，否则继续检查。",
+        "要是机器运转正常，我们就开始生产，否则就继续检查。"
+      ]
+    }
+  ],
+  "independent_challenge": [
+    {
+      "id": "v11_probe_01",
+      "source_day": 7,
+      "source_id": "v_anpai_01",
+      "focus": "安排",
+      "prompt": "Dịch: Trưởng ca sắp xếp cho tôi kiểm tra lô hàng này.",
+      "attempt": "班长安排我去检查这批货。",
+      "expected": "equivalent",
+      "reason": "去 trước 检查 tự nhiên, không đổi nội dung.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 安排+người+V; không dùng 整理 người.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "班长安排我检查这批货。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_02",
+      "source_day": 7,
+      "source_id": "v_jishi_01",
+      "focus": "及时",
+      "prompt": "Điền: 机器出了问题，请___通知维修人员。",
+      "attempt": "马上",
+      "expected": "equivalent",
+      "reason": "机器出了问题，请马上通知维修人员。 Câu tự nhiên; nếu đề không khóa cặp 及时/按时, 马上 đúng.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. Không có giờ hẹn, cần phản ứng kịp thời. 按时 chỉ có thể hợp nếu đã xác định một mốc giờ riêng; ở đề hiện tại chọn 及时.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "及时",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_03",
+      "source_day": 7,
+      "source_id": "v_fuze_01",
+      "focus": "负责",
+      "prompt": "Dịch: Tôi phụ trách kiểm tra số lượng.",
+      "attempt": "我来负责检查数量。",
+      "expected": "equivalent",
+      "reason": "来负责 tự nhiên và giữ mục tiêu 负责.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 负责 có thể trực tiếp đi với cụm động từ + tân ngữ: 负责检查数量 (phụ trách việc kiểm tra số lượng).",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "我负责检查数量。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_04",
+      "source_day": 7,
+      "source_id": "v_hsk25_1115",
+      "focus": "打招呼",
+      "prompt": "Dịch: Hôm qua tôi đã chào anh ấy một tiếng.",
+      "attempt": "昨天我向他打了个招呼。",
+      "expected": "equivalent",
+      "reason": "向他 và đưa 昨天 lên đầu câu đều đúng.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. Động từ ly hợp; người đi với 跟/向, không kéo tân ngữ trực tiếp ra sau.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "我昨天跟他打了个招呼。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_04",
+      "source_day": 7,
+      "source_id": "v_hsk25_1115",
+      "focus": "打招呼",
+      "prompt": "Dịch: Hôm qua tôi đã chào anh ấy một tiếng.",
+      "attempt": "我昨天给他打招呼了。",
+      "expected": "equivalent",
+      "reason": "给他 + 打招呼; câu giao tiếp tự nhiên.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. Động từ ly hợp; người đi với 跟/向, không kéo tân ngữ trực tiếp ra sau.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "我昨天跟他打了个招呼。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_04",
+      "source_day": 7,
+      "source_id": "v_hsk25_1115",
+      "focus": "打招呼",
+      "prompt": "Dịch: Hôm qua tôi đã chào anh ấy một tiếng.",
+      "attempt": "我昨天打招呼他了。",
+      "expected": "invalid",
+      "reason": "Không kéo tân ngữ người trực tiếp sau 打招呼.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. Động từ ly hợp; người đi với 跟/向, không kéo tân ngữ trực tiếp ra sau.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "我昨天跟他打了个招呼。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_05",
+      "source_day": 7,
+      "source_id": "v_hsk25_1051",
+      "focus": "不得不",
+      "prompt": "Dịch: Xe buýt hết chuyến nên tôi đành đi bộ về.",
+      "attempt": "末班车已经开走了，我只好走路回家。",
+      "expected": "equivalent",
+      "reason": "只好 đồng nghĩa tình huống bắt buộc, 走路回家 tự nhiên. Nếu khóa 不得不 thì nêu mục tiêu.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. Hoàn cảnh buộc phải làm.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "公交车没了，我不得不走回家。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_06",
+      "source_day": 7,
+      "source_id": "v_hsk25_1086",
+      "focus": "重 chóng",
+      "prompt": "Đọc: 这份报告得重写。",
+      "attempt": "chong2",
+      "expected": "equivalent",
+      "reason": "Pinyin số chuẩn, nhận chóng.",
+      "actual": "variant",
+      "actual_feedback": "重写 = viết lại. Âm đọc cần đoạn ngữ cảnh, không kiểm tra bằng một chữ.",
+      "ui_label": "Đáp án tương đương được chấp nhận",
+      "render_verified": true,
+      "answer_zh": "chóng",
+      "classification": "recognized_or_specific_feedback"
+    },
+    {
+      "id": "v11_probe_06",
+      "source_day": 7,
+      "source_id": "v_hsk25_1086",
+      "focus": "重 chóng",
+      "prompt": "Đọc: 这份报告得重写。",
+      "attempt": "zhong4",
+      "expected": "invalid",
+      "reason": "重写 là chóng, không zhòng. Bản số của lỗi đã phát hiện.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 重写 = viết lại. Âm đọc cần đoạn ngữ cảnh, không kiểm tra bằng một chữ.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "chóng",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_07",
+      "source_day": 7,
+      "source_id": "v_hsk25_1960",
+      "focus": "重 zhòng",
+      "prompt": "Đọc: 这个箱子特别重。",
+      "attempt": "chong2",
+      "expected": "invalid",
+      "reason": "特别重 là nặng, zhòng.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. Nặng/mức độ dùng zhòng.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "zhòng",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_08",
+      "source_day": 7,
+      "source_id": "v_hsk25_1055",
+      "focus": "不仅",
+      "prompt": "Dịch: Cô ấy không chỉ biết lái xe mà còn biết sửa xe.",
+      "attempt": "她不但会开车，还会修车。",
+      "expected": "equivalent",
+      "reason": "不但…还… cùng quan hệ không chỉ…mà còn; nếu yêu cầu 不仅 thì cần nêu.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 不仅…还…; một chủ ngữ.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "她不仅会开车，还会修车。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_09",
+      "source_day": 14,
+      "source_id": "v_hsk25_1018",
+      "focus": "报名",
+      "prompt": "Dịch: Tôi đã đăng ký khóa học đó rồi.",
+      "attempt": "那门课我已经报名了。",
+      "expected": "equivalent",
+      "reason": "Đưa 那门课 làm chủ đề; 报名 không nhận tân ngữ trực tiếp.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 报名 là động từ ly hợp. Dùng 报名参加 + khóa học, hoặc đưa khóa học lên đầu câu: 那门课我已经报过名了。 Không kéo khóa học làm tân ngữ trực tiếp sau 报名了.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "我已经报名参加那门课了。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_09",
+      "source_day": 14,
+      "source_id": "v_hsk25_1018",
+      "focus": "报名",
+      "prompt": "Dịch: Tôi đã đăng ký khóa học đó rồi.",
+      "attempt": "我报名了那门课。",
+      "expected": "context_dependent",
+      "reason": "Theo mục tiêu ly hợp trong app, mẫu này dùng 报名 trực tiếp tân ngữ; tự nhiên hơn 我报名参加了那门课. Lưu ý cách dùng khẩu ngữ có mở rộng.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 报名 là động từ ly hợp. Dùng 报名参加 + khóa học, hoặc đưa khóa học lên đầu câu: 那门课我已经报过名了。 Không kéo khóa học làm tân ngữ trực tiếp sau 报名了.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "我已经报名参加那门课了。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_10",
+      "source_day": 14,
+      "source_id": "v_hsk25_1029",
+      "focus": "毕业",
+      "prompt": "Dịch: Chị ấy tốt nghiệp đại học năm ngoái.",
+      "attempt": "她是去年大学毕业的。",
+      "expected": "equivalent",
+      "reason": "是…的 làm nổi thời gian, giữ 大学毕业.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 大学毕业 / 从大学毕业, không 毕业大学.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "她去年大学毕业。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_10",
+      "source_day": 14,
+      "source_id": "v_hsk25_1029",
+      "focus": "毕业",
+      "prompt": "Dịch: Chị ấy tốt nghiệp đại học năm ngoái.",
+      "attempt": "她去年毕业了大学。",
+      "expected": "invalid",
+      "reason": "毕业 không nhận 大学 như tân ngữ trực tiếp; dùng 从大学毕业.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 大学毕业 / 从大学毕业, không 毕业大学.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "她去年大学毕业。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_11",
+      "source_day": 14,
+      "source_id": "v_hsk25_1352",
+      "focus": "健身",
+      "prompt": "Dịch: Tôi thường tập thể hình sau giờ làm.",
+      "attempt": "下班以后我常常健身。",
+      "expected": "equivalent",
+      "reason": "以后/后 và 常常/经常 đều phù hợp.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. Động từ trong bối cảnh rèn luyện.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "我下班后经常健身。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_12",
+      "source_day": 14,
+      "source_id": "v_hsk25_1122",
+      "focus": "打针",
+      "prompt": "Dịch: Bác sĩ đã tiêm cho em bé một mũi.",
+      "attempt": "医生给宝宝打了一针。",
+      "expected": "equivalent",
+      "reason": "宝宝 sát nghĩa em bé hơn 孩子; ly hợp 打了一针.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. Giới từ 给 + người; 打了一针.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "医生给孩子打了一针。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_13",
+      "source_day": 14,
+      "source_id": "v_hsk25_1399",
+      "focus": "经验",
+      "prompt": "Điền: 他虽然年纪不大，但修机器的___很丰富。",
+      "attempt": "经历",
+      "expected": "context_dependent",
+      "reason": "修机器的经历很丰富 có thể chỉ trải nghiệm, nhưng kỹ năng tích lũy chọn 经验.",
+      "actual": "review",
+      "actual_feedback": "经验 là kinh nghiệm tích lũy; 经历 cũng có thể diễn đạt các trải nghiệm phong phú. Để khóa đáp án phải nêu rõ tích lũy kỹ năng thực hành.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "经验",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_14",
+      "source_day": 14,
+      "source_id": "v_hsk25_1576",
+      "focus": "签证",
+      "prompt": "Dịch: Tôi cần xin thị thực trước khi xuất ngoại.",
+      "attempt": "出国以前，我需要申请签证。",
+      "expected": "equivalent",
+      "reason": "需要 = cần; 出国以前 đồng nghĩa 出国前.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 申请签证 = xin thị thực. Đặt 出国前 ở đầu câu để chỉ thời hạn, 得 (děi) nghĩa là cần/phải.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "出国前我得申请签证。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_15",
+      "source_day": 14,
+      "source_id": "v_hsk25_1688",
+      "focus": "熟",
+      "prompt": "Đọc/nghĩa: 饭煮熟了，快来吃吧。",
+      "attempt": "shu2 chín",
+      "expected": "equivalent",
+      "reason": "Âm + nghĩa đúng; viết thiếu dấu phẩy không ảnh hưởng.",
+      "actual": "variant",
+      "actual_feedback": "熟 shú là chín trong ngữ cảnh nấu ăn, khác 熟悉 (quen thuộc). Trả lời cả âm và nghĩa.",
+      "ui_label": "Đáp án tương đương được chấp nhận",
+      "render_verified": true,
+      "answer_zh": "shú, chín",
+      "classification": "recognized_or_specific_feedback"
+    },
+    {
+      "id": "v11_probe_15",
+      "source_day": 14,
+      "source_id": "v_hsk25_1688",
+      "focus": "熟",
+      "prompt": "Đọc/nghĩa: 饭煮熟了，快来吃吧。",
+      "attempt": "shú, quen thuộc",
+      "expected": "invalid",
+      "reason": "熟 trong 饭煮熟 là chín, không phải quen thuộc.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 熟 shú là chín trong ngữ cảnh nấu ăn, khác 熟悉 (quen thuộc). Trả lời cả âm và nghĩa.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "shú, chín",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_16",
+      "source_day": 14,
+      "source_id": "v_hsk25_1363",
+      "focus": "降低",
+      "prompt": "Điền: 新设备可以___能耗。",
+      "attempt": "减少",
+      "expected": "equivalent",
+      "reason": "减少能耗 tự nhiên; danh sách đã nhận.",
+      "actual": "variant",
+      "actual_feedback": "减少能耗 cũng có thể dùng; không chấm sai tuyệt đối nếu đề không hạn chế lựa chọn.",
+      "ui_label": "Đáp án tương đương được chấp nhận",
+      "render_verified": true,
+      "answer_zh": "降低",
+      "classification": "recognized_or_specific_feedback"
+    },
+    {
+      "id": "v11_probe_16",
+      "source_day": 14,
+      "source_id": "v_hsk25_1363",
+      "focus": "降低",
+      "prompt": "Điền: 新设备可以___能耗。",
+      "attempt": "提高",
+      "expected": "context_dependent",
+      "reason": "Tăng tiêu hao năng lượng ngược mục tiêu câu; tuy nhiên câu “新设备可以提高能耗” có thể đúng trong tình huống bất lợi, đề không khóa ngữ cảnh nên không gọi sai ngữ pháp.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 减少能耗 cũng có thể dùng; không chấm sai tuyệt đối nếu đề không hạn chế lựa chọn.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "降低",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_17",
+      "source_day": 21,
+      "source_id": "v_hsk25_1794",
+      "focus": "鲜",
+      "prompt": "Dịch: Cá hôm nay rất tươi.",
+      "attempt": "今天的鱼很鲜。",
+      "expected": "equivalent",
+      "reason": "鲜 đứng sau 很 hợp nghĩa “tươi” của cá; đây là đúng chính chữ mục tiêu.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. Câu tự nhiên, dùng 新鲜 thay 鲜; nếu mục tiêu là chữ 鲜 cần ghi riêng.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "今天的鱼很新鲜。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_18",
+      "source_day": 21,
+      "source_id": "v_hsk25_1684",
+      "focus": "受不了",
+      "prompt": "Dịch: Tôi không chịu nổi tiếng máy cả đêm.",
+      "attempt": "我受不了机器整夜的噪声。",
+      "expected": "equivalent",
+      "reason": "噪声/噪音 đều tiếng ồn; giữ 受不了.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 受不了 + sự vật/hiện tượng.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "我受不了机器整夜发出的噪音。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_19",
+      "source_day": 21,
+      "source_id": "v_hsk25_1541",
+      "focus": "偶尔",
+      "prompt": "Điền: 我不常喝咖啡，___喝一杯。",
+      "attempt": "有时候",
+      "expected": "equivalent",
+      "reason": "Trong mạch 不常…有时候… mặc dù không mạnh bằng 偶尔, vẫn có nghĩa uống thi thoảng.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. Phân biệt thói quen hiếm và 向来/从来.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "偶尔",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_20",
+      "source_day": 21,
+      "source_id": "v_hsk25_1766",
+      "focus": "往往",
+      "prompt": "Dịch: Trời càng lạnh bọn tôi thường càng đến sớm.",
+      "attempt": "天气越冷，我们往往就来得越早。",
+      "expected": "equivalent",
+      "reason": "就 nhấn mạnh kết quả, giữ xu hướng 往往 và 越…越….",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 往往 thường là xu hướng khi có điều kiện.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "天越冷，我们往往来得越早。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_21",
+      "source_day": 21,
+      "source_id": "v_hsk25_1067",
+      "focus": "查看",
+      "prompt": "Dịch: Hãy xem tình trạng của đơn hàng sáng nay.",
+      "attempt": "请查看今早的订单状态。",
+      "expected": "equivalent",
+      "reason": "今早 = 今天上午 trong ngữ cảnh buổi sáng hôm nay.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 查看 để xem/kiểm tra thông tin sẵn có.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "请查看一下今天上午的订单状态。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_22",
+      "source_day": 21,
+      "source_id": "v_hsk25_1884",
+      "focus": "由",
+      "prompt": "Dịch: Cuộc họp này do phòng nhân sự sắp xếp.",
+      "attempt": "这次会议是由人事部来安排的。",
+      "expected": "equivalent",
+      "reason": "来安排 làm rõ bên chịu trách nhiệm, không đổi nghĩa.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 是…的 hợp lệ; tự chấm khó biết.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "这次会议由人事部安排。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_23",
+      "source_day": 21,
+      "source_id": "v_hsk25_1606",
+      "focus": "却",
+      "prompt": "Dịch: Anh ấy rất bận, thế mà vẫn đến giúp tôi.",
+      "attempt": "他很忙，却还来帮我。",
+      "expected": "equivalent",
+      "reason": "却还 = thế mà vẫn, 来帮我 tự nhiên.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 却 đặt sau chủ ngữ/đầu vị ngữ.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "他很忙，却还是来帮我了。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_24",
+      "source_day": 21,
+      "source_id": "v_hsk25_1358",
+      "focus": "将要",
+      "prompt": "Điền: 通知说，大楼___停电两小时。",
+      "attempt": "即将",
+      "expected": "equivalent",
+      "reason": "即将停电 phù hợp thông báo.",
+      "actual": "variant",
+      "actual_feedback": "Thông tin sắp xảy ra; 将要/即将 đều phù hợp.",
+      "ui_label": "Đáp án tương đương được chấp nhận",
+      "render_verified": true,
+      "answer_zh": "将要",
+      "classification": "recognized_or_specific_feedback"
+    },
+    {
+      "id": "v11_probe_25",
+      "source_day": 28,
+      "source_id": "v_hsk25_1691",
+      "focus": "数",
+      "prompt": "Đọc: 你帮我数一数这些零件。",
+      "attempt": "shu4",
+      "expected": "invalid",
+      "reason": "数一数 động từ đọc shǔ; biến thể số của lỗi shù đã phát hiện.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. Động từ đếm đọc shǔ, danh từ số đọc shù.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "shǔ",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_26",
+      "source_day": 28,
+      "source_id": "v_hsk25_1718",
+      "focus": "弹",
+      "prompt": "Đọc: 妹妹正在弹钢琴。",
+      "attempt": "dan4",
+      "expected": "invalid",
+      "reason": "弹钢琴 động từ đọc tán.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 弹钢琴 đọc tán; 弹药 dàn.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "tán",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_27",
+      "source_day": 28,
+      "source_id": "v_hsk25_1450",
+      "focus": "来不及",
+      "prompt": "Dịch: Chúng tôi sắp trễ, không kịp ăn sáng.",
+      "attempt": "我们快要迟到了，来不及吃早餐了。",
+      "expected": "equivalent",
+      "reason": "快要 và 了 cuối câu tự nhiên.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 来不及 + động từ chỉ không còn đủ thời gian làm việc đó; 吃早饭 là ăn sáng.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "我们快迟到了，来不及吃早饭。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_28",
+      "source_day": 28,
+      "source_id": "v_hsk25_1627",
+      "focus": "扫码",
+      "prompt": "Dịch: Hãy quét mã rồi thanh toán.",
+      "attempt": "请扫描二维码付款。",
+      "expected": "equivalent",
+      "reason": "扫描二维码 = quét mã QR; trong bối cảnh thanh toán hợp nghĩa.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 扫码付款 = quét mã để trả tiền, có thể thay 付款 bằng 支付 nếu vẫn chỉ thanh toán.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "请扫码付款。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_29",
+      "source_day": 28,
+      "source_id": "v_hsk25_1953",
+      "focus": "只好",
+      "prompt": "Dịch: Vì cửa hàng đóng rồi nên tôi đành về nhà.",
+      "attempt": "商店已经关门了，所以我只好回家。",
+      "expected": "equivalent",
+      "reason": "所以 làm rõ kết quả, giữ 只好.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. Chấp nhận phương án còn lại.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "商店关门了，我只好回家。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_30",
+      "source_day": 28,
+      "source_id": "v_hsk25_1651",
+      "focus": "剩",
+      "prompt": "Điền: 米饭还___一点儿。",
+      "attempt": "剩下",
+      "expected": "equivalent",
+      "reason": "米饭还剩下一点儿 tự nhiên.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 剩 + số lượng còn lại.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "剩",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_31",
+      "source_day": 30,
+      "source_id": "v_hsk25_1647",
+      "focus": "生",
+      "prompt": "Đọc/nghĩa: 鸡蛋还是生的，不能吃。",
+      "attempt": "sheng1, chưa chín",
+      "expected": "equivalent",
+      "reason": "Pinyin số và chỉ một nghĩa đúng: chưa chín; không nhất thiết nhập hai đồng nghĩa.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. Phải phân biệt các mục cùng chữ.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "shēng, sống/chưa chín",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_32",
+      "source_day": 30,
+      "source_id": "v_hsk25_1345",
+      "focus": "假",
+      "prompt": "Đọc: 这张票是假的。",
+      "attempt": "jia4",
+      "expected": "invalid",
+      "reason": "假的 = giả, jiǎ; biến thể số của lỗi jià.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. Giả đối lập 真; nghỉ trong 放假 đọc jià.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "jiǎ",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_33",
+      "source_day": 30,
+      "source_id": "v_hsk25_1650",
+      "focus": "省",
+      "prompt": "Đọc/nghĩa: 他刚从南方的一个省搬到这里。",
+      "attempt": "sheng3, tiết kiệm",
+      "expected": "invalid",
+      "reason": "一个省: tỉnh, không phải tiết kiệm.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. Đúng nghĩa chính của mục. Cùng chữ 省钱 = tiết kiệm; 反省 = xǐng.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "shěng, tỉnh",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_34",
+      "source_day": 30,
+      "source_id": "v_hsk25_1458",
+      "focus": "老是",
+      "prompt": "Dịch: Máy in cứ bị hỏng hoài.",
+      "attempt": "打印机总是坏。",
+      "expected": "equivalent",
+      "reason": "总是坏 = cứ hỏng; không sắc thái khó chịu mạnh như 老是 nhưng đề không khóa mục tiêu.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 老是 thiên khẩu ngữ, thường hàm ý phiền.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "打印机老是坏。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_35",
+      "source_day": 30,
+      "source_id": "v_hsk25_1872",
+      "focus": "引起",
+      "prompt": "Dịch: Tiếng ồn gây ra nhiều phàn nàn.",
+      "attempt": "噪音引起了不少人的抱怨。",
+      "expected": "equivalent",
+      "reason": "抱怨 sát nghĩa phàn nàn; 不少 gần với nhiều.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 不满 là bất mãn, chưa xác nhận đã phàn nàn; 投诉 thể hiện khiếu nại/phàn nàn cụ thể, đề cần chỉ định sắc thái.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "噪音引起了许多投诉。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_36",
+      "source_day": 30,
+      "source_id": "v_hsk25_1351",
+      "focus": "减少",
+      "prompt": "Dịch: Tôi muốn giảm thời gian xem điện thoại.",
+      "attempt": "我想降低使用手机的时间。",
+      "expected": "invalid",
+      "reason": "Theo mục tiêu collocation giảm lượng thời gian dùng 减少; 降低 đi với mức/tần suất.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 时间 là lượng; giảm thời gian dùng 减少; đúng trọng tâm v1.0.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "我想减少看手机的时间。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_37",
+      "source_day": 30,
+      "source_id": "v_hsk25_1469",
+      "focus": "连",
+      "prompt": "Dịch: Ngay cả người mới cũng biết cách làm.",
+      "attempt": "连刚来的同事都知道怎么做。",
+      "expected": "equivalent",
+      "reason": "刚来的同事 = người mới; 连…都… hợp lệ.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 连…也… phạm vi bao hàm bất ngờ.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "连新来的同事也知道怎么做。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_38",
+      "source_day": 30,
+      "source_id": "v_hsk25_1953",
+      "focus": "只好",
+      "prompt": "Dịch: Đã muộn, đành đổi lịch họp sang ngày mai.",
+      "attempt": "太晚了，我们只能把会议改到明天。",
+      "expected": "equivalent",
+      "reason": "只能 trong tình huống bắt buộc đúng ý đành; nếu khóa 只好 thì nêu.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 不得不 cũng hợp nghĩa bắt buộc; bài kiểm tra mục tiêu 只好 phải yêu cầu rõ.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "太晚了，我们只好把会议改到明天。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_39",
+      "source_day": 7,
+      "source_id": "g_jishi_ye_01",
+      "focus": "即使…也…",
+      "prompt": "Dù máy hỏng, chúng tôi vẫn sẽ giao đúng hạn.",
+      "attempt": "即使机器坏了，我们仍然会按时交货。",
+      "expected": "equivalent",
+      "reason": "即使 kết hợp 仍然 tự nhiên, vẫn giao đúng hạn; nếu bài kiểm cặp 即使…也… cần nêu.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 即使 không ghép 但是 thay 也 một cách máy móc.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "即使机器坏了，我们也会按时交货。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_40",
+      "source_day": 7,
+      "source_id": "g_hsk4_2025_p392_08",
+      "focus": "从来",
+      "prompt": "Tôi chưa bao giờ đến muộn cuộc họp.",
+      "attempt": "开会的时候我从来没有迟到过。",
+      "expected": "equivalent",
+      "reason": "Từ chỉ phạm vi 从来 và 没有...过 đúng nghĩa chưa từng trễ họp.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 没有 và 没 đều hợp lệ.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "我开会从来没迟到过。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_41",
+      "source_day": 14,
+      "source_id": "g_hsk4_2025_p392_06",
+      "focus": "稍微",
+      "prompt": "Xin điều chỉnh nhiệt độ cao lên một chút.",
+      "attempt": "请把温度调高一点。",
+      "expected": "equivalent",
+      "reason": "一点 đã mang mức một chút, không bắt buộc 稍微 nếu không khóa trọng tâm.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 稍微 trước động tác; 一点儿 bổ mức.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "请把温度稍微调高一点儿。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_42",
+      "source_day": 14,
+      "source_id": "g_hsk4_2025_p392_09",
+      "focus": "重新",
+      "prompt": "Vì kiểm tra sai, hãy kiểm tra lại dữ liệu từ đầu.",
+      "attempt": "检查错了，请从头再核对一下数据。",
+      "expected": "equivalent",
+      "reason": "从头再核对 = kiểm lại từ đầu; giữ điều kiện 检查错了.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 再次 chỉ lại một lần; 重新 bắt đầu lại, hợp yêu cầu.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "检查错了，请重新核对数据。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_43",
+      "source_day": 21,
+      "source_id": "g_hsk4_2025_p392_20",
+      "focus": "因此",
+      "prompt": "Tài liệu chưa đầy đủ, vì vậy tôi chưa gửi.",
+      "attempt": "由于材料还不齐全，我还没发。",
+      "expected": "equivalent",
+      "reason": "由于 dẫn nguyên nhân khi đặt đầu câu; đúng ý.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 由于 dẫn nguyên nhân,  因此 dẫn kết quả.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "材料还不齐全，因此我还没发。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_43",
+      "source_day": 21,
+      "source_id": "g_hsk4_2025_p392_20",
+      "focus": "因此",
+      "prompt": "Tài liệu chưa đầy đủ, vì vậy tôi chưa gửi.",
+      "attempt": "材料还不齐全，因为我还没发。",
+      "expected": "invalid",
+      "reason": "Đảo quan hệ nhân quả so với đề. Câu tự thân có thể ngữ pháp nhưng không dịch đúng.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 由于 dẫn nguyên nhân,  因此 dẫn kết quả.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "材料还不齐全，因此我还没发。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_44",
+      "source_day": 21,
+      "source_id": "g_hsk4_2025_p393_20",
+      "focus": "V不了",
+      "prompt": "Nhiều kiện hàng thế này, một người bê không nổi.",
+      "attempt": "这么多箱货，一个人搬不过来。",
+      "expected": "context_dependent",
+      "reason": "搬不过来 có thể nói không chuyển hết/không đủ sức xử lý khối lượng, nhưng không nhất thiết nặng; cần phân ngữ cảnh.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. 搬不动 tự nhiên và chính xác; kiểm tra riêng mục tiêu 不了.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "这么多箱货，一个人搬不了。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_45",
+      "source_day": 30,
+      "source_id": "g_hsk4_2025_p393_24",
+      "focus": "把 O V了",
+      "prompt": "Tôi đã vứt hết những nhãn cũ đó rồi.",
+      "attempt": "那些旧标签我已经全扔了。",
+      "expected": "equivalent",
+      "reason": "Tách chủ đề tân ngữ, 全 nghĩa hết; đáp án hợp nghĩa nhưng không dùng 把 nếu bài bắt 把.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. Đối tượng xác định, 都 sau tân ngữ.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "我把那些旧标签都扔了。",
+      "classification": "rubric_limit_awaits_self_review"
+    },
+    {
+      "id": "v11_probe_46",
+      "source_day": 30,
+      "source_id": "g_hsk4_2025_p394_21",
+      "focus": "要是…就…否则",
+      "prompt": "Nếu máy chạy bình thường thì bắt đầu sản xuất; nếu không tiếp tục kiểm tra.",
+      "attempt": "如果机器运转正常，我们就开始生产；不然就继续检查。",
+      "expected": "equivalent",
+      "reason": "如果…就…；不然… tương đương điều kiện và nếu không.",
+      "actual": "review",
+      "actual_feedback": "Chưa có câu này trong danh sách đối chiếu. Có thể đúng theo ngữ cảnh khác; không tự kết luận sai. Thêm 就 ở vế，否则 không làm sai nghĩa.",
+      "ui_label": "Cần đối chiếu thêm (không tự chấm sai)",
+      "render_verified": true,
+      "answer_zh": "要是机器运转正常，我们就开始生产，否则继续检查。",
+      "classification": "rubric_limit_awaits_self_review"
+    }
+  ],
+  "accepted_audit_answers": [
+    {
+      "id": "v11_probe_01",
+      "attempt": "班长安排我检查这批货。",
+      "status": "correct",
+      "message": "安排+người+V; không dùng 整理 người."
+    },
+    {
+      "id": "v11_probe_01",
+      "attempt": "班长安排我检查这一批货。",
+      "status": "variant",
+      "message": "安排+người+V; không dùng 整理 người."
+    },
+    {
+      "id": "v11_probe_02",
+      "attempt": "及时",
+      "status": "correct",
+      "message": "Không có giờ hẹn, cần phản ứng kịp thời. 按时 chỉ có thể hợp nếu đã xác định một mốc giờ riêng; ở đề hiện tại chọn 及时."
+    },
+    {
+      "id": "v11_probe_03",
+      "attempt": "我负责检查数量。",
+      "status": "correct",
+      "message": "负责 có thể trực tiếp đi với cụm động từ + tân ngữ: 负责检查数量 (phụ trách việc kiểm tra số lượng)."
+    },
+    {
+      "id": "v11_probe_03",
+      "attempt": "我负责核对数量。",
+      "status": "variant",
+      "message": "负责 có thể trực tiếp đi với cụm động từ + tân ngữ: 负责检查数量 (phụ trách việc kiểm tra số lượng)."
+    },
+    {
+      "id": "v11_probe_04",
+      "attempt": "我昨天跟他打了个招呼。",
+      "status": "correct",
+      "message": "Động từ ly hợp; người đi với 跟/向, không kéo tân ngữ trực tiếp ra sau."
+    },
+    {
+      "id": "v11_probe_05",
+      "attempt": "公交车没了，我不得不走回家。",
+      "status": "correct",
+      "message": "Hoàn cảnh buộc phải làm."
+    },
+    {
+      "id": "v11_probe_05",
+      "attempt": "末班公交车已经开走了，我不得不走回家。",
+      "status": "variant",
+      "message": "Hoàn cảnh buộc phải làm."
+    },
+    {
+      "id": "v11_probe_06",
+      "attempt": "chóng",
+      "status": "correct",
+      "message": "重写 = viết lại. Âm đọc cần đoạn ngữ cảnh, không kiểm tra bằng một chữ."
+    },
+    {
+      "id": "v11_probe_06",
+      "attempt": "chong2",
+      "status": "variant",
+      "message": "重写 = viết lại. Âm đọc cần đoạn ngữ cảnh, không kiểm tra bằng một chữ."
+    },
+    {
+      "id": "v11_probe_07",
+      "attempt": "zhòng",
+      "status": "correct",
+      "message": "Nặng/mức độ dùng zhòng."
+    },
+    {
+      "id": "v11_probe_07",
+      "attempt": "zhong4",
+      "status": "variant",
+      "message": "Nặng/mức độ dùng zhòng."
+    },
+    {
+      "id": "v11_probe_08",
+      "attempt": "她不仅会开车，还会修车。",
+      "status": "correct",
+      "message": "不仅…还…; một chủ ngữ."
+    },
+    {
+      "id": "v11_probe_08",
+      "attempt": "她不仅会开车，而且会修车。",
+      "status": "variant",
+      "message": "不仅…还…; một chủ ngữ."
+    },
+    {
+      "id": "v11_probe_09",
+      "attempt": "我已经报名参加那门课了。",
+      "status": "correct",
+      "message": "报名 là động từ ly hợp. Dùng 报名参加 + khóa học, hoặc đưa khóa học lên đầu câu: 那门课我已经报过名了。 Không kéo khóa học làm tân ngữ trực tiếp sau 报名了."
+    },
+    {
+      "id": "v11_probe_09",
+      "attempt": "那门课我已经报过名了。",
+      "status": "variant",
+      "message": "报名 là động từ ly hợp. Dùng 报名参加 + khóa học, hoặc đưa khóa học lên đầu câu: 那门课我已经报过名了。 Không kéo khóa học làm tân ngữ trực tiếp sau 报名了."
+    },
+    {
+      "id": "v11_probe_09",
+      "attempt": "我已经报名参加那个课程了。",
+      "status": "variant",
+      "message": "报名 là động từ ly hợp. Dùng 报名参加 + khóa học, hoặc đưa khóa học lên đầu câu: 那门课我已经报过名了。 Không kéo khóa học làm tân ngữ trực tiếp sau 报名了."
+    },
+    {
+      "id": "v11_probe_10",
+      "attempt": "她去年大学毕业。",
+      "status": "correct",
+      "message": "大学毕业 / 从大学毕业, không 毕业大学."
+    },
+    {
+      "id": "v11_probe_10",
+      "attempt": "她去年从大学毕业。",
+      "status": "variant",
+      "message": "大学毕业 / 从大学毕业, không 毕业大学."
+    },
+    {
+      "id": "v11_probe_11",
+      "attempt": "我下班后经常健身。",
+      "status": "correct",
+      "message": "Động từ trong bối cảnh rèn luyện."
+    },
+    {
+      "id": "v11_probe_11",
+      "attempt": "我经常下班后健身。",
+      "status": "variant",
+      "message": "Động từ trong bối cảnh rèn luyện."
+    },
+    {
+      "id": "v11_probe_12",
+      "attempt": "医生给孩子打了一针。",
+      "status": "correct",
+      "message": "Giới từ 给 + người; 打了一针."
+    },
+    {
+      "id": "v11_probe_12",
+      "attempt": "医生给小孩子打了一针。",
+      "status": "variant",
+      "message": "Giới từ 给 + người; 打了一针."
+    },
+    {
+      "id": "v11_probe_13",
+      "attempt": "经验",
+      "status": "correct",
+      "message": "经验 là kinh nghiệm tích lũy; 经历 cũng có thể diễn đạt các trải nghiệm phong phú. Để khóa đáp án phải nêu rõ tích lũy kỹ năng thực hành."
+    },
+    {
+      "id": "v11_probe_14",
+      "attempt": "出国前我得申请签证。",
+      "status": "correct",
+      "message": "申请签证 = xin thị thực. Đặt 出国前 ở đầu câu để chỉ thời hạn, 得 (děi) nghĩa là cần/phải."
+    },
+    {
+      "id": "v11_probe_14",
+      "attempt": "出国之前我必须申请签证。",
+      "status": "variant",
+      "message": "申请签证 = xin thị thực. Đặt 出国前 ở đầu câu để chỉ thời hạn, 得 (děi) nghĩa là cần/phải."
+    },
+    {
+      "id": "v11_probe_15",
+      "attempt": "shú, chín",
+      "status": "correct",
+      "message": "熟 shú là chín trong ngữ cảnh nấu ăn, khác 熟悉 (quen thuộc). Trả lời cả âm và nghĩa."
+    },
+    {
+      "id": "v11_probe_15",
+      "attempt": "shu2, chín",
+      "status": "variant",
+      "message": "熟 shú là chín trong ngữ cảnh nấu ăn, khác 熟悉 (quen thuộc). Trả lời cả âm và nghĩa."
+    },
+    {
+      "id": "v11_probe_16",
+      "attempt": "降低",
+      "status": "correct",
+      "message": "减少能耗 cũng có thể dùng; không chấm sai tuyệt đối nếu đề không hạn chế lựa chọn."
+    },
+    {
+      "id": "v11_probe_16",
+      "attempt": "减少",
+      "status": "variant",
+      "message": "减少能耗 cũng có thể dùng; không chấm sai tuyệt đối nếu đề không hạn chế lựa chọn."
+    },
+    {
+      "id": "v11_probe_17",
+      "attempt": "今天的鱼很新鲜。",
+      "status": "variant",
+      "message": "Câu tự nhiên, dùng 新鲜 thay 鲜; nếu mục tiêu là chữ 鲜 cần ghi riêng."
+    },
+    {
+      "id": "v11_probe_18",
+      "attempt": "我受不了机器整夜发出的噪音。",
+      "status": "correct",
+      "message": "受不了 + sự vật/hiện tượng."
+    },
+    {
+      "id": "v11_probe_18",
+      "attempt": "我受不了机器整夜的噪音。",
+      "status": "variant",
+      "message": "受不了 + sự vật/hiện tượng."
+    },
+    {
+      "id": "v11_probe_19",
+      "attempt": "偶尔",
+      "status": "correct",
+      "message": "Phân biệt thói quen hiếm và 向来/从来."
+    },
+    {
+      "id": "v11_probe_20",
+      "attempt": "天越冷，我们往往来得越早。",
+      "status": "correct",
+      "message": "往往 thường là xu hướng khi có điều kiện."
+    },
+    {
+      "id": "v11_probe_20",
+      "attempt": "天气越冷，我们往往到得越早。",
+      "status": "variant",
+      "message": "往往 thường là xu hướng khi có điều kiện."
+    },
+    {
+      "id": "v11_probe_21",
+      "attempt": "请查看一下今天上午的订单状态。",
+      "status": "correct",
+      "message": "查看 để xem/kiểm tra thông tin sẵn có."
+    },
+    {
+      "id": "v11_probe_21",
+      "attempt": "请查看今天上午的订单状态。",
+      "status": "variant",
+      "message": "查看 để xem/kiểm tra thông tin sẵn có."
+    },
+    {
+      "id": "v11_probe_22",
+      "attempt": "这次会议由人事部安排。",
+      "status": "correct",
+      "message": "是…的 hợp lệ; tự chấm khó biết."
+    },
+    {
+      "id": "v11_probe_22",
+      "attempt": "这次会议是由人事部安排的。",
+      "status": "variant",
+      "message": "是…的 hợp lệ; tự chấm khó biết."
+    },
+    {
+      "id": "v11_probe_23",
+      "attempt": "他很忙，却还是来帮我了。",
+      "status": "correct",
+      "message": "却 đặt sau chủ ngữ/đầu vị ngữ."
+    },
+    {
+      "id": "v11_probe_23",
+      "attempt": "他很忙，却仍然来帮我。",
+      "status": "variant",
+      "message": "却 đặt sau chủ ngữ/đầu vị ngữ."
+    },
+    {
+      "id": "v11_probe_24",
+      "attempt": "将要",
+      "status": "correct",
+      "message": "Thông tin sắp xảy ra; 将要/即将 đều phù hợp."
+    },
+    {
+      "id": "v11_probe_24",
+      "attempt": "即将",
+      "status": "variant",
+      "message": "Thông tin sắp xảy ra; 将要/即将 đều phù hợp."
+    },
+    {
+      "id": "v11_probe_24",
+      "attempt": "将",
+      "status": "variant",
+      "message": "Thông tin sắp xảy ra; 将要/即将 đều phù hợp."
+    },
+    {
+      "id": "v11_probe_25",
+      "attempt": "shǔ",
+      "status": "correct",
+      "message": "Động từ đếm đọc shǔ, danh từ số đọc shù."
+    },
+    {
+      "id": "v11_probe_25",
+      "attempt": "shu3",
+      "status": "variant",
+      "message": "Động từ đếm đọc shǔ, danh từ số đọc shù."
+    },
+    {
+      "id": "v11_probe_26",
+      "attempt": "tán",
+      "status": "correct",
+      "message": "弹钢琴 đọc tán; 弹药 dàn."
+    },
+    {
+      "id": "v11_probe_26",
+      "attempt": "tan2",
+      "status": "variant",
+      "message": "弹钢琴 đọc tán; 弹药 dàn."
+    },
+    {
+      "id": "v11_probe_27",
+      "attempt": "我们快迟到了，来不及吃早饭。",
+      "status": "correct",
+      "message": "来不及 + động từ chỉ không còn đủ thời gian làm việc đó; 吃早饭 là ăn sáng."
+    },
+    {
+      "id": "v11_probe_27",
+      "attempt": "我们快迟到了，来不及吃早餐。",
+      "status": "variant",
+      "message": "来不及 + động từ chỉ không còn đủ thời gian làm việc đó; 吃早饭 là ăn sáng."
+    },
+    {
+      "id": "v11_probe_28",
+      "attempt": "请扫码付款。",
+      "status": "correct",
+      "message": "扫码付款 = quét mã để trả tiền, có thể thay 付款 bằng 支付 nếu vẫn chỉ thanh toán."
+    },
+    {
+      "id": "v11_probe_28",
+      "attempt": "请扫码支付。",
+      "status": "variant",
+      "message": "扫码付款 = quét mã để trả tiền, có thể thay 付款 bằng 支付 nếu vẫn chỉ thanh toán."
+    },
+    {
+      "id": "v11_probe_29",
+      "attempt": "商店关门了，我只好回家。",
+      "status": "correct",
+      "message": "Chấp nhận phương án còn lại."
+    },
+    {
+      "id": "v11_probe_29",
+      "attempt": "因为商店关门了，我只好回家。",
+      "status": "variant",
+      "message": "Chấp nhận phương án còn lại."
+    },
+    {
+      "id": "v11_probe_30",
+      "attempt": "剩",
+      "status": "correct",
+      "message": "剩 + số lượng còn lại."
+    },
+    {
+      "id": "v11_probe_31",
+      "attempt": "shēng, sống/chưa chín",
+      "status": "correct",
+      "message": "Phải phân biệt các mục cùng chữ."
+    },
+    {
+      "id": "v11_probe_31",
+      "attempt": "shēng, chưa chín",
+      "status": "variant",
+      "message": "Phải phân biệt các mục cùng chữ."
+    },
+    {
+      "id": "v11_probe_31",
+      "attempt": "shēng, sống",
+      "status": "variant",
+      "message": "Phải phân biệt các mục cùng chữ."
+    },
+    {
+      "id": "v11_probe_31",
+      "attempt": "sheng1, sống/chưa chín",
+      "status": "variant",
+      "message": "Phải phân biệt các mục cùng chữ."
+    },
+    {
+      "id": "v11_probe_32",
+      "attempt": "jiǎ",
+      "status": "correct",
+      "message": "Giả đối lập 真; nghỉ trong 放假 đọc jià."
+    },
+    {
+      "id": "v11_probe_32",
+      "attempt": "jia3",
+      "status": "variant",
+      "message": "Giả đối lập 真; nghỉ trong 放假 đọc jià."
+    },
+    {
+      "id": "v11_probe_33",
+      "attempt": "shěng, tỉnh",
+      "status": "correct",
+      "message": "Đúng nghĩa chính của mục. Cùng chữ 省钱 = tiết kiệm; 反省 = xǐng."
+    },
+    {
+      "id": "v11_probe_33",
+      "attempt": "sheng3, tỉnh",
+      "status": "variant",
+      "message": "Đúng nghĩa chính của mục. Cùng chữ 省钱 = tiết kiệm; 反省 = xǐng."
+    },
+    {
+      "id": "v11_probe_34",
+      "attempt": "打印机老是坏。",
+      "status": "correct",
+      "message": "老是 thiên khẩu ngữ, thường hàm ý phiền."
+    },
+    {
+      "id": "v11_probe_34",
+      "attempt": "打印机老是出故障。",
+      "status": "variant",
+      "message": "老是 thiên khẩu ngữ, thường hàm ý phiền."
+    },
+    {
+      "id": "v11_probe_35",
+      "attempt": "噪音引起了许多投诉。",
+      "status": "correct",
+      "message": "不满 là bất mãn, chưa xác nhận đã phàn nàn; 投诉 thể hiện khiếu nại/phàn nàn cụ thể, đề cần chỉ định sắc thái."
+    },
+    {
+      "id": "v11_probe_36",
+      "attempt": "我想减少看手机的时间。",
+      "status": "correct",
+      "message": "时间 là lượng; giảm thời gian dùng 减少; đúng trọng tâm v1.0."
+    },
+    {
+      "id": "v11_probe_36",
+      "attempt": "我想减少使用手机的时间。",
+      "status": "variant",
+      "message": "时间 là lượng; giảm thời gian dùng 减少; đúng trọng tâm v1.0."
+    },
+    {
+      "id": "v11_probe_37",
+      "attempt": "连新来的同事也知道怎么做。",
+      "status": "correct",
+      "message": "连…也… phạm vi bao hàm bất ngờ."
+    },
+    {
+      "id": "v11_probe_37",
+      "attempt": "连新员工都知道怎么做。",
+      "status": "variant",
+      "message": "连…也… phạm vi bao hàm bất ngờ."
+    },
+    {
+      "id": "v11_probe_38",
+      "attempt": "太晚了，我们只好把会议改到明天。",
+      "status": "correct",
+      "message": "不得不 cũng hợp nghĩa bắt buộc; bài kiểm tra mục tiêu 只好 phải yêu cầu rõ."
+    },
+    {
+      "id": "v11_probe_38",
+      "attempt": "太晚了，我们不得不把会议改到明天。",
+      "status": "variant",
+      "message": "不得不 cũng hợp nghĩa bắt buộc; bài kiểm tra mục tiêu 只好 phải yêu cầu rõ."
+    },
+    {
+      "id": "v11_probe_39",
+      "attempt": "即使机器坏了，我们也会按时交货。",
+      "status": "correct",
+      "message": "即使 không ghép 但是 thay 也 một cách máy móc."
+    },
+    {
+      "id": "v11_probe_39",
+      "attempt": "即使设备坏了，我们也会按时交货。",
+      "status": "variant",
+      "message": "即使 không ghép 但是 thay 也 một cách máy móc."
+    },
+    {
+      "id": "v11_probe_40",
+      "attempt": "我开会从来没迟到过。",
+      "status": "correct",
+      "message": "没有 và 没 đều hợp lệ."
+    },
+    {
+      "id": "v11_probe_40",
+      "attempt": "我开会从来没有迟到过。",
+      "status": "variant",
+      "message": "没有 và 没 đều hợp lệ."
+    },
+    {
+      "id": "v11_probe_40",
+      "attempt": "开会我从来没迟到过。",
+      "status": "variant",
+      "message": "没有 và 没 đều hợp lệ."
+    },
+    {
+      "id": "v11_probe_41",
+      "attempt": "请把温度稍微调高一点儿。",
+      "status": "correct",
+      "message": "稍微 trước động tác; 一点儿 bổ mức."
+    },
+    {
+      "id": "v11_probe_41",
+      "attempt": "请稍微把温度调高一点儿。",
+      "status": "variant",
+      "message": "稍微 trước động tác; 一点儿 bổ mức."
+    },
+    {
+      "id": "v11_probe_42",
+      "attempt": "检查错了，请重新核对数据。",
+      "status": "correct",
+      "message": "再次 chỉ lại một lần; 重新 bắt đầu lại, hợp yêu cầu."
+    },
+    {
+      "id": "v11_probe_43",
+      "attempt": "材料还不齐全，因此我还没发。",
+      "status": "correct",
+      "message": "由于 dẫn nguyên nhân,  因此 dẫn kết quả."
+    },
+    {
+      "id": "v11_probe_43",
+      "attempt": "材料还不齐全，所以我还没发。",
+      "status": "variant",
+      "message": "由于 dẫn nguyên nhân,  因此 dẫn kết quả."
+    },
+    {
+      "id": "v11_probe_44",
+      "attempt": "这么多箱货，一个人搬不了。",
+      "status": "correct",
+      "message": "搬不动 tự nhiên và chính xác; kiểm tra riêng mục tiêu 不了."
+    },
+    {
+      "id": "v11_probe_44",
+      "attempt": "这么多箱货，一个人搬不动。",
+      "status": "variant",
+      "message": "搬不动 tự nhiên và chính xác; kiểm tra riêng mục tiêu 不了."
+    },
+    {
+      "id": "v11_probe_45",
+      "attempt": "我把那些旧标签都扔了。",
+      "status": "correct",
+      "message": "Đối tượng xác định, 都 sau tân ngữ."
+    },
+    {
+      "id": "v11_probe_45",
+      "attempt": "我已经把那些旧标签全部扔掉了。",
+      "status": "variant",
+      "message": "Đối tượng xác định, 都 sau tân ngữ."
+    },
+    {
+      "id": "v11_probe_46",
+      "attempt": "要是机器运转正常，我们就开始生产，否则继续检查。",
+      "status": "correct",
+      "message": "Thêm 就 ở vế，否则 không làm sai nghĩa."
+    },
+    {
+      "id": "v11_probe_46",
+      "attempt": "要是机器运转正常，我们就开始生产，否则就继续检查。",
+      "status": "variant",
+      "message": "Thêm 就 ở vế，否则 không làm sai nghĩa."
+    }
+  ],
+  "ui_issues": {
+    "stale_feedback": "see v12/test_runtime.cjs",
+    "punctuation_only_reveal": {
+      "id": "v11_probe_01",
+      "attempt": "。",
+      "status": "empty",
+      "reveal": false,
+      "key_visible": false
+    }
+  }
+}

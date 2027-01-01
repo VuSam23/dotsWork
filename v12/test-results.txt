@@ -1,0 +1,21 @@
+== v1.2 runtime and unchanged baseline ==
+PASS 486 blind-line renders hidden; 1458 later-stage renders; 154 correct and 154 wrong reading answer routes; 77 drafts preserved and edit clears key without rendering; phase4 unlocks output.
+PASS drill stale feedback erased on edit and invalid/only-punctuation blocked; 46 original probes {"correct":27,"incorrect":9,"review":3,"variant":7}; unchanged learner schema, 0 FSRS logs; existing micro/seen/draft loaded; seven added mother groups rotate each mode; historical data and scheduler byte-identical.
+== general runtime regression ==
+PASS v1.0 regression: HSK4 cards, 94 grammar IDs, context packs, FSRS real review and export/import
+Passed 2000 entries + 1096 Hanzi + local review and restore
+PASS, all grammar and workplace items, 4 modes, 110 clips, 7 legacy checks, isolated progress
+== v1.1 boot and vocab and micro regression ==
+PASS browser-style UMD + async classic boot, actual catalog+app initialization, old custom cap and due retained, record/save, simulated quota failure leaves prior persisted bytes intact with export warning
+PASS: all 22 actual card audio routes, both 重 contexts, 32 distinct tone labels, 13 integrated example corrections, fee note, source/IDs preserved, no real records.
+PASS grammar v1.1: 3 mother IDs; 15 micro units; 38 unique focused listening/production pairs; exact focus rotation both modes; correct 从 slots and 来得及 formula; old mother records preserved; self-grades independent and duplicate-protected; mother successful grade hook does not create extra FSRS logs; micro progress roundtrip
+== official FSRS regression ==
+PASS official UMD ts-fsrs 6.0.1/FSRS-7, retention=.90, 60 default, presets+custom, strict legacy+new backups, due preservation, actual compact logs, full imported revlog untouched, malformed rejected, both skills, cap+leech/release, exact due math
+== v1.1 30-day and 46-probe regression on current dist, report written only in temporary copy ==
+PASS 30 authenticated-by-test days: 60 distinct introduced, both skills, no logs before grade. 30 view-only days: 60 distinct seen, zero records/logs. Timer 27:10 including 2:10 overrun; 1m paused excluded. All 33 drafts persisted; 46 probes {"correct":27,"incorrect":9,"review":3,"variant":7}, exact feedback and alternatives.
+== v0.9 tone tests ==
+PASS 17 deterministic sandhi unit scenarios + 1000 IDs + erhua/readings/never-invent-verified-surface checks.
+== changed source whitespace ==
+PASS 486 blind-line renders hidden; 1458 later-stage renders; 154 correct and 154 wrong reading answer routes; 77 drafts preserved and edit clears key without rendering; phase4 unlocks output.
+PASS drill stale feedback erased on edit and invalid/only-punctuation blocked; 46 original probes {"correct":27,"incorrect":9,"review":3,"variant":7}; unchanged learner schema, 0 FSRS logs; existing micro/seen/draft loaded; seven added mother groups rotate each mode; historical data and scheduler byte-identical.
+PASS new mother true simulated grade writes exactly one FSRS log and matching focus status; standalone new micro grade writes zero extra FSRS logs, duplicate protected, roundtrip retains old/new keys.

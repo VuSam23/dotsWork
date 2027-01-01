@@ -1,0 +1,496 @@
+{
+  "schema": "hanzi-lab-content-proposals-v1",
+  "round": 24,
+  "base_commit": "4405d5c0e7f4370ce4cc7e5e0c039a732c5e8ca3",
+  "scope": {
+    "first": 76,
+    "last": 77
+  },
+  "native_reviewed": false,
+  "status": "proposal_only_not_applied",
+  "lessons": [
+    {
+      "lesson": 76,
+      "pack_id": "ctx_x_town_tour_011",
+      "topic": "Đời sống: hướng dẫn đường và lịch sử quê",
+      "grammar_id": "g_hsk4_2025_p392_14",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 128,
+        "dialogue_lines": 6,
+        "hsk4_ids": 17,
+        "passage": "Đoạn giới thiệu lịch sử, đường đi, ngoại lệ vé và mùa thu; không xác định địa điểm thực, không coi quy định vé là thông tin du lịch đã xác minh.",
+        "reading_questions": 2,
+        "reading": "Q1 có nhiễu sân bay/tàu/cổng trường quá xa bối cảnh. Q2 năm lựa chọn cùng loại ngày, giữ nguyên.",
+        "listening": "Nhiễu sát câu nguồn, thay đổi thời điểm/thứ tự/đối tượng.",
+        "cloze": "Khôi phục từ đích; không tự đánh sai từ thay thế.",
+        "reorder": "Chia cụm cú pháp, giữ đáp án nguồn.",
+        "writing": "Đầu ra thực tế, ngữ pháp cụ thể, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_town_tour_011_l04",
+            "zh": "公园的入口写着“无票不得入”，但周一可以免费进去。",
+            "vi": "Lối vào công viên ghi “không vé không được vào”, nhưng thứ Hai được vào miễn phí."
+          },
+          "after": {
+            "line_id": "ctx_x_town_tour_011_l04",
+            "options_vi": [
+              "Lối vào công viên ghi “không vé không được vào”, nhưng thứ Ba được vào miễn phí.",
+              "Lối vào công viên ghi “không vé không được vào”, nhưng thứ Hai được vào miễn phí.",
+              "Lối vào công viên ghi “không vé không được vào”, thứ Hai cũng phải mua vé."
+            ],
+            "correct_index": 1,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "周一 là thứ Hai, không phải thứ Ba.",
+              "1": "Khớp dòng nguồn.",
+              "2": "免费进去 là được vào miễn phí, không phải mua vé."
+            }
+          },
+          "reason_vi": "Kiểm nghe chi tiết bằng phương án cùng bối cảnh.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_town_tour_011_l04"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_town_tour_011_l01",
+            "target_id": "v_hsk25_1894",
+            "zh": "这个小城有着很长的历史，但是最近几年变化很大。",
+            "answer": "有着",
+            "cloze_zh": "这个小城 ___ 很长的历史，但是最近几年变化很大。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: có, sở hữu một đặc điểm tồn tại (hai chữ)). Từ khác có thể phù hợp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1894",
+            "answer": "有着",
+            "possible_other_fill_example": "有",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Phân biệt truy hồi từ và đáp án tương đương.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_town_tour_011_l01"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p392_14",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 自、当、由、随着、等. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "里的公共汽车",
+              "条新的路线",
+              "自去年起城",
+              "就增加了几"
+            ],
+            "answer_zh": "自去年起，城里的公共汽车就增加了几条新的路线。",
+            "answer_vi": "Kể từ năm ngoái, xe buýt trong thành phố đã tăng thêm vài tuyến mới."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p392_14",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 自、当、由、随着、等. Có thể thêm dấu câu. 自…起 nêu mốc bắt đầu; 就 đứng trước động từ.",
+            "chunks_zh": [
+              "几条新的路线",
+              "自去年起",
+              "就增加了",
+              "城里的公共汽车"
+            ],
+            "answer_zh": "自去年起，城里的公共汽车就增加了几条新的路线。",
+            "answer_vi": "Kể từ năm ngoái, xe buýt trong thành phố đã tăng thêm vài tuyến mới."
+          },
+          "reason_vi": "Tách cụm đúng chức năng cú pháp, giữ câu gốc.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_14",
+            "answer_order_indices": [
+              1,
+              3,
+              2,
+              0
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Đời sống: hướng dẫn đường và lịch sử quê",
+            "example_vocab_ids": [
+              "v_hsk25_1077",
+              "v_hsk25_1894",
+              "v_hsk25_1980",
+              "v_hsk25_1252"
+            ],
+            "grammar_id": "g_hsk4_2025_p392_14",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu giới thiệu quê bạn cho khách: thay đổi từ năm nào, cách đi từ bến xe tới một địa điểm và điều thú vị ở đó. Dùng 自…起 hoặc 随着, ít nhất hai từ gợi ý.",
+            "grammar_id": "g_hsk4_2025_p392_14",
+            "suggested_vocab_ids": [
+              "v_hsk25_1077",
+              "v_hsk25_1894",
+              "v_hsk25_1980",
+              "v_hsk25_1252"
+            ],
+            "self_check_vi": [
+              "3–5 câu liên kết đúng tình huống",
+              "Ít nhất hai từ mục tiêu đúng nghĩa",
+              "Cấu trúc đúng chức năng và nghĩa",
+              "Tự đối chiếu trật tự, chữ và nghĩa; không tính điểm tự động"
+            ]
+          },
+          "reason_vi": "Đề thực tế có điều kiện rõ; tự đối chiếu.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_14"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[0]",
+          "before": {
+            "question_zh": "从车站如何走到公园附近？",
+            "question_vi": "Từ trạm đi thế nào đến gần công viên?",
+            "options_zh": [
+              "向左转，坐火车",
+              "向右转，沿小路走",
+              "一直走到机场",
+              "先坐高速公路上的车",
+              "从学校的后门走"
+            ],
+            "options_vi": [
+              "Rẽ trái đi tàu",
+              "Rẽ phải đi đường nhỏ",
+              "Thẳng đến sân bay",
+              "Trước hết đi xe cao tốc",
+              "Đi từ cổng sau trường"
+            ],
+            "answer_index": 1,
+            "explanation_vi": "Dòng 3 cho biết rẽ phải và có đường nhỏ dẫn đến công viên."
+          },
+          "after": {
+            "question_zh": "从车站如何走到公园附近？",
+            "question_vi": "Từ trạm đi thế nào đến gần công viên?",
+            "options_zh": [
+              "向左转，沿小路走",
+              "向右转，沿小路走",
+              "一直走，沿河边走",
+              "向右转，沿大路走",
+              "向左转，沿大路走"
+            ],
+            "options_vi": [
+              "Rẽ trái đi đường nhỏ",
+              "Rẽ phải đi đường nhỏ",
+              "Đi thẳng dọc bờ sông",
+              "Rẽ phải đi đường lớn",
+              "Rẽ trái đi đường lớn"
+            ],
+            "answer_index": 1,
+            "explanation_vi": "Dòng 3 cho biết rẽ phải và có đường nhỏ dẫn đến công viên."
+          },
+          "reason_vi": "Nhiễu cùng bối cảnh, khác dữ kiện cần đọc; giữ nguyên khóa và lời giải.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": true
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    },
+    {
+      "lesson": 77,
+      "pack_id": "ctx_x_protect_team_011",
+      "topic": "Công việc: an toàn và tính khả thi của đề xuất",
+      "grammar_id": "g_hsk4_2025_p392_21",
+      "native_reviewed": false,
+      "audit": {
+        "passage_chars": 138,
+        "dialogue_lines": 6,
+        "hsk4_ids": 15,
+        "passage": "Mạch tình huống công việc và hỗ trợ đồng nghiệp nhất quán; không diễn giải câu l03 như yêu cầu tăng ca. Không đổi câu nguồn hoặc audio.",
+        "reading_questions": 2,
+        "reading": "Q1 và Q2 có phương án khác xa bối cảnh, Q2 khóa nổi bật do dài và duy nhất tích cực.",
+        "listening": "Nhiễu sát câu nguồn, thay đổi thời điểm/thứ tự/đối tượng.",
+        "cloze": "Khôi phục từ đích; không tự đánh sai từ thay thế.",
+        "reorder": "Chia cụm cú pháp, giữ đáp án nguồn.",
+        "writing": "Đầu ra thực tế, ngữ pháp cụ thể, tự đối chiếu."
+      },
+      "proposals": [
+        {
+          "field": "course.listen.overlay",
+          "before": {
+            "strategy": "random_3_distinct_line_translations",
+            "target_line_id": "ctx_x_protect_team_011_l05",
+            "zh": "大家先帮同事找到合适的时间，再把新的安排告诉每个人。",
+            "vi": "Mọi người trước hết giúp anh tìm giờ phù hợp, rồi thông báo lịch mới cho từng người."
+          },
+          "after": {
+            "line_id": "ctx_x_protect_team_011_l05",
+            "options_vi": [
+              "Mọi người trước hết thông báo lịch mới cho từng người, rồi giúp anh tìm giờ phù hợp.",
+              "Mọi người trước hết giúp anh tìm giờ phù hợp, rồi thông báo lịch mới cho từng người.",
+              "Mọi người trước hết giúp anh tìm giờ phù hợp, rồi chỉ thông báo lịch mới cho người phụ trách."
+            ],
+            "correct_index": 1,
+            "reveal": "after_correct_choice_only",
+            "option_review_vi": {
+              "0": "先…再… chỉ thứ tự tìm giờ rồi thông báo, không đảo ngược.",
+              "1": "Khớp dòng nguồn.",
+              "2": "每个人 là từng người, không chỉ người phụ trách."
+            }
+          },
+          "reason_vi": "Kiểm nghe chi tiết bằng phương án cùng bối cảnh.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_protect_team_011_l05"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.blank.overlay",
+          "before": {
+            "line_id": "ctx_x_protect_team_011_l02",
+            "target_id": "v_hsk25_1216",
+            "zh": "负责人说提出新方法以前，要先考虑成功的可能性。",
+            "answer": "负责人",
+            "cloze_zh": " ___ 说提出新方法以前，要先考虑成功的可能性。"
+          },
+          "after": {
+            "prompt_vi": "Khôi phục từ trong câu gốc (gợi ý: người chịu trách nhiệm, phụ trách công việc (ba chữ)). Từ khác có thể phù hợp; không tự chấm sai nếu khác mẫu.",
+            "target_id": "v_hsk25_1216",
+            "answer": "负责人",
+            "possible_other_fill_example": "经理",
+            "example_is_not_auto_key": true
+          },
+          "reason_vi": "Phân biệt truy hồi từ và đáp án tương đương.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "line_ids": [
+              "ctx_x_protect_team_011_l02"
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "rewrite",
+          "before": {
+            "grammar_id": "g_hsk4_2025_p392_21",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 等、者、之、就是. Có thể thêm dấu câu.",
+            "chunks_zh": [
+              "的人是我们",
+              "重要任务之一",
+              "照顾有特别情况",
+              "工作计划中的"
+            ],
+            "answer_zh": "照顾有特别情况的人，是我们工作计划中的重要任务之一。",
+            "answer_vi": "Quan tâm người có hoàn cảnh đặc biệt là một trong những nhiệm vụ quan trọng trong kế hoạch làm việc của chúng tôi."
+          },
+          "after": {
+            "grammar_id": "g_hsk4_2025_p392_21",
+            "type": "reorder_chunks",
+            "prompt_vi": "Sắp xếp các cụm tiếng Trung theo câu nguồn, dùng đúng cấu trúc 等、者、之、就是. Có thể thêm dấu câu. …之一 nghĩa là một trong số…; cụm động từ 照顾… làm chủ ngữ.",
+            "chunks_zh": [
+              "是",
+              "工作计划中的",
+              "照顾",
+              "重要任务之一",
+              "有特别情况的人",
+              "我们"
+            ],
+            "answer_zh": "照顾有特别情况的人，是我们工作计划中的重要任务之一。",
+            "answer_vi": "Quan tâm người có hoàn cảnh đặc biệt là một trong những nhiệm vụ quan trọng trong kế hoạch làm việc của chúng tôi."
+          },
+          "reason_vi": "Tách cụm đúng chức năng cú pháp, giữ câu gốc.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_21",
+            "answer_order_indices": [
+              2,
+              4,
+              0,
+              5,
+              1,
+              3
+            ]
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "course.writing.overlay",
+          "before": {
+            "topic": "Công việc: an toàn và tính khả thi của đề xuất",
+            "example_vocab_ids": [
+              "v_hsk25_1224",
+              "v_hsk25_1216",
+              "v_hsk25_1727",
+              "v_hsk25_1422"
+            ],
+            "grammar_id": "g_hsk4_2025_p392_21",
+            "prompt_mode": "generic_topic_two_words"
+          },
+          "after": {
+            "prompt_vi": "Viết 3–5 câu báo cáo ngắn cho tổ trưởng về một đồng nghiệp cần đổi ca: lý do, đề xuất và cách thông báo lịch. Dùng …之一 và ít nhất hai từ gợi ý; không tự quyết lịch thay người khác.",
+            "grammar_id": "g_hsk4_2025_p392_21",
+            "suggested_vocab_ids": [
+              "v_hsk25_1224",
+              "v_hsk25_1216",
+              "v_hsk25_1727",
+              "v_hsk25_1422"
+            ],
+            "self_check_vi": [
+              "3–5 câu liên kết đúng tình huống",
+              "Ít nhất hai từ mục tiêu đúng nghĩa",
+              "Cấu trúc đúng chức năng và nghĩa",
+              "Tự đối chiếu trật tự, chữ và nghĩa; không tính điểm tự động"
+            ]
+          },
+          "reason_vi": "Đề thực tế có điều kiện rõ; tự đối chiếu.",
+          "severity": "P1",
+          "integration": "overlay_only",
+          "evidence": {
+            "grammar_id": "g_hsk4_2025_p392_21"
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[0]",
+          "before": {
+            "question_zh": "同事为什么想调整工作时间？",
+            "question_vi": "Vì sao đồng nghiệp muốn đổi giờ làm?",
+            "options_zh": [
+              "他要参加球赛",
+              "妻子刚生了孩子",
+              "他不喜欢所有同事",
+              "他准备出国旅游",
+              "他没有找到工作"
+            ],
+            "options_vi": [
+              "Muốn thi bóng",
+              "Vợ vừa sinh con",
+              "Không thích tất cả đồng nghiệp",
+              "Chuẩn bị du lịch nước ngoài",
+              "Chưa tìm được việc"
+            ],
+            "answer_index": 1,
+            "explanation_vi": "Dòng 3 ghi rõ vợ vừa sinh con."
+          },
+          "after": {
+            "question_zh": "同事为什么想调整工作时间？",
+            "question_vi": "Vì sao đồng nghiệp muốn đổi giờ làm?",
+            "options_zh": [
+              "孩子最近要上学",
+              "妻子刚生了孩子",
+              "家里的老人需要照顾",
+              "妻子最近换了工作",
+              "他最近要参加培训"
+            ],
+            "options_vi": [
+              "Con gần đây sắp đi học",
+              "Vợ vừa sinh con",
+              "Người cao tuổi trong nhà cần chăm sóc",
+              "Vợ gần đây đổi công việc",
+              "Anh gần đây phải tham gia đào tạo"
+            ],
+            "answer_index": 1,
+            "explanation_vi": "Dòng 3 ghi rõ vợ vừa sinh con."
+          },
+          "reason_vi": "Nhiễu cùng bối cảnh, khác dữ kiện cần đọc; giữ nguyên khóa và lời giải.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": true
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        },
+        {
+          "field": "reading_questions[1]",
+          "before": {
+            "question_zh": "大家是怎样帮助他的？",
+            "question_vi": "Mọi người giúp anh thế nào?",
+            "options_zh": [
+              "取消所有人的工作",
+              "让他马上离开公司",
+              "请他自己解决",
+              "给他买一台电脑",
+              "帮他找合适的时间并通知大家"
+            ],
+            "options_vi": [
+              "Hủy công việc mọi người",
+              "Bảo rời công ty ngay",
+              "Bảo tự giải quyết",
+              "Mua máy tính",
+              "Giúp tìm giờ phù hợp và thông báo mọi người"
+            ],
+            "answer_index": 4,
+            "explanation_vi": "Dòng 5 giải thích cách hỗ trợ cụ thể."
+          },
+          "after": {
+            "question_zh": "大家是怎样帮助他的？",
+            "question_vi": "Mọi người giúp anh thế nào?",
+            "options_zh": [
+              "帮他换了工作地点并通知大家",
+              "帮他找到合适的时间但没通知大家",
+              "先通知大家再帮他找合适的时间",
+              "请负责人一个人安排新的时间",
+              "帮他找合适的时间并通知大家"
+            ],
+            "options_vi": [
+              "Giúp anh đổi nơi làm và thông báo mọi người",
+              "Giúp anh tìm giờ phù hợp nhưng không thông báo mọi người",
+              "Thông báo mọi người trước rồi giúp anh tìm giờ phù hợp",
+              "Nhờ một mình người phụ trách sắp xếp giờ mới",
+              "Giúp tìm giờ phù hợp và thông báo mọi người"
+            ],
+            "answer_index": 4,
+            "explanation_vi": "Dòng 5 giải thích cách hỗ trợ cụ thể."
+          },
+          "reason_vi": "Nhiễu cùng bối cảnh, khác dữ kiện cần đọc; giữ nguyên khóa và lời giải.",
+          "severity": "P1",
+          "integration": "existing_catalog_field_review",
+          "evidence": {
+            "mirror_reading_if_equal": false
+          },
+          "requires_regen_audio": false,
+          "native_reviewed": false
+        }
+      ]
+    }
+  ]
+}

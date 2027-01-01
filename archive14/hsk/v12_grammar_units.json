@@ -1,0 +1,1582 @@
+{
+  "g_hsk4_2025_p392_08": [
+    {
+      "title": "按时 / 从来 / 从不",
+      "name_vi": "Đúng hạn và phủ định từ trước đến nay",
+      "formula": "按时 + V; 从来 + 没(有) + V + 过 / 不 + V; 从不 + V",
+      "note_vi": "按时 = theo thời hạn; 从来 thường nói thói quen/kinh nghiệm suốt thời gian (从来不、从来没有…过). 从 không luôn mang nghĩa “từ”: trong 从不/从没, nó là phó từ chỉ trước nay, không dẫn mốc thời gian.",
+      "drills": [
+        {
+          "focus_id": "anshi",
+          "focus": "按时",
+          "prompt_vi": "Chúng tôi phải nộp báo cáo đúng hạn.",
+          "reference_zh": "我们必须按时交报告。",
+          "hint_vi": "按时 đứng trước động từ 交; khác 及时 xử lý kịp lúc.",
+          "listening": {
+            "text_zh": "他们每天按时交班。",
+            "reference_vi": "Họ bàn giao ca đúng giờ hằng ngày."
+          },
+          "production": {
+            "prompt_vi": "Chúng tôi phải nộp báo cáo đúng hạn.",
+            "reference_zh": "我们必须按时交报告。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "conglai",
+          "focus": "从来",
+          "prompt_vi": "Tôi chưa từng đến thành phố này.",
+          "reference_zh": "我从来没来过这个城市。",
+          "hint_vi": "从来没(有)…过; 去过 cũng phù hợp nếu người nói ở nơi khác.",
+          "listening": {
+            "text_zh": "我从来没见过这种材料。",
+            "reference_vi": "Tôi chưa từng thấy loại vật liệu này."
+          },
+          "production": {
+            "prompt_vi": "Tôi chưa từng đến thành phố này.",
+            "reference_zh": "我从来没来过这个城市。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "congbu",
+          "focus": "从不",
+          "prompt_vi": "Cô ấy không bao giờ bỏ qua bước kiểm tra này.",
+          "reference_zh": "她从不省略这一步检查。",
+          "hint_vi": "从不 + V: thói quen chưa bao giờ; gần 从来不, không phải 从 + mốc.",
+          "listening": {
+            "text_zh": "他从不在工作时间玩手机。",
+            "reference_vi": "Anh ấy không bao giờ dùng điện thoại để giải trí trong giờ làm."
+          },
+          "production": {
+            "prompt_vi": "Cô ấy không bao giờ bỏ qua bước kiểm tra này.",
+            "reference_zh": "她从不省略这一步检查。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed",
+      "unit_id": "time_1"
+    },
+    {
+      "title": "赶紧 / 赶快",
+      "name_vi": "Giục thực hiện nhanh",
+      "formula": "赶紧 / 赶快 + động từ",
+      "note_vi": "Cả hai có thể gần nghĩa khi giục mau làm; 赶紧 thiên về phải làm ngay vì tình hình cấp thiết, 赶快 thường dùng lời thúc giục. Không phải tính từ mô tả tốc độ.",
+      "drills": [
+        {
+          "focus_id": "ganjin",
+          "focus": "赶紧",
+          "prompt_vi": "Sắp muộn rồi, mau lên xe đi.",
+          "reference_zh": "快迟到了，赶紧上车吧。",
+          "hint_vi": "赶紧 + hành động cần làm ngay.",
+          "listening": {
+            "text_zh": "机器有异响，赶紧停下来检查。",
+            "reference_vi": "Máy có tiếng động lạ, mau dừng lại kiểm tra."
+          },
+          "production": {
+            "prompt_vi": "Sắp muộn rồi, mau lên xe đi.",
+            "reference_zh": "快迟到了，赶紧上车吧。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "gankuai",
+          "focus": "赶快",
+          "prompt_vi": "Bạn mau về đi, mọi người đang đợi.",
+          "reference_zh": "你赶快回来吧，大家都在等你。",
+          "hint_vi": "赶快 + V; 赶紧 cũng có thể phù hợp tùy sắc thái.",
+          "listening": {
+            "text_zh": "赶快告诉他，车已经到了。",
+            "reference_vi": "Mau báo cho anh ấy, xe đã đến rồi."
+          },
+          "production": {
+            "prompt_vi": "Bạn mau về đi, mọi người đang đợi.",
+            "reference_zh": "你赶快回来吧，大家都在等你。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed",
+      "unit_id": "time_2"
+    },
+    {
+      "title": "已 / 将 / 将要",
+      "name_vi": "Đã thành hiện thực và hướng tới tương lai",
+      "formula": "已 + V/vị ngữ (văn viết); 将 + V (tương lai, văn viết); 将要 + V (điều sắp xảy ra)",
+      "note_vi": "已/已经 nêu việc đã xảy ra hoặc trạng thái đã đạt/tồn tại tính đến mốc nói (已发出/已经三点了), không luôn đòi hành động chấm dứt. 将/将要 hướng tới tương lai hoặc tương lai tính từ mốc kể. 将要 có thể đi với 了 cuối câu chỉ tình thế sắp đổi.",
+      "drills": [
+        {
+          "focus_id": "yi",
+          "focus": "已",
+          "prompt_vi": "Thông báo đã được gửi.",
+          "reference_zh": "通知已发出。",
+          "hint_vi": "已 = 已经 trong thông báo văn viết.",
+          "listening": {
+            "text_zh": "订单已收到，正在安排发货。",
+            "reference_vi": "Đơn hàng đã nhận được, đang sắp xếp giao hàng."
+          },
+          "production": {
+            "prompt_vi": "Thông báo đã được gửi.",
+            "reference_zh": "通知已发出。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "jiang",
+          "focus": "将",
+          "prompt_vi": "Công ty sẽ công bố kết quả vào thứ Hai tới.",
+          "reference_zh": "公司将于下周一公布结果。",
+          "hint_vi": "将 + hành động tương lai; 于 dẫn thời điểm trang trọng.",
+          "listening": {
+            "text_zh": "仓库将增加两个新货架。",
+            "reference_vi": "Kho sẽ bổ sung hai kệ hàng mới."
+          },
+          "production": {
+            "prompt_vi": "Công ty sẽ công bố kết quả vào thứ Hai tới.",
+            "reference_zh": "公司将于下周一公布结果。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "jiangyao",
+          "focus": "将要",
+          "prompt_vi": "Cuộc họp sắp bắt đầu.",
+          "reference_zh": "会议将要开始了。",
+          "hint_vi": "将要…了 cuối câu diễn tả sự kiện sắp đến, không phải đã hoàn thành.",
+          "listening": {
+            "text_zh": "演出将要开始了，请大家入场。",
+            "reference_vi": "Buổi biểu diễn sắp bắt đầu rồi, mời mọi người vào."
+          },
+          "production": {
+            "prompt_vi": "Cuộc họp sắp bắt đầu.",
+            "reference_zh": "会议将要开始了。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed",
+      "unit_id": "time_3"
+    },
+    {
+      "title": "忽然 / 本来",
+      "name_vi": "Bất ngờ và tình trạng ban đầu",
+      "formula": "忽然 + V/vị ngữ; 本来 + tình trạng/kế hoạch ban đầu",
+      "note_vi": "忽然 báo sự việc bất ngờ (gần 突然); 本来 nêu tình trạng hoặc dự định trước đó, thường mở đường cho thay đổi. Hai từ không thay nhau.",
+      "drills": [
+        {
+          "focus_id": "huran",
+          "focus": "忽然",
+          "prompt_vi": "Đang họp thì đột nhiên mất điện.",
+          "reference_zh": "正在开会的时候，忽然停电了。",
+          "hint_vi": "忽然 báo sự kiện đến bất ngờ.",
+          "listening": {
+            "text_zh": "她正在说话，忽然听见有人敲门。",
+            "reference_vi": "Cô ấy đang nói chuyện thì đột nhiên nghe thấy có người gõ cửa."
+          },
+          "production": {
+            "prompt_vi": "Đang họp thì đột nhiên mất điện.",
+            "reference_zh": "正在开会的时候，忽然停电了。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "benlai",
+          "focus": "本来",
+          "prompt_vi": "Tôi vốn định đi siêu thị, nhưng hôm nay trời mưa.",
+          "reference_zh": "我本来打算去超市，但是今天下雨了。",
+          "hint_vi": "本来 + dự định ban đầu, sau đó nêu thay đổi.",
+          "listening": {
+            "text_zh": "我本来很担心，后来发现没什么问题。",
+            "reference_vi": "Ban đầu tôi rất lo, sau đó phát hiện không có vấn đề gì."
+          },
+          "production": {
+            "prompt_vi": "Tôi vốn định đi siêu thị, nhưng hôm nay trời mưa.",
+            "reference_zh": "我本来打算去超市，但是今天下雨了。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed",
+      "unit_id": "time_4"
+    },
+    {
+      "unit_id": "time_5",
+      "title": "从…起 / 从…到…",
+      "name_vi": "Giới từ dẫn mốc (bổ sung phân biệt 从)",
+      "formula": "从 + mốc + 起; 从 + A + 到 + B",
+      "note_vi": "Đây là cách dùng giới từ bổ sung để tránh nhầm với phó từ 从不 trong bài mẹ. Chỉ mốc bắt đầu hoặc khoảng thời gian/địa điểm.",
+      "drills": [
+        {
+          "focus_id": "cong_start",
+          "focus": "从…起",
+          "prompt_vi": "Từ hôm nay trở đi tôi sẽ học mỗi ngày.",
+          "reference_zh": "从今天起，我每天都学习。",
+          "hint_vi": "从 + mốc thời gian + 起 là giới từ chỉ điểm bắt đầu; khác 从不/从没 là phó từ phủ định.",
+          "listening": {
+            "text_zh": "从下周一开始，我们换到白班。",
+            "reference_vi": "Từ thứ Hai tuần sau trở đi, chúng tôi chuyển sang ca ngày."
+          },
+          "production": {
+            "prompt_vi": "Từ hôm nay trở đi tôi sẽ học mỗi ngày.",
+            "reference_zh": "从今天起，我每天都学习。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "cong_to",
+          "focus": "从…到…",
+          "prompt_vi": "Tôi làm việc từ tám giờ sáng đến năm giờ chiều.",
+          "reference_zh": "我从早上八点工作到下午五点。",
+          "hint_vi": "从 A…到 B nêu khoảng từ A tới B, không dùng 从来.",
+          "listening": {
+            "text_zh": "从学校到车站要走十分钟。",
+            "reference_vi": "Từ trường đến nhà ga phải đi bộ mười phút."
+          },
+          "production": {
+            "prompt_vi": "Tôi làm việc từ tám giờ sáng đến năm giờ chiều.",
+            "reference_zh": "我从早上八点工作到下午五点。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    }
+  ],
+  "g_hsk4_2025_p392_13": [
+    {
+      "unit_id": "att_1",
+      "title": "才 / 就 / 正好",
+      "name_vi": "Thời điểm, đối chiếu kỳ vọng",
+      "formula": "才/就 + V; 正好 + V/vị ngữ",
+      "note_vi": "才 thường nhấn muộn/ít hoặc điều kiện mới đủ; 就 thường nhấn sớm/dễ hoặc lập trường; 正好 vừa khớp, đúng lúc. Đây là các nghĩa luyện trong nhóm, không phải mọi cách dùng.",
+      "drills": [
+        {
+          "focus_id": "cai",
+          "focus": "才",
+          "prompt_vi": "Chín giờ tối anh ấy mới về đến nhà.",
+          "reference_zh": "他晚上九点才到家。",
+          "hint_vi": "才 trước động từ; thường nhấn muộn hơn mong đợi.",
+          "listening": {
+            "text_zh": "我等了半个小时，公交车才来。",
+            "reference_vi": "Tôi đợi nửa tiếng xe buýt mới đến."
+          },
+          "production": {
+            "prompt_vi": "Chín giờ tối anh ấy mới về đến nhà.",
+            "reference_zh": "他晚上九点才到家。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "jiu",
+          "focus": "就",
+          "prompt_vi": "Cô ấy sáu giờ sáng đã dậy rồi.",
+          "reference_zh": "她早上六点就起床了。",
+          "hint_vi": "就 trước động từ, nhấn sớm hơn mốc thường lệ.",
+          "listening": {
+            "text_zh": "我们八点开会，他七点半就到了。",
+            "reference_vi": "Chúng tôi họp lúc tám giờ, anh ấy bảy rưỡi đã đến."
+          },
+          "production": {
+            "prompt_vi": "Cô ấy sáu giờ sáng đã dậy rồi.",
+            "reference_zh": "她早上六点就起床了。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "zhenghao",
+          "focus": "正好",
+          "prompt_vi": "Tôi vừa hay có một vé thừa.",
+          "reference_zh": "我正好有一张多余的票。",
+          "hint_vi": "正好 đứng trước 有, nói tình cờ vừa đúng nhu cầu.",
+          "listening": {
+            "text_zh": "你来得正好，我们刚准备吃饭。",
+            "reference_vi": "Bạn đến thật đúng lúc, chúng tôi vừa chuẩn bị ăn."
+          },
+          "production": {
+            "prompt_vi": "Tôi vừa hay có một vé thừa.",
+            "reference_zh": "我正好有一张多余的票。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    },
+    {
+      "unit_id": "att_2",
+      "title": "并 / 还 / 确实",
+      "name_vi": "Phủ định kỳ vọng, mức độ, xác nhận",
+      "formula": "并不/并没有 + V; 还 + tính từ/vị ngữ; 确实 + vị ngữ",
+      "note_vi": "并不/并没有 phản bác một giả định; 还 có nghĩa khá/cũng ở ngữ cảnh này; 确实 là quả thật. Chỉ luyện những nghĩa nêu rõ, không suy rằng đã bao phủ mọi số hiệu đồng hình.",
+      "drills": [
+        {
+          "focus_id": "bing",
+          "focus": "并",
+          "prompt_vi": "Thực ra việc này không hề phức tạp.",
+          "reference_zh": "这件事并不复杂。",
+          "hint_vi": "并 không phải phủ định độc lập; dùng 并不 để nhấn trái suy đoán.",
+          "listening": {
+            "text_zh": "他们并没有改变交货时间。",
+            "reference_vi": "Thực ra họ không thay đổi thời gian giao hàng."
+          },
+          "production": {
+            "prompt_vi": "Thực ra việc này không hề phức tạp.",
+            "reference_zh": "这件事并不复杂。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "hai",
+          "focus": "还",
+          "prompt_vi": "Căn phòng này cũng khá sạch sẽ.",
+          "reference_zh": "这个房间还挺干净的。",
+          "hint_vi": "还挺 + tính từ: đánh giá khá tốt; khác 还是 chọn hoặc 还有.",
+          "listening": {
+            "text_zh": "第一次做就能这样，成绩还不错。",
+            "reference_vi": "Lần đầu làm mà được như vậy, kết quả khá tốt."
+          },
+          "production": {
+            "prompt_vi": "Căn phòng này cũng khá sạch sẽ.",
+            "reference_zh": "这个房间还挺干净的。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "queshi",
+          "focus": "确实",
+          "prompt_vi": "Sau khi thử, tôi thấy cách này quả thật hữu ích.",
+          "reference_zh": "试过以后，我发现这个办法确实有用。",
+          "hint_vi": "确实 xác nhận điều đã quan sát/nhận thấy.",
+          "listening": {
+            "text_zh": "核对以后，他确实没有填错号码。",
+            "reference_vi": "Sau khi đối chiếu, quả thật anh ấy không điền sai số."
+          },
+          "production": {
+            "prompt_vi": "Sau khi thử, tôi thấy cách này quả thật hữu ích.",
+            "reference_zh": "试过以后，我发现这个办法确实有用。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    },
+    {
+      "unit_id": "att_3",
+      "title": "竟然 / 差点儿",
+      "name_vi": "Bất ngờ và sự việc suýt xảy ra",
+      "formula": "竟然 + vị ngữ; 差点儿 + V",
+      "note_vi": "竟然 sự thật bất ngờ; 差点儿 + V nói sự việc suýt xảy ra. Dạng 差点儿没… có sắc thái tùy điều mong muốn, cần ngữ cảnh, chưa gộp vào bài này.",
+      "drills": [
+        {
+          "focus_id": "jingran",
+          "focus": "竟然",
+          "prompt_vi": "Không ngờ một người mới lại giải được bài khó nhất.",
+          "reference_zh": "一个新人竟然解出了最难的那道题。",
+          "hint_vi": "竟然 trước sự thật trái kỳ vọng.",
+          "listening": {
+            "text_zh": "我以为没有人记得，大家竟然都记住了。",
+            "reference_vi": "Tôi tưởng không ai nhớ, không ngờ mọi người đều nhớ."
+          },
+          "production": {
+            "prompt_vi": "Không ngờ một người mới lại giải được bài khó nhất.",
+            "reference_zh": "一个新人竟然解出了最难的那道题。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "chadianr",
+          "focus": "差点儿",
+          "prompt_vi": "Tôi suýt làm rơi điện thoại.",
+          "reference_zh": "我的手机差点儿掉到地上。",
+          "hint_vi": "差点儿 + điều suýt xảy ra; ở đây sự việc chưa xảy ra. Cũng có thể nói 我差点儿把手机弄掉了。",
+          "listening": {
+            "text_zh": "刚才地上很滑，我差点儿摔倒。",
+            "reference_vi": "Vừa nãy sàn rất trơn, tôi suýt ngã."
+          },
+          "production": {
+            "prompt_vi": "Tôi suýt làm rơi điện thoại.",
+            "reference_zh": "我的手机差点儿掉到地上。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    },
+    {
+      "unit_id": "att_4",
+      "title": "究竟 / 到底 / 难道",
+      "name_vi": "Truy hỏi và phản vấn",
+      "formula": "究竟/到底 + phần nghi vấn; 难道 + mệnh đề (+ 吗)",
+      "note_vi": "究竟 và 到底 nhấn truy hỏi, thường thay nhau nhưng khác sắc thái văn nói/văn viết; 难道 thường phản vấn chứ không đơn thuần tìm thông tin.",
+      "drills": [
+        {
+          "focus_id": "jiujing",
+          "focus": "究竟",
+          "prompt_vi": "Rốt cuộc vấn đề nằm ở đâu?",
+          "reference_zh": "问题究竟出在哪儿？",
+          "hint_vi": "究竟 nhấn cần tìm nguyên nhân thực, 到底 cũng có thể phù hợp.",
+          "listening": {
+            "text_zh": "研究人员正在调查事故究竟是怎么发生的。",
+            "reference_vi": "Các nhà nghiên cứu đang điều tra rốt cuộc tai nạn đã xảy ra thế nào."
+          },
+          "production": {
+            "prompt_vi": "Rốt cuộc vấn đề nằm ở đâu?",
+            "reference_zh": "问题究竟出在哪儿？"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "daodi",
+          "focus": "到底",
+          "prompt_vi": "Rốt cuộc ngày mai bạn có đến không?",
+          "reference_zh": "你明天到底来不来？",
+          "hint_vi": "到底 thường dùng truy hỏi khẩu ngữ; 究竟 cũng có thể được.",
+          "listening": {
+            "text_zh": "说了这么久，你到底同不同意？",
+            "reference_vi": "Nói lâu thế rồi, rốt cuộc bạn có đồng ý không?"
+          },
+          "production": {
+            "prompt_vi": "Rốt cuộc ngày mai bạn có đến không?",
+            "reference_zh": "你明天到底来不来？"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "nandao",
+          "focus": "难道",
+          "prompt_vi": "Chẳng lẽ chúng ta không thể thử lại một lần sao?",
+          "reference_zh": "难道我们不能再试一次吗？",
+          "hint_vi": "难道 + nghi vấn thường hàm ý điều ngược lại; người nói tin có thể thử.",
+          "listening": {
+            "text_zh": "难道你没看见门口的通知吗？",
+            "reference_vi": "Chẳng lẽ bạn không thấy thông báo ở cửa sao?"
+          },
+          "production": {
+            "prompt_vi": "Chẳng lẽ chúng ta không thể thử lại một lần sao?",
+            "reference_zh": "难道我们不能再试一次吗？"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    },
+    {
+      "unit_id": "att_5",
+      "title": "千万 / 只好",
+      "name_vi": "Nhắc nhở mạnh và bất đắc dĩ",
+      "formula": "千万 + 要/别/不要 + V; 只好 + V",
+      "note_vi": "千万 trong nhóm này là phó từ nhấn lời nhắc, không phải số mười triệu; 只好 là đành phải khi khó có lựa chọn khác.",
+      "drills": [
+        {
+          "focus_id": "qianwan",
+          "focus": "千万",
+          "prompt_vi": "Nhất định đừng tháo đồ bảo hộ trước khi xong việc.",
+          "reference_zh": "工作结束前千万别脱掉防护用品。",
+          "hint_vi": "千万别 + V là nhắc mạnh, không dùng để diễn đạt số lượng ở đây.",
+          "listening": {
+            "text_zh": "出门时千万要带上身份证。",
+            "reference_vi": "Khi ra ngoài nhất định phải mang theo căn cước."
+          },
+          "production": {
+            "prompt_vi": "Nhất định đừng tháo đồ bảo hộ trước khi xong việc.",
+            "reference_zh": "工作结束前千万别脱掉防护用品。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "zhihao",
+          "focus": "只好",
+          "prompt_vi": "Hết chỗ rồi, tôi đành đợi chuyến xe sau.",
+          "reference_zh": "没座位了，我只好等下一班车。",
+          "hint_vi": "只好 là lựa chọn bất đắc dĩ, khác 最好/只要.",
+          "listening": {
+            "text_zh": "雨太大了，我们只好取消今天的活动。",
+            "reference_vi": "Mưa to quá, chúng tôi đành hủy hoạt động hôm nay."
+          },
+          "production": {
+            "prompt_vi": "Hết chỗ rồi, tôi đành đợi chuyến xe sau.",
+            "reference_zh": "没座位了，我只好等下一班车。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    }
+  ],
+  "g_hsk4_2025_p392_20": [
+    {
+      "unit_id": "con_1",
+      "title": "此外 / 另外 / 并且",
+      "name_vi": "Bổ sung thông tin",
+      "formula": "A。此外/另外，B; A，并且 + B",
+      "note_vi": "此外/另外 thêm ý khác, có thể mở câu. 并且 nối thông tin/hành động bổ sung; không cấm mọi vế phủ định.",
+      "drills": [
+        {
+          "focus_id": "ciwai",
+          "focus": "此外",
+          "prompt_vi": "Ngoài ra, người đăng ký cần mang theo căn cước.",
+          "reference_zh": "此外，报名的人还需要带上身份证。",
+          "hint_vi": "此外 mở thông tin bổ sung, 另外 cũng có thể phù hợp.",
+          "listening": {
+            "text_zh": "报名时间是下周一。此外，大家还需要提交一张照片。",
+            "reference_vi": "Thời gian đăng ký là thứ Hai tuần sau. Ngoài ra mọi người còn cần nộp một bức ảnh."
+          },
+          "production": {
+            "prompt_vi": "Ngoài ra, người đăng ký cần mang theo căn cước.",
+            "reference_zh": "此外，报名的人还需要带上身份证。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "lingwai",
+          "focus": "另外",
+          "prompt_vi": "Ngoài ra, xin chuẩn bị thêm hai bản tài liệu.",
+          "reference_zh": "另外，请再准备两份材料。",
+          "hint_vi": "另外 thêm việc khác; 此外 thường trang trọng hơn ở một số ngữ cảnh.",
+          "listening": {
+            "text_zh": "会议推迟到下午三点。另外，地点也改了。",
+            "reference_vi": "Cuộc họp hoãn tới ba giờ chiều. Ngoài ra địa điểm cũng thay đổi."
+          },
+          "production": {
+            "prompt_vi": "Ngoài ra, xin chuẩn bị thêm hai bản tài liệu.",
+            "reference_zh": "另外，请再准备两份材料。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "bingqie",
+          "focus": "并且",
+          "prompt_vi": "Cô ấy đã xác nhận đơn hàng và ghi lại mã sản phẩm.",
+          "reference_zh": "她确认了订单，并且记录了产品编号。",
+          "hint_vi": "并且 nối hai hành động bổ sung; 也/还/而且 có thể phù hợp nếu đổi cấu trúc.",
+          "listening": {
+            "text_zh": "他检查了设备，并且把结果发给了经理。",
+            "reference_vi": "Anh ấy kiểm tra thiết bị và gửi kết quả cho quản lý."
+          },
+          "production": {
+            "prompt_vi": "Cô ấy đã xác nhận đơn hàng và ghi lại mã sản phẩm.",
+            "reference_zh": "她确认了订单，并且记录了产品编号。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    },
+    {
+      "unit_id": "con_2",
+      "title": "而 / 不过",
+      "name_vi": "Đối chiếu và lưu ý trái kỳ vọng",
+      "formula": "A，而 + B; A，不过 + B",
+      "note_vi": "而 đặt hai vế đối chiếu hoặc nối quan hệ tùy ngữ cảnh; 不过 bổ sung lưu ý/giới hạn (thường khẩu ngữ).",
+      "drills": [
+        {
+          "focus_id": "er",
+          "focus": "而",
+          "prompt_vi": "Anh ấy phụ trách kho, còn tôi phụ trách giao hàng.",
+          "reference_zh": "他负责仓库，而我负责送货。",
+          "hint_vi": "而 trong câu này đối chiếu hai người và hai nhiệm vụ.",
+          "listening": {
+            "text_zh": "白班负责生产，而夜班负责检查设备。",
+            "reference_vi": "Ca ngày phụ trách sản xuất, còn ca đêm phụ trách kiểm tra thiết bị."
+          },
+          "production": {
+            "prompt_vi": "Anh ấy phụ trách kho, còn tôi phụ trách giao hàng.",
+            "reference_zh": "他负责仓库，而我负责送货。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "buguo",
+          "focus": "不过",
+          "prompt_vi": "Kế hoạch đã chuẩn bị xong, có điều chúng ta còn thiếu người.",
+          "reference_zh": "计划准备好了，不过我们还缺人。",
+          "hint_vi": "不过 đưa lưu ý trái kỳ vọng/giới hạn của ý trước.",
+          "listening": {
+            "text_zh": "这家店东西不错，不过价格有点儿高。",
+            "reference_vi": "Đồ ở cửa hàng này khá tốt, có điều giá hơi cao."
+          },
+          "production": {
+            "prompt_vi": "Kế hoạch đã chuẩn bị xong, có điều chúng ta còn thiếu người.",
+            "reference_zh": "计划准备好了，不过我们还缺人。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    },
+    {
+      "unit_id": "con_3",
+      "title": "既然 / 要是",
+      "name_vi": "Tiền đề đã thừa nhận và giả định",
+      "formula": "既然 + A，就 + B; 要是 + A，就 + B",
+      "note_vi": "既然 nêu tiền đề đã thừa nhận rồi khuyên/lập luận; 要是 đưa điều kiện còn giả định, không gộp là một.",
+      "drills": [
+        {
+          "focus_id": "jiran",
+          "focus": "既然",
+          "prompt_vi": "Đã biết đường này đang sửa thì ta đổi đường nhé.",
+          "reference_zh": "既然知道这条路正在维修，我们就换条路吧。",
+          "hint_vi": "既然: sự kiện đang sửa đường được biết là thật; 就 nêu kết luận.",
+          "listening": {
+            "text_zh": "既然客人已经到了，我们就开始吧。",
+            "reference_vi": "Khách đã đến rồi thì chúng ta bắt đầu thôi."
+          },
+          "production": {
+            "prompt_vi": "Đã biết đường này đang sửa thì ta đổi đường nhé.",
+            "reference_zh": "既然知道这条路正在维修，我们就换条路吧。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "yaoshi",
+          "focus": "要是",
+          "prompt_vi": "Nếu ngày mai máy vẫn không chạy được, hãy báo cho tôi.",
+          "reference_zh": "要是明天机器还是开不了，就告诉我。",
+          "hint_vi": "要是 giả định việc ngày mai có thể xảy ra.",
+          "listening": {
+            "text_zh": "要是明天雨停了，我们就去爬山。",
+            "reference_vi": "Nếu ngày mai mưa tạnh, chúng tôi sẽ đi leo núi."
+          },
+          "production": {
+            "prompt_vi": "Nếu ngày mai máy vẫn không chạy được, hãy báo cho tôi.",
+            "reference_zh": "要是明天机器还是开不了，就告诉我。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    },
+    {
+      "unit_id": "con_4",
+      "title": "由于 / 因此 / 加上",
+      "name_vi": "Nguyên nhân, kết quả và lý do bổ sung",
+      "formula": "由于 + nguyên nhân，kết quả; A，因此 + kết quả; A，加上 + lý do bổ sung，B",
+      "note_vi": "由于 đưa nguyên nhân, 因此 đưa kết quả; 加上 đưa căn cứ bổ sung (có thể dùng 再加上) chứ không chỉ sắp thứ tự.",
+      "drills": [
+        {
+          "focus_id": "youyu",
+          "focus": "由于",
+          "prompt_vi": "Do thiết bị đang được sửa chữa, hôm nay không thể sản xuất.",
+          "reference_zh": "由于设备正在维修，今天无法生产。",
+          "hint_vi": "由于 dẫn nguyên nhân, vế sau là kết quả.",
+          "listening": {
+            "text_zh": "由于道路结冰，学校今天停课。",
+            "reference_vi": "Do đường đóng băng, hôm nay trường nghỉ học."
+          },
+          "production": {
+            "prompt_vi": "Do thiết bị đang được sửa chữa, hôm nay không thể sản xuất.",
+            "reference_zh": "由于设备正在维修，今天无法生产。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "yinci",
+          "focus": "因此",
+          "prompt_vi": "Số lượng chưa được xác nhận, vì vậy chúng tôi chưa gửi hàng.",
+          "reference_zh": "数量还没有确认，因此我们还没有发货。",
+          "hint_vi": "因此 nêu hệ quả, không thay bằng 由于 trước hệ quả đó.",
+          "listening": {
+            "text_zh": "路上出了事故，因此公交车晚到了十分钟。",
+            "reference_vi": "Trên đường xảy ra tai nạn, vì vậy xe buýt đến muộn mười phút."
+          },
+          "production": {
+            "prompt_vi": "Số lượng chưa được xác nhận, vì vậy chúng tôi chưa gửi hàng.",
+            "reference_zh": "数量还没有确认，因此我们还没有发货。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "jiashang",
+          "focus": "加上",
+          "prompt_vi": "Thời gian gấp, thêm vào đó lại thiếu người, nên phải thay đổi kế hoạch.",
+          "reference_zh": "时间很紧，加上人手不足，所以得改变计划。",
+          "hint_vi": "加上 cộng dồn lý do; có thể nói 再加上, kết quả được nêu sau đó.",
+          "listening": {
+            "text_zh": "天气不好，加上风很大，船只好停在港口。",
+            "reference_vi": "Thời tiết xấu, thêm vào đó gió rất mạnh nên tàu đành dừng ở cảng."
+          },
+          "production": {
+            "prompt_vi": "Thời gian gấp, thêm vào đó lại thiếu người, nên phải thay đổi kế hoạch.",
+            "reference_zh": "时间很紧，加上人手不足，所以得改变计划。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    },
+    {
+      "unit_id": "con_5",
+      "title": "甚至 / 不光 / 不仅",
+      "name_vi": "Tăng tiến và bổ sung cấp độ",
+      "formula": "A，甚至 + B; 不光/不仅 + A，还/而且 + B",
+      "note_vi": "甚至 nêu mức tăng tiến mạnh đến bất ngờ; 不光 khẩu ngữ hơn 不仅 ở nhiều ngữ cảnh, cả hai thường cần vế bổ sung.",
+      "drills": [
+        {
+          "focus_id": "shenzhi",
+          "focus": "甚至",
+          "prompt_vi": "Anh ấy bận đến mức thậm chí không có thời gian ăn trưa.",
+          "reference_zh": "他忙得甚至没有时间吃午饭。",
+          "hint_vi": "甚至 giới thiệu mức độ cao hơn cả dự kiến; cũng có thể nói 他太忙了，甚至没时间吃午饭。",
+          "listening": {
+            "text_zh": "她喜欢读书，甚至在公交车上也看书。",
+            "reference_vi": "Cô ấy thích đọc sách, thậm chí trên xe buýt cũng đọc."
+          },
+          "production": {
+            "prompt_vi": "Anh ấy bận đến mức thậm chí không có thời gian ăn trưa.",
+            "reference_zh": "他忙得甚至没有时间吃午饭。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "buguang",
+          "focus": "不光",
+          "prompt_vi": "Học tiếng Trung không chỉ phải nghe, còn phải nói.",
+          "reference_zh": "学中文不光要听，还要说。",
+          "hint_vi": "不光…还…; cũng có thể dùng 不仅 nếu không bắt buộc khẩu ngữ.",
+          "listening": {
+            "text_zh": "这个软件不光能查词，还能听发音。",
+            "reference_vi": "Phần mềm này không chỉ tra từ mà còn nghe phát âm được."
+          },
+          "production": {
+            "prompt_vi": "Học tiếng Trung không chỉ phải nghe, còn phải nói.",
+            "reference_zh": "学中文不光要听，还要说。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "bujin",
+          "focus": "不仅",
+          "prompt_vi": "Món này không chỉ ngon mà còn rẻ.",
+          "reference_zh": "这道菜不仅好吃，而且便宜。",
+          "hint_vi": "不仅…而且/还… bổ sung vế sau; 不光 cũng có thể phù hợp.",
+          "listening": {
+            "text_zh": "新设备不仅速度快，而且操作起来更方便。",
+            "reference_vi": "Thiết bị mới không chỉ chạy nhanh mà thao tác còn tiện hơn."
+          },
+          "production": {
+            "prompt_vi": "Món này không chỉ ngon mà còn rẻ.",
+            "reference_zh": "这道菜不仅好吃，而且便宜。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    }
+  ],
+  "g_hsk4_2025_p392_02": [
+    {
+      "unit_id": "p392_02_1",
+      "title": "各 / 各位 / 各种",
+      "name_vi": "Chỉ từng đối tượng, quý vị và nhiều loại",
+      "formula": "各 + N / 各 + lượng từ + N; 各位(＋ người được gọi); 各种 + N",
+      "note_vi": "各 phân phối đến từng đối tượng; 各位 là cách gọi lịch sự dành cho nhiều người; 各种 nói nhiều chủng loại, không dùng để gọi người nghe.",
+      "drills": [
+        {
+          "focus_id": "ge",
+          "focus": "各",
+          "prompt_vi": "Mỗi nhóm cần nộp một bản báo cáo.",
+          "reference_zh": "各小组需要交一份报告。",
+          "hint_vi": "各 + danh từ tập thể: từng nhóm, không cần thêm 个; 各个小组 cũng có thể phù hợp.",
+          "listening": {
+            "text_zh": "各部门都已经准备好了。",
+            "reference_vi": "Các bộ phận đều đã chuẩn bị xong."
+          },
+          "production": {
+            "prompt_vi": "Mỗi nhóm cần nộp một bản báo cáo.",
+            "reference_zh": "各小组需要交一份报告。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "gewei",
+          "focus": "各位",
+          "prompt_vi": "Thưa các vị khách, mời ngồi.",
+          "reference_zh": "各位客人，请坐。",
+          "hint_vi": "各位 dùng khi gọi/xưng hô với người, không dùng cho hàng hóa như 各位产品.",
+          "listening": {
+            "text_zh": "各位老师，大家好！",
+            "reference_vi": "Xin chào quý thầy cô!"
+          },
+          "production": {
+            "prompt_vi": "Thưa các vị khách, mời ngồi.",
+            "reference_zh": "各位客人，请坐。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "gezhong",
+          "focus": "各种",
+          "prompt_vi": "Cửa hàng này bán đủ loại trái cây.",
+          "reference_zh": "这家商店卖各种水果。",
+          "hint_vi": "各种 + danh từ, nhấn mạnh nhiều chủng loại khác nhau; không thay 種 bằng 位.",
+          "listening": {
+            "text_zh": "我们试过各种办法，终于解决了问题。",
+            "reference_vi": "Chúng tôi đã thử nhiều cách khác nhau, cuối cùng giải quyết được vấn đề."
+          },
+          "production": {
+            "prompt_vi": "Cửa hàng này bán đủ loại trái cây.",
+            "reference_zh": "这家商店卖各种水果。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    },
+    {
+      "unit_id": "p392_02_2",
+      "title": "任何 / 此",
+      "name_vi": "Bất kỳ đối tượng nào và đối tượng này",
+      "formula": "任何 + N (+ 都/也); 此 + N",
+      "note_vi": "任何 bao quát bất kỳ đối tượng nào, có thể đi với phủ định hoặc 都/也; 此 = này, thiên văn viết, trang trọng.",
+      "drills": [
+        {
+          "focus_id": "renhe",
+          "focus": "任何",
+          "prompt_vi": "Bất kỳ ai cũng có thể tham gia hoạt động này.",
+          "reference_zh": "任何人都可以参加这个活动。",
+          "hint_vi": "任何人 nói bất kỳ ai; khi khái quát mọi người thường có 都, không thêm 们.",
+          "listening": {
+            "text_zh": "有任何问题，请及时联系我。",
+            "reference_vi": "Nếu có bất kỳ vấn đề gì, xin liên hệ với tôi kịp thời."
+          },
+          "production": {
+            "prompt_vi": "Bất kỳ ai cũng có thể tham gia hoạt động này.",
+            "reference_zh": "任何人都可以参加这个活动。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "ci",
+          "focus": "此",
+          "prompt_vi": "Việc này cần được xử lý ngay.",
+          "reference_zh": "此事需要立即处理。",
+          "hint_vi": "此事 = việc này, phù hợp văn viết/trang trọng; khẩu ngữ thường dùng 这件事. Bài yêu cầu 此.",
+          "listening": {
+            "text_zh": "此方法可以节省不少时间。",
+            "reference_vi": "Phương pháp này có thể tiết kiệm khá nhiều thời gian."
+          },
+          "production": {
+            "prompt_vi": "Việc này cần được xử lý ngay.",
+            "reference_zh": "此事需要立即处理。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    }
+  ],
+  "g_hsk4_2025_p392_03": [
+    {
+      "unit_id": "p392_03_1",
+      "title": "打 / 袋",
+      "name_vi": "Đếm theo tá và túi",
+      "formula": "Số + 打/袋 + N",
+      "note_vi": "打 (dá) là đơn vị một tá = 12; 袋 đếm số túi/bao chứa vật, không nhất thiết cùng khối lượng.",
+      "drills": [
+        {
+          "focus_id": "da",
+          "focus": "打",
+          "prompt_vi": "Tôi mua một tá bút chì.",
+          "reference_zh": "我买了一打铅笔。",
+          "hint_vi": "打 ở vai trò lượng từ đọc dá, chỉ đúng 12; không dịch thành hành động đánh.",
+          "listening": {
+            "text_zh": "她订了两打鸡蛋。",
+            "reference_vi": "Cô ấy đặt mua hai tá trứng."
+          },
+          "production": {
+            "prompt_vi": "Tôi mua một tá bút chì.",
+            "reference_zh": "我买了一打铅笔。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "dai",
+          "focus": "袋",
+          "prompt_vi": "Mẹ mua hai túi gạo.",
+          "reference_zh": "妈妈买了两袋米。",
+          "hint_vi": "袋 đếm túi hoặc bao; 两袋米 không xác định khối lượng từng bao.",
+          "listening": {
+            "text_zh": "他搬了一袋土豆回家。",
+            "reference_vi": "Anh ấy mang một bao khoai tây về nhà."
+          },
+          "production": {
+            "prompt_vi": "Mẹ mua hai túi gạo.",
+            "reference_zh": "妈妈买了两袋米。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    },
+    {
+      "unit_id": "p392_03_2",
+      "title": "棵 / 台 / 幅",
+      "name_vi": "Đếm cây, thiết bị và tranh",
+      "formula": "Số + 棵/台/幅 + N",
+      "note_vi": "棵 thường dùng với cây/cây thân thảo có gốc; 台 đếm thiết bị, máy; 幅 đếm tranh, tác phẩm thư pháp và một số vật phẳng.",
+      "drills": [
+        {
+          "focus_id": "ke",
+          "focus": "棵",
+          "prompt_vi": "Chúng tôi đã trồng ba cây ở sân trường.",
+          "reference_zh": "我们在校园里种了三棵树。",
+          "hint_vi": "棵 đếm cây, không nhầm chữ 颗 dùng cho hạt/vật nhỏ.",
+          "listening": {
+            "text_zh": "窗外有两棵高大的树。",
+            "reference_vi": "Bên ngoài cửa sổ có hai cây cao lớn."
+          },
+          "production": {
+            "prompt_vi": "Chúng tôi đã trồng ba cây ở sân trường.",
+            "reference_zh": "我们在校园里种了三棵树。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "tai",
+          "focus": "台",
+          "prompt_vi": "Nhà máy vừa mua một máy in mới.",
+          "reference_zh": "工厂刚买了一台新打印机。",
+          "hint_vi": "台 dùng để đếm máy móc; 打印机 là máy in, không dùng 棵.",
+          "listening": {
+            "text_zh": "办公室有三台电脑。",
+            "reference_vi": "Văn phòng có ba máy tính."
+          },
+          "production": {
+            "prompt_vi": "Nhà máy vừa mua một máy in mới.",
+            "reference_zh": "工厂刚买了一台新打印机。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "fu",
+          "focus": "幅",
+          "prompt_vi": "Tôi muốn treo một bức tranh trong phòng khách.",
+          "reference_zh": "我想在客厅里挂一幅画。",
+          "hint_vi": "幅 là lượng từ cho tranh; không đồng nhất với 张 dùng cho tờ giấy, ảnh hoặc tranh dạng tờ trong ngữ cảnh khác.",
+          "listening": {
+            "text_zh": "墙上挂着两幅画。",
+            "reference_vi": "Trên tường có treo hai bức tranh."
+          },
+          "production": {
+            "prompt_vi": "Tôi muốn treo một bức tranh trong phòng khách.",
+            "reference_zh": "我想在客厅里挂一幅画。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    }
+  ],
+  "g_hsk4_2025_p392_04": [
+    {
+      "unit_id": "p392_04_1",
+      "title": "脸 / 手",
+      "name_vi": "Mặt và tay phủ đầy một chất",
+      "formula": "一 + 脸/手 + N; 满脸/满手 + N",
+      "note_vi": "Danh từ bộ phận cơ thể được dùng để biểu đạt lượng phủ đầy tại vị trí đó. 一脸汗 không phải một giọt hay một khuôn mặt; 一手油 không mặc định đúng một bàn tay.",
+      "drills": [
+        {
+          "focus_id": "lian",
+          "focus": "脸",
+          "prompt_vi": "Sau khi chạy xong, anh ấy mồ hôi đầy mặt.",
+          "reference_zh": "跑完步以后，他一脸汗。",
+          "hint_vi": "一脸汗 là mồ hôi đầy mặt, cũng có thể nói 满脸是汗; bài yêu cầu cụm 一脸.",
+          "listening": {
+            "text_zh": "孩子从外面跑回来，弄得一脸灰。",
+            "reference_vi": "Đứa trẻ chạy từ ngoài về, mặt lấm đầy bụi."
+          },
+          "production": {
+            "prompt_vi": "Sau khi chạy xong, anh ấy mồ hôi đầy mặt.",
+            "reference_zh": "跑完步以后，他一脸汗。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "shou",
+          "focus": "手",
+          "prompt_vi": "Sau khi sửa máy xong, tay tôi dính đầy dầu.",
+          "reference_zh": "机器修完以后，我弄了一手油。",
+          "hint_vi": "一手油 diễn tả tay dính đầy dầu, không phải một chai/túi dầu; Cũng có thể nói 满手都是油 nếu không yêu cầu mẫu.",
+          "listening": {
+            "text_zh": "他摸完零件，弄了一手灰。",
+            "reference_vi": "Sau khi sờ vào linh kiện, tay anh ấy dính đầy bụi."
+          },
+          "production": {
+            "prompt_vi": "Sau khi sửa máy xong, tay tôi dính đầy dầu.",
+            "reference_zh": "机器修完以后，我弄了一手油。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    },
+    {
+      "unit_id": "p392_04_2",
+      "title": "盒 / 屋子 / 桌子",
+      "name_vi": "Hộp chứa, phòng và bàn đầy",
+      "formula": "Số + 盒 + N; 一 + 屋子/桌子 + N",
+      "note_vi": "盒 là đơn vị hộp; 一屋子 và 一桌子 nhấn mạnh lượng chiếm đầy căn phòng hoặc bày đầy một bàn, không phải đang đếm người hay món ăn bằng đồ nội thất.",
+      "drills": [
+        {
+          "focus_id": "he",
+          "focus": "盒",
+          "prompt_vi": "Em gái mua hai hộp bánh quy.",
+          "reference_zh": "妹妹买了两盒饼干。",
+          "hint_vi": "盒 dùng để đếm hộp đựng, không có nghĩa chính xác bao nhiêu chiếc bánh.",
+          "listening": {
+            "text_zh": "他打开了一盒巧克力。",
+            "reference_vi": "Anh ấy mở một hộp sô-cô-la."
+          },
+          "production": {
+            "prompt_vi": "Em gái mua hai hộp bánh quy.",
+            "reference_zh": "妹妹买了两盒饼干。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "wuzi",
+          "focus": "屋子",
+          "prompt_vi": "Vừa mở cửa, tôi đã thấy cả phòng đầy người.",
+          "reference_zh": "一开门，我就看到一屋子人。",
+          "hint_vi": "一屋子人 là người đông kín một căn phòng, không dùng 一间人; 一间屋子 mới chỉ một căn phòng.",
+          "listening": {
+            "text_zh": "客人来了，一屋子人都在聊天。",
+            "reference_vi": "Khách đến rồi, người đầy phòng, ai nấy đều trò chuyện."
+          },
+          "production": {
+            "prompt_vi": "Vừa mở cửa, tôi đã thấy cả phòng đầy người.",
+            "reference_zh": "一开门，我就看到一屋子人。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "zhuozi",
+          "focus": "桌子",
+          "prompt_vi": "Bà ngoại chuẩn bị cả một bàn đầy món ăn.",
+          "reference_zh": "外婆准备了一桌子菜。",
+          "hint_vi": "一桌子菜 nhấn lượng món bày đầy bàn; 一张桌子 là đếm một cái bàn.",
+          "listening": {
+            "text_zh": "她一大早就做了一桌子菜。",
+            "reference_vi": "Cô ấy làm đầy một bàn món ăn ngay từ sáng sớm."
+          },
+          "production": {
+            "prompt_vi": "Bà ngoại chuẩn bị cả một bàn đầy món ăn.",
+            "reference_zh": "外婆准备了一桌子菜。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    }
+  ],
+  "g_hsk4_2025_p392_05": [
+    {
+      "unit_id": "p392_05_1",
+      "title": "场 / 顿 / 趟",
+      "name_vi": "Đếm sự kiện, bữa và chuyến đi",
+      "formula": "V + (了) + số + 场/顿/趟 + N",
+      "note_vi": "场 (chǎng) dùng cho sự kiện như trận đấu/buổi biểu diễn; 顿 đếm bữa ăn hoặc lượt trách mắng; 趟 đếm lượt đi tới một địa điểm, không nhầm 遍 (một lượt làm từ đầu đến cuối).",
+      "drills": [
+        {
+          "focus_id": "chang",
+          "focus": "场",
+          "prompt_vi": "Tối qua chúng tôi xem một trận bóng đá.",
+          "reference_zh": "昨晚我们看了一场足球比赛。",
+          "hint_vi": "场 đếm cả trận đấu; không dùng 趟 cho một trận. Có thể nói 一场球赛 nếu giữ nghĩa.",
+          "listening": {
+            "text_zh": "这个周末我要看两场电影。",
+            "reference_vi": "Cuối tuần này tôi sẽ xem hai buổi chiếu phim."
+          },
+          "production": {
+            "prompt_vi": "Tối qua chúng tôi xem một trận bóng đá.",
+            "reference_zh": "昨晚我们看了一场足球比赛。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "dun",
+          "focus": "顿",
+          "prompt_vi": "Chúng ta cùng ăn một bữa cơm nhé.",
+          "reference_zh": "我们一起吃一顿饭吧。",
+          "hint_vi": "顿 đếm bữa ăn, không phải lượng cơm trong một bát; 一碗饭 nói về lượng cơm.",
+          "listening": {
+            "text_zh": "他每天在学校吃两顿饭。",
+            "reference_vi": "Mỗi ngày anh ấy ăn hai bữa tại trường."
+          },
+          "production": {
+            "prompt_vi": "Chúng ta cùng ăn một bữa cơm nhé.",
+            "reference_zh": "我们一起吃一顿饭吧。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "tang",
+          "focus": "趟",
+          "prompt_vi": "Tôi cần đến bưu điện một chuyến.",
+          "reference_zh": "我得去一趟邮局。",
+          "hint_vi": "趟 đếm lượt đi, 去一趟邮局 là đi bưu điện một chuyến, không dùng 顿.",
+          "listening": {
+            "text_zh": "下午我去了一趟银行。",
+            "reference_vi": "Buổi chiều tôi đã đi ngân hàng một chuyến."
+          },
+          "production": {
+            "prompt_vi": "Tôi cần đến bưu điện một chuyến.",
+            "reference_zh": "我得去一趟邮局。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    }
+  ],
+  "g_hsk4_2025_p392_06": [
+    {
+      "unit_id": "p392_06_1",
+      "title": "十分 / 更加",
+      "name_vi": "Mức độ cao và mức độ tăng hơn",
+      "formula": "十分 + Adj/động từ tâm lý; 更加 + Adj/động từ tâm lý",
+      "note_vi": "十分 nhấn mức độ cao; 更加 biểu thị mức độ tăng so với trước hoặc so với một chuẩn đã nêu, không đồng nghĩa đơn thuần với 十分.",
+      "drills": [
+        {
+          "focus_id": "shifen",
+          "focus": "十分",
+          "prompt_vi": "Tôi rất hài lòng với kết quả lần này.",
+          "reference_zh": "我对这次的结果十分满意。",
+          "hint_vi": "十分 nhấn mạnh mức độ, đứng trước 满意; không thêm 很 ngay sau 十分.",
+          "listening": {
+            "text_zh": "这件事十分重要，请认真对待。",
+            "reference_vi": "Việc này rất quan trọng, xin nghiêm túc xử lý."
+          },
+          "production": {
+            "prompt_vi": "Tôi rất hài lòng với kết quả lần này.",
+            "reference_zh": "我对这次的结果十分满意。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "gengjia",
+          "focus": "更加",
+          "prompt_vi": "Sau khi đổi máy mới, công việc thuận tiện hơn nữa.",
+          "reference_zh": "换了新机器以后，工作更加方便了。",
+          "hint_vi": "更加 cho biết sự tăng lên về mức độ so với trước; cũng có thể dùng 更方便 nếu không bắt buộc mục tiêu 更加.",
+          "listening": {
+            "text_zh": "经过练习，他的发音更加准确了。",
+            "reference_vi": "Sau khi luyện tập, phát âm của anh ấy chính xác hơn nữa."
+          },
+          "production": {
+            "prompt_vi": "Sau khi đổi máy mới, công việc thuận tiện hơn nữa.",
+            "reference_zh": "换了新机器以后，工作更加方便了。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    },
+    {
+      "unit_id": "p392_06_2",
+      "title": "稍 / 稍微",
+      "name_vi": "Điều chỉnh một chút",
+      "formula": "稍 + V/Adj (+ 一点儿); 稍微 + V/Adj (+ 一点儿)",
+      "note_vi": "稍 gọn hơn và thường thấy trong văn viết/chỉ dẫn (稍等、稍高); 稍微 thông dụng hơn trong khẩu ngữ, diễn tả mức thay đổi nhỏ, có thể đi với 一点儿.",
+      "drills": [
+        {
+          "focus_id": "shao",
+          "focus": "稍",
+          "prompt_vi": "Xin đợi một chút, nhân viên sẽ đến ngay.",
+          "reference_zh": "请稍等，工作人员马上就到。",
+          "hint_vi": "稍等 là cách nói lịch sự, nghĩa đợi một chút; 稍微等一下 cũng phù hợp nếu không yêu cầu mẫu 稍.",
+          "listening": {
+            "text_zh": "这批货的价格稍高。",
+            "reference_vi": "Giá lô hàng này hơi cao."
+          },
+          "production": {
+            "prompt_vi": "Xin đợi một chút, nhân viên sẽ đến ngay.",
+            "reference_zh": "请稍等，工作人员马上就到。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "shaowei",
+          "focus": "稍微",
+          "prompt_vi": "Xin hãy nói chậm hơn một chút.",
+          "reference_zh": "请稍微说慢一点儿。",
+          "hint_vi": "稍微 + yêu cầu mức độ nhỏ; 一点儿 đi với bổ ngữ mức độ 慢, không nói 稍微很慢一点儿.",
+          "listening": {
+            "text_zh": "请把灯稍微调亮一点儿。",
+            "reference_vi": "Xin điều chỉnh đèn sáng hơn một chút."
+          },
+          "production": {
+            "prompt_vi": "Xin hãy nói chậm hơn một chút.",
+            "reference_zh": "请稍微说慢一点儿。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    },
+    {
+      "unit_id": "p392_06_3",
+      "title": "尤其 / 多么",
+      "name_vi": "Đặc biệt và câu cảm thán",
+      "formula": "尤其 (+ 是) + phần nhấn; 多么 + Adj/VP (+ 啊)",
+      "note_vi": "尤其 làm nổi bật một trường hợp trong nhóm; 多么 nhấn cảm thán về mức độ, thường dùng cùng 啊 chứ không thay cho câu hỏi số lượng 多少.",
+      "drills": [
+        {
+          "focus_id": "youqi",
+          "focus": "尤其",
+          "prompt_vi": "Tôi thích trái cây, đặc biệt thích xoài.",
+          "reference_zh": "我喜欢水果，尤其喜欢芒果。",
+          "hint_vi": "尤其 chọn một trường hợp nổi bật trong nhóm; cũng có thể nói 尤其是芒果.",
+          "listening": {
+            "text_zh": "冬天这里很冷，尤其是晚上。",
+            "reference_vi": "Mùa đông ở đây rất lạnh, nhất là buổi tối."
+          },
+          "production": {
+            "prompt_vi": "Tôi thích trái cây, đặc biệt thích xoài.",
+            "reference_zh": "我喜欢水果，尤其喜欢芒果。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "duome",
+          "focus": "多么",
+          "prompt_vi": "Phong cảnh ở đây đẹp biết bao!",
+          "reference_zh": "这里的风景多么美啊！",
+          "hint_vi": "多么 + tính từ + 啊 là cảm thán; không hỏi số lượng như 多少.",
+          "listening": {
+            "text_zh": "这是一件多么幸福的事啊！",
+            "reference_vi": "Đây là một việc hạnh phúc biết bao!"
+          },
+          "production": {
+            "prompt_vi": "Phong cảnh ở đây đẹp biết bao!",
+            "reference_zh": "这里的风景多么美啊！"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    }
+  ],
+  "g_hsk4_2025_p392_07": [
+    {
+      "unit_id": "p392_07_1",
+      "title": "共 / 全 / 至少",
+      "name_vi": "Tổng số, toàn bộ và cận dưới",
+      "formula": "共 + số/lượng; 全 + V/Adj; 至少 + số/lượng hoặc mức tối thiểu",
+      "note_vi": "共 nói tổng cộng; 全 bao quát cả nhóm hoặc toàn bộ; 至少 chỉ cận dưới, có thể nhiều hơn, không phải 正好.",
+      "drills": [
+        {
+          "focus_id": "gong",
+          "focus": "共",
+          "prompt_vi": "Hôm nay chúng tôi đã kiểm tra tổng cộng ba mươi hộp.",
+          "reference_zh": "今天我们一共检查了三十盒。",
+          "hint_vi": "共 và 一共 đều nói tổng số; 一共 khẩu ngữ tự nhiên, bài vẫn chứa đúng 共.",
+          "listening": {
+            "text_zh": "两组共完成了五十件产品。",
+            "reference_vi": "Hai nhóm hoàn thành tổng cộng năm mươi sản phẩm."
+          },
+          "production": {
+            "prompt_vi": "Hôm nay chúng tôi đã kiểm tra tổng cộng ba mươi hộp.",
+            "reference_zh": "今天我们一共检查了三十盒。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "quan",
+          "focus": "全",
+          "prompt_vi": "Những tài liệu này đều đã được in xong.",
+          "reference_zh": "这些资料全都打印好了。",
+          "hint_vi": "全都 bao quát toàn bộ đối tượng; cũng có thể nói 全打印好了, không chỉ một phần.",
+          "listening": {
+            "text_zh": "客人全到齐了。",
+            "reference_vi": "Khách đều đã đến đông đủ."
+          },
+          "production": {
+            "prompt_vi": "Những tài liệu này đều đã được in xong.",
+            "reference_zh": "这些资料全都打印好了。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "zhishao",
+          "focus": "至少",
+          "prompt_vi": "Chúng ta cần ít nhất ba người để hoàn thành công việc này.",
+          "reference_zh": "我们至少需要三个人才能完成这项工作。",
+          "hint_vi": "至少三个人 cho phép ba hoặc nhiều hơn; không đồng nghĩa 正好三个人.",
+          "listening": {
+            "text_zh": "修这台机器至少需要两个小时。",
+            "reference_vi": "Sửa chiếc máy này cần ít nhất hai giờ."
+          },
+          "production": {
+            "prompt_vi": "Chúng ta cần ít nhất ba người để hoàn thành công việc này.",
+            "reference_zh": "我们至少需要三个人才能完成这项工作。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    },
+    {
+      "unit_id": "p392_07_2",
+      "title": "光 / 仅 / 仅仅",
+      "name_vi": "Giới hạn phạm vi và số lượng",
+      "formula": "光 + V/N; 仅/仅仅 + số/lượng hoặc phạm vi",
+      "note_vi": "光 mang nghĩa chỉ, thông dụng trong khẩu ngữ; 仅 gọn và thường gặp trong thông báo/văn viết; 仅仅 nhấn mức nhỏ hoặc phạm vi rất hạn chế. Có thể gần nghĩa nhưng bài cố định một trọng điểm.",
+      "drills": [
+        {
+          "focus_id": "guang",
+          "focus": "光",
+          "prompt_vi": "Chỉ nghe mà không nói thì không đủ.",
+          "reference_zh": "光听不说是不够的。",
+          "hint_vi": "光 ở đây là chỉ, không phải ánh sáng; 光…不… làm nổi bật giới hạn.",
+          "listening": {
+            "text_zh": "他光看书，不做练习。",
+            "reference_vi": "Anh ấy chỉ đọc sách, không làm bài tập."
+          },
+          "production": {
+            "prompt_vi": "Chỉ nghe mà không nói thì không đủ.",
+            "reference_zh": "光听不说是不够的。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "jin",
+          "focus": "仅",
+          "prompt_vi": "Hoạt động này chỉ mở cửa cho nhân viên công ty.",
+          "reference_zh": "本次活动仅对公司员工开放。",
+          "hint_vi": "仅 phù hợp thông báo, giới hạn đối tượng; 只/仅仅 cũng hợp nghĩa nếu không yêu cầu đúng từ mục tiêu.",
+          "listening": {
+            "text_zh": "本店仅接受现金付款。",
+            "reference_vi": "Cửa hàng này chỉ chấp nhận thanh toán bằng tiền mặt."
+          },
+          "production": {
+            "prompt_vi": "Hoạt động này chỉ mở cửa cho nhân viên công ty.",
+            "reference_zh": "本次活动仅对公司员工开放。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "jinjin",
+          "focus": "仅仅",
+          "prompt_vi": "Cuộc họp chỉ kéo dài vỏn vẹn mười phút.",
+          "reference_zh": "会议仅仅开了十分钟。",
+          "hint_vi": "仅仅 nhấn mức rất nhỏ, không phải ít nhất mười phút.",
+          "listening": {
+            "text_zh": "他仅仅用了半个小时就完成了任务。",
+            "reference_vi": "Anh ấy chỉ mất vỏn vẹn nửa giờ là hoàn thành nhiệm vụ."
+          },
+          "production": {
+            "prompt_vi": "Cuộc họp chỉ kéo dài vỏn vẹn mười phút.",
+            "reference_zh": "会议仅仅开了十分钟。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    }
+  ],
+  "g_hsk4_2025_p392_09": [
+    {
+      "unit_id": "p392_09_1",
+      "title": "重新 / 再次",
+      "name_vi": "Làm lại từ đầu và làm/lặp lần nữa",
+      "formula": "重新 + V; 再次 + V",
+      "note_vi": "重新 thường nói làm lại, lập lại hoặc bắt đầu lại; 再次 nói xảy ra/làm thêm lần nữa, không nhất thiết từ đầu. Có thể gần nghĩa trong một số ngữ cảnh như kiểm tra lại.",
+      "drills": [
+        {
+          "focus_id": "chongxin",
+          "focus": "重新",
+          "prompt_vi": "Báo cáo này có quá nhiều lỗi, tôi phải viết lại từ đầu.",
+          "reference_zh": "这份报告错误太多，我得重新写。",
+          "hint_vi": "重新写 diễn tả viết lại; 重 ở đây đọc chóng, không phải zhòng (nặng).",
+          "listening": {
+            "text_zh": "信息不准确，请重新填写这张表。",
+            "reference_vi": "Thông tin không chính xác, xin điền lại biểu mẫu này."
+          },
+          "production": {
+            "prompt_vi": "Báo cáo này có quá nhiều lỗi, tôi phải viết lại từ đầu.",
+            "reference_zh": "这份报告错误太多，我得重新写。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "zaici",
+          "focus": "再次",
+          "prompt_vi": "Một lần nữa, xin cảm ơn sự giúp đỡ của bạn.",
+          "reference_zh": "再次感谢你的帮助。",
+          "hint_vi": "再次感谢 nhấn hành động cảm ơn được lặp lại; không dùng 重新感谢 cho ý này.",
+          "listening": {
+            "text_zh": "这支球队再次获得了冠军。",
+            "reference_vi": "Đội bóng này một lần nữa giành chức vô địch."
+          },
+          "production": {
+            "prompt_vi": "Một lần nữa, xin cảm ơn sự giúp đỡ của bạn.",
+            "reference_zh": "再次感谢你的帮助。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    },
+    {
+      "unit_id": "p392_09_2",
+      "title": "往往 / 偶尔 / 老",
+      "name_vi": "Thường theo xu hướng, thỉnh thoảng và cứ hay",
+      "formula": "往往/偶尔/老 + V/VP",
+      "note_vi": "往往 thường diễn tả xu hướng/quy luật trong điều kiện tương tự; 偶尔 chỉ tần suất thấp; 老 mang nghĩa cứ hay, thường có sắc thái khẩu ngữ và đôi khi phàn nàn.",
+      "drills": [
+        {
+          "focus_id": "wangwang",
+          "focus": "往往",
+          "prompt_vi": "Khi trời mưa, xe buýt thường đến muộn.",
+          "reference_zh": "下雨的时候，公交车往往会晚到。",
+          "hint_vi": "往往 chỉ xu hướng lặp trong điều kiện trời mưa, không dự đoán một lần duy nhất ngày mai.",
+          "listening": {
+            "text_zh": "这种错误往往发生在最后一步。",
+            "reference_vi": "Loại lỗi này thường xảy ra ở bước cuối."
+          },
+          "production": {
+            "prompt_vi": "Khi trời mưa, xe buýt thường đến muộn.",
+            "reference_zh": "下雨的时候，公交车往往会晚到。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "ouer",
+          "focus": "偶尔",
+          "prompt_vi": "Cuối tuần tôi thỉnh thoảng đi xem phim.",
+          "reference_zh": "周末我偶尔去看电影。",
+          "hint_vi": "偶尔 chỉ không thường xuyên, đặt trước động từ; không đồng nghĩa 经常.",
+          "listening": {
+            "text_zh": "他平时在家吃饭，偶尔也去饭馆。",
+            "reference_vi": "Bình thường anh ấy ăn ở nhà, thỉnh thoảng cũng đến quán ăn."
+          },
+          "production": {
+            "prompt_vi": "Cuối tuần tôi thỉnh thoảng đi xem phim.",
+            "reference_zh": "周末我偶尔去看电影。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        },
+        {
+          "focus_id": "lao",
+          "focus": "老",
+          "prompt_vi": "Dạo này anh ấy cứ hay quên mang chìa khóa.",
+          "reference_zh": "他最近老忘带钥匙。",
+          "hint_vi": "老 + V là cứ hay, dễ mang sắc thái phàn nàn; không hiểu là tuổi già.",
+          "listening": {
+            "text_zh": "这台机器最近老出问题。",
+            "reference_vi": "Chiếc máy này dạo gần đây cứ hay gặp trục trặc."
+          },
+          "production": {
+            "prompt_vi": "Dạo này anh ấy cứ hay quên mang chìa khóa.",
+            "reference_zh": "他最近老忘带钥匙。"
+          },
+          "native_reviewed": false,
+          "review_status": "ai_reviewed"
+        }
+      ],
+      "native_reviewed": false,
+      "review_status": "ai_reviewed"
+    }
+  ]
+}

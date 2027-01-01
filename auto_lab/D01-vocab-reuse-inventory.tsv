@@ -1,0 +1,1001 @@
+priority_order	word_id	hanzi	pinyin_source	meaning_vi_source	pos_hsk_source	pack_count	token_pack_count	exact_token_pack_count	tagged_occurrences	source_pack_ids	source_lessons	draft_priority_group	priority_reason	explicit_utility_focus	subtlex_rank_source	needs_meaning_review	native_reviewed
+1	v_hsk25_1001	啊	ā	thán từ biểu thị sự ngạc nhiên · A! · Ồ!	叹	1	1	1	1	ctx_x_zoo_family_011	57	daily	manual_general_spoken_utility	True	38	False	False
+2	v_hsk25_1534	嗯	ǹg		叹	1	1	1	1	ctx_x_radio_episode_011	74	daily	manual_general_spoken_utility	True	128	True	False
+3	v_hsk25_1408	就是	jiùshì	chính xác; đúng · chỉ; đơn giản; chỉ là · (dùng với 也[ye3]) ngay cả; thậm chí nếu	助、副、连	1	1	1	1	ctx_friend_010	24	daily	manual_general_spoken_utility	True	152	False	False
+4	v_hsk25_1865	一切	yíqiè		代	1	1	1	1	ctx_x_water_clean_011	67	daily	manual_general_spoken_utility	True	191	True	False
+5	v_hsk25_1013	棒	bàng	gậy · côn · dùi · giỏi · có khả năng · mạnh · tuyệt vời · lượng từ cho chặng của cuộc đua tiếp sức	形、（名）	1	1	1	1	ctx_x_language_club_011	53	daily	manual_general_spoken_utility	True	222	False	False
+6	v_hsk25_1538	弄	nòng		动	1	1	1	1	ctx_x_machine_layout_011	37	daily	manual_general_spoken_utility	True	271	True	False
+7	v_hsk25_1708	算	suàn	coi như · tính toán · tính · toán	动、副	1	1	1	2	ctx_x_careful_choices_011	73	daily	manual_general_spoken_utility	True	276	False	False
+8	v_hsk25_1762	完全	wánquán	hoàn chỉnh; toàn bộ · hoàn toàn; toàn diện	形、副	1	1	1	1	ctx_x_online_shop_011	48	daily	manual_general_spoken_utility	True	295	False	False
+9	v_hsk25_1141	到底	dàodǐ	cuối cùng · rốt cuộc · khi tất cả đã được nói và làm · xét cho cùng · đến cuối cùng · đến tận cùng	副	1	1	1	1	ctx_x_legal_advice_011	62	daily	manual_general_spoken_utility	True	350	False	False
+10	v_hsk25_1878	永远	yǒngyuǎn	mãi mãi · vĩnh cửu	副、名	1	1	1	1	ctx_friend_010	24	daily	manual_general_spoken_utility	True	357	False	False
+11	v_hsk25_1103	从来	cónglái	luôn luôn · mọi lúc · không bao giờ (nếu dùng trong câu phủ định)	副	1	1	1	1	ctx_x_language_club_011	53	daily	manual_general_spoken_utility	True	401	False	False
+12	v_hsk25_1811	消息	xiāoxi	tin tức · thông tin · LT:條|条[tiao2]	名	1	1	1	1	ctx_interview_008	6	daily	manual_general_spoken_utility	True	411	False	False
+13	v_hsk25_1607	确实	quèshí	thực sự · thật · sự thật · có thật · đáng tin cậy · đúng	副	1	1	1	1	ctx_x_school_award_011	54	daily	manual_general_spoken_utility	True	440	False	False
+14	v_hsk25_1380	接受	jiēshòu	chấp nhận (đề nghị, trừng phạt, hối lộ, v.v.); đồng ý	动	1	1	1	1	ctx_x_salary_discussion_011	39	daily	manual_general_spoken_utility	True	450	False	False
+15	v_hsk25_1136	当时	dāngshí	lúc đó · vào thời điểm đó · trong khi	名	1	1	1	1	ctx_friend_010	24	daily	manual_general_spoken_utility	True	483	False	False
+16	v_hsk25_1956	至少	zhìshǎo	ít nhất · (nói một cách) tối thiểu	副	1	1	1	1	ctx_x_careful_choices_011	73	daily	manual_general_spoken_utility	True	495	False	False
+17	v_hsk25_1060	猜	cāi	đoán	动	1	1	1	1	ctx_x_school_exams_011	51	daily	manual_general_spoken_utility	True	514	False	False
+18	v_hsk25_1907	约会	yuēhuì	cuộc hẹn · hẹn hò · buổi hẹn · LT:次[ci4],個|个[ge4] · sắp xếp gặp mặt	动、名	1	1	1	1	ctx_x_dating_evening_011	58	daily	manual_general_spoken_utility	True	539	False	False
+19	v_hsk25_1131	待	dāi	ở lại	动	1	1	1	1	ctx_coldweather_010	21	daily	manual_general_spoken_utility	True	551	False	False
+20	v_hsk25_1386	解释	jiěshì	giải thích · giải nghĩa · diễn giải · phân tích · LT:個|个[ge4]	动	1	1	1	1	ctx_deadline_008	12	daily	manual_general_spoken_utility	True	554	False	False
+21	v_hsk25_1770	危险	wēixiǎn	nguy hiểm	形、名	1	1	1	1	ctx_traffic_010	18	daily	manual_general_spoken_utility	True	581	False	False
+22	v_hsk25_1724	讨厌	tǎoyàn	ghét · không ưa · đáng ghét · rắc rối · phiền phức	形、动	1	1	1	1	ctx_x_late_evening_011	72	daily	manual_general_spoken_utility	True	582	False	False
+23	v_hsk25_1827	醒	xǐng	tỉnh dậy · tỉnh táo · nhận ra · tỉnh rượu · tỉnh lại	动	1	1	1	1	ctx_x_doctor_visit_011	42	daily	manual_general_spoken_utility	True	604	False	False
+24	v_hsk25_1891	有趣	yǒuqù	thú vị · hấp dẫn · hài hước	形	1	1	1	2	ctx_x_zoo_family_011	57	daily	manual_general_spoken_utility	True	617	False	False
+25	v_hsk25_1210	父母	fùmǔ	cha và mẹ; phụ huynh	名	1	1	1	1	ctx_childhood_010	19	daily	manual_general_spoken_utility	True	640	False	False
+26	v_hsk25_1970	转	zhuǎn	xoay · chuyển hướng · chuyển giao · chuyển tiếp (thư) · (Internet) chia sẻ (nội dung của người khác)	动	1	1	1	1	ctx_x_town_tour_011	76	daily	manual_general_spoken_utility	True	660	False	False
+27	v_hsk25_1197	放弃	fàngqì	từ bỏ; bỏ rơi; từ chối; đầu hàng; chấp nhận thua; buông tay	动	1	1	1	1	ctx_goals_010	29	daily	manual_general_spoken_utility	True	666	False	False
+28	v_hsk25_1342	加油	jiāyóu	thêm dầu; đổ xăng; tiếp nhiên liệu · tăng tốc; đạp ga · (nghĩa bóng) nỗ lực thêm; cổ vũ ai đó	动	1	1	1	1	ctx_x_school_award_011	54	daily	manual_general_spoken_utility	True	717	False	False
+29	v_hsk25_1660	实际上	shíjìshàng	thực ra · trên thực tế · thực tế là · trong thực hành	副	1	1	1	1	ctx_x_table_tennis_011	56	daily	manual_general_spoken_utility	True	718	False	False
+30	v_hsk25_1459	冷静	lěngjìng	bình tĩnh; điềm tĩnh; không cảm xúc · (nơi chốn) vắng vẻ; yên tĩnh	形	1	1	1	1	ctx_friend_010	24	daily	manual_general_spoken_utility	True	750	False	False
+31	v_hsk25_1615	扔	rēng	ném · vứt đi	动	1	1	1	1	ctx_x_machine_layout_011	37	daily	manual_general_spoken_utility	True	752	False	False
+32	v_hsk25_1965	祝	zhù		动	1	1	1	1	ctx_x_school_award_011	54	daily	manual_general_spoken_utility	True	754	True	False
+33	v_hsk25_1505	梦	mèng	giấc mơ (LT: 場|场[chang2],個|个[ge4]) · (dạng kết hợp) mơ	名、动	1	1	1	1	ctx_x_night_camping_011	65	daily	manual_general_spoken_utility	True	775	False	False
+34	v_hsk25_1247	各位	gèwèi	mọi người · tất cả (khách, đồng nghiệp, v.v.) · các bạn	代	1	1	1	1	ctx_airport_010	13	daily	manual_general_spoken_utility	True	786	False	False
+35	v_hsk25_1570	气	qì	khí; không khí · mùi · thời tiết · làm tức giận; gây bực mình; tức giận · năng lượng sống; khí	名、动	1	1	1	1	ctx_x_football_fans_011	55	daily	manual_general_spoken_utility	True	805	False	False
+36	v_hsk25_1264	姑娘	gūniang	cô gái · người phụ nữ trẻ · cô thiếu nữ · con gái · cô (cách gọi cũ) · LT:個|个[ge4]	名	1	1	1	2	ctx_family_010	25	daily	manual_general_spoken_utility	True	834	False	False
+37	v_hsk25_1860	钥匙	yàoshi	chìa khóa · Lượng từ: 把[ba3]	名	1	1	1	1	ctx_lostbag_010	32	daily	manual_general_spoken_utility	True	837	False	False
+38	v_hsk25_1326	即使	jíshǐ	dù cho; mặc dù	连	1	1	1	1	ctx_exam_008	7	daily	manual_general_spoken_utility	True	885	False	False
+39	v_hsk25_1144	道歉	dàoqiàn	xin lỗi	动	1	1	1	1	ctx_friend_010	24	daily	manual_general_spoken_utility	True	902	False	False
+40	v_hsk25_1664	实在	shízài	thực sự · thật sự · quả thật · đúng · thành thật · đáng tin cậy · (triết học) hiện thực	形、副	1	1	1	1	ctx_x_salary_discussion_011	39	daily	manual_general_spoken_utility	True	904	False	False
+41	v_hsk25_1338	加入	jiārù	trở thành thành viên · tham gia · trộn vào · tham gia vào · thêm vào	动	1	1	1	1	ctx_x_salary_discussion_011	39	daily	manual_general_spoken_utility	True	906	False	False
+42	v_hsk25_1901	原谅	yuánliàng	tha lỗi · tha thứ · xóa lỗi	动	1	1	1	1	ctx_friend_010	24	daily	manual_general_spoken_utility	True	911	False	False
+43	v_hsk25_1492	乱	luàn	trong tình trạng rối loạn · trạng thái tinh thần bối rối · mất trật tự · biến động · bạo loạn · quan hệ tình dục phi pháp · làm rối loạn · trộn lẫn · không phân biệt · bừa bãi · tùy tiện	形、副	1	1	1	1	ctx_x_legal_advice_011	62	daily	manual_general_spoken_utility	True	928	False	False
+44	v_hsk25_1345	假	jiǎ		形	1	1	1	1	ctx_x_online_shop_011	48	daily	manual_general_spoken_utility	True	939	True	False
+45	v_hsk25_1111	答应	dāying	trả lời; phản hồi · trả lời tích cực; đồng ý; chấp nhận; hứa	动	1	1	1	1	ctx_x_rented_flat_011	45	daily	manual_general_spoken_utility	True	953	False	False
+46	v_hsk25_1621	日子	rìzi	ngày · một ngày (trong lịch) · những ngày trong cuộc sống	名	1	1	1	1	ctx_childhood_010	19	daily	manual_general_spoken_utility	True	970	False	False
+47	v_hsk25_1848	严重	yánzhòng	nghiêm trọng · nguy kịch · nặng nề · trầm trọng	形	1	1	1	1	ctx_clinic_008	2	daily	manual_general_spoken_utility	True	976	False	False
+48	v_hsk25_1758	脱	tuō	rụng · cởi · thoát · thoát khỏi	动	1	1	1	1	ctx_x_night_camping_011	65	daily	manual_general_spoken_utility	True	987	False	False
+49	v_hsk25_1180	多么	duōme	như thế nào (tuyệt vời, v.v.) · thật là (một ý tưởng tuyệt vời, v.v.) · dù (có khó khăn, v.v.) · (trong câu nghi vấn) bao nhiêu · mức độ nào	副	1	1	1	1	ctx_x_zoo_family_011	57	daily	manual_general_spoken_utility	True	1019	False	False
+50	v_hsk25_1617	仍然	réngrán	vẫn; như trước	副	1	1	1	1	ctx_sports_010	15	daily	manual_general_spoken_utility	True	1027	False	False
+51	v_hsk25_1906	约	yuē	hẹn · mời · xấp xỉ · ước định · hiệp ước · tiết kiệm · hạn chế · rút gọn (phân số) · súc tích	动、副	1	1	1	1	ctx_x_table_tennis_011	56	daily	manual_general_spoken_utility	True	1037	False	False
+52	v_hsk25_1222	赶	gǎn	đuổi kịp; bắt kịp · vội; gấp · cố gắng bắt (xe buýt,...) · lùa (gia súc,...) đi; đuổi (ai đó) đi · tận dụng (cơ hội) · cho đến; trước (một thời điểm nhất định)	动	1	1	1	1	ctx_x_business_trip_011	50	daily	manual_general_spoken_utility	True	1039	False	False
+53	v_hsk25_1303	怀疑	huáiyí	nghi ngờ (điều gì); hoài nghi · có nghi ngại; ấp ủ sự nghi ngờ; nghi rằng	动	1	1	1	1	ctx_x_fire_notice_011	38	daily	manual_general_spoken_utility	True	1041	False	False
+54	v_hsk25_1416	拒绝	jùjué	từ chối; khước từ; bác bỏ	动	1	1	1	1	ctx_x_legal_advice_011	62	daily	manual_general_spoken_utility	True	1045	False	False
+55	v_hsk25_1558	破	pò	hỏng · hư · hao mòn · tệ · hỏng bét · phá, tách hoặc chẻ · bỏ đi · phá hủy · tuyệt giao · đánh bại · chiếm được (một thành phố,...) · vạch trần sự thật	动、形	1	1	1	1	ctx_sale_010	27	daily	manual_general_spoken_utility	True	1052	False	False
+56	v_hsk25_1862	夜	yè		名、量	1	1	1	1	ctx_x_night_camping_011	65	daily	manual_general_spoken_utility	True	1059	True	False
+57	v_hsk25_1914	再次	zàicì	một lần nữa; lại lần nữa	副	1	1	1	1	ctx_traffic_010	18	daily	manual_general_spoken_utility	True	1075	False	False
+58	v_hsk25_1232	感受	gǎnshòu	cảm nhận · nhận thức · cảm thấy (qua giác quan) · trải nghiệm · một cảm giác · một ấn tượng · một trải nghiệm	动、名	1	1	1	1	ctx_vacation_010	23	daily	manual_general_spoken_utility	True	1081	False	False
+59	v_hsk25_1051	不得不	bùdébù	không có lựa chọn nào khác ngoài · phải · đành phải · không thể không · không tránh được	副	1	1	1	1	ctx_x_factory_orders_011	34	daily	manual_general_spoken_utility	True	1087	False	False
+60	v_hsk25_1745	通知	tōngzhī	thông báo · thông tin · thông tri · LT:個|个[ge4]	动、名	1	1	1	1	ctx_traffic_010	18	daily	manual_general_spoken_utility	True	1087	False	False
+61	v_hsk25_1656	失望	shīwàng	thất vọng · mất hy vọng · tuyệt vọng	动、形	1	1	1	1	ctx_friend_010	24	daily	manual_general_spoken_utility	True	1095	False	False
+62	v_hsk25_1912	允许	yǔnxǔ	cho phép · đồng ý	动	1	1	1	1	ctx_x_embassy_form_011	70	daily	manual_general_spoken_utility	True	1095	False	False
+63	v_hsk25_1464	厉害	lìhai	(dùng để mô tả ai đó hoặc điều gì đó gây ấn tượng mạnh, dù tích cực hay tiêu cực) kinh khủng; dữ dội; nghiêm trọng; tàn khốc; tuyệt vời; xuất sắc · (về người) nghiêm nghị; nghiêm khắc; khắt khe; sắc sảo; cứng rắn · (về động vật) hung dữ · (về sự giống nhau) nổi bật · (về rượu hoặc ớt) mạnh · (về vi khuẩn) độc hại	形	1	1	1	1	ctx_x_table_tennis_011	56	daily	manual_general_spoken_utility	True	1155	False	False
+64	v_hsk25_1825	兴奋	xīngfèn	phấn khích · phấn khởi · (sinh lý) sự kích thích	形、动	1	1	1	1	ctx_family_010	25	daily	manual_general_spoken_utility	True	1166	False	False
+65	v_hsk25_1395	精彩	jīngcǎi	tuyệt vời · kỳ diệu · xuất sắc	形	1	1	1	1	ctx_theater_010	17	daily	manual_general_spoken_utility	True	1185	False	False
+66	v_hsk25_1895	愉快	yúkuài	vui tươi · một cách vui vẻ · vui thích · dễ chịu · một cách dễ chịu · hài lòng · hạnh phúc · vui mừng	形	1	1	1	1	ctx_weekend_008	11	daily	manual_general_spoken_utility	True	1204	False	False
+67	v_hsk25_1419	开玩笑	kāiwánxiào	đùa giỡn; chế nhạo; nói đùa		1	1	1	1	ctx_x_radio_episode_011	74	daily	manual_general_spoken_utility	True	1209	False	False
+68	v_hsk25_1432	客气	kèqi	lịch sự · nhã nhặn · trang trọng · khiêm tốn	形、动	1	1	1	1	ctx_x_language_club_011	53	daily	manual_general_spoken_utility	True	1265	False	False
+69	v_hsk25_1429	可惜	kěxī	thật đáng tiếc · tiếc quá · không may	形	1	1	1	2	ctx_x_school_award_011	54	daily	manual_general_spoken_utility	True	1852	False	False
+70	v_hsk25_1817	笑话	xiàohua	trò đùa; chuyện cười (Lượng từ: 個|个[ge4]) · chế nhạo; chế giễu · lố bịch; vô lý	名、动	1	1	1	2	ctx_x_language_club_011	53	daily	manual_general_spoken_utility	True	1852	False	False
+71	v_hsk25_1689	熟悉	shúxi		动	1	1	1	1	ctx_officeit_010	22	daily	manual_general_spoken_utility	True	2055	True	False
+72	v_hsk25_1684	受不了	shòubuliǎo		动	1	1	1	1	ctx_x_salary_discussion_011	39	daily	manual_general_spoken_utility	True	2155	True	False
+73	v_hsk25_1292	好笑	hǎoxiào	buồn cười; vui nhộn; lố bịch	形	1	1	1	1	ctx_x_language_club_011	53	daily	manual_general_spoken_utility	True	2304	False	False
+74	v_hsk25_1521	耐心	nàixīn	kiên nhẫn · tính kiên nhẫn	形、名	1	1	1	1	ctx_goals_010	29	daily	manual_general_spoken_utility	True	2575	False	False
+75	v_hsk25_1462	礼貌	lǐmào	lịch sự; lễ phép; tác phong · lịch sự; lễ phép	名、形	1	1	1	1	ctx_x_language_club_011	53	daily	manual_general_spoken_utility	True	2662	False	False
+76	v_hsk25_1882	幽默	yōumò	(từ mượn) hài hước · hài hước	形	1	1	1	1	ctx_x_language_club_011	53	daily	manual_general_spoken_utility	True	3714	False	False
+77	v_hsk25_1545	排队	páiduì	xếp hàng	动	1	1	1	1	ctx_x_school_new_term_011	52	daily	manual_general_spoken_utility	True	4438	False	False
+78	v_hsk25_1703	死	sǐ	chết · không thể qua được · không linh hoạt · cứng nhắc · cực kỳ · chết tiệt	动、形、（副）	1	1	1	1	ctx_x_late_evening_011	72	daily	source_pack_daily	False	103	False	False
+79	v_hsk25_1220	干	gān		形、（名）	1	1	1	1	ctx_coldweather_010	21	daily	source_pack_daily	False	107	True	False
+80	v_hsk25_1473	两	liǎng		量	1	1	1	1	ctx_x_rented_flat_011	45	daily	source_pack_daily	False	121	True	False
+81	v_hsk25_1147	等	děng		助、（名、量）	1	1	1	1	ctx_bank_010	28	daily	source_pack_daily	False	130	True	False
+82	v_hsk25_1135	当	dāng		动、介	1	1	1	1	ctx_x_kitchen_cooking_011	46	daily	source_pack_daily	False	146	True	False
+83	v_hsk25_1959	种	zhòng	trồng · nuôi trồng · canh tác	动	1	1	1	1	ctx_childhood_010	19	daily	source_pack_daily	False	247	False	False
+84	v_hsk25_1311	活	huó	sống · còn sống · đang sống · công việc · tay nghề	动、形、名	1	1	1	1	ctx_x_town_tour_011	76	daily	source_pack_daily	False	311	False	False
+85	v_hsk25_1400	警察	jǐngchá	cảnh sát; sĩ quan cảnh sát	名	1	1	1	3	ctx_x_lost_wallet_011	63	daily	source_pack_daily	False	318	False	False
+86	v_hsk25_1819	心	xīn	tim · tâm · trái tim · trung tâm · lõi · LT:顆|颗[ke1],個|个[ge4]	名	1	1	1	1	ctx_x_family_homecoming_011	59	daily	source_pack_daily	False	385	False	False
+87	v_hsk25_1832	兄弟	xiōngdì	anh em · em trai · LT: 個|个[ge4] · tôi (cách khiêm tốn nam giới dùng trong phát biểu công khai) · tình anh em · thuộc về anh em	名	1	1	1	1	ctx_x_family_homecoming_011	59	daily	source_pack_daily	False	400	False	False
+88	v_hsk25_1874	赢	yíng	thắng · chiến thắng · có lợi	动	1	1	1	1	ctx_x_football_fans_011	55	daily	source_pack_daily	False	410	False	False
+89	v_hsk25_1173	队	duì	phi đội · đội · nhóm · LT: 個|个[ge4]	名、（量）	1	1	1	2	ctx_x_football_fans_011	55	daily	source_pack_daily	False	416	False	False
+90	v_hsk25_1099	此	cǐ	này; những...này	代	1	1	1	1	ctx_x_embassy_form_011	70	daily	source_pack_daily	False	442	False	False
+91	v_hsk25_1500	美	měi		形	1	1	1	1	ctx_x_dating_evening_011	58	daily	source_pack_daily	False	462	True	False
+92	v_hsk25_1645	甚至	shènzhì	thậm chí; đến mức mà	连	1	1	1	1	ctx_x_football_fans_011	55	daily	source_pack_daily	False	470	False	False
+93	v_hsk25_1927	真正	zhēnzhèng	chính hãng; thật; đúng · thật sự; quả thật	形、副	1	1	1	1	ctx_friend_010	24	daily	source_pack_daily	False	472	False	False
+94	v_hsk25_1781	无	wú	không có · không · không có gì · thiếu · không- · vô- · -thiếu	动	1	1	1	1	ctx_x_town_tour_011	76	daily	source_pack_daily	False	502	False	False
+95	v_hsk25_1162	调查	diàochá	điều tra · cuộc điều tra · khảo sát · cuộc thăm dò (ý kiến) · LT:項|项[xiang4],個|个[ge4]	动	1	1	1	1	ctx_online_008	5	daily	source_pack_daily	False	532	False	False
+96	v_hsk25_1964	主意	zhǔyi	kế hoạch · ý tưởng · quyết định · LT:個|个[ge4] · cách phát âm Bắc Kinh [zhu2 yi5]	名	1	1	1	1	ctx_environment_008	9	daily	source_pack_daily	False	548	False	False
+97	v_hsk25_1648	生命	shēngmìng	sự sống (như đặc trưng của sinh vật) · sinh vật; sinh thể (LT:個|个[ge4],條|条[tiao2])	名	1	1	1	1	ctx_x_clinic_help_011	43	daily	source_pack_daily	False	564	False	False
+98	v_hsk25_1951	指	zhǐ	ngón tay · chỉ vào hoặc đến · chỉ ra hoặc đề cập đến · phụ thuộc vào · dựa vào · (tóc) dựng đứng lên	动	1	1	1	2	ctx_x_haircut_011	61	daily	source_pack_daily	False	580	False	False
+99	v_hsk25_1974	装	zhuāng	trang sức · trang trí · mặc · quần áo · trang phục (của diễn viên trong vở kịch) · đóng vai · giả vờ · lắp đặt · sửa chữa · gói (thứ gì vào túi) · tải · đóng gói	动	1	1	1	1	ctx_lostbag_010	32	daily	source_pack_daily	False	648	False	False
+100	v_hsk25_1666	使	shǐ	khiến · làm cho · cho phép · sử dụng · thuê · phái · dạy ai làm việc gì · đặc phái viên · người đưa tin	动	1	1	1	1	ctx_sports_010	15	daily	source_pack_daily	False	659	False	False
+101	v_hsk25_1579	强	qiáng		形	1	1	1	1	ctx_sports_010	15	daily	source_pack_daily	False	669	True	False
+102	v_hsk25_1818	血	xiě		名	1	1	1	1	ctx_x_clinic_help_011	43	daily	source_pack_daily	False	679	True	False
+103	v_hsk25_1430	克	kè		量	1	1	1	1	ctx_x_kitchen_cooking_011	46	daily	source_pack_daily	False	757	True	False
+104	v_hsk25_1980	自	zì	(dạng kết hợp) tự; bản thân · từ · tự nhiên; hiển nhiên	介	1	1	1	1	ctx_x_town_tour_011	76	daily	source_pack_daily	False	841	False	False
+105	v_hsk25_1496	满	mǎn		形、动	1	1	1	1	ctx_x_night_camping_011	65	daily	source_pack_daily	False	938	True	False
+106	v_hsk25_1511	秒	miǎo	giây (đơn vị thời gian) · giây cung (đơn vị đo góc) · (khẩu ngữ) ngay lập tức	量	1	1	1	1	ctx_x_football_fans_011	55	daily	source_pack_daily	False	961	False	False
+107	v_hsk25_1991	座	zuò	chỗ ngồi · cơ sở · đế · (cổ) hậu tố dùng trong cách xưng hô tôn kính, ví dụ: 师座|师座[shi1 zuo4] · LT:個|个[ge4] · lượng từ cho tòa nhà, núi và các vật thể cố định tương tự	名、量	1	1	1	1	ctx_vacation_010	23	daily	source_pack_daily	False	972	False	False
+108	v_hsk25_1167	动作	dòngzuò	chuyển động; cử động; hành động (LT:個|个[ge4]) · diễn; di chuyển	名	1	1	1	1	ctx_fitness_010	26	daily	source_pack_daily	False	1029	False	False
+109	v_hsk25_1610	人生	rénshēng	đời người (thời gian sống trên thế gian)	名	1	1	1	1	ctx_x_film_radio_011	60	daily	source_pack_daily	False	1054	False	False
+110	v_hsk25_1849	演	yǎn	biểu diễn (vở kịch, v.v.); dàn dựng (một buổi diễn) · (hình thức kết hợp) phát triển; diễn ra; thực hiện (một nhiệm vụ)	动	1	1	1	1	ctx_theater_010	17	daily	source_pack_daily	False	1066	False	False
+111	v_hsk25_1137	刀	dāo		名	1	1	1	1	ctx_cooking_010	16	daily	source_pack_daily	False	1091	True	False
+112	v_hsk25_1316	获得	huòdé	đạt được; nhận được; có được	动	1	1	1	1	ctx_sports_010	15	daily	source_pack_daily	False	1098	False	False
+113	v_hsk25_1743	通	tōng	đi qua · biết rõ · (hậu tố) chuyên gia · kết nối · giao tiếp · mở · thông · lượng từ cho thư, điện báo, cuộc gọi điện thoại, v.v.	动、形、（量）	1	1	1	1	ctx_x_town_tour_011	76	daily	source_pack_daily	False	1130	False	False
+114	v_hsk25_1622	入	rù	đi vào · tham gia · trở thành thành viên · xác nhận hoặc đồng ý với · viết tắt của 入聲|入声[ru4 sheng1]	动	1	1	1	1	ctx_x_town_tour_011	76	daily	source_pack_daily	False	1139	False	False
+115	v_hsk25_1920	责任	zérèn	trách nhiệm · lỗi · phận sự · LT:個|个[ge4]	名	1	1	1	1	ctx_environment_008	9	daily	source_pack_daily	False	1140	False	False
+116	v_hsk25_1663	食物	shíwù	thực phẩm · LT:種|种[zhong3]	名	1	1	1	1	ctx_x_healthy_habits_011	44	daily	source_pack_daily	False	1141	False	False
+117	v_hsk25_1875	赢得	yíngdé	giành chiến thắng · đạt được	动	1	1	1	1	ctx_sports_010	15	daily	source_pack_daily	False	1148	False	False
+118	v_hsk25_1503	美丽	měilì	đẹp	形	1	1	1	1	ctx_vacation_010	23	daily	source_pack_daily	False	1151	False	False
+119	v_hsk25_1271	观众	guānzhòng	khán giả; thính giả; khách tham quan (một triển lãm, v.v.)	名	1	1	1	2	ctx_theater_010	17	daily	source_pack_daily	False	1168	False	False
+120	v_hsk25_1851	演出	yǎnchū	diễn (trong một vở kịch) · biểu diễn · dàn dựng (một buổi diễn) · buổi biểu diễn · hòa nhạc · chương trình · LT:場|场[chang3],次[ci4]	动	1	1	1	1	ctx_theater_010	17	daily	source_pack_daily	False	1191	False	False
+121	v_hsk25_1179	顿	dùn	dừng · tạm dừng · sắp xếp · bày ra · dập đầu · dậm (chân) · ngay lập tức · lượng từ cho bữa ăn, trận đòn, lời mắng, v.v.: lần, trận, đợt, bữa	量、（动）	1	1	1	1	ctx_cooking_010	16	daily	source_pack_daily	False	1219	False	False
+122	v_hsk25_1981	自然	zìrán	tự nhiên · một cách tự nhiên	名、形、副	1	1	1	1	ctx_x_park_weather_011	64	daily	source_pack_daily	False	1241	False	False
+123	v_hsk25_1155	地球	dìqiú	trái đất · LT:個|个[ge4]	名	1	1	1	1	ctx_vacation_010	23	daily	source_pack_daily	False	1254	False	False
+124	v_hsk25_1695	帅	shuài		形	1	1	1	1	ctx_x_film_radio_011	60	daily	source_pack_daily	False	1260	True	False
+125	v_hsk25_1755	推	tuī	đẩy · cắt · từ chối · bác bỏ · khước từ · đùn đẩy (trách nhiệm) · hoãn · trì hoãn · thúc đẩy · đề cử · bầu chọn · massage	动	1	1	1	2	ctx_repair_010	33	daily	source_pack_daily	False	1271	False	False
+126	v_hsk25_1439	空	kòng	làm trống · trống rỗng · không có người · không gian · nhàn rỗi · thời gian rảnh	动、形、名	1	1	1	1	ctx_x_table_tennis_011	56	daily	source_pack_daily	False	1279	False	False
+127	v_hsk25_1915	再说	zàishuō	nói lại · hoãn thảo luận đến sau · hơn nữa · thêm vào đó · bên cạnh đó	动、连	1	1	1	1	ctx_x_careful_choices_011	73	daily	source_pack_daily	False	1279	False	False
+128	v_hsk25_1016	抱	bào	ôm · mang (trong tay) · ôm ấp · bao quanh · trân trọng · (khẩu ngữ) (quần áo) vừa vặn	动	1	1	1	2	ctx_x_dating_evening_011	58	daily	source_pack_daily	False	1281	False	False
+129	v_hsk25_1407	究竟	jiūjìng	đi đến tận cùng vấn đề · rốt cuộc · khi tất cả đã được nói và làm · (trong câu nghi vấn) cuối cùng · kết quả · kết cục	副、（名）	1	1	1	1	ctx_x_lost_wallet_011	63	daily	source_pack_daily	False	1282	False	False
+130	v_hsk25_1501	美好	měihǎo	đẹp · tốt đẹp	形	1	1	1	1	ctx_vacation_010	23	daily	source_pack_daily	False	1283	False	False
+131	v_hsk25_1721	躺	tǎng	ngả lưng · nằm xuống	动	1	1	1	1	ctx_x_night_camping_011	65	daily	source_pack_daily	False	1295	False	False
+132	v_hsk25_1415	聚会	jùhuì	tiệc họp mặt · gặp gỡ · tụ họp	动、名	1	1	1	1	ctx_birthday_010	31	daily	source_pack_daily	False	1301	False	False
+133	v_hsk25_1750	痛	tòng	đau · đau đớn · phiền muộn · sâu sắc · thấu đáo	形、（副）	1	1	1	1	ctx_fitness_010	26	daily	source_pack_daily	False	1311	False	False
+134	v_hsk25_1381	接着	jiēzhe	bắt và giữ · tiếp tục · tiến hành làm gì đó · theo sau · tiếp nối · rồi · sau đó · tiếp theo · tiến hành · tiếp diễn · lần lượt · đến lượt	动、副	1	1	1	1	ctx_bank_010	28	daily	source_pack_daily	False	1329	False	False
+135	v_hsk25_1322	激动	jīdòng	xúc động · khuấy động · phấn khích	形、动	1	1	1	1	ctx_sports_010	15	daily	source_pack_daily	False	1357	False	False
+136	v_hsk25_1539	女性	nǚxìng	phụ nữ · giới tính nữ	名	1	1	1	1	ctx_x_haircut_011	61	daily	source_pack_daily	False	1365	False	False
+137	v_hsk25_1109	错过	cuòguò	bỏ lỡ (tàu, cơ hội, v.v.)	动	1	1	1	1	ctx_x_commute_bus_011	49	daily	source_pack_daily	False	1373	False	False
+138	v_hsk25_1020	背	bēi		动	1	1	1	1	ctx_x_commute_bus_011	49	daily	source_pack_daily	False	1393	True	False
+139	v_hsk25_1787	吸	xī	thở · hút vào · hấp thụ · hít vào	动	1	1	1	1	ctx_x_park_weather_011	64	daily	source_pack_daily	False	1410	False	False
+140	v_hsk25_1156	地址	dìzhǐ	địa chỉ · LT:個|个[ge4]	名	1	1	1	1	ctx_lostbag_010	32	daily	source_pack_daily	False	1423	False	False
+141	v_hsk25_1679	收拾	shōushi	sắp xếp · dọn dẹp · thu dọn · sửa chữa · (khẩu ngữ) xử lý ai đó · trừng trị ai đó	动	1	1	1	1	ctx_repair_010	33	daily	source_pack_daily	False	1437	False	False
+142	v_hsk25_1963	周围	zhōuwéi	vùng lân cận; xung quanh; ngoại vi	名	1	1	1	1	ctx_x_rented_flat_011	45	daily	source_pack_daily	False	1442	False	False
+143	v_hsk25_1002	爱情	àiqíng	lãng mạn; tình yêu (lãng mạn) · LT:份[fen4]	名	1	1	1	1	ctx_x_dating_evening_011	58	daily	source_pack_daily	False	1464	False	False
+144	v_hsk25_1989	尊重	zūnzhòng	tôn kính · tôn trọng · tôn vinh · coi trọng · ưu tú · nghiêm túc · đúng mực	动、形	1	1	1	1	ctx_friend_010	24	daily	source_pack_daily	False	1466	False	False
+145	v_hsk25_1590	庆祝	qìngzhù	ăn mừng	动	1	1	1	1	ctx_sale_010	27	daily	source_pack_daily	False	1479	False	False
+146	v_hsk25_1696	顺便	shùnbiàn	một cách thuận tiện · nhân tiện · không tốn nhiều công sức	副	1	1	1	1	ctx_weekend_008	11	daily	source_pack_daily	False	1491	False	False
+147	v_hsk25_1834	修	xiū		动	1	1	1	1	ctx_traffic_010	18	daily	source_pack_daily	False	1495	True	False
+148	v_hsk25_1783	无聊	wúliáo	chán · chán nản · vô nghĩa	形	1	1	1	1	ctx_x_film_radio_011	60	daily	source_pack_daily	False	1498	False	False
+149	v_hsk25_1267	故意	gùyì	cố ý; có chủ đích	副	1	1	1	1	ctx_friend_010	24	daily	source_pack_daily	False	1520	False	False
+150	v_hsk25_1290	好处	hǎochù		名	1	1	1	1	ctx_x_healthy_habits_011	44	daily	source_pack_daily	False	1543	True	False
+151	v_hsk25_1588	轻松	qīngsōng	nhẹ nhàng · êm dịu · thư giãn · không nỗ lực · đơn giản · thư thái · không xem nặng vấn đề	形	1	1	1	1	ctx_fitness_010	26	daily	source_pack_daily	False	1561	False	False
+152	v_hsk25_1409	举	jǔ		动	1	1	1	1	ctx_x_commute_bus_011	49	daily	source_pack_daily	False	1564	True	False
+153	v_hsk25_1493	落	luò	rơi hoặc rụng · (mặt trời) lặn · (thủy triều) rút · hạ xuống · suy tàn hoặc chìm · bị tụt lại phía sau · rơi vào · nghỉ tại · nhận được · ghi chép lại · tung tích · nơi định cư	动	1	1	1	1	ctx_x_town_tour_011	76	daily	source_pack_daily	False	1570	False	False
+154	v_hsk25_1178	队长	duìzhǎng	đội trưởng · nhóm trưởng · LT:個|个[ge4]	名	1	1	1	1	ctx_sports_010	15	daily	source_pack_daily	False	1576	False	False
+155	v_hsk25_1488	旅馆	lǚguǎn	khách sạn · lượng từ: 家[jia1]	名	1	1	1	1	ctx_vacation_010	23	daily	source_pack_daily	False	1585	False	False
+156	v_hsk25_1228	赶快	gǎnkuài	nhanh chóng; ngay lập tức	副	1	1	1	1	ctx_x_commute_bus_011	49	daily	source_pack_daily	False	1587	False	False
+157	v_hsk25_1631	伤心	shāngxīn	đau buồn · tan nát cõi lòng · cảm thấy tổn thương sâu sắc	形	1	1	1	1	ctx_friend_010	24	daily	source_pack_daily	False	1595	False	False
+158	v_hsk25_1979	仔细	zǐxì	cẩn thận; chú ý; dè dặt · cẩn thận; chú ý	形	1	1	1	1	ctx_repair_010	33	daily	source_pack_daily	False	1611	False	False
+159	v_hsk25_1583	巧克力	qiǎokèlì	sô-cô-la (từ mượn) · LT:塊|块[kuai4]	名	1	1	1	1	ctx_birthday_010	31	daily	source_pack_daily	False	1612	False	False
+160	v_hsk25_1449	辣	là		形	1	1	1	1	ctx_meal_008	8	daily	source_pack_daily	False	1614	True	False
+161	v_hsk25_1483	流	liú	chảy · truyền bá · lưu thông hoặc lan truyền · di chuyển hoặc trôi dạt · sa sút · đày ải hoặc lưu đày · dòng nước hoặc thứ gì đó giống dòng nước · hạng, mức hoặc cấp	动	1	1	1	1	ctx_vacation_010	23	daily	source_pack_daily	False	1621	False	False
+162	v_hsk25_1066	厕所	cèsuǒ	nhà vệ sinh; toa lét · LT:間|间[jian1],處|处[chu4]	名	1	1	1	2	ctx_x_rented_flat_011	45	daily	source_pack_daily	False	1622	False	False
+163	v_hsk25_1421	烤	kǎo	nướng · nướng bằng lò · nướng lửa	动	1	1	1	1	ctx_cooking_010	16	daily	source_pack_daily	False	1635	False	False
+164	v_hsk25_1872	引起	yǐnqǐ	gây ra; dẫn đến; khiến cho; kích thích	动	1	1	1	1	ctx_x_skin_health_011	68	daily	source_pack_daily	False	1645	False	False
+165	v_hsk25_1633	稍	shāo	hơi · một chút	副	1	1	1	1	ctx_x_market_trip_011	47	daily	source_pack_daily	False	1658	False	False
+166	v_hsk25_1388	仅	jǐn	hầu như · chỉ · vừa đủ	副	1	1	1	1	ctx_sale_010	27	daily	source_pack_daily	False	1659	False	False
+167	v_hsk25_1937	正式	zhèngshì	trang trọng; chính thức	形	1	1	1	1	ctx_bank_010	28	daily	source_pack_daily	False	1664	False	False
+168	v_hsk25_1600	全都	quándōu	tất cả · không có ngoại lệ	副	1	1	1	1	ctx_x_online_shop_011	48	daily	source_pack_daily	False	1683	False	False
+169	v_hsk25_1740	停车	tíngchē	dừng xe (dừng phương tiện) · đỗ xe · (máy móc) ngừng hoạt động · chết máy	动	1	1	1	1	ctx_traffic_010	18	daily	source_pack_daily	False	1693	False	False
+170	v_hsk25_1966	祝贺	zhùhè	chúc mừng · lời chúc mừng · LT:個|个[ge4]	动	1	1	1	1	ctx_birthday_010	31	daily	source_pack_daily	False	1699	False	False
+171	v_hsk25_1995	作品	zuòpǐn	tác phẩm · tác phẩm nghệ thuật · LT:部[bu4],篇[pian1]	名	1	1	1	1	ctx_theater_010	17	daily	source_pack_daily	False	1703	False	False
+172	v_hsk25_1722	趟	tàng	lượng từ cho số lần, chuyến đi hay hàng · một lần · một chuyến	量	1	1	1	3	ctx_train_008	3	daily	source_pack_daily	False	1753	False	False
+173	v_hsk25_1445	困	kùn		形、（动）	1	1	1	2	ctx_x_late_evening_011	72	daily	source_pack_daily	False	1765	True	False
+174	v_hsk25_1833	熊	xióng		名	1	1	1	2	ctx_x_zoo_family_011	57	daily	source_pack_daily	False	1785	True	False
+175	v_hsk25_1946	值	zhí	giá trị · (thì) đáng · tình cờ · có phiên trực	动、形	1	1	1	1	ctx_x_careful_choices_011	73	daily	source_pack_daily	False	1786	False	False
+176	v_hsk25_1221	干杯	gānbēi	nâng ly chúc mừng · Cạn ly! (đề xuất nâng ly) · Chúc mừng bạn! · Uống cạn nhé! · nghĩa đen: cạn ly	动	1	1	1	1	ctx_birthday_010	31	daily	source_pack_daily	False	1795	False	False
+177	v_hsk25_1870	艺术	yìshù	nghệ thuật	名	1	1	1	1	ctx_theater_010	17	daily	source_pack_daily	False	1821	False	False
+178	v_hsk25_1085	迟	chí		形	1	1	1	1	ctx_x_commute_bus_011	49	daily	source_pack_daily	False	1848	True	False
+179	v_hsk25_1808	响	xiǎng	tiếng · vang · âm thanh · phát ra âm thanh · kêu · rung · to · lượng từ cho âm thanh	动、形	1	1	1	1	ctx_x_late_evening_011	72	daily	source_pack_daily	False	1855	False	False
+180	v_hsk25_1650	省	shěng	tiết kiệm; kinh tế; tằn tiện · lược bỏ; xoá; bỏ ra · tỉnh · tỉnh lỵ · một bộ (của chính phủ Nhật Bản)	名	1	1	1	1	ctx_x_market_trip_011	47	daily	source_pack_daily	False	1858	False	False
+181	v_hsk25_1026	笨	bèn	ngu ngốc · khờ khạo · ngớ ngẩn · chậm chạp · vụng về	形	1	1	1	1	ctx_x_kitchen_cooking_011	46	daily	source_pack_daily	False	1862	False	False
+182	v_hsk25_1243	歌手	gēshǒu	ca sĩ	名	1	1	1	1	ctx_theater_010	17	daily	source_pack_daily	False	1869	False	False
+183	v_hsk25_1064	餐厅	cāntīng	phòng ăn · sảnh ăn · nhà hàng · LT:間|间[jian1],家[jia1]	名	1	1	1	1	ctx_birthday_010	31	daily	source_pack_daily	False	1874	False	False
+184	v_hsk25_1027	鼻子	bízi	mũi · LT:個|个[ge4],隻|只[zhi1]	名	1	1	1	1	ctx_x_doctor_visit_011	42	daily	source_pack_daily	False	1891	False	False
+185	v_hsk25_1096	窗户	chuānghu	cửa sổ · LT:個|个[ge4],扇[shan4]	名	1	1	1	4	ctx_repair_010	33	daily	source_pack_daily	False	1900	False	False
+186	v_hsk25_1300	护士	hùshi	y tá · LT:個|个[ge4]	名	1	1	1	1	ctx_x_doctor_visit_011	42	daily	source_pack_daily	False	1903	False	False
+187	v_hsk25_1297	后悔	hòuhuǐ	hối hận; cảm thấy ăn năn	动	1	1	1	1	ctx_friend_010	24	daily	source_pack_daily	False	1909	False	False
+188	v_hsk25_1390	仅仅	jǐnjǐn	hầu như không · chỉ · đơn thuần · chỉ (cái này và không hơn)	副	1	1	1	1	ctx_x_careful_choices_011	73	daily	source_pack_daily	False	1926	False	False
+189	v_hsk25_1728	提到	tídào	đề cập · nêu (một chủ đề) · nhắc đến	动	1	1	1	1	ctx_x_film_radio_011	60	daily	source_pack_daily	False	1958	False	False
+190	v_hsk25_1184	儿童	értóng	trẻ em · LT:個|个[ge4]	名	1	1	1	1	ctx_family_010	25	daily	source_pack_daily	False	1982	False	False
+191	v_hsk25_1986	租	zū	thuê · mướn · thuê bao · cho thuê · cho mướn · tiền thuê · thuế đất	动	1	1	1	1	ctx_x_rented_flat_011	45	daily	source_pack_daily	False	1987	False	False
+192	v_hsk25_1116	打败	dǎbài	đánh bại · chế ngự · đánh thắng · bị đánh bại	动	1	1	1	1	ctx_sports_010	15	daily	source_pack_daily	False	2000	False	False
+193	v_hsk25_1454	浪漫	làngmàn	lãng mạn	形	1	1	1	1	ctx_x_dating_evening_011	58	daily	source_pack_daily	False	2006	False	False
+194	v_hsk25_1717	态度	tàidù		名	1	1	1	1	ctx_friend_010	24	daily	source_pack_daily	False	2018	True	False
+195	v_hsk25_1918	早餐	zǎocān	bữa sáng · LT:份[fen4],頓|顿[dun4],次[ci4]	名	1	1	1	2	ctx_x_healthy_habits_011	44	daily	source_pack_daily	False	2026	False	False
+196	v_hsk25_1045	不断	búduàn		动、副	1	1	1	1	ctx_x_doctor_visit_011	42	daily	source_pack_daily	False	2053	True	False
+197	v_hsk25_1309	回忆	huíyì	hồi tưởng · ký ức · LT:個|个[ge4]	动	1	1	1	1	ctx_childhood_010	19	daily	source_pack_daily	False	2105	False	False
+198	v_hsk25_1474	亮	liàng	sáng; ánh · soi rọi; loé sáng · to rõ và rõ ràng · đưa ra (hộ chiếu, v.v.); công khai (quan điểm, v.v.)	形、动	1	1	1	1	ctx_x_rented_flat_011	45	daily	source_pack_daily	False	2148	False	False
+199	v_hsk25_1551	皮肤	pífū	da · LT:層|层[ceng2],塊|块[kuai4]	名	1	1	1	2	ctx_x_skin_health_011	68	daily	source_pack_daily	False	2168	False	False
+200	v_hsk25_1594	区别	qūbié	sự khác biệt · phân biệt · kỳ thị · tạo sự khác nhau · LT:個|个[ge4]	动、名	1	1	1	1	ctx_x_skin_health_011	68	daily	source_pack_daily	False	2169	False	False
+201	v_hsk25_1199	费	fèi		名、动	1	1	1	1	ctx_x_rented_flat_011	45	daily	source_pack_daily	False	2182	True	False
+202	v_hsk25_1855	阳光	yángguāng	ánh nắng · (về tính cách) lạc quan; năng động · minh bạch (công khai cho công chúng xem xét)	名	1	1	1	1	ctx_rental_008	4	daily	source_pack_daily	False	2198	False	False
+203	v_hsk25_1786	误会	wùhuì	hiểu lầm · nhầm lẫn · sự hiểu lầm · LT:個|个[ge4]	动、名	1	1	1	1	ctx_friend_010	24	daily	source_pack_daily	False	2269	False	False
+204	v_hsk25_1581	桥	qiáo	cầu · LT:座[zuo4]	名	1	1	1	2	ctx_vacation_010	23	daily	source_pack_daily	False	2281	False	False
+205	v_hsk25_1171	肚子	dùzi	bụng · phần bụng · dạ dày · LT:個|个[ge4]	名	1	1	1	2	ctx_x_doctor_visit_011	42	daily	source_pack_daily	False	2292	False	False
+206	v_hsk25_1038	饼干	bǐnggān	bánh quy; bánh cookie · LT:片[pian4],塊|块[kuai4]	名	1	1	1	1	ctx_birthday_010	31	daily	source_pack_daily	False	2298	False	False
+207	v_hsk25_1931	证	zhèng		名	1	1	1	2	ctx_x_embassy_form_011	70	daily	source_pack_daily	False	2299	True	False
+208	v_hsk25_1280	国际	guójì	quốc tế	形、名	1	1	1	1	ctx_x_embassy_form_011	70	daily	source_pack_daily	False	2308	False	False
+209	v_hsk25_1715	抬	tái		动	1	1	1	1	ctx_fitness_010	26	daily	source_pack_daily	False	2320	True	False
+210	v_hsk25_1207	幅	fú	chiều rộng · cuộn · lượng từ cho vải hoặc tranh ảnh	量	1	1	1	1	ctx_theater_010	17	daily	source_pack_daily	False	2325	False	False
+211	v_hsk25_1185	发出	fāchū	ban hành (mệnh lệnh, sắc lệnh, v.v.); gửi đi; phái đi · phát ra (âm thanh); bật ra (tiếng cười)	动	1	1	1	1	ctx_traffic_010	18	daily	source_pack_daily	False	2384	False	False
+212	v_hsk25_1720	汤	tāng		名	1	1	1	1	ctx_meal_008	8	daily	source_pack_daily	False	2405	True	False
+213	v_hsk25_1081	诚实	chéngshí	thành thật	形	1	1	1	1	ctx_friend_010	24	daily	source_pack_daily	False	2427	False	False
+214	v_hsk25_1142	到来	dàolái	đến · sự đến; sự xuất hiện	动	1	1	1	1	ctx_x_dating_evening_011	58	daily	source_pack_daily	False	2441	False	False
+215	v_hsk25_1108	存	cún	tồn tại · gửi · lưu trữ · giữ · sống sót	动	1	1	1	1	ctx_bank_010	28	daily	source_pack_daily	False	2452	False	False
+216	v_hsk25_1802	香	xiāng	thơm · ngửi thơm · hương thơm · ngon hoặc hấp dẫn · (ăn) ngon lành · (ngủ) ngon · nước hoa hoặc gia vị · que hương hoặc cây nhang · LT: 根[gen1]	形	1	1	1	1	ctx_cooking_010	16	daily	source_pack_daily	False	2455	False	False
+217	v_hsk25_1536	年龄	niánlíng	(tuổi tác của một người) · LT:把[ba3],個|个[ge4]	名	1	1	1	1	ctx_family_010	25	daily	source_pack_daily	False	2478	False	False
+218	v_hsk25_1850	演唱	yǎnchàng	hát (trước khán giả) · biểu diễn thanh nhạc	动	1	1	1	1	ctx_theater_010	17	daily	source_pack_daily	False	2491	False	False
+219	v_hsk25_1634	稍微	shāowēi	một chút	副	1	1	1	1	ctx_x_doctor_visit_011	42	daily	source_pack_daily	False	2514	False	False
+220	v_hsk25_1255	公路	gōnglù	đường cao tốc · đường bộ · LT:條|条[tiao2]	名	1	1	1	1	ctx_traffic_010	18	daily	source_pack_daily	False	2516	False	False
+221	v_hsk25_1580	敲	qiāo	đánh · đập · gõ · khều · gõ cửa · lừa đảo · chặt chém	动	1	1	1	1	ctx_x_late_evening_011	72	daily	source_pack_daily	False	2528	False	False
+222	v_hsk25_1413	聚	jù	tập hợp; tụ họp (ngoại động từ hoặc nội động từ) · (hóa học) poli-	动	1	1	1	1	ctx_x_family_homecoming_011	59	daily	source_pack_daily	False	2543	False	False
+223	v_hsk25_1820	辛苦	xīnkǔ	mệt nhọc · vất vả · khó khăn · gian khổ · làm việc chăm chỉ · chịu nhiều cực nhọc · sự vất vả	形、动	1	1	1	1	ctx_x_doctor_visit_011	42	daily	source_pack_daily	False	2563	False	False
+224	v_hsk25_1527	男性	nánxìng	giới tính nam · nam giới	名	1	1	1	1	ctx_x_haircut_011	61	daily	source_pack_daily	False	2589	False	False
+225	v_hsk25_1596	取得	qǔdé	giành được; lấy được; đạt được	动	1	1	1	1	ctx_sports_010	15	daily	source_pack_daily	False	2593	False	False
+226	v_hsk25_1853	眼前	yǎnqián	trước mắt · bây giờ · hiện tại	名	1	1	1	1	ctx_x_park_weather_011	64	daily	source_pack_daily	False	2607	False	False
+227	v_hsk25_1394	禁止	jìnzhǐ	cấm · ngăn cấm · cấm đoán	动	1	1	1	1	ctx_traffic_010	18	daily	source_pack_daily	False	2611	False	False
+228	v_hsk25_1289	航班	hángbān	chuyến bay (theo lịch trình); chuyến tàu (theo lịch trình)	名	1	1	1	1	ctx_airport_010	13	daily	source_pack_daily	False	2649	False	False
+229	v_hsk25_1154	底下	dǐxia	vị trí bên dưới cái gì · sau đó	名	1	1	1	1	ctx_x_night_camping_011	65	daily	source_pack_daily	False	2710	False	False
+230	v_hsk25_1741	停车场	tíngchēchǎng	bãi đỗ xe · bãi gửi xe	名	1	1	1	1	ctx_traffic_010	18	daily	source_pack_daily	False	2716	False	False
+231	v_hsk25_1994	做梦	zuòmèng	mơ · có một giấc mơ · bóng tưởng · ảo tưởng · mơ giữa ban ngày	动	1	1	1	1	ctx_x_night_camping_011	65	daily	source_pack_daily	False	2721	False	False
+232	v_hsk25_1241	胳膊	gēbo	cánh tay · LT:隻|只[zhi1],條|条[tiao2],雙|双[shuang1]	名	1	1	1	1	ctx_fitness_010	26	daily	source_pack_daily	False	2740	False	False
+233	v_hsk25_1628	森林	sēnlín	rừng · LT:片[pian4]	名	1	1	1	1	ctx_x_park_weather_011	64	daily	source_pack_daily	False	2763	False	False
+234	v_hsk25_1629	商量	shāngliang	trao đổi · bàn bạc · thảo luận	动	1	1	1	1	ctx_weekend_008	11	daily	source_pack_daily	False	2827	False	False
+235	v_hsk25_1852	眼镜	yǎnjìng	kính mắt · kính đeo mắt · LT:副[fu4]	名	1	1	1	1	ctx_lostbag_010	32	daily	source_pack_daily	False	2853	False	False
+236	v_hsk25_1127	大赛	dàsài	cuộc thi lớn	名	1	1	1	1	ctx_sports_010	15	daily	source_pack_daily	False	2861	False	False
+237	v_hsk25_1894	有着	yǒuzhe	có · có sở hữu	动	1	1	1	1	ctx_x_town_tour_011	76	daily	source_pack_daily	False	2906	False	False
+238	v_hsk25_1406	镜子	jìngzi	gương · LT:面[mian4],個|个[ge4]	名	1	1	1	1	ctx_repair_010	33	daily	source_pack_daily	False	2923	False	False
+239	v_hsk25_1754	土	tǔ		名、（形）	1	1	1	1	ctx_x_park_weather_011	64	daily	source_pack_daily	False	2923	True	False
+240	v_hsk25_1441	苦	kǔ	đắng · gian khổ · đau khổ · chịu đựng · gây khổ đau · một cách khổ sở	形	1	1	1	1	ctx_x_kitchen_cooking_011	46	daily	source_pack_daily	False	2946	False	False
+241	v_hsk25_1275	广播	guǎngbō	phát sóng · LT:個|个[ge4] · phát thanh · (trang trọng) truyền bá · công bố	动、名	1	1	1	1	ctx_airport_010	13	daily	source_pack_daily	False	3003	False	False
+242	v_hsk25_1602	全身	quánshēn	toàn bộ cơ thể · (ngành in) em	名	1	1	1	1	ctx_fitness_010	26	daily	source_pack_daily	False	3019	False	False
+243	v_hsk25_1235	钢琴	gāngqín	đàn piano · LT:架[jia4],臺|台[tai2]	名	1	1	1	1	ctx_birthday_010	31	daily	source_pack_daily	False	3025	False	False
+244	v_hsk25_1486	流行	liúxíng	(về bệnh truyền nhiễm, v.v.) lan truyền · lây lan · (về phong cách quần áo, bài hát, v.v.) phổ biến · thịnh hành	动	1	1	1	2	ctx_x_skin_health_011	68	daily	source_pack_daily	False	3040	False	False
+245	v_hsk25_1048	不论	búlùn		连	1	1	1	1	ctx_x_family_homecoming_011	59	daily	source_pack_daily	False	3080	True	False
+246	v_hsk25_1170	度假	dùjià	đi nghỉ mát · dành kỳ nghỉ	动	1	1	1	1	ctx_vacation_010	23	daily	source_pack_daily	False	3093	False	False
+247	v_hsk25_1365	降落	jiàngluò	hạ xuống · hạ cánh	动	1	1	1	1	ctx_airport_010	13	daily	source_pack_daily	False	3151	False	False
+248	v_hsk25_1582	巧	qiǎo	một cách tình cờ · trùng hợp · đúng lúc · khéo léo · kịp thời	形	1	1	1	1	ctx_x_lost_wallet_011	63	daily	source_pack_daily	False	3151	False	False
+249	v_hsk25_1251	功夫	gōngfu	kỹ năng · nghệ thuật · kung fu · lao động · nỗ lực	名	1	1	1	1	ctx_x_kitchen_cooking_011	46	daily	source_pack_daily	False	3163	False	False
+250	v_hsk25_1805	相互	xiānghù	lẫn nhau · tương hỗ	副	1	1	1	1	ctx_friend_010	24	daily	source_pack_daily	False	3172	False	False
+251	v_hsk25_1619	日记	rìjì	nhật ký · LT:則|则[ze2],本[ben3],篇[pian1]	名	1	1	1	1	ctx_x_night_camping_011	65	daily	source_pack_daily	False	3195	False	False
+252	v_hsk25_1661	食品	shípǐn	thực phẩm; đồ ăn; lương thực · LT:種|种[zhong3]	名	1	1	1	1	ctx_meal_008	8	daily	source_pack_daily	False	3200	False	False
+253	v_hsk25_1889	友好	yǒuhǎo		形	1	1	1	1	ctx_family_010	25	daily	source_pack_daily	False	3253	True	False
+254	v_hsk25_1826	星星	xīngxing	(thông tục) một ngôi sao; những ngôi sao trên trời	名	1	1	1	2	ctx_x_night_camping_011	65	daily	source_pack_daily	False	3286	False	False
+255	v_hsk25_1125	大夫	dàifu	bác sĩ · thầy thuốc	名	1	1	1	2	ctx_x_doctor_visit_011	42	daily	source_pack_daily	False	3299	False	False
+256	v_hsk25_1591	球队	qiúduì	đội thể thao (bóng rổ, bóng đá, bóng bầu dục, v.v.)	名	1	1	1	1	ctx_sports_010	15	daily	source_pack_daily	False	3307	False	False
+257	v_hsk25_1893	友谊	yǒuyì		名	1	1	1	1	ctx_friend_010	24	daily	source_pack_daily	False	3311	True	False
+258	v_hsk25_1175	对面	duìmiàn	(ngồi) đối diện · bên kia (đường) · trực tiếp phía trước · đối mặt	名	1	1	1	1	ctx_traffic_010	18	daily	source_pack_daily	False	3337	False	False
+259	v_hsk25_1552	脾气	píqi	tính cách; khí chất; tính tình · tính xấu · LT:股[gu3]	名	1	1	1	1	ctx_friend_010	24	daily	source_pack_daily	False	3350	False	False
+260	v_hsk25_1831	性格	xìnggé	bản chất · tính tình · tính khí · nhân cách · LT:個|个[ge4]	名	1	1	1	1	ctx_family_010	25	daily	source_pack_daily	False	3372	False	False
+261	v_hsk25_1693	树林	shùlín		名	1	1	1	1	ctx_childhood_010	19	daily	source_pack_daily	False	3408	True	False
+262	v_hsk25_1424	棵	kē	lượng từ cho cây, bắp cải, thực vật, v.v.	量	1	1	1	1	ctx_childhood_010	19	daily	source_pack_daily	False	3457	False	False
+263	v_hsk25_1418	剧院	jùyuàn	rạp hát · LT: 家[jia1], 座[zuo4]	名	1	1	1	2	ctx_theater_010	17	daily	source_pack_daily	False	3545	False	False
+264	v_hsk25_1225	感动	gǎndòng	làm cảm động · chạm đến (cảm xúc của ai đó) · cảm động	形、动	1	1	1	1	ctx_x_clinic_help_011	43	daily	source_pack_daily	False	3624	False	False
+265	v_hsk25_1270	观看	guānkàn	xem; quan sát	动	1	1	1	1	ctx_theater_010	17	daily	source_pack_daily	False	3658	False	False
+266	v_hsk25_1525	难受	nánshòu	cảm thấy không khỏe · chịu đau khổ · khó chịu đựng	形	1	1	1	1	ctx_clinic_008	2	daily	source_pack_daily	False	3677	False	False
+267	v_hsk25_1360	奖金	jiǎngjīn	tiền thưởng · tiền giải thưởng · tiền thưởng thêm	名	1	1	1	1	ctx_sports_010	15	daily	source_pack_daily	False	3682	False	False
+268	v_hsk25_1712	孙子	sūnzi	cháu trai · con trai của con trai	名	1	1	1	1	ctx_childhood_010	19	daily	source_pack_daily	False	3772	False	False
+269	v_hsk25_1706	酸	suān	chua · chua xót · đau lòng · đau buồn · đau · sưng đau · qua loa · không thực tế · châm chọc · một loại axit	形	1	1	1	1	ctx_cooking_010	16	daily	source_pack_daily	False	3788	False	False
+270	v_hsk25_1284	害羞	hàixiū	nhút nhát · ngại ngùng · xấu hổ	形	1	1	1	1	ctx_family_010	25	daily	source_pack_daily	False	3813	False	False
+271	v_hsk25_1362	降	jiàng	rơi · giảm · xuống · hạ xuống	动	1	1	1	1	ctx_x_night_camping_011	65	daily	source_pack_daily	False	3852	False	False
+272	v_hsk25_1465	力气	lìqi	sức mạnh · LT:把[ba3]	名	1	1	1	1	ctx_fitness_010	26	daily	source_pack_daily	False	3873	False	False
+273	v_hsk25_1623	入口	rùkǒu	lối vào · nhập khẩu	名	1	1	1	1	ctx_x_town_tour_011	76	daily	source_pack_daily	False	3890	False	False
+274	v_hsk25_1759	袜子	wàzi	tất · vớ · LT:隻|只[zhi1],對|对[dui4],雙|双[shuang1]	名	1	1	1	1	ctx_coldweather_010	21	daily	source_pack_daily	False	3902	False	False
+275	v_hsk25_1917	暂停	zàntíng	tạm dừng · hội ý (ví dụ: trong thể thao) · ngừng · tạm dừng (trình phát media)	动	1	1	1	1	ctx_traffic_010	18	daily	source_pack_daily	False	3907	False	False
+276	v_hsk25_1107	村	cūn		名	1	1	1	1	ctx_childhood_010	19	daily	source_pack_daily	False	3923	True	False
+277	v_hsk25_1620	日期	rìqī	ngày tháng · LT:個|个[ge4]	名	1	1	1	1	ctx_clinic_008	2	daily	source_pack_daily	False	3930	False	False
+278	v_hsk25_1788	西部	xībù	phần phía tây	名	1	1	1	1	ctx_x_family_homecoming_011	59	daily	source_pack_daily	False	4055	False	False
+279	v_hsk25_1379	街道	jiēdào	đường phố · LT:條|条[tiao2] · khu phố · khu dân cư	名	1	1	1	1	ctx_x_market_trip_011	47	daily	source_pack_daily	False	4090	False	False
+280	v_hsk25_1487	路过	lùguò	đi qua hoặc xuyên qua	动	1	1	1	1	ctx_x_clinic_help_011	43	daily	source_pack_daily	False	4113	False	False
+281	v_hsk25_1204	丰富	fēngfù	làm phong phú · giàu có · phong phú · dồi dào	形	1	1	1	1	ctx_x_healthy_habits_011	44	daily	source_pack_daily	False	4184	False	False
+282	v_hsk25_1352	健身	jiànshēn	tập thể dục · giữ dáng · tập luyện · rèn luyện thể chất	动	1	1	1	2	ctx_fitness_010	26	daily	source_pack_daily	False	4249	False	False
+283	v_hsk25_1281	果汁	guǒzhī	nước ép trái cây	名	1	1	1	2	ctx_meal_008	8	daily	source_pack_daily	False	4264	False	False
+284	v_hsk25_1497	毛巾	máojīn	khăn lau · LT:條|条[tiao2]	名	1	1	1	1	ctx_repair_010	33	daily	source_pack_daily	False	4268	False	False
+285	v_hsk25_1134	单位	dānwèi	đơn vị (đo lường) · đơn vị (nhóm người) · đơn vị công tác (nơi làm việc, đặc biệt ở Trung Quốc trước cải cách kinh tế) · LT:個|个[ge4]	名	1	1	1	1	ctx_bank_010	28	daily	source_pack_daily	False	4277	False	False
+286	v_hsk25_2000	作者	zuòzhě	tác giả; nhà văn	名	1	1	1	1	ctx_theater_010	17	daily	source_pack_daily	False	4287	False	False
+287	v_hsk25_1734	体重	tǐzhòng	trọng lượng cơ thể	名	1	1	1	3	ctx_fitness_010	26	daily	source_pack_daily	False	4292	False	False
+288	v_hsk25_1283	海洋	hǎiyáng	đại dương · LT:個|个[ge4]	名	1	1	1	1	ctx_vacation_010	23	daily	source_pack_daily	False	4333	False	False
+289	v_hsk25_1063	参赛	cānsài	thi đấu · tham gia một cuộc thi	动	1	1	1	1	ctx_sports_010	15	daily	source_pack_daily	False	4386	False	False
+290	v_hsk25_1550	批评	pīpíng	phê bình; chỉ trích · LT:次[ci4],番[fan1]	动	1	1	1	1	ctx_friend_010	24	daily	source_pack_daily	False	4407	False	False
+291	v_hsk25_1358	将要	jiāngyào	sẽ · sắp · sắp sửa	副	1	1	1	1	ctx_airport_010	13	daily	source_pack_daily	False	4421	False	False
+292	v_hsk25_1632	上门	shàngmén	ghé thăm · thăm viếng · khóa cửa · (cửa hàng) đóng cửa · đến ở rể, trở thành thành viên của gia đình vợ	动	1	1	1	1	ctx_x_rented_flat_011	45	daily	source_pack_daily	False	4421	False	False
+293	v_hsk25_1094	厨师	chúshī	đầu bếp	名	1	1	1	1	ctx_x_kitchen_cooking_011	46	daily	source_pack_daily	False	4438	False	False
+294	v_hsk25_1949	植物	zhíwù	thực vật · cây cối · LT:種|种[zhong3]	名	1	1	1	1	ctx_x_park_weather_011	64	daily	source_pack_daily	False	4472	False	False
+295	v_hsk25_1705	塑料	sùliào	nhựa · LT:種|种[zhong3]	名	1	1	1	1	ctx_sale_010	27	daily	source_pack_daily	False	4483	False	False
+296	v_hsk25_1335	家具	jiājù	đồ nội thất · LT: 件 [jian4], 套 [tao4]	名	1	1	1	1	ctx_rental_008	4	daily	source_pack_daily	False	4502	False	False
+297	v_hsk25_1547	牌子	páizi	biển hiệu · thương hiệu · nhãn hiệu	名	1	1	1	1	ctx_sale_010	27	daily	source_pack_daily	False	4558	False	False
+298	v_hsk25_1277	逛	guàng	đi dạo · thăm	动	1	1	1	1	ctx_x_market_trip_011	47	daily	source_pack_daily	False	4565	False	False
+299	v_hsk25_1458	老是	lǎoshì		副	1	1	1	1	ctx_x_table_tennis_011	56	daily	source_pack_daily	False	4565	True	False
+300	v_hsk25_1952	指出	zhǐchū	chỉ ra · nêu ra	动	1	1	1	1	ctx_traffic_010	18	daily	source_pack_daily	False	4579	False	False
+301	v_hsk25_1296	厚	hòu	dày · sâu hoặc uyên thâm · tốt bụng · hào phóng · đậm hoặc nồng về hương vị · ưu ái · nhấn mạnh	形	1	1	1	1	ctx_lostbag_010	32	daily	source_pack_daily	False	4605	False	False
+302	v_hsk25_1653	师傅	shīfu	bậc thầy · công nhân lành nghề · cách xưng hô tôn trọng cho đàn ông lớn tuổi · LT:個|个[ge4],位[wei4],名[ming2]	名	1	1	1	1	ctx_repair_010	33	daily	source_pack_daily	False	4732	False	False
+303	v_hsk25_1780	污染	wūrǎn	gây ô nhiễm; làm ô nhiễm (nghĩa đen và bóng)	动	1	1	1	1	ctx_x_park_weather_011	64	daily	source_pack_daily	False	4739	False	False
+304	v_hsk25_1638	少年	shàonián	tuổi thiếu niên · người trẻ · (văn học) thiếu niên; chàng trai	名	1	1	1	2	ctx_x_clinic_help_011	43	daily	source_pack_daily	False	4765	False	False
+305	v_hsk25_1245	各地	gèdì	ở khắp mọi nơi (của một quốc gia) · các vùng khác nhau	名	1	1	1	1	ctx_theater_010	17	daily	source_pack_daily	False	4780	False	False
+306	v_hsk25_1751	头痛	tóutòng	bị đau đầu	形	1	1	1	1	ctx_clinic_008	2	daily	source_pack_daily	False	4788	False	False
+307	v_hsk25_1746	童年	tóngnián	thời thơ ấu	名	1	1	1	1	ctx_childhood_010	19	daily	source_pack_daily	False	4800	False	False
+308	v_hsk25_1310	会员	huìyuán	thành viên	名	1	1	1	1	ctx_sale_010	27	daily	source_pack_daily	False	4830	False	False
+309	v_hsk25_1160	电视剧	diànshìjù	phim truyền hình · phim bộ · LT:部[bu4]	名	1	1	1	2	ctx_x_film_radio_011	60	daily	source_pack_daily	False	4872	False	False
+310	v_hsk25_1905	院子	yuànzi	sân · vườn · sân trong · sân nhà · Lượng từ: 個|个[ge4] · (cũ) đầy tớ	名	1	1	1	1	ctx_childhood_010	19	daily	source_pack_daily	False	4901	False	False
+311	v_hsk25_1934	证件	zhèngjiàn	giấy chứng nhận; giấy tờ; thông tin xác thực; tài liệu; ID	名	1	1	1	1	ctx_airport_010	13	daily	source_pack_daily	False	4931	False	False
+312	v_hsk25_1349	减	jiǎn	hạ · thấp · giảm · trừ · giảm bớt	动	1	1	1	2	ctx_fitness_010	26	daily	source_pack_daily	False	4969	False	False
+313	v_hsk25_1242	歌声	gēshēng	giọng hát · nghĩa bóng: giọng gốc của nhà thơ	名	1	1	1	1	ctx_theater_010	17	daily	source_pack_daily	False	5004	False	False
+314	v_hsk25_1455	老虎	lǎohǔ	hổ · LT:隻|只[zhi1]	名	1	1	1	2	ctx_x_zoo_family_011	57	daily	source_pack_daily	False	5004	False	False
+315	v_hsk25_1012	办事	bànshì	xử lý (công việc) · làm việc	动	1	1	1	1	ctx_bank_010	28	daily	source_pack_daily	False	5015	False	False
+316	v_hsk25_1363	降低	jiàngdī	giảm; hạ thấp; hạ xuống	动	1	1	1	1	ctx_traffic_010	18	daily	source_pack_daily	False	5041	False	False
+317	v_hsk25_1911	云	yún		名	1	1	1	1	ctx_x_park_weather_011	64	daily	source_pack_daily	False	5041	True	False
+318	v_hsk25_1526	难忘	nánwàng	khó quên	动	1	1	1	1	ctx_childhood_010	19	daily	source_pack_daily	False	5179	False	False
+319	v_hsk25_1522	南部	nánbù	phần phía nam	名	1	1	1	1	ctx_vacation_010	23	daily	source_pack_daily	False	5189	False	False
+320	v_hsk25_1524	男士	nánshì	đàn ông · quý ông	名	1	1	1	2	ctx_x_clinic_help_011	43	daily	source_pack_daily	False	5204	False	False
+321	v_hsk25_1115	打招呼	dǎzhāohu	chào hỏi bằng lời nói hoặc hành động · đưa ra thông báo trước		1	1	1	1	ctx_family_010	25	daily	source_pack_daily	False	5294	False	False
+322	v_hsk25_1034	表格	biǎogé	biểu mẫu · bảng · LT:張|张[zhang1],份[fen4]	名	1	1	1	1	ctx_clinic_008	2	daily	source_pack_daily	False	5307	False	False
+323	v_hsk25_1498	毛衣	máoyī	áo len (lông) · LT:件[jian4]	名	1	1	1	1	ctx_coldweather_010	21	daily	source_pack_daily	False	5321	False	False
+324	v_hsk25_1560	葡萄酒	pútaojiǔ	rượu (nho)	名	1	1	1	1	ctx_birthday_010	31	daily	source_pack_daily	False	5455	False	False
+325	v_hsk25_1587	青年	qīngnián	thanh niên · tuổi trẻ · người trẻ · giới trẻ	名	1	1	1	1	ctx_family_010	25	daily	source_pack_daily	False	5474	False	False
+326	v_hsk25_1585	琴	qín		名	1	1	1	1	ctx_family_010	25	daily	source_pack_daily	False	5573	True	False
+327	v_hsk25_1674	市区	shìqū	quận đô thị · trung tâm thành phố · trung tâm	名	1	1	1	1	ctx_rental_008	4	daily	source_pack_daily	False	5598	False	False
+328	v_hsk25_1021	背包	bēibāo	ba lô · túi đeo lưng · túi hành quân · túi dã chiến · cuộn chăn · LT:個|个[ge4]	名	1	1	1	3	ctx_lostbag_010	32	daily	source_pack_daily	False	5751	False	False
+329	v_hsk25_1592	球迷	qiúmí	người hâm mộ (thể thao bóng) · LT:個|个[ge4]	名	1	1	1	1	ctx_x_football_fans_011	55	daily	source_pack_daily	False	5879	False	False
+330	v_hsk25_1092	出租	chūzū	cho thuê	动	1	1	1	1	ctx_rental_008	4	daily	source_pack_daily	False	5924	False	False
+331	v_hsk25_1350	减轻	jiǎnqīng	giảm nhẹ · giảm bớt · làm dịu · giảm thiểu	动	1	1	1	1	ctx_budget_008	10	daily	source_pack_daily	False	5940	False	False
+332	v_hsk25_1682	首都	shǒudū	thủ đô · LT:個|个[ge4]	名	1	1	1	1	ctx_airport_010	13	daily	source_pack_daily	False	5958	False	False
+333	v_hsk25_1577	前方	qiánfāng	phía trước · mặt trước	名	1	1	1	1	ctx_traffic_010	18	daily	source_pack_daily	False	6012	False	False
+334	v_hsk25_1230	感人	gǎnrén	cảm động; lay động	形	1	1	1	1	ctx_x_film_radio_011	60	daily	source_pack_daily	False	6020	False	False
+335	v_hsk25_1022	北部	běibù	phần phía bắc	名	1	1	1	1	ctx_coldweather_010	21	daily	source_pack_daily	False	6048	False	False
+336	v_hsk25_1519	目的地	mùdìdì	điểm đến (địa điểm)	名	1	1	1	1	ctx_weekend_008	11	daily	source_pack_daily	False	6109	False	False
+337	v_hsk25_1101	此外	cǐwài	ngoài ra; thêm vào đó; hơn nữa; hơn thế nữa	连	1	1	1	1	ctx_meal_008	8	daily	source_pack_daily	False	6131	False	False
+338	v_hsk25_1353	健身房	jiànshēnfáng	phòng gym · phòng thể dục	名	1	1	1	1	ctx_fitness_010	26	daily	source_pack_daily	False	6143	False	False
+339	v_hsk25_1798	羡慕	xiànmù	ganh tị · ngưỡng mộ	动	1	1	1	1	ctx_x_skin_health_011	68	daily	source_pack_daily	False	6143	False	False
+340	v_hsk25_1456	老家	lǎojiā	quê quán · nơi sinh · quê nhà hoặc vùng miền	名	1	1	1	2	ctx_childhood_010	19	daily	source_pack_daily	False	6196	False	False
+341	v_hsk25_1478	零钱	língqián	tiền thối · lẻ tiền · tiền tiêu vặt	名	1	1	1	1	ctx_sale_010	27	daily	source_pack_daily	False	6294	False	False
+342	v_hsk25_1452	懒	lǎn		形	1	1	1	1	ctx_x_table_tennis_011	56	daily	source_pack_daily	False	6334	True	False
+343	v_hsk25_1540	暖和	nuǎnhuo	ấm · ấm áp	形、动	1	1	1	2	ctx_coldweather_010	21	daily	source_pack_daily	False	6334	False	False
+344	v_hsk25_1512	民族	mínzú	quốc tịch; dân tộc · LT:個|个[ge4]	名	1	1	1	1	ctx_theater_010	17	daily	source_pack_daily	False	6395	False	False
+345	v_hsk25_1056	不满	bùmǎn	bực bội · không hài lòng · không thỏa mãn	形	1	1	1	1	ctx_x_football_fans_011	55	daily	source_pack_daily	False	6428	False	False
+346	v_hsk25_1881	优点	yōudiǎn	ưu điểm · lợi ích · điểm mạnh · lợi thế · LT:個|个[ge4],項|项[xiang4]	名	1	1	1	1	ctx_family_010	25	daily	source_pack_daily	False	6486	False	False
+347	v_hsk25_1146	登机	dēngjī	lên máy bay	动	1	1	1	2	ctx_airport_010	13	daily	source_pack_daily	False	6506	False	False
+348	v_hsk25_1733	体温	tǐwēn	nhiệt độ (cơ thể)	名	1	1	1	1	ctx_clinic_008	2	daily	source_pack_daily	False	6506	False	False
+349	v_hsk25_1572	汽水	qìshuǐ	nước ngọt có ga; nước uống có carbonate	名	1	1	1	1	ctx_birthday_010	31	daily	source_pack_daily	False	6524	False	False
+350	v_hsk25_1677	收费	shōufèi	thu phí	动	1	1	1	1	ctx_x_rented_flat_011	45	daily	source_pack_daily	False	6542	False	False
+351	v_hsk25_1795	鲜花	xiānhuā	hoa · hoa tươi · lượng từ: 朵[duo3]	名	1	1	1	1	ctx_birthday_010	31	daily	source_pack_daily	False	6574	False	False
+352	v_hsk25_1195	房东	fángdōng	chủ nhà	名	1	1	1	2	ctx_x_rented_flat_011	45	daily	source_pack_daily	False	6669	False	False
+353	v_hsk25_1559	葡萄	pútao	nho	名	1	1	1	1	ctx_cooking_010	16	daily	source_pack_daily	False	6723	False	False
+354	v_hsk25_1766	往往	wǎngwǎng	thường thường · trong nhiều trường hợp · thường là	副	1	1	1	1	ctx_rental_008	4	daily	source_pack_daily	False	6742	False	False
+355	v_hsk25_1305	环保	huánbǎo	bảo vệ môi trường · thân thiện với môi trường · viết tắt của 環境保護|环境保护[huan2 jing4 bao3 hu4]	名、形	1	1	1	2	ctx_environment_008	9	daily	source_pack_daily	False	6844	False	False
+356	v_hsk25_1427	咳	ké	ho	动	1	1	1	1	ctx_x_doctor_visit_011	42	daily	source_pack_daily	False	6903	False	False
+357	v_hsk25_1716	抬头	táitóu	ngẩng đầu · lên ngôi · tên tài khoản, hoặc chỗ để ghi tên trên séc, hóa đơn, v.v.	动	1	1	1	1	ctx_x_park_weather_011	64	daily	source_pack_daily	False	6903	False	False
+358	v_hsk25_1725	特点	tèdiǎn	đặc điểm (nét đặc trưng) · phẩm chất · đặc tính · LT:個|个[ge4]	名	1	1	1	1	ctx_x_skin_health_011	68	daily	source_pack_daily	False	6942	False	False
+359	v_hsk25_1829	性别	xìngbié	giới tính	名	1	1	1	1	ctx_x_embassy_form_011	70	daily	source_pack_daily	False	7110	False	False
+360	v_hsk25_1890	友情	yǒuqíng	tình cảm bạn bè · tình bạn	名	1	1	1	1	ctx_friend_010	24	daily	source_pack_daily	False	7110	False	False
+361	v_hsk25_1954	纸巾	zhǐjīn	khăn giấy · khăn ăn · giấy lau mặt · LT:張|张[zhang1],包[bao1]	名	1	1	1	1	ctx_x_healthy_habits_011	44	daily	source_pack_daily	False	7171	False	False
+362	v_hsk25_1904	院长	yuànzhǎng	người đứng đầu của một tổ chức có tên kết thúc bằng 院[yuan4] · chủ tịch hội đồng · hiệu trưởng đại học · trưởng khoa · viện trưởng · thủ tướng Trung Hoa Dân Quốc · LT:個|个[ge4]	名	1	1	1	1	ctx_x_clinic_help_011	43	daily	source_pack_daily	False	7190	False	False
+363	v_hsk25_1707	酸奶	suānnǎi	sữa chua	名	1	1	1	1	ctx_meal_008	8	daily	source_pack_daily	False	7237	False	False
+364	v_hsk25_1355	江	jiāng		名	1	1	1	2	ctx_vacation_010	23	daily	source_pack_daily	False	7439	True	False
+365	v_hsk25_1403	景色	jǐngsè	phong cảnh · cảnh · quang cảnh · tầm nhìn	名	1	1	1	1	ctx_vacation_010	23	daily	source_pack_daily	False	7439	False	False
+366	v_hsk25_1711	孙女	sūnnǚ	con gái của con trai · cháu gái	名	1	1	1	1	ctx_childhood_010	19	daily	source_pack_daily	False	7464	False	False
+367	v_hsk25_1504	美食	měishí	món ngon · món ăn tinh tế · ẩm thực hảo hạng	名	1	1	1	1	ctx_meal_008	8	daily	source_pack_daily	False	7515	False	False
+368	v_hsk25_1609	热闹	rènao	náo nhiệt và sôi động · sôi nổi	形、动、名	1	1	1	1	ctx_x_family_homecoming_011	59	daily	source_pack_daily	False	7613	False	False
+369	v_hsk25_1371	郊区	jiāoqū		名	1	1	1	1	ctx_weekend_008	11	daily	source_pack_daily	False	7716	True	False
+370	v_hsk25_1428	咳嗽	késou	ho · LT:陣|阵[zhen4]	动	1	1	1	1	ctx_clinic_008	2	daily	source_pack_daily	False	7741	False	False
+371	v_hsk25_1286	寒冷	hánlěng	lạnh (khí hậu) · giá rét · rất lạnh	形	1	1	1	2	ctx_coldweather_010	21	daily	source_pack_daily	False	7812	False	False
+372	v_hsk25_1443	快递	kuàidì	chuyển phát nhanh	名	1	1	1	2	ctx_online_008	5	daily	source_pack_daily	False	7812	False	False
+373	v_hsk25_1576	签证	qiānzhèng	thị thực · cấp thị thực	动、名	1	1	1	1	ctx_airport_010	13	daily	source_pack_daily	False	7812	False	False
+374	v_hsk25_1958	中年	zhōngnián	tuổi trung niên	名	1	1	1	1	ctx_family_010	25	daily	source_pack_daily	False	7902	False	False
+375	v_hsk25_1130	大自然	dàzìrán	thiên nhiên (thế giới tự nhiên)	名	1	1	1	1	ctx_vacation_010	23	daily	source_pack_daily	False	7949	False	False
+376	v_hsk25_1796	咸	xián		形	1	1	1	1	ctx_cooking_010	16	daily	source_pack_daily	False	7949	True	False
+377	v_hsk25_1794	鲜	xiān		形	1	1	1	1	ctx_meal_008	8	daily	source_pack_daily	False	8203	True	False
+378	v_hsk25_1003	爱心	àixīn	lòng trắc ẩn · nhân ái · quan tâm đến người khác · tình yêu · LT:片[pian4] · từ thiện (chợ từ thiện, ngày hội golf v.v.) · trái tim (biểu tượng ♥)	名	1	1	1	1	ctx_x_clinic_help_011	43	daily	source_pack_daily	False	8227	False	False
+379	v_hsk25_1100	此次	cǐcì	lần này		1	1	1	1	ctx_traffic_010	18	daily	source_pack_daily	False	8263	False	False
+380	v_hsk25_1313	活泼	huópō		形	1	1	1	1	ctx_family_010	25	daily	source_pack_daily	False	8409	True	False
+381	v_hsk25_1489	旅客	lǚkè	du khách; khách du lịch	名	1	1	1	3	ctx_airport_010	13	daily	source_pack_daily	False	8479	False	False
+382	v_hsk25_1841	牙膏	yágāo	kem đánh răng · LT:管[guan3]	名	1	1	1	1	ctx_x_healthy_habits_011	44	daily	source_pack_daily	False	8576	False	False
+383	v_hsk25_1571	气候	qìhòu	(khí tượng) khí hậu · (bóng) bầu không khí; điều kiện thịnh hành (trong các vấn đề nhân sự) · Lượng từ: 種|种[zhong3]	名	1	1	1	1	ctx_x_park_weather_011	64	daily	source_pack_daily	False	8749	False	False
+384	v_hsk25_1304	坏处	huàichù		名	1	1	1	1	ctx_x_healthy_habits_011	44	daily	source_pack_daily	False	8780	True	False
+385	v_hsk25_1479	零食	língshí	đồ ăn vặt · đồ ăn nhẹ	名	1	1	1	1	ctx_x_healthy_habits_011	44	daily	source_pack_daily	False	8888	False	False
+386	v_hsk25_1460	理发	lǐfà	cắt tóc; làm tóc · cắt tóc (cho ai đó); cắt tóc cho (ai đó)	动	1	1	1	2	ctx_x_haircut_011	61	daily	source_pack_daily	False	9298	False	False
+387	v_hsk25_1065	操场	cāochǎng	sân chơi · sân thể thao · sân tập luyện · LT:個|个[ge4]	名	1	1	1	1	ctx_sports_010	15	daily	source_pack_daily	False	9382	False	False
+388	v_hsk25_1308	回信	huíxìn	trả lời · viết hồi âm · thư hồi âm · LT:封[feng1]	动、名	1	1	1	1	ctx_bank_010	28	daily	source_pack_daily	False	9382	False	False
+389	v_hsk25_1044	不便	búbiàn		形、动	1	1	1	1	ctx_x_rented_flat_011	45	daily	source_pack_daily	False	9649	True	False
+390	v_hsk25_1972	转机	zhuǎnjī	(có) chuyển biến tốt · thay đổi chuyến bay	动	1	1	1	1	ctx_airport_010	13	daily	source_pack_daily	False	9747	False	False
+391	v_hsk25_1037	表扬	biǎoyáng	khen ngợi · tuyên dương	动	1	1	1	1	ctx_sports_010	15	daily	source_pack_daily	False	9872	False	False
+392	v_hsk25_1122	打针	dǎzhēn	tiêm hoặc được tiêm	动	1	1	1	1	ctx_x_doctor_visit_011	42	daily	source_pack_daily	False	9919	False	False
+393	v_hsk25_1442	快餐	kuàicān	thức ăn nhanh · đồ ăn nhẹ · bữa ăn nhanh	名	1	1	1	1	ctx_x_healthy_habits_011	44	daily	source_pack_daily	False	9968	False	False
+394	v_hsk25_1561	普遍	pǔbiàn	phổ quát · chung chung · lan rộng · phổ biến	形	1	1	1	1	ctx_x_online_shop_011	48	daily	source_pack_daily	False	9968	False	False
+395	v_hsk25_1910	月份	yuèfèn	tháng	名	1	1	1	1	ctx_x_embassy_form_011	70	daily	source_pack_daily	False	10027	False	False
+396	v_hsk25_1169	堵车	dǔchē	kẹt xe · (giao thông) bị tắc nghẽn	动	1	1	1	1	ctx_rental_008	4	daily	source_pack_daily	False	10122	False	False
+397	v_hsk25_1121	打折	dǎzhé	giảm giá	动	1	1	1	1	ctx_sale_010	27	daily	source_pack_daily	False	10264	False	False
+398	v_hsk25_1514	母女	mǔnǚ	mẹ và con gái · mẹ-con gái	名	1	1	1	1	ctx_family_010	25	daily	source_pack_daily	False	10866	False	False
+399	v_hsk25_1732	体检	tǐjiǎn	viết tắt của 體格檢查|体格检查[ti3 ge2 jian3 cha2]	动	1	1	1	2	ctx_clinic_008	2	daily	source_pack_daily	False	10914	False	False
+400	v_hsk25_1636	少量	shǎoliàng	một chút · một ít · một vài	形	1	1	1	1	ctx_cooking_010	16	daily	source_pack_daily	False	11027	False	False
+401	v_hsk25_1573	气温	qìwēn	nhiệt độ không khí · LT:個|个[ge4]	名	1	1	1	1	ctx_coldweather_010	21	daily	source_pack_daily	False	11160	False	False
+402	v_hsk25_1138	导游	dǎoyóu	hướng dẫn viên du lịch · sách hướng dẫn · dẫn tour	动、名	1	1	1	2	ctx_vacation_010	23	daily	source_pack_daily	False	11296	False	False
+403	v_hsk25_1457	老年	lǎonián	cao tuổi · tuổi già · mùa thu của cuộc đời	名	1	1	1	1	ctx_x_family_homecoming_011	59	daily	source_pack_daily	False	11296	False	False
+404	v_hsk25_1011	办理	bànlǐ	xử lý; tiến hành; thực hiện	动	1	1	1	3	ctx_bank_010	28	daily	source_pack_daily	False	11365	False	False
+405	v_hsk25_1076	车位	chēwèi	chỗ đỗ xe · điểm dỡ hàng · chỗ trong gara · điểm đỗ taxi	名	1	1	1	1	ctx_traffic_010	18	daily	source_pack_daily	False	11365	False	False
+406	v_hsk25_1240	高于	gāoyú	lớn hơn · vượt quá	动	1	1	1	1	ctx_clinic_008	2	daily	source_pack_daily	False	11705	False	False
+407	v_hsk25_1502	美景	měijǐng	phong cảnh đẹp	名	1	1	1	1	ctx_vacation_010	23	daily	source_pack_daily	False	11863	False	False
+408	v_hsk25_1091	出行	chūxíng	đi ra đâu đó (chuyến đi ngắn) · khởi hành cho một hành trình (chuyến đi dài)	动	1	1	1	1	ctx_coldweather_010	21	daily	source_pack_daily	False	11929	False	False
+409	v_hsk25_1665	十字路口	shízìlùkǒu	ngã tư · giao lộ		1	1	1	1	ctx_traffic_010	18	daily	source_pack_daily	False	11929	False	False
+410	v_hsk25_1957	中餐	zhōngcān	bữa trưa · món ăn Trung Quốc; đồ ăn Trung Quốc · LT:份[fen4],頓|顿[dun4]	名	1	1	1	1	ctx_x_kitchen_cooking_011	46	daily	source_pack_daily	False	12090	False	False
+411	v_hsk25_1211	父女	fùnǚ	cha và con gái	名	1	1	1	1	ctx_family_010	25	daily	source_pack_daily	False	12313	False	False
+412	v_hsk25_1123	大巴	dàbā	(thông tục) xe buýt lớn · xe khách · (viết tắt của 大型巴士)	名	1	1	1	1	ctx_vacation_010	23	daily	source_pack_daily	False	12409	False	False
+413	v_hsk25_1414	聚餐	jùcān	bữa ăn chung · bữa tiệc chính thức của câu lạc bộ hoặc nhóm	动	1	1	1	1	ctx_birthday_010	31	daily	source_pack_daily	False	12474	False	False
+414	v_hsk25_1553	皮鞋	píxié	giày da	名	1	1	1	1	ctx_sale_010	27	daily	source_pack_daily	False	12642	False	False
+415	v_hsk25_1151	低温	dīwēn	nhiệt độ thấp	名	1	1	1	1	ctx_coldweather_010	21	daily	source_pack_daily	False	12741	False	False
+416	v_hsk25_1004	安检	ānjiǎn	kiểm tra an ninh (viết tắt của 安全檢查|安全检查[an1 quan2 jian3 cha2]) · tiến hành kiểm tra an ninh	动	1	1	1	1	ctx_airport_010	13	daily	source_pack_daily	False	12821	False	False
+417	v_hsk25_1477	零花钱	línghuāqián	tiền tiêu vặt · tiền trợ cấp	名	1	1	1	1	ctx_x_family_homecoming_011	59	daily	source_pack_daily	False	13089	False	False
+418	v_hsk25_1556	乒乓球	pīngpāngqiú	bóng bàn · ping-pong · quả bóng bàn · LT:個|个[ge4]	名	1	1	1	1	ctx_x_table_tennis_011	56	daily	source_pack_daily	False	13480	False	False
+419	v_hsk25_1667	使馆	shǐguǎn	lãnh sự quán · cơ quan ngoại giao	名	1	1	1	1	ctx_x_embassy_form_011	70	daily	source_pack_daily	False	14046	False	False
+420	v_hsk25_1302	话剧	huàjù	vở kịch sân khấu · kịch hiện đại · LT:臺|台[tai2],部[bu4]	名	1	1	1	1	ctx_theater_010	17	daily	source_pack_daily	False	14164	False	False
+421	v_hsk25_1516	母子	mǔzǐ	mẹ và con · phụ huynh và công ty con · chính và lãi	名	1	1	1	1	ctx_x_clinic_help_011	43	daily	source_pack_daily	False	14281	False	False
+422	v_hsk25_1625	入住	rùzhù	nhận phòng (ở khách sạn, v.v.)	动	1	1	1	1	ctx_vacation_010	23	daily	source_pack_daily	False	14903	False	False
+423	v_hsk25_1385	结账	jiézhàng	trả hóa đơn · thanh toán tài khoản · cũng viết 結帳|结帐	动	1	1	1	1	ctx_meal_008	8	daily	source_pack_daily	False	15190	False	False
+424	v_hsk25_1476	零下	língxià	dưới không		1	1	1	1	ctx_coldweather_010	21	daily	source_pack_daily	False	15786	False	False
+425	v_hsk25_1537	农村	nóngcūn	khu vực nông thôn · làng · LT:個|个[ge4]	名	1	1	1	1	ctx_childhood_010	19	daily	source_pack_daily	False	15921	False	False
+426	v_hsk25_1546	排球	páiqiú	bóng chuyền · LT:個|个[ge4]	名	1	1	1	1	ctx_sports_010	15	daily	source_pack_daily	False	16066	False	False
+427	v_hsk25_1068	茶叶	cháyè	trà · lá trà · LT:盒[he2],罐[guan4],包[bao1],片[pian4]	名	1	1	1	1	ctx_x_market_trip_011	47	daily	source_pack_daily	False	16397	False	False
+428	v_hsk25_1366	降温	jiàngwēn	trở nên mát hơn · hạ nhiệt · làm mát · (về sự quan tâm, hoạt động, v.v.) giảm xuống	动	1	1	1	1	ctx_weekend_008	11	daily	source_pack_daily	False	16559	False	False
+429	v_hsk25_1236	高价	gāojià	giá cao	名	1	1	1	1	ctx_sale_010	27	daily	source_pack_daily	False	16731	False	False
+430	v_hsk25_1009	白酒	báijiǔ	baijiu, một loại rượu thường được chưng cất từ cao lương · (Đài Loan) rượu trắng (viết tắt của 白葡萄酒[bai2 pu2 tao5 jiu3])	名	1	1	1	1	ctx_x_healthy_habits_011	44	daily	source_pack_daily	False	18326	False	False
+431	v_hsk25_1640	摄氏度	shèshìdù	°C (độ C)	量	1	1	1	1	ctx_coldweather_010	21	daily	source_pack_daily	False	18528	False	False
+432	v_hsk25_1075	车速	chēsù	tốc độ xe	名	1	1	1	1	ctx_traffic_010	18	daily	source_pack_daily	False	20353	False	False
+433	v_hsk25_1369	交警	jiāojǐng	cảnh sát giao thông (viết tắt của 交通警察[jiao1 tong1 jing3 cha2])	名	1	1	1	1	ctx_traffic_010	18	daily	source_pack_daily	False	21306	False	False
+434	v_hsk25_1535	年底	niándǐ	cuối năm	名	1	1	1	1	ctx_sale_010	27	daily	source_pack_daily	False	21306	False	False
+435	v_hsk25_1887	游玩	yóuwán	giải trí · đi chơi · ngắm cảnh · đi dạo	动	1	1	1	1	ctx_vacation_010	23	daily	source_pack_daily	False	21306	False	False
+436	v_hsk25_1401	景点	jǐngdiǎn	điểm du lịch; danh lam thắng cảnh	名	1	1	1	1	ctx_vacation_010	23	daily	source_pack_daily	False	21643	False	False
+437	v_hsk25_1364	降价	jiàngjià	giảm giá · làm giảm giá · trở nên rẻ hơn	动	1	1	1	1	ctx_sale_010	27	daily	source_pack_daily	False	23528	False	False
+438	v_hsk25_1495	馒头	mántou	bánh màn thầu	名	1	1	1	1	ctx_cooking_010	16	daily	source_pack_daily	False	23528	False	False
+439	v_hsk25_1574	千克	qiānkè	kilogram	量	1	1	1	1	ctx_x_kitchen_cooking_011	46	daily	source_pack_daily	False	23983	False	False
+440	v_hsk25_1159	电动车	diàndòngchē	xe điện (xe tay ga, xe đạp, ô tô, v.v.)	名	1	1	1	1	ctx_traffic_010	18	daily	source_pack_daily	False	25927	False	False
+441	v_hsk25_1182	多样	duōyàng	đa dạng · sự đa dạng · phong phú	形	1	1	1	1	ctx_x_healthy_habits_011	44	daily	source_pack_daily	False	28442	False	False
+442	v_hsk25_1295	红包	hóngbāo	tiền mừng tuổi · bưu kiện thưởng · lại quả · hối lộ	名	1	1	1	1	ctx_childhood_010	19	daily	source_pack_daily	False	28442	False	False
+443	v_hsk25_1306	换乘	huànchéng	đổi tàu (máy bay, xe buýt, v.v.) · chuyển đổi giữa các phương tiện giao thông	动	1	1	1	3	ctx_train_008	3	daily	source_pack_daily	False	28442	False	False
+444	v_hsk25_1768	网友	wǎngyǒu	bạn online · người dùng Internet	名	1	1	1	2	ctx_x_online_shop_011	48	daily	source_pack_daily	False	29175	False	False
+445	v_hsk25_1685	售票员	shòupiàoyuán	nhân viên bán vé	名	1	1	1	1	ctx_x_commute_bus_011	49	daily	source_pack_daily	False	30777	False	False
+446	v_hsk25_1402	景区	jǐngqū	khu danh lam thắng cảnh	名	1	1	1	2	ctx_vacation_010	23	daily	source_pack_daily	False	47934	False	False
+447	v_hsk25_1908	月饼	yuèbing		名	1	1	1	1	ctx_x_market_trip_011	47	daily	source_pack_daily	False	58241	True	False
+448	v_hsk25_1397	京剧	jīngjù	Kinh kịch · LT:場|场[chang3],齣|出[chu1]	名	1	1	1	1	ctx_theater_010	17	daily	source_pack_daily	False	69006	False	False
+449	v_hsk25_1172	短信	duǎnxìn	tin nhắn văn bản · SMS	名	1	1	1	1	ctx_lostbag_010	32	daily	source_pack_daily	False		False	False
+450	v_hsk25_1627	扫码	sǎomǎ	quét mã QR hoặc mã vạch	动	1	1	1	1	ctx_sale_010	27	daily	source_pack_daily	False		False	False
+451	v_hsk25_1765	网购	wǎnggòu	mua sắm qua mạng · mua hàng trực tuyến	动	1	1	1	1	ctx_x_online_shop_011	48	daily	source_pack_daily	False		False	False
+452	v_hsk25_1164	定	dìng	cố định; đặt; làm cho xác định · đặt mua (báo, v.v.); đặt trước (vé, v.v.); đặt hàng · đông lại; kết tụ · (văn học) chắc chắn	动	1	1	1	1	ctx_x_business_trip_011	50	work	source_pack_work	True	392	False	False
+453	v_hsk25_1272	管	guǎn		动、（名、量）	1	1	1	1	ctx_x_factory_stock_011	75	work	source_pack_work	True	395	True	False
+454	v_hsk25_1090	出现	chūxiàn	xuất hiện · phát sinh · nổi lên · có mặt	动	1	1	1	1	ctx_x_heat_break_011	36	work	source_pack_work	True	456	False	False
+455	v_hsk25_1929	整个	zhěnggè	toàn bộ · toàn thể · tổng thể	形	1	1	1	1	ctx_x_salary_discussion_011	39	work	source_pack_work	True	498	False	False
+456	v_hsk25_1942	之间	zhījiān	(sau danh từ) giữa; trong số; giữa chừng · (dùng sau một số từ song âm để tạo thành biểu thức chỉ một khoảng thời gian ngắn, ví dụ: 彈指之間|弹指之间[tan2 zhi3 zhi1 jian1])	名	1	1	1	1	ctx_x_work_meeting_011	66	work	source_pack_work	True	542	False	False
+457	v_hsk25_1996	作为	zuòwéi	hành vi · hành động · hoạt động · thành tựu · đạt được · làm.. · với tư cách.. · như là · xem như · coi như · coi việc gì đó là	动、介	1	1	1	1	ctx_x_factory_orders_011	34	work	source_pack_work	True	570	False	False
+458	v_hsk25_1726	提	tí	xách (thòng xuống từ tay) · nâng · đề xuất · nhắc đến · nêu lên (vấn đề) · nét bút hướng lên · nét nâng bút (trong hội họa) · gàu múc chất lỏng	动	1	1	1	1	ctx_x_legal_advice_011	62	work	source_pack_work	True	618	False	False
+459	v_hsk25_1517	目标	mùbiāo	mục tiêu · mục đích · LT:個|个[ge4]	名	1	1	1	1	ctx_goals_010	29	work	source_pack_work	True	759	False	False
+460	v_hsk25_1599	全部	quánbù	toàn bộ; tất cả	名	1	1	1	1	ctx_x_factory_orders_011	34	work	source_pack_work	True	856	False	False
+461	v_hsk25_1074	超过	chāoguò	vượt qua · vượt quá · vượt trội	动	1	1	1	1	ctx_x_inspection_table_011	35	work	source_pack_work	True	1471	False	False
+462	v_hsk25_1282	过程	guòchéng	quá trình sự kiện · quá trình · LT:個|个[ge4]	名	1	1	1	1	ctx_goals_010	29	work	source_pack_work	True	1630	False	False
+463	v_hsk25_1507	密码	mìmǎ	mã hóa; mã bí mật · mật khẩu; mã PIN	名	1	1	1	1	ctx_officeit_010	22	work	source_pack_work	True	1776	False	False
+464	v_hsk25_1315	货	huò	hàng hóa · tiền bạc · LT:個|个[ge4]	名	1	1	1	1	ctx_x_factory_orders_011	34	work	source_pack_work	True	1779	False	False
+465	v_hsk25_1694	数字	shùzì	chữ số · số · hình · số lượng · kỹ thuật số (điện tử, v.v.) · LT:個|个[ge4]	名	1	1	1	2	ctx_x_inspection_table_011	35	work	source_pack_work	True	1831	False	False
+466	v_guiding_01	规定	guīdìng	quy định; chỉ định; kê đơn; ấn định (giá cả); đặt (chỉ tiêu) · quy tắc; quy định; điều khoản; sự quy định	动、名	1	1	1	1	ctx_interview_008	6	work	source_pack_work	True	1965	False	False
+467	v_hsk25_1892	有效	yǒuxiào	hiệu quả · có hiệu lực · hợp lệ	动	1	1	1	1	ctx_x_training_day_011	40	work	source_pack_work	True	2058	False	False
+468	v_hsk25_1961	重点	zhòngdiǎn	điểm quan trọng; điểm chính; trọng tâm · dự án quan trọng · tập trung vào; nhấn mạnh vào	名、副	1	1	1	1	ctx_x_training_day_011	40	work	source_pack_work	True	2128	False	False
+469	v_hsk25_1510	面试	miànshì	được phỏng vấn (với tư cách ứng viên) · phỏng vấn	动	1	1	1	1	ctx_interview_008	6	work	source_pack_work	True	2405	False	False
+470	v_hsk25_1676	适应	shìyìng	thích nghi · phù hợp · hợp với	动	1	1	1	1	ctx_interview_008	6	work	source_pack_work	True	2543	False	False
+471	v_hsk25_1548	判断	pànduàn	phán đoán · xác định · phán xét	动	1	1	1	1	ctx_x_inspection_table_011	35	work	source_pack_work	True	2716	False	False
+472	v_hsk25_1126	大量	dàliàng	lượng lớn · số lượng nhiều · số lượng lớn · đông đảo · rộng lượng · khoan dung	形	1	1	1	1	ctx_x_factory_orders_011	34	work	source_pack_work	True	2754	False	False
+473	v_hsk25_1603	缺	quē	sự thiếu · hụt · không đủ · vị trí trống · thiếu hụt	动	1	1	1	1	ctx_x_factory_stock_011	75	work	source_pack_work	True	2987	False	False
+474	v_hsk25_1807	详细	xiángxì	chi tiết · cụ thể · tỉ mỉ	形	1	1	1	1	ctx_x_shift_clock_011	41	work	source_pack_work	True	3084	False	False
+475	v_hsk25_1472	量	liáng	đo lường	动	1	1	1	1	ctx_x_inspection_table_011	35	work	source_pack_work	True	3228	False	False
+476	v_hsk25_1771	为	wéi		动	1	1	1	1	ctx_x_inspection_table_011	35	work	source_pack_work	False	98	True	False
+477	v_hsk25_1447	拉	lā	kéo · chơi (nhạc cụ dùng vĩ kéo) · kéo lê · vẽ · trò chuyện · (khẩu ngữ) đi tiêu	动	1	1	1	1	ctx_x_water_clean_011	67	work	source_pack_work	False	419	False	False
+478	v_hsk25_1598	全	quán		形、副	1	1	1	1	ctx_x_heat_break_011	36	work	source_pack_work	False	439	True	False
+479	v_hsk25_1491	律师	lǜshī	luật sư	名	1	1	1	4	ctx_x_legal_advice_011	62	work	source_pack_work	False	496	False	False
+480	v_hsk25_1654	失去	shīqù	mất	动	1	1	1	1	ctx_goals_010	29	work	source_pack_work	False	533	False	False
+481	v_hsk25_1646	生	shēng		动	1	1	1	1	ctx_x_protect_team_011	77	work	source_pack_work	False	572	True	False
+482	v_hsk25_1086	重	chóng	lặp lại · sự lặp lại · lần nữa · tái- · lượng từ: tầng	副、（动）	1	1	1	1	ctx_x_shift_clock_011	41	work	source_pack_work	False	641	False	False
+483	v_hsk25_1641	身	shēn	cơ thể · cuộc đời · bản thân · đích thân · đạo đức và phẩm hạnh của một người · phần chính của cấu trúc hoặc cơ thể · mang thai · lượng từ cho bộ quần áo: bộ, bộ đôi · bộ Kangxi số 158	名、量	1	1	1	1	ctx_x_heat_break_011	36	work	source_pack_work	False	698	False	False
+484	v_hsk25_1828	性	xìng	bản chất · tính cách · đặc tính · chất lượng · thuộc tính · tính dục · tình dục · giới tính · hậu tố hình thành tính từ từ động từ · hậu tố hình thành danh từ từ tính từ, tương ứng với -ness hoặc -ity · LT:個|个[ge4]	后缀	1	1	1	1	ctx_x_protect_team_011	77	work	source_pack_work	False	702	False	False
+485	v_hsk25_1049	步	bù		名	1	1	1	1	ctx_x_work_meeting_011	66	work	source_pack_work	False	743	True	False
+486	v_hsk25_1153	底	dǐ	nền tảng · đáy · cơ sở · cuối (tháng, năm, v.v.) · tàn dư · (toán học) cơ số · hệ cơ số	名	1	1	1	1	ctx_x_water_clean_011	67	work	source_pack_work	False	793	False	False
+487	v_hsk25_1928	整	zhěng	(hình thức liên kết) toàn bộ; hoàn chỉnh; toàn thể; (trước lượng từ) toàn bộ; (trước hoặc sau số + lượng từ) chính xác · (hình thức liên kết) gọn gàng; ngăn nắp; chỉnh tề · (hình thức liên kết) sắp xếp; chỉnh đốn · (hình thức liên kết) sửa chữa; phục hồi; tân trang · (thông tục) xử lý ai đó; gây khó dễ cho ai đó; chọc phá ai đó · (tiếng địa phương) mày mò; làm gì đó với	形	1	1	1	1	ctx_x_water_clean_011	67	work	source_pack_work	False	844	False	False
+488	v_hsk25_1649	生意	shēngyi	kinh doanh · Lượng từ: 筆|笔[bi3]	名	1	1	1	1	ctx_x_legal_advice_011	62	work	source_pack_work	False	880	False	False
+489	v_hsk25_1593	区	qū	khu vực · vùng · quận · nhỏ · phân biệt · LT:個|个[ge4]	名	1	1	1	1	ctx_x_machine_layout_011	37	work	source_pack_work	False	958	False	False
+490	v_hsk25_1224	感	gǎn	cảm thấy · làm cảm động · chạm vào · ảnh hưởng · cảm giác · cảm xúc · hậu tố: cảm giác ~	后缀	1	1	1	1	ctx_x_protect_team_011	77	work	source_pack_work	False	977	False	False
+491	v_hsk25_1188	法律	fǎlǜ	pháp luật · LT:條|条[tiao2], 套[tao4], 個|个[ge4]	名	1	1	1	2	ctx_x_legal_advice_011	62	work	source_pack_work	False	992	False	False
+492	v_hsk25_1509	面对	miànduì	đối mặt; đương đầu	动	1	1	1	1	ctx_goals_010	29	work	source_pack_work	False	1040	False	False
+493	v_hsk25_1506	梦想	mèngxiǎng	(bóng) mơ ước · giấc mơ	动、名	1	1	1	1	ctx_goals_010	29	work	source_pack_work	False	1072	False	False
+494	v_hsk25_1691	数	shù	con số; số liệu · một vài; một số	名、数	1	1	1	2	ctx_x_factory_stock_011	75	work	source_pack_work	False	1101	False	False
+495	v_hsk25_1652	失败	shībài	bị đánh bại · thua · thất bại (ví dụ: thí nghiệm) · sự thất bại · sự thua cuộc · LT:次[ci4]	动、形	1	1	1	1	ctx_goals_010	29	work	source_pack_work	False	1130	False	False
+496	v_hsk25_1192	反对	fǎnduì	phản đối; chống lại	动	1	1	1	1	ctx_x_work_meeting_011	66	work	source_pack_work	False	1180	False	False
+497	v_hsk25_1869	一生	yìshēng		名	1	1	1	1	ctx_goals_010	29	work	source_pack_work	False	1191	True	False
+498	v_hsk25_1776	闻	wén		动	1	1	1	1	ctx_x_fire_notice_011	38	work	source_pack_work	False	1234	True	False
+499	v_hsk25_1822	信号	xìnhào	tín hiệu	名	1	1	1	2	ctx_officeit_010	22	work	source_pack_work	False	1268	False	False
+500	v_hsk25_1975	准	zhǔn		形、（副）	1	1	1	1	ctx_x_factory_stock_011	75	work	source_pack_work	False	1288	True	False
+501	v_hsk25_1543	排	pái	một hàng · một dòng · sắp xếp · theo thứ tự · xếp hàng · loại bỏ · thoát nước · đẩy ra · tiểu đội · bè · lượng từ cho hàng, dòng, v.v.	动、名、量	1	1	1	2	ctx_x_machine_layout_011	37	work	source_pack_work	False	1397	False	False
+502	v_hsk25_1950	职业	zhíyè	nghề nghiệp; chuyên nghiệp; công việc · chuyên nghiệp	名	1	1	1	1	ctx_goals_010	29	work	source_pack_work	False	1420	False	False
+503	v_hsk25_1973	赚	zhuàn	kiếm tiền · thu lợi	动	1	1	1	1	ctx_x_salary_discussion_011	39	work	source_pack_work	False	1423	False	False
+504	v_hsk25_1518	目的	mùdì	mục đích; đích; mục tiêu; đối tượng · LT:個|个[ge4]	名	1	1	1	1	ctx_x_work_meeting_011	66	work	source_pack_work	False	1500	False	False
+505	v_hsk25_1190	烦	fán	cảm thấy bực bội · làm phiền · quấy rầy · dư thừa và rối rắm · bức bối	形、动	1	1	1	1	ctx_x_legal_advice_011	62	work	source_pack_work	False	1519	False	False
+506	v_hsk25_1813	小伙子	xiǎohuǒzi		名	1	1	1	1	ctx_x_heat_break_011	36	work	source_pack_work	False	1568	True	False
+507	v_hsk25_1839	压	yā	đè · ấn xuống · kiềm chế · áp lực	动	1	1	1	1	ctx_x_factory_stock_011	75	work	source_pack_work	False	1633	False	False
+508	v_hsk25_1029	毕业	bìyè	tốt nghiệp · hoàn thành khóa học	动	1	1	1	1	ctx_interview_008	6	work	source_pack_work	False	1653	False	False
+509	v_hsk25_1258	共	gòng	chung · chung nhau · chia sẻ · cùng nhau · tổng · cộng lại · viết tắt của 共產黨|共产党[Gong4 chan3 dang3], Đảng Cộng sản	副	1	1	1	1	ctx_x_machine_layout_011	37	work	source_pack_work	False	1799	False	False
+510	v_hsk25_1843	烟	yān		名	1	1	1	1	ctx_x_fire_notice_011	38	work	source_pack_work	False	1874	True	False
+511	v_hsk25_1417	距离	jùlí	khoảng cách · Lượng từ: 個|个[ge4] · cách xa	动、名	1	1	1	1	ctx_x_business_trip_011	50	work	source_pack_work	False	1881	False	False
+512	v_hsk25_1339	加上	jiāshàng	cộng · thêm vào · thêm · thêm vào đó · thêm vào trong · ngoài ra · trên cả điều đó	连	1	1	1	1	ctx_x_heat_break_011	36	work	source_pack_work	False	1946	False	False
+513	v_hsk25_1983	自信	zìxìn	có tự tin · tự tin	动、名、形	1	1	1	1	ctx_goals_010	29	work	source_pack_work	False	2030	False	False
+514	v_hsk25_1586	轻	qīng	nhẹ · dễ · dịu dàng · mềm mại · khinh suất · không quan trọng · hời hợt · ít số lượng · không nhấn mạnh · trung lập · coi thường	形	1	1	1	2	ctx_x_water_clean_011	67	work	source_pack_work	False	2037	False	False
+515	v_hsk25_1377	教育	jiàoyù	giáo dục · dạy học	名、动	1	1	1	2	ctx_goals_010	29	work	source_pack_work	False	2136	False	False
+516	v_hsk25_1163	订	dìng	đồng ý · kết luận · lập ra · đặt mua (báo chí,...) · đặt hàng	动	1	1	1	1	ctx_x_business_trip_011	50	work	source_pack_work	False	2163	False	False
+517	v_hsk25_1990	左右	zuǒyòu	trái phải · gần đây · xấp xỉ · người phục vụ · kiểm soát · ảnh hưởng	名、（动）	1	1	1	1	ctx_x_business_trip_011	50	work	source_pack_work	False	2179	False	False
+518	v_hsk25_1699	说法	shuōfǎ	thuyết giảng Phật pháp	名	1	1	1	1	ctx_x_legal_advice_011	62	work	source_pack_work	False	2304	False	False
+519	v_hsk25_1903	远离	yuǎnlí	xa rời · tránh xa	动	1	1	1	1	ctx_x_fire_notice_011	38	work	source_pack_work	False	2407	False	False
+520	v_hsk25_1475	列	liè	sắp xếp · xếp hàng · hàng · dãy · (trong bảng dữ liệu) cột · (Đài Loan) hàng	动、量	1	1	1	1	ctx_x_work_meeting_011	66	work	source_pack_work	False	2547	False	False
+521	v_hsk25_1357	将来	jiānglái	trong tương lai · tương lai · LT:個|个[ge4]	名	1	1	1	1	ctx_goals_010	29	work	source_pack_work	False	2575	False	False
+522	v_hsk25_1078	乘	chéng		动	1	1	1	1	ctx_x_business_trip_011	50	work	source_pack_work	False	2691	True	False
+523	v_hsk25_1112	答	dá	trả lời · phản hồi · đáp lại	动	1	1	1	1	ctx_x_training_day_011	40	work	source_pack_work	False	3016	False	False
+524	v_hsk25_1444	快速	kuàisù	nhanh; tốc độ cao; mau lẹ	形	1	1	1	1	ctx_officeit_010	22	work	source_pack_work	False	3244	False	False
+525	v_hsk25_1463	理想	lǐxiǎng	một lý tưởng · một giấc mơ · lý tưởng · hoàn hảo	名、形	1	1	1	1	ctx_goals_010	29	work	source_pack_work	False	3497	False	False
+526	v_hsk25_1953	只好	zhǐhǎo	không còn lựa chọn nào khác ngoài...; đành phải; bị buộc phải	副	1	1	1	1	ctx_deadline_008	12	work	source_pack_work	False	3534	False	False
+527	v_hsk25_1058	不如	bùrú	không bằng; không tốt bằng; kém hơn · sẽ tốt hơn nếu	动	1	1	1	1	ctx_x_salary_discussion_011	39	work	source_pack_work	False	3636	False	False
+528	v_hsk25_1749	桶	tǒng	cái xô · thùng (rác) · thùng (dầu, v.v.) · lượng từ: 個|个[ge4], 隻|只[zhi1]	名	1	1	1	3	ctx_x_water_clean_011	67	work	source_pack_work	False	3718	False	False
+529	v_hsk25_1977	准时	zhǔnshí	đúng giờ · đúng lịch trình	形	1	1	1	1	ctx_x_shift_clock_011	41	work	source_pack_work	False	3823	False	False
+530	v_hsk25_1925	着火	zháohuǒ	bắt lửa	动	1	1	1	1	ctx_x_fire_notice_011	38	work	source_pack_work	False	3916	False	False
+531	v_hsk25_1374	教师	jiàoshī	giáo viên · LT:個|个[ge4]	名	1	1	1	1	ctx_x_training_day_011	40	work	source_pack_work	False	4052	False	False
+532	v_hsk25_1041	播放	bōfàng	phát sóng; truyền tải (qua radio hoặc TV)	动	1	1	1	1	ctx_x_training_day_011	40	work	source_pack_work	False	4090	False	False
+533	v_hsk25_1611	人数	rénshù	số lượng người	名	1	1	1	1	ctx_x_fire_notice_011	38	work	source_pack_work	False	4361	False	False
+534	v_hsk25_1466	例如	lìrú	ví dụ; chẳng hạn; như là	动	1	1	1	1	ctx_x_work_meeting_011	66	work	source_pack_work	False	4450	False	False
+535	v_hsk25_1238	高速	gāosù	tốc độ cao · đường cao tốc (viết tắt của 高速公路[gao1 su4 gong1 lu4])	形	1	1	1	1	ctx_x_business_trip_011	50	work	source_pack_work	False	4707	False	False
+536	v_hsk25_1105	粗	cū		形	1	1	1	1	ctx_x_inspection_table_011	35	work	source_pack_work	False	4811	True	False
+537	v_hsk25_1451	来得及	láidejí	có đủ thời gian; kịp thời; vẫn còn làm được	动	1	1	1	1	ctx_x_shift_clock_011	41	work	source_pack_work	False	4877	False	False
+538	v_hsk25_1605	缺少	quēshǎo	thiếu · sự thiếu hụt · thâm hụt · bị thiếu (hụt)	动	1	1	1	1	ctx_x_work_meeting_011	66	work	source_pack_work	False	4931	False	False
+539	v_hsk25_1791	细	xì	mỏng hoặc thon · mịn như hạt · mỏng và mềm · mịn · mong manh · nhỏ nhặt · (âm thanh) nhỏ · tiết kiệm	形	1	1	1	1	ctx_x_inspection_table_011	35	work	source_pack_work	False	5128	False	False
+540	v_hsk25_1124	大大	dàdà	rất nhiều · cực kỳ · (phương ngữ) ba · bác	副	1	1	1	1	ctx_x_water_clean_011	67	work	source_pack_work	False	5167	False	False
+541	v_hsk25_1117	打工	dǎgōng	làm công việc tạm thời hoặc không chính thức · (đối với học sinh, sinh viên) đi làm ngoài giờ học, hoặc trong kỳ nghỉ	动	1	1	1	1	ctx_x_salary_discussion_011	39	work	source_pack_work	False	5573	False	False
+542	v_hsk25_1148	等到	děngdào	đợi đến · khi mà (cái gì sẵn sàng,...)	介	1	1	1	1	ctx_officeit_010	22	work	source_pack_work	False	5573	False	False
+543	v_hsk25_1318	获取	huòqǔ	giành được; lấy được; đạt được	动	1	1	1	1	ctx_x_machine_layout_011	37	work	source_pack_work	False	5598	False	False
+544	v_hsk25_1181	多数	duōshù	đa số; phần lớn	名	1	1	1	1	ctx_x_work_meeting_011	66	work	source_pack_work	False	5722	False	False
+545	v_hsk25_1756	推迟	tuīchí	trì hoãn · dời lại	动	1	1	1	1	ctx_x_business_trip_011	50	work	source_pack_work	False	5861	False	False
+546	v_hsk25_1343	加油站	jiāyóuzhàn	trạm xăng	名	1	1	1	1	ctx_x_business_trip_011	50	work	source_pack_work	False	5904	False	False
+547	v_hsk25_1165	东部	dōngbù	miền đông · phần phía đông	名	1	1	1	1	ctx_x_business_trip_011	50	work	source_pack_work	False	6215	False	False
+548	v_hsk25_1336	加快	jiākuài	tăng tốc · đẩy nhanh	动	1	1	1	2	ctx_x_factory_orders_011	34	work	source_pack_work	False	6312	False	False
+549	v_hsk25_1088	出差	chūchāi	đi công tác hoặc chuyến đi kinh doanh	动	1	1	1	1	ctx_x_business_trip_011	50	work	source_pack_work	False	6380	False	False
+550	v_hsk25_1513	末	mò	đầu mút · kết thúc · giai đoạn cuối · phần sau · chi tiết không quan trọng · bột · bụi · vai diễn ông lão trong kinh kịch	名	1	1	1	1	ctx_x_factory_stock_011	75	work	source_pack_work	False	6412	False	False
+551	v_hsk25_1637	少数	shǎoshù	số lượng nhỏ · ít · thiểu số	名	1	1	1	1	ctx_x_work_meeting_011	66	work	source_pack_work	False	6686	False	False
+552	v_hsk25_1010	办公	bàngōng	xử lý công việc chính thức · làm việc (đặc biệt là trong văn phòng)	动	1	1	1	1	ctx_officeit_010	22	work	source_pack_work	False	6860	False	False
+553	v_hsk25_1659	时间表	shíjiānbiǎo	lịch trình · thời gian biểu	名	1	1	1	1	ctx_x_shift_clock_011	41	work	source_pack_work	False	7613	False	False
+554	v_hsk25_1376	教学	jiàoxué	giảng dạy; hướng dẫn · LT:次[ci4]	名	1	1	1	1	ctx_x_training_day_011	40	work	source_pack_work	False	7846	False	False
+555	v_hsk25_1119	打印	dǎyìn	đóng dấu · đóng mộc · in ra (bằng máy in)	动	1	1	1	1	ctx_officeit_010	22	work	source_pack_work	False	8290	False	False
+556	v_hsk25_1867	以内	yǐnèi	trong vòng · ít hơn	名	1	1	1	1	ctx_x_shift_clock_011	41	work	source_pack_work	False	8576	False	False
+557	v_hsk25_1578	前后	qiánhòu	khoảng · từ đầu đến cuối · khắp nơi · trước và sau	名	1	1	1	1	ctx_x_shift_clock_011	41	work	source_pack_work	False	9483	False	False
+558	v_hsk25_1213	复印	fùyìn	sao chép · tạo bản sao tài liệu	动	1	1	1	1	ctx_officeit_010	22	work	source_pack_work	False	9517	False	False
+559	v_hsk25_1152	低于	dīyú	thấp hơn so với	动	1	1	1	1	ctx_x_inspection_table_011	35	work	source_pack_work	False	10264	False	False
+560	v_hsk25_1157	点名	diǎnmíng	điểm danh · nhắc tên ai đó · (gọi hoặc khen ngợi hoặc phê bình ai đó) theo tên	动	1	1	1	1	ctx_x_fire_notice_011	38	work	source_pack_work	False	11863	False	False
+561	v_hsk25_1923	招聘	zhāopìn	mời ứng tuyển vào công việc · tuyển dụng	动	1	1	1	1	ctx_interview_008	6	work	source_pack_work	False	12013	False	False
+562	v_hsk25_1239	高温	gāowēn	nhiệt độ cao	名	1	1	1	1	ctx_x_heat_break_011	36	work	source_pack_work	False	12241	False	False
+563	v_hsk25_1384	节约	jiéyuē	tiết kiệm · bảo tồn (tài nguyên) · tính tiết kiệm · đạm bạc	动	1	1	1	1	ctx_x_machine_layout_011	37	work	source_pack_work	False	12241	False	False
+564	v_hsk25_1701	说明书	shuōmíngshū	sách hướng dẫn kỹ thuật · (quyển) chỉ dẫn · tóm tắt (vở kịch hoặc bộ phim) · bản mô tả (bằng sáng chế) · LT:本[ben3]	名	1	1	1	1	ctx_officeit_010	22	work	source_pack_work	False	12986	False	False
+565	v_hsk25_1876	应聘	yìngpìn	chấp nhận lời mời làm việc · ứng tuyển vào vị trí đã quảng cáo	动	1	1	1	1	ctx_interview_008	6	work	source_pack_work	False	14046	False	False
+566	v_hsk25_1120	打印机	dǎyìnjī	máy in	名	1	1	1	1	ctx_officeit_010	22	work	source_pack_work	False	15633	False	False
+567	v_hsk25_1106	粗心	cūxīn	cẩu thả · thiếu suy nghĩ	形	1	1	1	1	ctx_x_inspection_table_011	35	work	source_pack_work	False	17509	False	False
+568	v_hsk25_1856	养成	yǎngchéng	bồi dưỡng · nuôi nấng · hình thành (thói quen) · tiếp thu	动	1	1	1	1	ctx_x_training_day_011	40	work	source_pack_work	False	18782	False	False
+569	v_hsk25_1031	便于	biànyú	dễ dàng để; thuận tiện cho	动	1	1	1	1	ctx_x_machine_layout_011	37	work	source_pack_work	False	20946	False	False
+570	v_hsk25_1675	试题	shìtí	câu hỏi thi · chủ đề kiểm tra	名	1	1	1	1	ctx_x_training_day_011	40	work	source_pack_work	False	25927	False	False
+571	v_hsk25_1234	干活儿	gànhuór	biến thể er hoá của 幹活|干活[gan4 huo2]	动	1	1	1	1	ctx_x_factory_orders_011	34	work	source_pack_work	False	26503	False	False
+572	v_hsk25_1569	起到	qǐdào	(trong biểu đạt dưới dạng 起到…作用[qi3 dao4 xx5 zuo4 yong4]) có tác dụng (thúc đẩy, v.v.); đóng vai trò (ổn định, v.v.)	动	1	1	1	1	ctx_x_work_meeting_011	66	work	source_pack_work	False	44644	False	False
+573	v_hsk25_1189	翻译	fānyì	dịch · phiên dịch · biên dịch viên · phiên dịch viên · bản dịch · việc phiên dịch · LT:個|个[ge4],位[wei4],名[ming2]	动、名	1	1	1	3	ctx_interview_008	6	work	source_pack_work	False		False	False
+574	v_hsk25_1935	证明	zhèngmíng	bằng chứng · chứng chỉ · giấy tờ tùy thân · lời chứng thực · LT:個|个[ge4] · chứng minh · làm chứng · xác nhận tính đúng đắn của	动、名	1	1	1	1	ctx_scholarship_010	14	hsk	source_pack_hsk	True	561	False	False
+575	v_hsk25_1846	研究	yánjiū	nghiên cứu · một nghiên cứu · LT:項|项[xiang4] · tìm hiểu kỹ lưỡng	动	1	1	1	1	ctx_scholarship_010	14	hsk	source_pack_hsk	True	941	False	False
+576	v_hsk25_1113	答案	dá’àn	câu trả lời · giải pháp · LT:個|个[ge4]	名	1	1	1	2	ctx_x_school_exams_011	51	hsk	source_pack_hsk	True	1068	False	False
+577	v_hsk25_1269	关键	guānjiàn	điểm mấu chốt · trọng tâm · LT:個|个[ge4] · chìa khóa · quyết định · mang tính then chốt	名、形	1	1	1	1	ctx_market_010	30	hsk	source_pack_hsk	True	1274	False	False
+578	v_hsk25_1214	复杂	fùzá	phức tạp; rắc rối	形	1	1	1	1	ctx_library_010	20	hsk	source_pack_hsk	True	1516	False	False
+579	v_hsk25_1639	社会	shèhuì	xã hội · LT:個|个[ge4]	名	1	1	1	1	ctx_market_010	30	hsk	source_pack_hsk	True	1518	False	False
+580	v_hsk25_1333	记者	jìzhě	phóng viên; nhà báo · LT:個|个[ge4]	名	1	1	1	2	ctx_market_010	30	hsk	source_pack_hsk	True	1607	False	False
+581	v_hsk25_1736	条件	tiáojiàn	điều kiện; hoàn cảnh; điều khoản; yếu tố · yêu cầu; điều kiện tiên quyết; tiêu chuẩn · tình huống; trạng thái; điều kiện · lượng từ: 個|个[ge4]	名	1	1	1	1	ctx_scholarship_010	14	hsk	source_pack_hsk	True	1702	False	False
+582	v_hsk25_1071	产生	chǎnshēng	phát sinh; hình thành; xảy ra · tạo ra; làm phát sinh; dẫn đến; sản xuất; sinh ra; tạo thành	动	1	1	1	1	ctx_market_010	30	hsk	source_pack_hsk	True	1727	False	False
+583	v_hsk25_1426	科学	kēxué	khoa học · kiến thức khoa học · mang tính khoa học · hợp lý · LT:門|门[men2],個|个[ge4],種|种[zhong3]	名、形	1	1	1	1	ctx_market_010	30	hsk	source_pack_hsk	True	1862	False	False
+584	v_hsk25_1669	市场	shìchǎng	khu chợ · thị trường (cũng dùng trong nghĩa trừu tượng)	名	1	1	1	1	ctx_market_010	30	hsk	source_pack_hsk	True	2276	False	False
+585	v_hsk25_1405	竞争	jìngzhēng	cạnh tranh · cuộc thi	动	1	1	1	1	ctx_market_010	30	hsk	source_pack_hsk	True	2351	False	False
+586	v_hsk25_1396	经济	jīngjì	kinh tế · thuộc về kinh tế	名、（形）	1	1	1	1	ctx_market_010	30	hsk	source_pack_hsk	True	2620	False	False
+587	v_hsk25_1710	随着	suízhe	cùng với · theo sau · đi theo	介	1	1	1	1	ctx_market_010	30	hsk	source_pack_hsk	True	3102	False	False
+588	v_hsk25_1804	相反	xiāngfǎn	đối lập · ngược lại	形、连	1	1	1	1	ctx_x_online_course_011	69	hsk	source_pack_hsk	True	3255	False	False
+589	v_hsk25_1321	基础	jīchǔ	nền; nền tảng; cơ sở · căn bản; cơ bản	名	1	1	1	1	ctx_library_010	20	hsk	source_pack_hsk	True	3813	False	False
+590	v_hsk25_1320	基本上	jīběnshàng		副	1	1	1	1	ctx_library_010	20	hsk	source_pack_hsk	True	4528	True	False
+591	v_hsk25_1467	例子	lìzi	trường hợp · (ví dụ) · ví dụ · LT:個|个[ge4]	名	1	1	1	1	ctx_library_010	20	hsk	source_pack_hsk	True	4637	False	False
+592	v_hsk25_1337	加强	jiāqiáng	củng cố; tăng cường; nâng cao	动	1	1	1	1	ctx_market_010	30	hsk	source_pack_hsk	True	5573	False	False
+593	v_hsk25_1201	分数	fēnshù	điểm (thi) · điểm số · thành tích · phân số	名	1	1	1	1	ctx_scholarship_010	14	hsk	source_pack_hsk	True	6542	False	False
+594	v_hsk25_1985	总结	zǒngjié	tóm tắt · kết luận · tóm lược · sơ yếu lý lịch · LT:個|个[ge4]	动、名	1	1	1	1	ctx_exam_008	7	hsk	source_pack_hsk	True	7515	False	False
+595	v_hsk25_1317	获奖	huòjiǎng	giành được giải thưởng	动	1	1	1	2	ctx_x_school_award_011	54	hsk	source_pack_hsk	True	9298	False	False
+596	v_hsk25_1098	词语	cíyǔ	từ (thuật ngữ chung bao gồm từ đơn âm đến cụm ngắn) · thuật ngữ (ví dụ: thuật ngữ kỹ thuật) · biểu đạt	名	1	1	1	1	ctx_library_010	20	hsk	source_pack_hsk	True	9605	False	False
+597	v_hsk25_1565	期末	qīmò	cuối kỳ	名	1	1	1	1	ctx_x_school_exams_011	51	hsk	source_pack_hsk	True	10641	False	False
+598	v_hsk25_1737	听力	tīnglì	thính giác · khả năng nghe	名	1	1	1	1	ctx_exam_008	7	hsk	source_pack_hsk	True	10746	False	False
+599	v_hsk25_1926	者	zhě	(sau động từ hoặc tính từ) người mà ... · (sau danh từ) người liên quan đến ... · (dùng sau một số hoặc 後|后[hou4] hoặc 前[qian2] để chỉ điều đã được nhắc đến trước đó) · (dùng sau một thuật ngữ, để ngắt trước khi định nghĩa thuật ngữ đó) · (cổ) (dùng ở cuối mệnh lệnh) · (cổ) này	助	1	1	1	1	ctx_x_museum_history_011	71	hsk	source_pack_hsk	False	313	False	False
+600	v_hsk25_1187	法	fǎ		名	1	1	1	1	ctx_x_radio_episode_011	74	hsk	source_pack_hsk	False	650	True	False
+601	v_hsk25_1042	博士	bóshì	tiến sĩ (học vị học thuật) · (cổ) người chuyên về một kỹ năng hoặc nghề nghiệp · (cổ) học giả triều đình	名	1	1	1	1	ctx_scholarship_010	14	hsk	source_pack_hsk	False	661	False	False
+602	v_hsk25_1913	杂志	zázhì	tạp chí · LT:本[ben3],份[fen4],期[qi1]	名	1	1	1	1	ctx_library_010	20	hsk	source_pack_hsk	False	1214	False	False
+603	v_hsk25_1368	骄傲	jiāo’ào	sự kiêu hãnh · kiêu ngạo · tự phụ · tự hào về điều gì đó	形、名	1	1	1	1	ctx_x_school_award_011	54	hsk	source_pack_hsk	False	1358	False	False
+604	v_hsk25_1544	牌	pái	quân mạt chược · lá bài · quân cờ · biển hiệu · tấm biển · tấm bảng · huy chương · LT:片[pian4],個|个[ge4],塊|块[kuai4]	名	1	1	1	4	ctx_x_museum_history_011	71	hsk	source_pack_hsk	False	1361	False	False
+605	v_hsk25_1375	教授	jiàoshòu	giáo sư · hướng dẫn · giảng dạy về · LT:個|个[ge4],位[wei4]	名	1	1	1	1	ctx_scholarship_010	14	hsk	source_pack_hsk	False	1468	False	False
+606	v_hsk25_1790	吸引	xīyǐn	thu hút; hấp dẫn; làm mê hoặc	动	1	1	1	1	ctx_library_010	20	hsk	source_pack_hsk	False	1671	False	False
+607	v_hsk25_1359	奖	jiǎng	giải thưởng · phần thưởng · khích lệ · LT:個|个[ge4]	名、（动）	1	1	1	1	ctx_x_school_award_011	54	hsk	source_pack_hsk	False	1693	False	False
+608	v_hsk25_1945	之中	zhīzhōng	bên trong · giữa · đang trong lúc (làm gì đó) · trong suốt	名	1	1	1	1	ctx_x_museum_history_011	71	hsk	source_pack_hsk	False	1738	False	False
+609	v_hsk25_1530	内心	nèixīn	trái tim; tận sâu trong lòng · (toán) tâm nội tiếp	名	1	1	1	1	ctx_x_language_club_011	53	hsk	source_pack_hsk	False	1816	False	False
+610	v_hsk25_1883	优秀	yōuxiù	xuất sắc; ưu tú	形	1	1	1	1	ctx_scholarship_010	14	hsk	source_pack_hsk	False	1846	False	False
+611	v_hsk25_1554	篇	piān	tờ · mảnh viết · tập thẻ tre dùng để ghi chép (xưa) · lượng từ cho tác phẩm viết: chương, bài viết	名、量	1	1	1	1	ctx_exam_008	7	hsk	source_pack_hsk	False	1995	False	False
+612	v_hsk25_1672	世纪	shìjì	thế kỷ · Lượng từ:個|个[ge4]	名	1	1	1	1	ctx_x_museum_history_011	71	hsk	source_pack_hsk	False	2099	False	False
+613	v_hsk25_1114	达到	dádào	đạt tới; đạt được; đạt đến	动	1	1	1	1	ctx_x_school_exams_011	51	hsk	source_pack_hsk	False	2103	False	False
+614	v_hsk25_1564	期	qī		量	1	1	1	2	ctx_x_radio_episode_011	74	hsk	source_pack_hsk	False	2257	True	False
+615	v_hsk25_1250	工厂	gōngchǎng	nhà máy · LT:家[jia1],座[zuo4]	名	1	1	1	1	ctx_market_010	30	hsk	source_pack_hsk	False	2434	False	False
+616	v_hsk25_1814	小说	xiǎoshuō	tiểu thuyết · hư cấu · LT:本[ben3],部[bu4]	名	1	1	1	1	ctx_library_010	20	hsk	source_pack_hsk	False	2478	False	False
+617	v_hsk25_1838	学院	xuéyuàn	trường cao đẳng · học viện · trường · khoa · LT:所[suo3]	名	1	1	1	1	ctx_scholarship_010	14	hsk	source_pack_hsk	False	2629	False	False
+618	v_hsk25_1601	全球	quánqiú	toàn thế giới · toàn cầu	名	1	1	1	1	ctx_market_010	30	hsk	source_pack_hsk	False	2881	False	False
+619	v_hsk25_1968	专门	zhuānmén	chuyên gia · chuyên môn · tùy chỉnh	副、形	1	1	1	1	ctx_x_online_course_011	69	hsk	source_pack_hsk	False	3019	False	False
+620	v_hsk25_1344	家长	jiāzhǎng	chủ hộ · người đứng đầu gia đình · gia trưởng · phụ huynh hoặc người giám hộ của một đứa trẻ	名	1	1	1	1	ctx_x_school_exams_011	51	hsk	source_pack_hsk	False	3232	False	False
+621	v_hsk25_1425	科技	kējì	khoa học và công nghệ	名	1	1	1	2	ctx_market_010	30	hsk	source_pack_hsk	False	3502	False	False
+622	v_hsk25_1102	从此	cóngcǐ	từ bây giờ · kể từ đó · về sau	副	1	1	1	1	ctx_x_language_club_011	53	hsk	source_pack_hsk	False	4495	False	False
+623	v_hsk25_1842	亚洲	Yàzhōu	Châu Á (viết tắt của 亞細亞洲|亚细亚洲[Ya4 xi4 ya4 Zhou1])	名	1	1	1	1	ctx_x_museum_history_011	71	hsk	source_pack_hsk	False	4645	False	False
+624	v_hsk25_1361	奖学金	jiǎngxuéjīn	học bổng · LT:筆|笔[bi3]	名	1	1	1	1	ctx_scholarship_010	14	hsk	source_pack_hsk	False	4712	False	False
+625	v_hsk25_1880	用于	yòngyú	sử dụng trong; sử dụng trên; sử dụng cho	动	1	1	1	1	ctx_x_online_course_011	69	hsk	source_pack_hsk	False	4712	False	False
+626	v_hsk25_1690	暑假	shǔjià	kỳ nghỉ hè · LT:個|个[ge4]	名	1	1	1	1	ctx_x_school_new_term_011	52	hsk	source_pack_hsk	False	5514	False	False
+627	v_hsk25_1779	文字	wénzì	chữ viết · kịch bản · văn bản · ngôn ngữ viết · phong cách viết · cách hành văn · LT:個|个[ge4]	名	1	1	1	1	ctx_library_010	20	hsk	source_pack_hsk	False	5591	False	False
+628	v_hsk25_1837	学费	xuéfèi	học phí · tiền học · LT:個|个[ge4]	名	1	1	1	1	ctx_scholarship_010	14	hsk	source_pack_hsk	False	6087	False	False
+629	v_hsk25_1253	功课	gōngkè	bài tập · giao bài · nhiệm vụ · bài trên lớp · bài học · học hành · LT:門|门[men2]	名	1	1	1	1	ctx_x_school_exams_011	51	hsk	source_pack_hsk	False	6109	False	False
+630	v_hsk25_1104	从中	cóngzhōng	từ bên trong · từ đó	副	1	1	1	1	ctx_x_school_award_011	54	hsk	source_pack_hsk	False	6294	False	False
+631	v_hsk25_1168	读者	dúzhě	độc giả	名	1	1	1	1	ctx_library_010	20	hsk	source_pack_hsk	False	6524	False	False
+632	v_hsk25_1922	增长	zēngzhǎng	tăng trưởng · tăng lên	动	1	1	1	1	ctx_market_010	30	hsk	source_pack_hsk	False	6723	False	False
+633	v_hsk25_1145	得意	déyì	tự hào · tự mãn · hài lòng với bản thân	形	1	1	1	1	ctx_x_school_award_011	54	hsk	source_pack_hsk	False	6903	False	False
+634	v_hsk25_1757	推出	tuīchū	đẩy ra · phát hành · ra mắt · xuất bản · giới thiệu	动	1	1	1	1	ctx_x_online_course_011	69	hsk	source_pack_hsk	False	7928	False	False
+635	v_hsk25_1635	少见	shǎojiàn	hiếm; ít thấy · (trang trọng) thật hiếm khi được gặp bạn	形	1	1	1	1	ctx_x_museum_history_011	71	hsk	source_pack_hsk	False	8641	False	False
+636	v_hsk25_1624	入学	rùxué	vào trường hoặc cao đẳng · đi học lần đầu tiên khi còn nhỏ	动	1	1	1	1	ctx_x_school_exams_011	51	hsk	source_pack_hsk	False	8961	False	False
+637	v_hsk25_1030	毕业生	bìyèshēng	sinh viên tốt nghiệp	名	1	1	1	1	ctx_scholarship_010	14	hsk	source_pack_hsk	False	9298	False	False
+638	v_hsk25_1847	研究生	yánjiūshēng	học viên cao học · sinh viên sau đại học · nghiên cứu sinh	名	1	1	1	1	ctx_scholarship_010	14	hsk	source_pack_hsk	False	9696	False	False
+639	v_hsk25_1662	食堂	shítáng	phòng ăn; căng-tin · LT:個|个[ge4],間|间[jian1]	名	1	1	1	1	ctx_x_school_new_term_011	52	hsk	source_pack_hsk	False	11433	False	False
+640	v_hsk25_1702	硕士	shuòshì	bằng thạc sĩ · người có bằng thạc sĩ · người học rộng	名	1	1	1	1	ctx_scholarship_010	14	hsk	source_pack_hsk	False	12313	False	False
+641	v_hsk25_1378	叫作	jiàozuò	gọi · được gọi là	动	1	1	1	1	ctx_x_radio_episode_011	74	hsk	source_pack_hsk	False	14164	False	False
+642	v_hsk25_1898	语法	yǔfǎ	ngữ pháp	名	1	1	1	1	ctx_exam_008	7	hsk	source_pack_hsk	False	14525	False	False
+643	v_hsk25_1998	作文	zuòwén	viết bài văn · bài làm văn (bài luận của học sinh) · LT:篇[pian1]	动、名	1	1	1	1	ctx_library_010	20	hsk	source_pack_hsk	False	14903	False	False
+644	v_hsk25_1566	期中	qīzhōng	tạm thời · giữa kỳ	名	1	1	1	1	ctx_x_school_exams_011	51	hsk	source_pack_hsk	False	16397	False	False
+645	v_hsk25_1484	流利	liúlì	lưu loát	形	1	1	1	1	ctx_library_010	20	hsk	source_pack_hsk	False	17315	False	False
+646	v_hsk25_1237	高考	gāokǎo	kỳ thi tuyển sinh đại học (đặc biệt là viết tắt của 普通高等學校招生全國統一考試|普通高等学校招生全国统一考试[Pu3 tong1 Gao1 deng3 Xue2 xiao4 Zhao1 sheng1 Quan2 guo2 Tong3 yi1 Kao3 shi4]) · (Đài Loan) kỳ thi tuyển dụng công chức cao cấp (viết tắt của 公務人員高等考試|公务人员高等考试)	名	1	1	1	1	ctx_x_school_exams_011	51	hsk	source_pack_hsk	False	18528	False	False
+647	v_hsk25_1984	自学	zìxué	tự học · học một mình	动	1	1	1	1	ctx_library_010	20	hsk	source_pack_hsk	False	20061	False	False
+648	v_hsk25_1982	自习	zìxí	học ngoài giờ lên lớp (ôn bài) · học vào thời gian rảnh · tự học	动	1	1	1	1	ctx_library_010	20	hsk	source_pack_hsk	False	21306	False	False
+649	v_hsk25_1411	举例	jǔlì	đưa ra ví dụ	动	1	1	1	1	ctx_library_010	20	hsk	source_pack_hsk	False	24933	False	False
+650	v_hsk25_1655	师生	shīshēng	giáo viên và học sinh	名	1	1	1	1	ctx_x_school_new_term_011	52	hsk	source_pack_hsk	False	27139	False	False
+651	v_hsk25_1024	本科	běnkē	khóa học đại học · đại học (tính từ)	名	1	1	1	1	ctx_scholarship_010	14	hsk	source_pack_hsk	False	28442	False	False
+652	v_hsk25_1285	寒假	hánjià	kỳ nghỉ đông	名	1	1	1	1	ctx_x_school_new_term_011	52	hsk	source_pack_hsk	False	33857	False	False
+653	v_hsk25_1028	笔试	bǐshì	kỳ thi viết · bài kiểm tra viết (cho ứng viên)	动	1	1	1	1	ctx_scholarship_010	14	hsk	source_pack_hsk	False	35132	False	False
+654	v_hsk25_1899	预习	yùxí	chuẩn bị bài	动	1	1	1	1	ctx_library_010	20	hsk	source_pack_hsk	False	39895	False	False
+655	v_hsk25_1423	考生	kǎoshēng	thí sinh · học sinh được đề cử tham gia kỳ thi	名	1	1	1	1	ctx_scholarship_010	14	hsk	source_pack_hsk	False	47934	False	False
+656	v_hsk25_1799	线上	xiànshàng	trực tuyến	名	1	1	1	5	ctx_x_online_course_011	69	hsk	source_pack_hsk	False		False	False
+657	v_hsk25_1800	线下	xiànxià	ngoại tuyến · dưới dòng	名	1	1	1	3	ctx_x_online_course_011	69	hsk	source_pack_hsk	False		False	False
+658	v_hsk25_1924	着	zháo		动	2	2	2	2	ctx_x_fire_notice_011;ctx_x_doctor_visit_011	38;42	daily	source_pack_daily	False	52	True	False
+659	v_hsk25_1183	而	ér	và · cũng như · và do đó · nhưng (không) · mà (không) · (biểu thị quan hệ nhân quả) · (biểu thị thay đổi trạng thái) · (biểu thị sự tương phản)	连	3	3	3	3	ctx_online_008;ctx_x_school_exams_011;ctx_x_film_radio_011	5;51;60	daily	source_pack_daily	False	112	False	False
+660	v_hsk25_1713	所有	suǒyǒu	tất cả · có; sở hữu	形、（动、名）	3	3	3	3	ctx_x_machine_layout_011;ctx_x_fire_notice_011;ctx_x_skin_health_011	37;38;68	daily	source_pack_daily	False	154	False	False
+661	v_hsk25_1861	也许	yěxǔ	có lẽ · có thể	副	2	2	2	2	ctx_lostbag_010;ctx_x_work_meeting_011	32;66	daily	source_pack_daily	False	164	False	False
+662	v_hsk25_1356	将	jiāng	sẽ · dùng · lấy · chiếu tướng · vừa mới đây · (giới thiệu tân ngữ của động từ chính, dùng giống như 把[ba3])	介、副	3	3	3	5	ctx_scholarship_010;ctx_theater_010;ctx_traffic_010	14;17;18	daily	source_pack_daily	False	172	False	False
+663	v_hsk25_1047	不过	búguò		连、（副）	7	7	7	7	ctx_train_008;ctx_rental_008;ctx_exam_008;ctx_weekend_008;ctx_library_010;ctx_x_market_trip_011;ctx_x_school_award_011	3;4;7;11;20;47;54	daily	source_pack_daily	False	182	True	False
+664	v_hsk25_1019	抱歉	bàoqiàn	xin lỗi · cảm thấy có lỗi · xin lỗi!	形	2	2	2	2	ctx_online_008;ctx_deadline_008	5;12	daily	source_pack_daily	False	192	False	False
+665	v_hsk25_1227	感觉	gǎnjué	cảm giác; ấn tượng; cảm nhận · cảm thấy; nhận biết	名、动	3	3	3	3	ctx_clinic_008;ctx_x_park_weather_011;ctx_x_night_camping_011	2;64;65	daily	source_pack_daily	False	194	False	False
+666	v_hsk25_1039	并	bìng		动、副、连	6	6	6	6	ctx_budget_008;ctx_x_shift_clock_011;ctx_x_clinic_help_011;ctx_x_healthy_habits_011;ctx_x_late_evening_011;ctx_x_careful_choices_011	10;41;43;44;72;73	daily	source_pack_daily	False	213	True	False
+667	v_hsk25_1435	肯定	kěndìng	chắc chắn; tích cực · chắc chắn; nhất định · công nhận; khẳng định · câu trả lời khẳng định	动、形、副	2	2	2	2	ctx_x_school_new_term_011;ctx_x_careful_choices_011	52;73	daily	source_pack_daily	False	218	False	False
+668	v_hsk25_1161	掉	diào	rơi · rớt · tụt lại · mất · thất lạc · giảm · rớt (giá) · mất (giá trị, cân nặng v.v.) · vẫy · đung đưa · quay · đổi · thay · trao đổi · khoe · rụng (tóc) · (dùng sau một số động từ để biểu đạt hoàn thành, thực hiện xong, loại bỏ v.v.)	动	3	3	3	4	ctx_x_lost_wallet_011;ctx_x_night_camping_011;ctx_x_water_clean_011	63;65;67	daily	source_pack_daily	False	241	False	False
+669	v_hsk25_1943	之前	zhīqián	trước · trước khi · cách đây · trước đó	名	3	3	3	3	ctx_clinic_008;ctx_x_training_day_011;ctx_x_skin_health_011	2;40;68	daily	source_pack_daily	False	250	False	False
+670	v_hsk25_1613	任何	rènhé	bất kỳ; bất cứ; nào cũng được	代	2	2	2	2	ctx_x_school_new_term_011;ctx_x_embassy_form_011	52;70	daily	source_pack_daily	False	253	False	False
+671	v_hsk25_1606	却	què		副	8	8	8	8	ctx_online_008;ctx_market_010;ctx_x_factory_orders_011;ctx_x_rented_flat_011;ctx_x_online_shop_011;ctx_x_school_exams_011;ctx_x_school_award_011;ctx_x_online_course_011	5;30;34;45;48;51;54;69	daily	source_pack_daily	False	275	True	False
+672	v_jixu_01	继续	jìxù	tiếp tục; tiến hành; tiếp diễn	动	5	5	5	5	ctx_scholarship_010;ctx_fitness_010;ctx_goals_010;ctx_x_school_award_011;ctx_x_work_meeting_011	14;26;29;54;66	daily	source_pack_daily	False	278	False	False
+673	v_hsk25_1260	够	gòu	đủ (đầy đủ) · đủ (quá nhiều) · (thông tục) (trước tính từ) thật sự · (thông tục) với tới bằng cách vươn ra	动、副	4	4	4	4	ctx_meal_008;ctx_library_010;ctx_x_factory_orders_011;ctx_x_shift_clock_011	8;20;34;41	daily	source_pack_daily	False	287	False	False
+674	v_hsk25_1212	父亲	fùqīn	cha · hoặc đọc là [fu4 qin5] · LT:個|个[ge4]	名	3	3	3	5	ctx_childhood_010;ctx_family_010;ctx_x_football_fans_011	19;25;55	daily	source_pack_daily	False	288	False	False
+675	v_hsk25_1719	谈	tán		动	2	2	2	2	ctx_x_family_homecoming_011;ctx_x_film_radio_011	59;60	daily	source_pack_daily	False	304	True	False
+676	v_hsk25_1941	之后	zhīhòu	sau; đằng sau · (ở đầu câu) sau đó; từ đó về sau	名	7	7	7	7	ctx_airport_010;ctx_traffic_010;ctx_coldweather_010;ctx_fitness_010;ctx_lostbag_010;ctx_repair_010;ctx_x_embassy_form_011	13;18;21;26;32;33;70	daily	source_pack_daily	False	322	False	False
+677	v_hsk25_1073	场	chǎng		量	3	3	3	3	ctx_scholarship_010;ctx_sports_010;ctx_x_football_fans_011	14;15;55	daily	source_pack_daily	False	326	True	False
+678	v_qingkuang_01	情况	qíngkuàng	hoàn cảnh; tình hình; tình huống · LT:個|个[ge4],種|种[zhong3]	名	12	12	12	14	ctx_shipment_008;ctx_clinic_008;ctx_train_008;ctx_online_008;ctx_weekend_008;ctx_deadline_008;ctx_coldweather_010;ctx_fitness_010;ctx_repair_010;ctx_x_fire_notice_011;ctx_x_shift_clock_011;ctx_x_protect_team_011	1;2;3;5;11;12;21;26;33;38;41;77	daily	source_pack_daily	False	333	False	False
+679	v_hsk25_1203	份	fèn	lượng từ cho quà tặng, báo, tạp chí, giấy tờ, báo cáo, hợp đồng, v.v. · biến thể của 分[fen4]	量	2	2	2	2	ctx_friend_010;ctx_x_legal_advice_011	24;62	daily	source_pack_daily	False	348	False	False
+680	v_hsk25_1482	留	liú		动	3	3	3	3	ctx_x_night_camping_011;ctx_x_museum_history_011;ctx_x_careful_choices_011	65;71;73	daily	source_pack_daily	False	374	True	False
+681	v_jihua_01	计划	jìhuà	kế hoạch · dự án · chương trình · lên kế hoạch · vạch ra · LT:個|个[ge4],項|项[xiang4]	名、动	6	6	6	8	ctx_exam_008;ctx_weekend_008;ctx_fitness_010;ctx_x_factory_orders_011;ctx_x_school_new_term_011;ctx_x_protect_team_011	7;11;26;34;52;77	daily	source_pack_daily	False	377	False	False
+682	v_hsk25_1468	俩	liǎ	hai (cách nói thông tục của 兩個|两个) · cả hai · một vài	数量	2	2	2	2	ctx_x_clinic_help_011;ctx_x_zoo_family_011	43;57	daily	source_pack_daily	False	379	False	False
+683	v_hsk25_1739	停	tíng	dừng · ngừng · đỗ (xe)	动	2	2	2	2	ctx_x_heat_break_011;ctx_x_clinic_help_011	36;43	daily	source_pack_daily	False	380	False	False
+684	v_hsk25_1480	另	lìng	khác · nữa · tách biệt · một cách riêng rẽ	代、（副）	5	5	5	5	ctx_x_rented_flat_011;ctx_x_market_trip_011;ctx_x_water_clean_011;ctx_x_online_course_011;ctx_x_factory_stock_011	45;47;67;69;75	daily	source_pack_daily	False	384	False	False
+685	v_hsk25_1233	感谢	gǎnxiè	(bày tỏ) cảm ơn · lòng biết ơn · biết ơn · cảm ơn · xin cảm ơn	动	4	4	4	4	ctx_interview_008;ctx_x_clinic_help_011;ctx_x_lost_wallet_011;ctx_x_protect_team_011	6;43;63;77	daily	source_pack_daily	False	390	False	False
+686	v_hsk25_1223	敢	gǎn	dám · cả gan · (lịch sự) tôi xin mạo muội	动	2	2	2	2	ctx_family_010;ctx_x_language_club_011	25;53	daily	source_pack_daily	False	399	False	False
+687	v_hsk25_1469	连	lián		介、（动、副）	3	3	3	3	ctx_x_inspection_table_011;ctx_x_language_club_011;ctx_x_table_tennis_011	35;53;56	daily	source_pack_daily	False	437	True	False
+688	v_hsk25_1291	好好	hǎohǎo	tốt; cẩn thận; đẹp đẽ; đúng mực	形、副	3	3	3	3	ctx_x_machine_layout_011;ctx_x_doctor_visit_011;ctx_x_school_exams_011	37;42;51	daily	source_pack_daily	False	438	False	False
+689	v_hsk25_1219	改变	gǎibiàn	thay đổi · sửa đổi · biến đổi	动	5	5	5	5	ctx_airport_010;ctx_fitness_010;ctx_x_healthy_habits_011;ctx_x_film_radio_011;ctx_x_protect_team_011	13;26;44;60;77	daily	source_pack_daily	False	451	False	False
+690	v_hsk25_1494	麻烦	máfan	rắc rối; bất tiện · không tiện; phiền phức; gây khó chịu · làm phiền ai; làm phiền ai đó	形、动、名	2	2	2	2	ctx_x_legal_advice_011;ctx_x_late_evening_011	62;72	daily	source_pack_daily	False	455	False	False
+691	v_hsk25_1053	不管	bùguǎn	không quan tâm · bất kể · dù sao đi nữa	连	2	2	2	2	ctx_weekend_008;ctx_x_careful_choices_011	11;73	daily	source_pack_daily	False	463	False	False
+692	v_hsk25_1014	保护	bǎohù	bảo vệ · phòng thủ · bảo hộ · sự bảo vệ · LT:種|种[zhong3]	动	3	3	3	3	ctx_environment_008;ctx_vacation_010;ctx_x_clinic_help_011	9;23;43	daily	source_pack_daily	False	471	False	False
+693	v_hsk25_1382	结果	jiéguǒ	kết quả · kết cục · kết luận · cuối cùng · do đó · giết · xử lý	名、连	6	6	6	6	ctx_shipment_008;ctx_clinic_008;ctx_online_008;ctx_x_shift_clock_011;ctx_x_school_award_011;ctx_x_factory_stock_011	1;2;5;41;54;75	daily	source_pack_daily	False	473	False	False
+694	v_hsk25_1036	表现	biǎoxiàn	thể hiện · phô diễn · trình bày · biểu lộ · biểu hiện · sự thể hiện · sự phô diễn · màn trình diễn · hiệu suất (trong công việc, v.v.) · hành vi	动	3	3	3	4	ctx_sports_010;ctx_x_language_club_011;ctx_x_football_fans_011	15;53;55	daily	source_pack_daily	False	474	False	False
+695	v_hsk25_1542	拍	pāi	vỗ · vỗ tay · tát · đập · chụp (ảnh) · quay (phim) · vợt (thể thao) · nhịp (âm nhạc)	动、名	2	2	2	2	ctx_x_online_shop_011;ctx_x_zoo_family_011	48;57	daily	source_pack_daily	False	475	False	False
+696	v_hsk25_1866	已	yǐ	đã · ngừng · rồi · sau đó	副	2	2	2	2	ctx_airport_010;ctx_bank_010	13;28	daily	source_pack_daily	False	503	False	False
+697	v_hsk25_1528	内	nèi	bên trong · nội bộ · trong · nội địa	名	2	2	2	2	ctx_theater_010;ctx_traffic_010	17;18	daily	source_pack_daily	False	520	False	False
+698	v_hsk25_1670	是否	shìfǒu	liệu có (hay không) · nếu · có phải hay không	副	4	4	4	4	ctx_bank_010;ctx_x_inspection_table_011;ctx_x_online_shop_011;ctx_x_water_clean_011	28;35;48;67	daily	source_pack_daily	False	521	False	False
+699	v_hsk25_1422	考虑	kǎolǜ	suy nghĩ kỹ · cân nhắc · sự cân nhắc	动	5	5	5	5	ctx_rental_008;ctx_budget_008;ctx_market_010;ctx_x_salary_discussion_011;ctx_x_protect_team_011	4;10;30;39;77	daily	source_pack_daily	False	537	False	False
+700	v_hsk25_1744	通过	tōngguò	đi qua; vượt qua · thông qua (một nghị quyết); thông qua (luật pháp) · vượt qua (một kỳ thi) · bằng cách; thông qua; qua	动、介	6	6	6	6	ctx_online_008;ctx_environment_008;ctx_airport_010;ctx_officeit_010;ctx_fitness_010;ctx_market_010	5;9;13;22;26;30	daily	source_pack_daily	False	541	False	False
+701	v_hsk25_1515	母亲	mǔqīn	mẹ · cũng đọc là [mu3 qin5] · LT:個|个[ge4]	名	3	3	3	4	ctx_childhood_010;ctx_family_010;ctx_x_clinic_help_011	19;25;43	daily	source_pack_daily	False	546	False	False
+702	v_hsk25_1139	倒	dào	lật ngược; đặt úp hoặc lộn ngược · rót ra · đổ ra; trút ra · bị lật; lộn ngược; đảo ngược · đi lùi · ngược với dự đoán; nhưng; tuy nhiên	动、（副）	2	2	2	2	ctx_x_kitchen_cooking_011;ctx_x_water_clean_011	46;67	daily	source_pack_daily	False	553	False	False
+703	v_hsk25_1470	联系	liánxì		动	4	4	4	4	ctx_shipment_008;ctx_clinic_008;ctx_deadline_008;ctx_lostbag_010	1;2;12;32	daily	source_pack_daily	False	558	True	False
+704	v_hsk25_1523	难道	nándào	chẳng lẽ... · có thể nào...?	副	2	2	2	2	ctx_x_online_shop_011;ctx_x_lost_wallet_011	48;63	daily	source_pack_daily	False	569	False	False
+705	v_hsk25_1647	生	shēng		形、（副）	2	2	2	2	ctx_x_healthy_habits_011;ctx_x_language_club_011	44;53	daily	source_pack_daily	False	572	True	False
+706	v_hsk25_1884	由	yóu	theo · từ · bởi vì; do · bằng; qua; thông qua · (trước danh từ và động từ) là để ... làm ...	介	2	2	2	2	ctx_childhood_010;ctx_bank_010	19;28	daily	source_pack_daily	False	573	False	False
+707	v_hsk25_1681	首	shǒu	đầu · trưởng · lần đầu (dịp, sự việc, v.v.) · lượng từ cho bài thơ, bài hát, v.v.	量	2	2	2	2	ctx_theater_010;ctx_birthday_010	17;31	daily	source_pack_daily	False	597	False	False
+708	v_hsk25_1392	进入	jìnrù	đi vào · gia nhập · đi vào trong	动	3	3	3	3	ctx_airport_010;ctx_theater_010;ctx_traffic_010	13;17;18	daily	source_pack_daily	False	600	False	False
+709	v_hsk25_1532	能够	nénggòu	có khả năng · có thể	动	2	2	2	2	ctx_bank_010;ctx_goals_010	28;29	daily	source_pack_daily	False	601	False	False
+710	v_hsk25_1050	部	bù	bộ · phòng · ban · phần · khoa · quân đội · cục · lượng từ cho tác phẩm văn học, phim ảnh, máy móc, v.v.	名、量	2	2	2	3	ctx_theater_010;ctx_x_film_radio_011	17;60	daily	source_pack_daily	False	607	False	False
+711	v_hsk25_1857	样子	yàngzi	dáng vẻ · tác phong · kiểu mẫu · hình mẫu	名	2	2	2	4	ctx_x_zoo_family_011;ctx_x_haircut_011	57;61	daily	source_pack_daily	False	615	False	False
+712	v_hsk25_1052	部分	bùfen	phần · cổ phần · mục · miếng · LT:個|个[ge4]	名	5	5	5	5	ctx_deadline_008;ctx_scholarship_010;ctx_sale_010;ctx_market_010;ctx_x_school_award_011	12;14;27;30;54	daily	source_pack_daily	False	623	False	False
+713	v_hsk25_1461	理解	lǐjiě	lĩnh hội; hiểu	动	2	2	2	2	ctx_deadline_008;ctx_x_dating_evening_011	12;58	daily	source_pack_daily	False	633	False	False
+714	v_hsk25_1960	重	zhòng	nặng · nghiêm trọng · coi trọng	名、形	2	2	2	2	ctx_fitness_010;ctx_repair_010	26;33	daily	source_pack_daily	False	641	False	False
+715	v_hsk25_1340	家庭	jiātíng	gia đình · hộ gia đình · LT:戶|户[hu4],個|个[ge4]	名	3	3	3	4	ctx_budget_008;ctx_x_salary_discussion_011;ctx_x_film_radio_011	10;39;60	daily	source_pack_daily	False	646	False	False
+716	v_renwu_01	任务	rènwu	nhiệm vụ; công việc; bổn phận; vai trò · LT:項|项[xiang4],個|个[ge4]	名	6	6	6	8	ctx_shipment_008;ctx_environment_008;ctx_deadline_008;ctx_x_factory_orders_011;ctx_x_training_day_011;ctx_x_protect_team_011	1;9;12;34;40;77	daily	source_pack_daily	False	657	False	False
+717	v_hsk25_1391	紧张	jǐnzhāng	căng thẳng · hồi hộp · mạnh · mức độ cao · khẩn trương · khó khăn · khan hiếm · LT:陣|阵[zhen4]	形	5	5	5	5	ctx_weekend_008;ctx_sports_010;ctx_x_school_exams_011;ctx_x_language_club_011;ctx_x_school_award_011	11;15;51;53;54	daily	source_pack_daily	False	663	False	False
+718	v_hsk25_1485	留下	liúxia		动	3	3	3	3	ctx_clinic_008;ctx_x_park_weather_011;ctx_x_water_clean_011	2;64;67	daily	source_pack_daily	False	680	True	False
+719	v_hsk25_1194	方式	fāngshì	cách thức; kiểu; phong cách; chế độ; mẫu hình · LT:個|个[ge4]	名	5	5	5	5	ctx_clinic_008;ctx_interview_008;ctx_meal_008;ctx_officeit_010;ctx_x_training_day_011	2;6;8;22;40	daily	source_pack_daily	False	681	False	False
+720	v_hsk25_1087	重新	chóngxīn	lại; một lần nữa; tái-	副	5	5	5	5	ctx_clinic_008;ctx_online_008;ctx_deadline_008;ctx_airport_010;ctx_x_factory_stock_011	2;5;12;13;75	daily	source_pack_daily	False	688	False	False
+721	v_hsk25_1568	其中	qízhōng	trong số · trong · bao gồm trong số này	名	4	4	4	4	ctx_x_training_day_011;ctx_x_film_radio_011;ctx_x_work_meeting_011;ctx_x_museum_history_011	40;60;66;71	daily	source_pack_daily	False	692	False	False
+722	v_hsk25_1555	片	piàn	mảnh mỏng · bông · một lát · phim · phim truyền hình · thái · lát mỏng · một phần · không hoàn chỉnh · phiến diện · lượng từ cho lát, viên, mảnh đất, vùng nước · lượng từ cho CD, phim, DVD, v.v. · dùng với số từ 一[yi1]: lượng từ cho kịch bản, cảnh, cảm giác, bầu không khí, âm thanh, v.v. · bộ Khang Hy số 91	名、量	2	2	2	2	ctx_cooking_010;ctx_x_park_weather_011	16;64	daily	source_pack_daily	False	693	False	False
+723	v_hsk25_1025	本来	běnlái	gốc gác · vốn dĩ · lúc đầu · không cần nói cũng rõ · tất nhiên	形、副	3	3	3	3	ctx_officeit_010;ctx_x_football_fans_011;ctx_x_film_radio_011	22;55;60	daily	source_pack_daily	False	715	False	False
+724	v_hsk25_1040	并且	bìngqiě	và; bên cạnh đó; hơn nữa; ngoài ra; thêm vào đó	连	2	2	2	2	ctx_shipment_008;ctx_online_008	1;5	daily	source_pack_daily	False	722	False	False
+725	v_hsk25_1948	直接	zhíjiē	trực tiếp (đối lập: gián tiếp 間接|间接[jian4 jie1]) · ngay lập tức · thẳng thắn	形	2	2	2	2	ctx_airport_010;ctx_bank_010	13;28	daily	source_pack_daily	False	723	False	False
+726	v_hsk25_1932	正常	zhèngcháng	bình thường · thông thường	形	2	2	2	2	ctx_clinic_008;ctx_train_008	2;3	daily	source_pack_daily	False	734	False	False
+727	v_hsk25_1209	付	fù		动	2	2	2	2	ctx_sale_010;ctx_x_legal_advice_011	27;62	daily	source_pack_daily	False	740	True	False
+728	v_hsk25_1481	另外	lìngwài	bổ sung · thêm vào · ngoài ra · tách biệt · khác · hơn nữa · hơn thế	代、副、连	3	3	3	3	ctx_shipment_008;ctx_rental_008;ctx_x_factory_stock_011	1;4;75	daily	source_pack_daily	False	764	False	False
+729	v_hsk25_1198	放松	fàngsōng	thư giãn; nới lỏng; làm nhẹ	动	3	3	3	3	ctx_x_football_fans_011;ctx_x_table_tennis_011;ctx_x_family_homecoming_011	55;56;59	daily	source_pack_daily	False	765	False	False
+730	v_fuze_01	负责	fùzé	chịu trách nhiệm về; phụ trách; gánh vác trách nhiệm · tận tâm	动、形	2	2	2	2	ctx_environment_008;ctx_bank_010	9;28	daily	source_pack_daily	False	771	False	False
+731	v_hsk25_1132	戴	dài		动	2	2	2	2	ctx_coldweather_010;ctx_x_training_day_011	21;40	daily	source_pack_daily	False	784	True	False
+732	v_hsk25_1709	随便	suíbiàn	tuỳ ý · tùy thích · ngẫu nhiên · cẩu thả · tự nhiên · tùy tiện	动、形、连	3	3	3	3	ctx_x_machine_layout_011;ctx_x_online_shop_011;ctx_x_legal_advice_011	37;48;62	daily	source_pack_daily	False	789	False	False
+733	v_hsk25_1398	经历	jīnglì	kinh nghiệm · LT:個|个[ge4],次[ci4] · trải qua · trải nghiệm	动、名	2	2	2	2	ctx_sports_010;ctx_x_night_camping_011	15;65	daily	source_pack_daily	False	801	False	False
+734	v_hsk25_1939	支持	zhīchí	tán thành · hỗ trợ · ủng hộ · sự hỗ trợ · sự ủng hộ · đứng về phía · LT:個|个[ge4]	动	3	3	3	3	ctx_environment_008;ctx_x_football_fans_011;ctx_x_work_meeting_011	9;55;66	daily	source_pack_daily	False	811	False	False
+735	v_hsk25_1354	建议	jiànyì	đề xuất; đề nghị; kiến nghị · LT:個|个[ge4],點|点[dian3]	动、名	8	8	8	8	ctx_environment_008;ctx_budget_008;ctx_sale_010;ctx_x_clinic_help_011;ctx_x_business_trip_011;ctx_x_work_meeting_011;ctx_x_skin_health_011;ctx_x_radio_episode_011	9;10;27;43;50;66;68;74	daily	source_pack_daily	False	817	False	False
+736	v_hsk25_1763	晚安	wǎn’ān	Chúc ngủ ngon! · Chào buổi tối!	动	2	2	2	2	ctx_x_dating_evening_011;ctx_x_night_camping_011	58;65	daily	source_pack_daily	False	823	False	False
+737	v_hsk25_1206	否则	fǒuzé	nếu không thì; nếu không; hoặc (là)	连	6	6	6	6	ctx_shipment_008;ctx_clinic_008;ctx_airport_010;ctx_scholarship_010;ctx_fitness_010;ctx_x_kitchen_cooking_011	1;2;13;14;26;46	daily	source_pack_daily	False	823	False	False
+738	v_hsk25_1274	光	guāng	ánh sáng; tia (Lượng từ: 道[dao4]) · sáng; bóng loáng · chỉ; chỉ mỗi · dùng hết; hoàn thành · để lộ (một phần cơ thể)	名、形、动、副	2	2	2	2	ctx_x_rented_flat_011;ctx_x_careful_choices_011	45;73	daily	source_pack_daily	False	828	False	False
+739	v_anpai_01	安排	ānpái	sắp xếp · lên kế hoạch · tổ chức · sự sắp xếp · kế hoạch	动	9	9	9	10	ctx_clinic_008;ctx_online_008;ctx_weekend_008;ctx_deadline_008;ctx_coldweather_010;ctx_x_salary_discussion_011;ctx_x_training_day_011;ctx_x_online_course_011;ctx_x_protect_team_011	2;5;11;12;21;39;40;69;77	daily	source_pack_daily	False	829	False	False
+740	v_hsk25_1140	道	dào	đường; con đường (LT:條|条[tiao2],股[gu3]) · (hình thức kết hợp) cách; lý do; nguyên tắc · (hình thức kết hợp) một kỹ năng; một nghệ thuật; một chuyên môn · (Đạo giáo) con Đường; Đạo · nói (dùng để dẫn lời trực tiếp, như trong tiểu thuyết) · (hình thức kết hợp) biểu đạt; gửi lời (lời nói lịch sự) · lượng từ cho những vật dài mỏng (sông, vết nứt, v.v.), rào cản (tường, cửa, v.v.), câu hỏi (trong kỳ thi, v.v.), mệnh lệnh, món ăn trong bữa ăn, bước trong quy trình · (cũ) đạo lộ (đơn vị hành chính)	名、量	3	3	3	4	ctx_meal_008;ctx_x_training_day_011;ctx_x_school_exams_011	8;40;51	daily	source_pack_daily	False	835	False	False
+741	v_hsk25_1823	信息	xìnxī	thông tin · tin tức · tin nhắn	名	5	5	5	5	ctx_airport_010;ctx_officeit_010;ctx_bank_010;ctx_x_online_shop_011;ctx_x_commute_bus_011	13;22;28;48;49	daily	source_pack_daily	False	843	False	False
+742	v_hsk25_1683	首先	shǒuxiān	trước tiên · điều đầu tiên	副、代	3	3	3	3	ctx_shipment_008;ctx_cooking_010;ctx_library_010	1;16;20	daily	source_pack_daily	False	860	False	False
+743	v_hsk25_1367	交	jiāo	giao nộp; giao; trả (tiền); bàn giao · kết bạn · (đường) giao nhau · biến thể của 跤[jiao1]	动、（名）	5	5	5	5	ctx_lostbag_010;ctx_x_rented_flat_011;ctx_x_lost_wallet_011;ctx_x_embassy_form_011;ctx_x_careful_choices_011	32;45;63;70;73	daily	source_pack_daily	False	863	False	False
+744	v_hsk25_1714	台	tái		量、（名）	2	2	2	6	ctx_deadline_008;ctx_x_careful_choices_011	12;73	daily	source_pack_daily	False	866	True	False
+745	v_hsk25_1314	火	huǒ		名、形	2	2	2	2	ctx_x_fire_notice_011;ctx_x_kitchen_cooking_011	38;46	daily	source_pack_daily	False	882	True	False
+746	v_hsk25_1268	挂	guà	treo; móc (từ móc v.v.) · gác máy (điện thoại) · (đường dây) bị ngắt · lo lắng; quan tâm · (tiếng địa phương) gọi điện thoại · đăng ký (bệnh viện); hẹn (bác sĩ) · (tiếng lóng) giết; chết; xong; rớt (kỳ thi) · lượng từ cho bộ hoặc cụm vật	动	2	2	2	2	ctx_x_machine_layout_011;ctx_x_market_trip_011	37;47	daily	source_pack_daily	False	896	False	False
+747	v_hsk25_1118	打扰	dǎrǎo	làm phiền · quấy rầy · gây rối	动	2	2	2	2	ctx_x_language_club_011;ctx_x_late_evening_011	53;72	daily	source_pack_daily	False	945	False	False
+748	v_hsk25_1729	提供	tígōng	đề nghị · cung cấp · chu cấp · trang bị	动	5	5	5	5	ctx_online_008;ctx_airport_010;ctx_sale_010;ctx_bank_010;ctx_x_protect_team_011	5;13;27;28;77	daily	source_pack_daily	False	967	False	False
+749	v_hsk25_1687	输	shū	thua; bị đánh bại · (dạng kết hợp) vận chuyển · (văn học) quyên góp; đóng góp · (thông tục) nhập (mật khẩu)	动	2	2	2	2	ctx_sports_010;ctx_x_table_tennis_011	15;56	daily	source_pack_daily	False	969	False	False
+750	v_hsk25_1549	陪	péi	đi cùng · bầu bạn · hỗ trợ · biến thể cũ của 賠|赔[pei2]	动	2	2	2	2	ctx_x_doctor_visit_011;ctx_x_table_tennis_011	42;56	daily	source_pack_daily	False	988	False	False
+751	v_hsk25_1947	值得	zhídé		动	2	2	2	2	ctx_x_clinic_help_011;ctx_x_school_award_011	43;54	daily	source_pack_daily	False	995	True	False
+752	v_hsk25_1668	使用	shǐyòng	sử dụng · tận dụng · áp dụng	动	5	5	5	6	ctx_traffic_010;ctx_officeit_010;ctx_repair_010;ctx_x_machine_layout_011;ctx_x_skin_health_011	18;22;33;37;68	daily	source_pack_daily	False	1000	False	False
+753	v_hsk25_1193	方面	fāngmiàn	khía cạnh · phương diện · lĩnh vực · mặt · LT:個|个[ge4]	名	5	5	5	6	ctx_interview_008;ctx_exam_008;ctx_budget_008;ctx_fitness_010;ctx_x_online_course_011	6;7;10;26;69	daily	source_pack_daily	False	1002	False	False
+754	v_hsk25_1900	原来	yuánlái	gốc; trước đây · vốn dĩ; lúc đầu · thì ra, hóa ra	名、形、副	11	11	11	12	ctx_clinic_008;ctx_weekend_008;ctx_airport_010;ctx_traffic_010;ctx_sale_010;ctx_x_heat_break_011;ctx_x_machine_layout_011;ctx_x_healthy_habits_011;ctx_x_business_trip_011;ctx_x_museum_history_011;ctx_x_late_evening_011	2;11;13;18;27;36;37;44;50;71;72	daily	source_pack_daily	False	1006	False	False
+755	v_hsk25_1723	讨论	tǎolùn	thảo luận; bàn luận	动	2	2	2	3	ctx_budget_008;ctx_x_work_meeting_011	10;66	daily	source_pack_daily	False	1011	False	False
+756	v_hsk25_1700	说明	shuōmíng	giải thích · minh họa · chỉ ra · cho thấy · chứng minh · hướng dẫn · chú thích · LT:個|个[ge4]	动、名	12	12	12	13	ctx_shipment_008;ctx_online_008;ctx_deadline_008;ctx_scholarship_010;ctx_library_010;ctx_sale_010;ctx_bank_010;ctx_repair_010;ctx_x_fire_notice_011;ctx_x_business_trip_011;ctx_x_legal_advice_011;ctx_x_museum_history_011	1;5;12;14;20;27;28;33;38;50;62;71	daily	source_pack_daily	False	1014	False	False
+757	v_hsk25_1854	演员	yǎnyuán	diễn viên; diễn viên nam; diễn viên nữ; người biểu diễn	名	2	2	2	2	ctx_theater_010;ctx_x_film_radio_011	17;60	daily	source_pack_daily	False	1048	False	False
+758	v_hsk25_1742	停止	tíngzhǐ	dừng; tạm dừng; ngừng lại	动	2	2	2	2	ctx_x_heat_break_011;ctx_x_skin_health_011	36;68	daily	source_pack_daily	False	1053	False	False
+759	v_hsk25_1871	因此	yīncǐ	do đó; vì vậy; kết quả là	连	3	3	3	3	ctx_train_008;ctx_environment_008;ctx_deadline_008	3;9;12	daily	source_pack_daily	False	1056	False	False
+760	v_hsk25_1686	受伤	shòushāng	bị thương · bị thương (trong tai nạn, v.v.) · bị hại	动	2	2	2	2	ctx_fitness_010;ctx_x_fire_notice_011	26;38	daily	source_pack_daily	False	1058	False	False
+761	v_hsk25_1520	目前	mùqián	hiện tại · bây giờ	名	3	3	3	3	ctx_rental_008;ctx_interview_008;ctx_exam_008	4;6;7	daily	source_pack_daily	False	1070	False	False
+762	v_hsk25_1312	活动	huódòng	tập thể dục · di chuyển · vận hành · sử dụng mối quan hệ (ảnh hưởng cá nhân) · lỏng · lung lay · chủ động · có thể di chuyển · hoạt động · chiến dịch · diễn tập · hành vi · LT:項|项[xiang4],個|个[ge4]	动、名	5	5	5	11	ctx_environment_008;ctx_scholarship_010;ctx_theater_010;ctx_x_school_new_term_011;ctx_x_language_club_011	9;14;17;52;53	daily	source_pack_daily	False	1071	False	False
+763	v_hsk25_1988	最终	zuìzhōng	cuối cùng; sau cùng	名	4	4	4	4	ctx_x_salary_discussion_011;ctx_x_online_shop_011;ctx_x_work_meeting_011;ctx_x_online_course_011	39;48;66;69	daily	source_pack_daily	False	1074	False	False
+764	v_hsk25_1330	既然	jìrán	vì; khi; đã là	连	2	2	2	2	ctx_train_008;ctx_birthday_010	3;31	daily	source_pack_daily	False	1077	False	False
+765	v_hsk25_1612	人员	rényuán	nhân viên · đội ngũ · nhân sự · LT:個|个[ge4]	名	10	10	10	12	ctx_airport_010;ctx_theater_010;ctx_officeit_010;ctx_sale_010;ctx_bank_010;ctx_lostbag_010;ctx_x_inspection_table_011;ctx_x_machine_layout_011;ctx_x_embassy_form_011;ctx_x_museum_history_011	13;17;22;27;28;32;35;37;70;71	daily	source_pack_daily	False	1078	False	False
+766	v_hsk25_1784	无论	wúlùn	dù thế nào đi nữa · bất kể liệu...	连	2	2	2	2	ctx_goals_010;ctx_x_family_homecoming_011	29;59	daily	source_pack_daily	False	1089	False	False
+767	v_hsk25_1671	适合	shìhé	phù hợp; thích hợp	动	5	5	5	5	ctx_rental_008;ctx_budget_008;ctx_x_salary_discussion_011;ctx_x_rented_flat_011;ctx_x_skin_health_011	4;10;39;45;68	daily	source_pack_daily	False	1094	False	False
+768	v_hsk25_1868	意见	yìjiàn	ý kiến · quan điểm · đề xuất · phản đối · phàn nàn · LT:點|点[dian3],條|条[tiao2]	名	2	2	2	2	ctx_theater_010;ctx_friend_010	17;24	daily	source_pack_daily	False	1097	False	False
+769	v_hsk25_1859	要是	yàoshi	(thông tục) nếu	连	3	3	3	3	ctx_weekend_008;ctx_traffic_010;ctx_x_doctor_visit_011	11;18;42	daily	source_pack_daily	False	1099	False	False
+770	v_hsk25_1777	文件	wénjiàn	tài liệu · tệp · LT:份[fen4]	名	3	3	3	4	ctx_interview_008;ctx_officeit_010;ctx_x_careful_choices_011	6;22;73	daily	source_pack_daily	False	1103	False	False
+771	v_hsk25_1858	邀请	yāoqǐng	mời · thư mời · LT:個|个[ge4]	动	2	2	2	2	ctx_family_010;ctx_birthday_010	25;31	daily	source_pack_daily	False	1109	False	False
+772	v_hsk25_1389	尽管	jǐnguǎn	mặc dù · tuy rằng · dù cho · bất chấp · không do dự · đừng ngại (hỏi, phàn nàn,...) · (cứ làm đi) đừng do dự	副、连	4	4	4	4	ctx_deadline_008;ctx_sports_010;ctx_x_rented_flat_011;ctx_x_park_weather_011	12;15;45;64	daily	source_pack_daily	False	1111	False	False
+773	v_hsk25_1453	浪费	làngfèi	lãng phí · phung phí	动	2	2	2	2	ctx_environment_008;ctx_budget_008	9;10	daily	source_pack_daily	False	1113	False	False
+774	v_hsk25_1840	压力	yālì	áp lực	名	3	3	3	3	ctx_exam_008;ctx_budget_008;ctx_x_work_meeting_011	7;10;66	daily	source_pack_daily	False	1152	False	False
+775	v_hsk25_1773	味道	wèidào		名	3	3	3	4	ctx_meal_008;ctx_x_water_clean_011;ctx_x_skin_health_011	8;67;68	daily	source_pack_daily	False	1153	True	False
+776	v_hsk25_1448	垃圾	lājī	rác · thứ bỏ đi · rác thải · (khẩu ngữ) chất lượng kém · Tiếng Đài Loan đọc là [le4 se4]	名	3	3	3	4	ctx_environment_008;ctx_x_park_weather_011;ctx_x_water_clean_011	9;64;67	daily	source_pack_daily	False	1174	False	False
+777	v_hsk25_1043	不必	búbì		副	4	4	4	4	ctx_bank_010;ctx_lostbag_010;ctx_x_skin_health_011;ctx_x_careful_choices_011	28;32;68;73	daily	source_pack_daily	False	1180	True	False
+778	v_hsk25_1229	感情	gǎnqíng	cảm xúc; tình cảm · tình cảm giữa hai người · LT:個|个[ge4],種|种[zhong3]	名	2	2	2	2	ctx_x_football_fans_011;ctx_x_film_radio_011	55;60	daily	source_pack_daily	False	1188	False	False
+779	v_hsk25_1077	城	chéng	tường thành · thành phố · thị trấn · LT:座[zuo4],道[dao4],個|个[ge4]	名	3	3	3	4	ctx_x_zoo_family_011;ctx_x_family_homecoming_011;ctx_x_town_tour_011	57;59;76	daily	source_pack_daily	False	1197	False	False
+780	v_hsk25_1764	晚餐	wǎncān	bữa tối · bữa ăn tối · LT:份[fen4],頓|顿[dun4],次[ci4]	名	3	3	3	4	ctx_cooking_010;ctx_birthday_010;ctx_x_healthy_habits_011	16;31;44	daily	source_pack_daily	False	1208	False	False
+781	v_hsk25_1276	广告	guǎnggào	quảng cáo · mục quảng cáo · LT:項|项[xiang4]	名	2	2	2	3	ctx_x_market_trip_011;ctx_x_online_shop_011	47;48	daily	source_pack_daily	False	1226	False	False
+782	v_hsk25_1642	深	shēn		形、（副）	2	2	2	2	ctx_x_zoo_family_011;ctx_x_museum_history_011	57;71	daily	source_pack_daily	False	1244	True	False
+783	v_hsk25_1595	取	qǔ	lấy · nhận · chọn · mang về	动	2	2	2	2	ctx_bank_010;ctx_x_embassy_form_011	28;70	daily	source_pack_daily	False	1245	False	False
+784	v_hsk25_1436	空	kōng	trống không · không khí · bầu trời · uổng phí	形、（副）	2	2	2	2	ctx_x_machine_layout_011;ctx_x_commute_bus_011	37;49	daily	source_pack_daily	False	1279	False	False
+785	v_hsk25_1438	恐怕	kǒngpà	sợ · sợ rằng · tôi e rằng... · có lẽ · có thể	动、副	3	3	3	3	ctx_clinic_008;ctx_train_008;ctx_weekend_008	2;3;11	daily	source_pack_daily	False	1287	False	False
+786	v_hsk25_1978	资料	zīliào	tài liệu · tài nguyên · dữ liệu · thông tin · hồ sơ (Internet) · LT:份[fen4],個|个[ge4]	名	2	2	2	3	ctx_library_010;ctx_bank_010	20;28	daily	source_pack_daily	False	1308	False	False
+787	v_hsk25_1046	不够	búgòu		动、副	3	3	3	3	ctx_train_008;ctx_deadline_008;ctx_fitness_010	3;12;26	daily	source_pack_daily	False	1321	True	False
+788	v_hsk25_1830	幸福	xìngfú	hạnh phúc · vui vẻ · được ban phước	名、形	2	2	2	2	ctx_birthday_010;ctx_x_town_tour_011	31;76	daily	source_pack_daily	False	1327	False	False
+789	v_hsk25_1810	项	xiàng		量	2	2	2	3	ctx_x_shift_clock_011;ctx_x_embassy_form_011	41;70	daily	source_pack_daily	False	1331	True	False
+790	v_hsk25_1933	正好	zhènghǎo	vừa (đúng lúc) · vừa đủ · đúng · tình cờ · ngẫu nhiên · đúng lúc	形、副	5	5	5	5	ctx_x_commute_bus_011;ctx_x_haircut_011;ctx_x_lost_wallet_011;ctx_x_online_course_011;ctx_x_factory_stock_011	49;61;63;69;75	daily	source_pack_daily	False	1346	False	False
+791	v_hsk25_1731	提醒	tíxǐng	nhắc nhở · gợi chú ý · cảnh báo	动	6	6	6	6	ctx_environment_008;ctx_budget_008;ctx_x_doctor_visit_011;ctx_x_online_shop_011;ctx_x_commute_bus_011;ctx_x_park_weather_011	9;10;42;48;49;64	daily	source_pack_daily	False	1349	False	False
+792	v_hsk25_1490	旅行	lǚxíng	du lịch · hành trình; chuyến đi · LT:趟[tang4],次[ci4]	动	3	3	3	4	ctx_weekend_008;ctx_vacation_010;ctx_x_embassy_form_011	11;23;70	daily	source_pack_daily	False	1350	False	False
+793	v_hsk25_1373	教练	jiàoliàn	người hướng dẫn · huấn luyện viên thể thao · huấn luyện viên · LT:個|个[ge4],位[wei4],名[ming2]	名	2	2	2	2	ctx_sports_010;ctx_fitness_010	15;26	daily	source_pack_daily	False	1384	False	False
+794	v_hsk25_1174	对方	duìfāng	người kia; bên kia; phía bên kia	名	4	4	4	7	ctx_sports_010;ctx_x_business_trip_011;ctx_x_football_fans_011;ctx_x_legal_advice_011	15;50;55;62	daily	source_pack_daily	False	1386	False	False
+795	v_hsk25_1718	弹	tán	gảy (dây đàn) · chơi (nhạc cụ dây) · bật hoặc nhảy · bắn (ví dụ: bằng ná) · (bông) đánh tơi hoặc giũ · búng · bật buộc · tố cáo · luận tội · co giãn (về vật liệu)	动	2	2	2	2	ctx_family_010;ctx_birthday_010	25;31	daily	source_pack_daily	False	1388	False	False
+796	v_hsk25_1836	许多	xǔduō	nhiều · rất nhiều	数	3	3	3	3	ctx_library_010;ctx_sale_010;ctx_x_museum_history_011	20;27;71	daily	source_pack_daily	False	1399	False	False
+797	v_hsk25_1697	顺利	shùnlì	một cách suôn sẻ; không gặp trở ngại	形	2	2	2	2	ctx_train_008;ctx_exam_008	3;7	daily	source_pack_daily	False	1411	False	False
+798	v_hsk25_1218	改	gǎi	thay đổi · sửa đổi · biến đổi · sửa chữa	动	4	4	4	6	ctx_x_inspection_table_011;ctx_x_business_trip_011;ctx_x_haircut_011;ctx_x_work_meeting_011	35;50;61;66	daily	source_pack_daily	False	1422	False	False
+799	v_hsk25_1896	于是	yúshì	thế là; kết quả là; do đó; vậy nên	连	3	3	3	3	ctx_childhood_010;ctx_vacation_010;ctx_fitness_010	19;23;26	daily	source_pack_daily	False	1428	False	False
+800	v_hsk25_1597	取消	qǔxiāo	hủy · bãi bỏ	动	2	2	2	2	ctx_clinic_008;ctx_weekend_008	2;11	daily	source_pack_daily	False	1461	False	False
+801	v_hsk25_1657	十分	shífēn	rất · hoàn toàn · cực kỳ · vô cùng · tuyệt đối · một trăm phần trăm · chia thành mười phần bằng nhau	副	3	3	3	3	ctx_sports_010;ctx_friend_010;ctx_x_family_homecoming_011	15;24;59	daily	source_pack_daily	False	1466	False	False
+802	v_hsk25_1328	寄	jì	gửi · gửi thư · giao phó · phụ thuộc · tựa vào · sống (trong nhà) · ở nhờ · nuôi dưỡng (con trai,...)	动	2	2	2	2	ctx_online_008;ctx_lostbag_010	5;32	daily	source_pack_daily	False	1474	False	False
+803	v_hsk25_1616	仍	réng	vẫn · duy trì · (văn học) thường xuyên; hay	副	2	2	2	2	ctx_x_family_homecoming_011;ctx_x_skin_health_011	59;68	daily	source_pack_daily	False	1474	False	False
+804	v_hsk25_1097	吹	chuī	thổi · chơi nhạc cụ hơi · thổi tung · phồng lên · khoe khoang · tự phụ · kết thúc thất bại · hỏng việc	动	2	2	2	2	ctx_x_zoo_family_011;ctx_x_night_camping_011	57;65	daily	source_pack_daily	False	1493	False	False
+805	v_hsk25_1149	低	dī	thấp · bên dưới · cúi (đầu) · để rũ xuống · treo xuống · nghiêng	形、动	2	2	2	2	ctx_rental_008;ctx_x_online_shop_011	4;48	daily	source_pack_daily	False	1511	False	False
+806	v_hsk25_1404	竟然	jìngrán	một cách bất ngờ · ngạc nhiên · trước mọi thứ · một cách điên rồ · thực sự · đi xa đến mức	副	2	2	2	2	ctx_x_school_award_011;ctx_x_table_tennis_011	54;56	daily	source_pack_daily	False	1549	False	False
+807	v_hsk25_1562	普通	pǔtōng	phổ thông · bình thường · chung · chung bình	形	2	2	2	2	ctx_x_film_radio_011;ctx_x_careful_choices_011	60;73	daily	source_pack_daily	False	1550	False	False
+808	v_hsk25_1035	表示	biǎoshì	(về ai đó) bày tỏ; phát biểu; cho thấy · (về điều gì đó) biểu thị; có nghĩa; cho thấy · sự biểu đạt; sự thể hiện	动	5	5	5	5	ctx_x_shift_clock_011;ctx_x_clinic_help_011;ctx_x_online_shop_011;ctx_x_lost_wallet_011;ctx_x_work_meeting_011	41;43;48;63;66	daily	source_pack_daily	False	1553	False	False
+809	v_hsk25_1873	印象	yìnxiàng	ấn tượng (điều gì đó lưu lại trong tâm trí) · một ký ức	名	2	2	2	2	ctx_x_zoo_family_011;ctx_x_museum_history_011	57;71	daily	source_pack_daily	False	1554	False	False
+810	v_hsk25_1263	估计	gūjì	ước tính; đánh giá; tính toán · (khẩu ngữ) đoán; nghĩ (rằng ...)	动	2	2	2	2	ctx_x_factory_orders_011;ctx_x_rented_flat_011	34;45	daily	source_pack_daily	False	1557	False	False
+811	v_hsk25_1967	著名	zhùmíng	nổi tiếng · được biết đến · rất quen thuộc · lừng danh	形	2	2	2	3	ctx_theater_010;ctx_vacation_010	17;23	daily	source_pack_daily	False	1578	False	False
+812	v_hsk25_1249	更加	gèngjiā	hơn (so với cái gì đó) · càng hơn	副	6	6	6	6	ctx_clinic_008;ctx_sports_010;ctx_library_010;ctx_coldweather_010;ctx_vacation_010;ctx_birthday_010	2;15;20;21;23;31	daily	source_pack_daily	False	1588	False	False
+813	v_hsk25_1508	免费	miǎnfèi	miễn phí	动	3	3	3	3	ctx_theater_010;ctx_sale_010;ctx_x_town_tour_011	17;27;76	daily	source_pack_daily	False	1593	False	False
+814	v_hsk25_1301	互相	hùxiāng	lẫn nhau · tương hỗ	副	5	5	5	5	ctx_shipment_008;ctx_environment_008;ctx_budget_008;ctx_x_school_award_011;ctx_x_dating_evening_011	1;9;10;54;58	daily	source_pack_daily	False	1616	False	False
+815	v_hsk25_1644	申请	shēnqǐng	nộp đơn xin · đơn xin (LT:份[fen4])	动	2	2	2	3	ctx_scholarship_010;ctx_bank_010	14;28	daily	source_pack_daily	False	1632	False	False
+816	v_hsk25_1093	厨房	chúfáng	nhà bếp · LT:間|间[jian1]	名	2	2	2	2	ctx_cooking_010;ctx_x_family_homecoming_011	16;59	daily	source_pack_daily	False	1664	False	False
+817	v_hsk25_1821	心情	xīnqíng	tâm trạng; trạng thái tinh thần · LT:個|个[ge4]	名	2	2	2	2	ctx_x_salary_discussion_011;ctx_x_table_tennis_011	39;56	daily	source_pack_daily	False	1676	False	False
+818	v_hsk25_1177	队员	duìyuán	thành viên đội	名	2	2	2	2	ctx_sports_010;ctx_x_football_fans_011	15;55	daily	source_pack_daily	False	1718	False	False
+819	v_hsk25_1499	帽子	màozi	mũ · nón · (bóng) nhãn · mang tiếng xấu · LT: 頂|顶[ding3]	名	3	3	3	3	ctx_weekend_008;ctx_coldweather_010;ctx_x_night_camping_011	11;21;65	daily	source_pack_daily	False	1719	False	False
+820	v_hsk25_1057	部门	bùmén	phòng · ban · chi nhánh · bộ phận · LT:個|个[ge4]	名	2	2	2	2	ctx_officeit_010;ctx_bank_010	22;28	daily	source_pack_daily	False	1745	False	False
+821	v_hsk25_1033	表	biǎo		名、（动）	4	4	4	9	ctx_sale_010;ctx_x_work_meeting_011;ctx_x_embassy_form_011;ctx_x_factory_stock_011	27;66;70;75	daily	source_pack_daily	False	1763	True	False
+822	v_hsk25_1888	由于	yóuyú	do · bởi vì · nhờ vào · tại vì · kể từ · vì	介、连	4	4	4	4	ctx_environment_008;ctx_coldweather_010;ctx_x_heat_break_011;ctx_x_night_camping_011	9;21;36;65	daily	source_pack_daily	False	1768	False	False
+823	v_hsk25_1885	油	yóu	dầu · mỡ · chất béo · dầu mỏ · thoa dầu trẩu, sơn hoặc vecni · nhờn · béo · lém lỉnh · xảo quyệt	名	2	2	2	3	ctx_cooking_010;ctx_x_kitchen_cooking_011	16;46	daily	source_pack_daily	False	1782	False	False
+824	v_hsk25_1059	擦	cā	chà; cào · lao; đánh bóng · thoa (son, kem v.v.) · lướt qua · bào sợi (rau củ v.v.)	动	2	2	2	2	ctx_x_healthy_habits_011;ctx_x_water_clean_011	44;67	daily	source_pack_daily	False	1790	False	False
+825	v_hsk25_1886	尤其	yóuqí	đặc biệt; đặc biệt là	副	2	2	2	2	ctx_budget_008;ctx_coldweather_010	10;21	daily	source_pack_daily	False	1791	False	False
+826	v_hsk25_1294	盒子	hézi	hộp · thùng	名	2	2	2	2	ctx_sale_010;ctx_birthday_010	27;31	daily	source_pack_daily	False	1793	False	False
+827	v_hsk25_1420	看法	kànfǎ	cách nhìn · quan điểm · ý kiến · LT:個|个[ge4]	名	2	2	2	2	ctx_x_salary_discussion_011;ctx_x_film_radio_011	39;60	daily	source_pack_daily	False	1797	False	False
+828	v_hsk25_1704	速度	sùdù	tốc độ · tốc suất · vận tốc · (âm nhạc) nhịp độ · LT:個|个[ge4]	名	3	3	3	4	ctx_train_008;ctx_exam_008;ctx_x_factory_orders_011	3;7;34	daily	source_pack_daily	False	1824	False	False
+829	v_hsk25_1877	勇敢	yǒnggǎn	dũng cảm; can đảm	形	2	2	2	2	ctx_family_010;ctx_goals_010	25;29	daily	source_pack_daily	False	1828	False	False
+830	v_hsk25_1785	午餐	wǔcān	bữa trưa · buổi ăn trưa · LT:份[fen4],頓|顿[dun4],次[ci4]	名	3	3	3	3	ctx_x_healthy_habits_011;ctx_x_kitchen_cooking_011;ctx_x_school_new_term_011	44;46;52	daily	source_pack_daily	False	1840	False	False
+831	v_hsk25_1727	提出	tíchū	nêu (vấn đề) · đề xuất · đưa ra · đề nghị · đăng (trên trang web) · rút (tiền mặt)	动	5	5	5	5	ctx_bank_010;ctx_market_010;ctx_x_training_day_011;ctx_x_work_meeting_011;ctx_x_protect_team_011	28;30;40;66;77	daily	source_pack_daily	False	1840	False	False
+832	v_hsk25_1916	暂时	zànshí	tạm thời; lâm thời; hiện thời	形	3	3	3	3	ctx_traffic_010;ctx_officeit_010;ctx_x_heat_break_011	18;22;36	daily	source_pack_daily	False	1843	False	False
+833	v_hsk25_1287	喊	hǎn	la hét · hò hét · gọi to (người)	动	3	3	3	3	ctx_x_fire_notice_011;ctx_x_football_fans_011;ctx_x_zoo_family_011	38;55;57	daily	source_pack_daily	False	1874	False	False
+834	v_hsk25_1437	空气	kōngqì	không khí · bầu không khí	名	3	3	3	3	ctx_x_heat_break_011;ctx_x_park_weather_011;ctx_x_water_clean_011	36;64;67	daily	source_pack_daily	False	1903	False	False
+835	v_hsk25_1226	赶紧	gǎnjǐn	vội vàng · không chậm trễ	副	2	2	2	2	ctx_x_heat_break_011;ctx_x_late_evening_011	36;72	daily	source_pack_daily	False	1914	False	False
+836	v_hsk25_1129	大约	dàyuē	khoảng · chắc là	副	2	2	2	2	ctx_vacation_010;ctx_x_business_trip_011	23;50	daily	source_pack_daily	False	1923	False	False
+837	v_hsk25_1529	内容	nèiróng	nội dung · bản chất · chi tiết · LT:個|个[ge4],項|项[xiang4]	名	7	7	7	7	ctx_exam_008;ctx_scholarship_010;ctx_x_school_exams_011;ctx_x_school_new_term_011;ctx_x_school_award_011;ctx_x_film_radio_011;ctx_x_legal_advice_011	7;14;51;52;54;60;62	daily	source_pack_daily	False	1942	False	False
+838	v_hsk25_1816	效果	xiàoguǒ	kết quả · hiệu quả · tác dụng · (rạp hát) hiệu ứng âm thanh hoặc hình ảnh	名	2	2	2	2	ctx_exam_008;ctx_x_haircut_011	7;61	daily	source_pack_daily	False	1974	False	False
+839	v_hsk25_1797	现金	xiànjīn	tiền mặt	名	2	2	2	2	ctx_meal_008;ctx_sale_010	8;27	daily	source_pack_daily	False	1979	False	False
+840	v_hsk25_1084	吃惊	chījīng	bị giật mình · bị sốc · ngạc nhiên	动	2	2	2	2	ctx_x_zoo_family_011;ctx_x_lost_wallet_011	57;63	daily	source_pack_daily	False	2046	False	False
+841	v_hsk25_1863	夜晚	yèwǎn	ban đêm · LT:個|个[ge4]	名	2	2	2	3	ctx_x_salary_discussion_011;ctx_x_dating_evening_011	39;58	daily	source_pack_daily	False	2063	False	False
+842	v_anzhao_01	按照	ànzhào	theo · dựa theo · chiếu theo · dựa trên	介	5	5	5	5	ctx_shipment_008;ctx_online_008;ctx_interview_008;ctx_exam_008;ctx_airport_010	1;5;6;7;13	daily	source_pack_daily	False	2082	False	False
+843	v_hsk25_1806	相同	xiāngtóng	giống hệt · giống nhau	形	3	3	3	3	ctx_x_market_trip_011;ctx_x_online_shop_011;ctx_x_work_meeting_011	47;48;66	daily	source_pack_daily	False	2117	False	False
+844	v_hsk25_1772	味	wèi	vị · mùi · (bóng) (hậu tố danh từ) cảm giác · chất · lượng · (Đông y) lượng từ cho thành phần trong đơn thuốc	名	2	2	2	2	ctx_x_fire_notice_011;ctx_x_kitchen_cooking_011	38;46	daily	source_pack_daily	False	2127	False	False
+845	v_hsk25_1412	举行	jǔxíng	tổ chức (cuộc họp, buổi lễ, v.v.)	动	2	2	2	2	ctx_sports_010;ctx_x_school_award_011	15;54	daily	source_pack_daily	False	2286	False	False
+846	v_hsk25_1055	不仅	bùjǐn	không chỉ; không giới hạn ở · (như một liên từ tương quan) không những (..., mà còn ...)	连	4	4	4	4	ctx_interview_008;ctx_budget_008;ctx_theater_010;ctx_goals_010	6;10;17;29	daily	source_pack_daily	False	2295	False	False
+847	v_hsk25_1824	信心	xìnxīn	niềm tin · tin tưởng (vào ai đó hoặc điều gì đó) · LT:個|个[ge4]	名	3	3	3	3	ctx_sports_010;ctx_goals_010;ctx_x_language_club_011	15;29;53	daily	source_pack_daily	False	2313	False	False
+848	v_hsk25_1919	早晨	zǎochen		名	2	2	2	2	ctx_rental_008;ctx_coldweather_010	4;21	daily	source_pack_daily	False	2366	True	False
+849	v_hsk25_1089	出口	chūkǒu	lối ra · LT:個|个[ge4] · nói · xuất khẩu · (tàu thuyền) rời cảng	名、（动）	2	2	2	2	ctx_airport_010;ctx_x_fire_notice_011	13;38	daily	source_pack_daily	False	2371	False	False
+850	v_hsk25_1993	作家	zuòjiā	tác giả · LT:個|个[ge4],位[wei4]	名	2	2	2	2	ctx_theater_010;ctx_goals_010	17;29	daily	source_pack_daily	False	2422	False	False
+851	v_hsk25_1266	顾客	gùkè	khách hàng; thân chủ · LT:位[wei4]	名	7	7	7	8	ctx_shipment_008;ctx_meal_008;ctx_sale_010;ctx_x_factory_orders_011;ctx_x_inspection_table_011;ctx_x_haircut_011;ctx_x_lost_wallet_011	1;8;27;34;35;61;63	daily	source_pack_daily	False	2447	False	False
+852	v_jiaoliu_01	交流	jiāoliú	trao đổi · sự trao đổi · giao tiếp · tương tác · có tiếp xúc xã hội (với ai)	动	7	7	7	7	ctx_shipment_008;ctx_interview_008;ctx_deadline_008;ctx_friend_010;ctx_family_010;ctx_x_legal_advice_011;ctx_x_online_course_011	1;6;12;24;25;62;69	daily	source_pack_daily	False	2457	False	False
+853	v_hsk25_1208	符合	fúhé	phù hợp với · theo đúng · tương ứng với · đúng với · đồng ý với · tương đồng với · tuân theo · quản lý · xử lý	动	2	2	2	2	ctx_online_008;ctx_x_legal_advice_011	5;62	daily	source_pack_daily	False	2481	False	False
+854	v_hsk25_1372	交通	jiāotōng	kết nối · giao thông · vận tải · truyền thông · liên lạc	名	2	2	2	3	ctx_rental_008;ctx_budget_008	4;10	daily	source_pack_daily	False	2489	False	False
+855	v_gongtong_01	共同	gòngtóng	chung · cùng · chung sức · cùng nhau · hợp tác	形	3	3	3	4	ctx_environment_008;ctx_deadline_008;ctx_cooking_010	9;12;16	daily	source_pack_daily	False	2509	False	False
+856	v_hsk25_1327	既	jì	đã · kể từ · cả... (và...)	副、连	4	4	4	5	ctx_meal_008;ctx_family_010;ctx_x_table_tennis_011;ctx_x_dating_evening_011	8;25;56;58	daily	source_pack_daily	False	2518	False	False
+857	v_hsk25_1921	增加	zēngjiā	tăng; tăng thêm	动	3	3	3	5	ctx_clinic_008;ctx_budget_008;ctx_x_town_tour_011	2;10;76	daily	source_pack_daily	False	2525	False	False
+858	v_hsk25_1248	各种	gèzhǒng	mỗi loại; mọi loại; các loại khác nhau	代	2	2	2	2	ctx_x_machine_layout_011;ctx_x_market_trip_011	37;47	daily	source_pack_daily	False	2607	False	False
+859	v_hsk25_1688	熟	shú/shóu	chín; trưởng thành · nấu chín; xong · quen thuộc; quen biết · có kinh nghiệm; thành thạo · (về giấc ngủ, v.v.) sâu; sâu sắc · cũng phát âm là [shou2]	形	2	2	2	2	ctx_cooking_010;ctx_x_kitchen_cooking_011	16;46	daily	source_pack_daily	False	2620	False	False
+860	v_hsk25_1997	座位	zuòwèi	chỗ ngồi · LT:個|个[ge4]	名	2	2	2	3	ctx_airport_010;ctx_lostbag_010	13;32	daily	source_pack_daily	False	2629	False	False
+861	v_hsk25_1262	购物	gòuwù	mua sắm	动	3	3	3	3	ctx_online_008;ctx_budget_008;ctx_weekend_008	5;10;11	daily	source_pack_daily	False	2641	False	False
+862	v_hsk25_1730	提前	tíqián	dời lên ngày sớm hơn · làm gì đó trước thời hạn · trước thời hạn	动	4	4	4	4	ctx_shipment_008;ctx_train_008;ctx_weekend_008;ctx_vacation_010	1;3;11;23	daily	source_pack_daily	False	2680	False	False
+863	v_hsk25_1761	外套	wàitào	áo khoác · áo jacket · LT:件[jian4]	名	3	3	3	3	ctx_coldweather_010;ctx_sale_010;ctx_x_night_camping_011	21;27;65	daily	source_pack_daily	False	2697	False	False
+864	v_zhengli_01	整理	zhěnglǐ	sắp xếp · dọn dẹp · chỉnh lý · liệt kê có hệ thống · đối chiếu (dữ liệu, hồ sơ) · đóng gói (hành lý)	动	2	2	2	2	ctx_exam_008;ctx_budget_008	7;10	daily	source_pack_daily	False	2759	False	False
+865	v_hsk25_1252	公共	gōnggòng	công cộng; chung; công	形	3	3	3	3	ctx_traffic_010;ctx_x_commute_bus_011;ctx_x_town_tour_011	18;49;76	daily	source_pack_daily	False	2849	False	False
+866	v_hsk25_1133	袋子	dàizi	túi	名	2	2	2	3	ctx_environment_008;ctx_sale_010	9;27	daily	source_pack_daily	False	2861	False	False
+867	v_hsk25_1128	大厅	dàtīng	sảnh; hành lang	名	2	2	2	2	ctx_airport_010;ctx_theater_010	13;17	daily	source_pack_daily	False	2987	False	False
+868	v_hsk25_1673	视频	shìpín	video	名	3	3	3	3	ctx_officeit_010;ctx_x_training_day_011;ctx_x_careful_choices_011	22;40;73	daily	source_pack_daily	False	3016	False	False
+869	v_hsk25_1557	平常	píngcháng	bình thường · phổ biến · thường thường · thông thường	形、名	3	3	3	3	ctx_family_010;ctx_repair_010;ctx_x_family_homecoming_011	25;33;59	daily	source_pack_daily	False	3153	False	False
+870	v_hsk25_1231	赶上	gǎnshàng	theo kịp · bắt kịp · vượt qua · tình cờ gặp · kịp lúc	动	2	2	2	2	ctx_train_008;ctx_x_commute_bus_011	3;49	daily	source_pack_daily	False	3159	False	False
+871	v_hsk25_1541	偶尔	ǒu’ěr	thỉnh thoảng · một lúc nào đó	副、形	2	2	2	3	ctx_x_kitchen_cooking_011;ctx_x_table_tennis_011	46;56	daily	source_pack_daily	False	3215	False	False
+872	v_hsk25_1976	准确	zhǔnquè	chính xác; đúng; chuẩn xác	形	2	2	2	2	ctx_x_inspection_table_011;ctx_x_lost_wallet_011	35;63	daily	source_pack_daily	False	3322	False	False
+873	v_hsk25_1346	价格	jiàgé	giá · LT:個|个[ge4]	名	6	6	6	8	ctx_meal_008;ctx_budget_008;ctx_sale_010;ctx_x_market_trip_011;ctx_x_online_shop_011;ctx_x_careful_choices_011	8;10;27;47;48;73	daily	source_pack_daily	False	3350	False	False
+874	v_hsk25_1265	鼓励	gǔlì	khuyến khích	动	3	3	3	3	ctx_exam_008;ctx_sports_010;ctx_x_language_club_011	7;15;53	daily	source_pack_daily	False	3392	False	False
+875	v_hsk25_1143	道路	dàolù	đường · lối · cách · LT:條|条[tiao2]	名	2	2	2	4	ctx_traffic_010;ctx_coldweather_010	18;21	daily	source_pack_daily	False	3420	False	False
+876	v_jishi_01	及时	jíshí	kịp thời; đúng lúc · ngay lập tức; không chậm trễ	形、副	5	5	5	7	ctx_shipment_008;ctx_online_008;ctx_deadline_008;ctx_bank_010;ctx_lostbag_010	1;5;12;28;32	daily	source_pack_daily	False	3426	False	False
+877	v_hsk25_1080	乘客	chéngkè	hành khách	名	2	2	2	2	ctx_traffic_010;ctx_lostbag_010	18;32	daily	source_pack_daily	False	3429	False	False
+878	v_hsk25_1347	价钱	jiàqián		名	3	3	3	3	ctx_sale_010;ctx_repair_010;ctx_x_careful_choices_011	27;33;73	daily	source_pack_daily	False	3437	True	False
+879	v_hsk25_1200	费用	fèiyong		名	4	4	4	7	ctx_rental_008;ctx_budget_008;ctx_bank_010;ctx_repair_010	4;10;28;33	daily	source_pack_daily	False	3491	True	False
+880	v_hsk25_1257	工资	gōngzī	tiền lương; lương · LT:個|个[ge4],份[fen4]	名	2	2	2	4	ctx_x_salary_discussion_011;ctx_x_careful_choices_011	39;73	daily	source_pack_daily	False	3502	False	False
+881	v_hsk25_1186	发送	fāsòng	truyền đi · gửi đi · phát hành (tài liệu hoặc giấy tờ chính thức)	动	2	2	2	2	ctx_officeit_010;ctx_bank_010	22;28	daily	source_pack_daily	False	3530	False	False
+882	v_hsk25_1626	散步	sànbù	đi dạo; đi bộ	动	4	4	4	4	ctx_childhood_010;ctx_coldweather_010;ctx_x_dating_evening_011;ctx_x_town_tour_011	19;21;58;76	daily	source_pack_daily	False	3534	False	False
+883	v_hsk25_1879	用来	yònglái	được dùng để	动	2	2	2	3	ctx_x_museum_history_011;ctx_x_careful_choices_011	71;73	daily	source_pack_daily	False	3593	False	False
+884	v_hsk25_1944	知识	zhīshi	kiến thức · LT:門|门[men2] · trí thức	名	2	2	2	3	ctx_x_training_day_011;ctx_x_clinic_help_011	40;43	daily	source_pack_daily	False	3654	False	False
+885	v_hsk25_1940	支付	zhīfù	trả tiền	动	4	4	4	5	ctx_train_008;ctx_rental_008;ctx_meal_008;ctx_sale_010	3;4;8;27	daily	source_pack_daily	False	3654	False	False
+886	v_hsk25_1288	汗	hàn	mồ hôi · chảy mồ hôi · LT:滴[di1],頭|头[tou2],身[shen1] · cạn lời (vì bất lực, xấu hổ, v.v.) (tiếng lóng Internet dùng như thán từ)	名	2	2	2	2	ctx_fitness_010;ctx_x_heat_break_011	26;36	daily	source_pack_daily	False	3777	False	False
+887	v_hsk25_1678	收入	shōurù	thu vào · thu nhập · doanh thu · LT:筆|笔[bi3],個|个[ge4]	动、名	2	2	2	2	ctx_budget_008;ctx_market_010	10;30	daily	source_pack_daily	False	3781	False	False
+888	v_hsk25_1254	公里	gōnglǐ	kilômét	量	2	2	2	2	ctx_vacation_010;ctx_x_business_trip_011	23;50	daily	source_pack_daily	False	3788	False	False
+889	v_hsk25_1793	下降	xiàjiàng	giảm · sụt · rơi · xuống · giảm bớt	动	2	2	2	2	ctx_coldweather_010;ctx_market_010	21;30	daily	source_pack_daily	False	3832	False	False
+890	v_hsk25_1067	查看	chákàn	xem xét · kiểm tra · tra cứu · tìm ra	动	6	6	6	7	ctx_clinic_008;ctx_online_008;ctx_weekend_008;ctx_airport_010;ctx_officeit_010;ctx_sale_010	2;5;11;13;22;27	daily	source_pack_daily	False	3865	False	False
+891	v_hsk25_1095	窗	chuāng		名	3	3	3	3	ctx_x_heat_break_011;ctx_x_rented_flat_011;ctx_x_water_clean_011	36;45;67	daily	source_pack_daily	False	3895	True	False
+892	v_hsk25_1992	做法	zuòfǎ	cách xử lý · phương pháp làm · cách làm · công thức · thực hành · LT:個|个[ge4]	名	4	4	4	4	ctx_x_machine_layout_011;ctx_x_clinic_help_011;ctx_x_market_trip_011;ctx_x_water_clean_011	37;43;47;67	daily	source_pack_daily	False	3907	False	False
+893	v_hsk25_1191	烦恼	fánnǎo	lo lắng · phiền muộn · phiền não	形	2	2	2	2	ctx_x_legal_advice_011;ctx_x_park_weather_011	62;64	daily	source_pack_daily	False	3912	False	False
+894	v_hsk25_1410	举办	jǔbàn	tổ chức · tiến hành	动	2	2	2	2	ctx_scholarship_010;ctx_theater_010	14;17	daily	source_pack_daily	False	3923	False	False
+895	v_hsk25_1835	修理	xiūlǐ	sửa chữa · sửa · sửa tỉa · cắt tỉa · (khẩu ngữ) xử lý ai đó · trừng trị ai đó	动	4	4	4	4	ctx_traffic_010;ctx_officeit_010;ctx_repair_010;ctx_x_rented_flat_011	18;22;33;45	daily	source_pack_daily	False	3972	False	False
+896	v_hsk25_1341	家乡	jiāxiāng	quê hương · nơi sinh · LT:個|个[ge4]	名	3	3	3	3	ctx_x_family_homecoming_011;ctx_x_park_weather_011;ctx_x_town_tour_011	59;64;76	daily	source_pack_daily	False	3981	False	False
+897	v_hsk25_1351	减少	jiǎnshǎo	giảm; giảm bớt; giảm thiểu; hạ thấp	动	2	2	2	2	ctx_budget_008;ctx_x_water_clean_011	10;67	daily	source_pack_daily	False	4076	False	False
+898	v_hsk25_1196	房租	fángzū	tiền thuê phòng hoặc nhà	名	3	3	3	3	ctx_rental_008;ctx_budget_008;ctx_x_careful_choices_011	4;10;73	daily	source_pack_daily	False	4076	False	False
+899	v_hsk25_1584	亲戚	qīnqi	một người thân (tức quan hệ gia đình) · LT:門|门[men2],個|个[ge4],位[wei4]	名	2	2	2	2	ctx_childhood_010;ctx_family_010	19;25	daily	source_pack_daily	False	4113	False	False
+900	v_hsk25_1062	参观	cānguān	tham quan · đi dạo quanh · thăm	动	4	4	4	5	ctx_theater_010;ctx_vacation_010;ctx_market_010;ctx_x_museum_history_011	17;23;30;71	daily	source_pack_daily	False	4145	False	False
+901	v_hsk25_1643	身份证	shēnfènzhèng	thẻ căn cước · chứng minh thư	名	4	4	4	4	ctx_train_008;ctx_bank_010;ctx_x_lost_wallet_011;ctx_x_embassy_form_011	3;28;63;70	daily	source_pack_daily	False	4224	False	False
+902	v_hsk25_1753	图片	túpiàn	bức tranh; bức ảnh · LT: 張|张[zhang1]	名	5	5	5	6	ctx_x_online_shop_011;ctx_x_zoo_family_011;ctx_x_haircut_011;ctx_x_skin_health_011;ctx_x_museum_history_011	48;57;61;68;71	daily	source_pack_daily	False	4317	False	False
+903	v_hsk25_1307	回复	huífù	trả lời · hồi phục · trở lại (tình trạng trước) · Re: hồi âm (email)	动	3	3	3	3	ctx_clinic_008;ctx_rental_008;ctx_online_008	2;4;5	daily	source_pack_daily	False	4386	False	False
+904	v_hsk25_1471	凉	liáng		形	2	2	2	2	ctx_x_heat_break_011;ctx_x_doctor_visit_011	36;42	daily	source_pack_daily	False	4512	True	False
+905	v_hsk25_1775	温度	wēndù	nhiệt độ · LT:個|个[ge4]	名	2	2	2	3	ctx_x_heat_break_011;ctx_x_night_camping_011	36;65	daily	source_pack_daily	False	4518	False	False
+906	v_hsk25_1844	盐	yán	muối · LT:粒[li4]	名	3	3	3	3	ctx_meal_008;ctx_cooking_010;ctx_x_late_evening_011	8;16;72	daily	source_pack_daily	False	4518	False	False
+907	v_hsk25_1803	相比	xiāngbǐ	so sánh	动	3	3	3	3	ctx_rental_008;ctx_budget_008;ctx_x_skin_health_011	4;10;68	daily	source_pack_daily	False	4547	False	False
+908	v_hsk25_1774	卫生	wèishēng	sức khỏe · vệ sinh · hệ thống vệ sinh	形、名	2	2	2	2	ctx_x_healthy_habits_011;ctx_x_water_clean_011	44;67	daily	source_pack_daily	False	4558	False	False
+909	v_hsk25_1450	来不及	láibují	không có đủ thời gian (làm gì đó) · quá trễ (để làm gì đó)	动	2	2	2	2	ctx_train_008;ctx_airport_010	3;13	daily	source_pack_daily	False	4683	False	False
+910	v_hsk25_1216	负责人	fùzérén	người phụ trách	名	9	9	9	11	ctx_shipment_008;ctx_clinic_008;ctx_deadline_008;ctx_market_010;ctx_x_factory_orders_011;ctx_x_heat_break_011;ctx_x_fire_notice_011;ctx_x_work_meeting_011;ctx_x_protect_team_011	1;2;12;30;34;36;38;66;77	daily	source_pack_daily	False	4712	False	False
+911	v_hsk25_1205	风景	fēngjǐng	phong cảnh; cảnh quan · LT:個|个[ge4]	名	2	2	2	3	ctx_x_dating_evening_011;ctx_x_park_weather_011	58;64	daily	source_pack_daily	False	4852	False	False
+912	v_hsk25_1434	客厅	kètīng	phòng khách (phòng để đón khách) · phòng sinh hoạt chung · LT:間|间[jian1]	名	3	3	3	3	ctx_birthday_010;ctx_repair_010;ctx_x_family_homecoming_011	31;33;59	daily	source_pack_daily	False	4901	False	False
+913	v_hsk25_1261	购买	gòumǎi	mua; tậu	动	3	3	3	4	ctx_train_008;ctx_online_008;ctx_sale_010	3;5;27	daily	source_pack_daily	False	4995	False	False
+914	v_zhiliang_01	质量	zhìliàng	chất lượng · (vật lý) khối lượng	名	3	3	3	3	ctx_shipment_008;ctx_budget_008;ctx_market_010	1;10;30	daily	source_pack_daily	False	5068	False	False
+915	v_hsk25_1698	顺序	shùnxù	trình tự · thứ tự	名	3	3	3	3	ctx_x_machine_layout_011;ctx_x_training_day_011;ctx_x_kitchen_cooking_011	37;40;46	daily	source_pack_daily	False	5444	False	False
+916	v_hsk25_1387	今后	jīnhòu	sau này · từ nay trở đi · trong tương lai · từ bây giờ	名	2	2	2	2	ctx_birthday_010;ctx_x_factory_stock_011	31;75	daily	source_pack_daily	False	5553	False	False
+917	v_hsk25_1054	不光	bùguāng	không phải duy nhất · không chỉ	副、连	3	3	3	3	ctx_x_salary_discussion_011;ctx_x_training_day_011;ctx_x_healthy_habits_011	39;40;44	daily	source_pack_daily	False	5591	False	False
+918	v_hsk25_1083	乘坐	chéngzuò	đi (phương tiện giao thông)	动	3	3	3	3	ctx_traffic_010;ctx_vacation_010;ctx_lostbag_010	18;23;32	daily	source_pack_daily	False	5734	False	False
+919	v_hsk25_1618	日常	rìcháng	hằng ngày; thường nhật; mỗi ngày	形	3	3	3	3	ctx_x_training_day_011;ctx_x_healthy_habits_011;ctx_x_haircut_011	40;44;61	daily	source_pack_daily	False	5779	False	False
+920	v_hsk25_1962	重视	zhòngshì	coi trọng; đánh giá cao	动	5	5	5	6	ctx_clinic_008;ctx_meal_008;ctx_environment_008;ctx_library_010;ctx_market_010	2;8;9;20;30	daily	source_pack_daily	False	5845	False	False
+921	v_hsk25_1604	缺点	quēdiǎn	điểm yếu · lỗi · khuyết điểm · bất lợi · LT:個|个[ge4]	名	2	2	2	2	ctx_x_haircut_011;ctx_x_work_meeting_011	61;66	daily	source_pack_daily	False	5879	False	False
+922	v_hsk25_1630	商品	shāngpǐn	hàng hóa; sản phẩm; thương phẩm · LT:件|件[jian4]	名	8	8	8	25	ctx_shipment_008;ctx_online_008;ctx_budget_008;ctx_sale_010;ctx_market_010;ctx_x_inspection_table_011;ctx_x_online_shop_011;ctx_x_skin_health_011	1;5;10;27;30;35;48;68	daily	source_pack_daily	False	6359	False	False
+923	v_hsk25_1738	听众	tīngzhòng	khán giả · thính giả	名	2	2	2	2	ctx_x_film_radio_011;ctx_x_radio_episode_011	60;74	daily	source_pack_daily	False	6395	False	False
+924	v_hsk25_1298	忽然	hūrán	đột nhiên; bỗng nhiên	副	4	4	4	4	ctx_deadline_008;ctx_x_fire_notice_011;ctx_x_lost_wallet_011;ctx_x_late_evening_011	12;38;63;72	daily	source_pack_daily	False	6574	False	False
+925	v_hsk25_1334	加班	jiābān	làm thêm giờ	动	3	3	3	3	ctx_interview_008;ctx_x_factory_orders_011;ctx_x_late_evening_011	6;34;72	daily	source_pack_daily	False	6595	False	False
+926	v_hsk25_1760	外出	wàichū	ra ngoài · đi ra (ví dụ: đi du lịch)	动	2	2	2	2	ctx_coldweather_010;ctx_vacation_010	21;23	daily	source_pack_daily	False	6613	False	False
+927	v_anshi_01	按时	ànshí	đúng giờ · trước thời hạn · đúng kế hoạch	副	3	3	3	3	ctx_shipment_008;ctx_environment_008;ctx_deadline_008	1;9;12	daily	source_pack_daily	False	6711	False	False
+928	v_hsk25_1217	父子	fùzǐ	cha và con trai	名	2	2	2	2	ctx_x_zoo_family_011;ctx_x_family_homecoming_011	57;59	daily	source_pack_daily	False	7716	False	False
+929	v_hsk25_1069	查找	cházhǎo	tìm kiếm · tra cứu	动	2	2	2	2	ctx_library_010;ctx_lostbag_010	20;32	daily	source_pack_daily	False	7876	False	False
+930	v_hsk25_1348	假日	jiàrì	kỳ nghỉ; ngày nghỉ	名	2	2	2	2	ctx_childhood_010;ctx_vacation_010	19;23	daily	source_pack_daily	False	8446	False	False
+931	v_hsk25_1070	差点儿	chàdiǎnr	biến thể er hoá của 差點|差点[cha4 dian3]	形、副	2	2	2	2	ctx_x_inspection_table_011;ctx_x_commute_bus_011	35;49	daily	source_pack_daily	False	8479	False	False
+932	v_hsk25_1767	网页	wǎngyè	trang web	名	2	2	2	3	ctx_online_008;ctx_officeit_010	5;22	daily	source_pack_daily	False	9747	False	False
+933	v_hsk25_1864	叶子	yèzi	lá (Lượng từ: 片[pian4]) · (tiếng lóng) cần sa	名	2	2	2	2	ctx_x_park_weather_011;ctx_x_town_tour_011	64;76	daily	source_pack_daily	False	10221	False	False
+934	v_hsk25_1680	收听	shōutīng	nghe (chương trình phát thanh)	动	3	3	3	4	ctx_x_football_fans_011;ctx_x_film_radio_011;ctx_x_radio_episode_011	55;60;74	daily	source_pack_daily	False	11365	False	False
+935	v_hsk25_1812	小吃	xiǎochī	đồ ăn vặt · điểm tâm · Lượng từ: 家[jia1]	名	2	2	2	2	ctx_x_market_trip_011;ctx_x_family_homecoming_011	47;59	daily	source_pack_daily	False	11705	False	False
+936	v_hsk25_1789	西红柿	xīhóngshì	cà chua · LT:隻|只[zhi1]	名	2	2	2	3	ctx_cooking_010;ctx_x_kitchen_cooking_011	16;46	daily	source_pack_daily	False	11929	False	False
+937	v_hsk25_1792	细心	xìxīn	cẩn thận · tỉ mỉ	形	2	2	2	2	ctx_x_haircut_011;ctx_x_factory_stock_011	61;75	daily	source_pack_daily	False	12313	False	False
+938	v_hsk25_1735	填写	tiánxiě	điền vào biểu mẫu · viết dữ liệu vào ô (trong bảng câu hỏi hoặc biểu mẫu web)	动	2	2	2	3	ctx_clinic_008;ctx_x_embassy_form_011	2;70	daily	source_pack_daily	False	12821	False	False
+939	v_hsk25_1324	积累	jīlěi	tích lũy · sự tích lũy · tính tích lũy · một cách tích lũy	动	2	2	2	2	ctx_interview_008;ctx_budget_008	6;10	daily	source_pack_daily	False	13932	False	False
+940	v_hsk25_1150	低价	dījià	giá thấp	名	2	2	2	2	ctx_sale_010;ctx_market_010	27;30	daily	source_pack_daily	False	16559	False	False
+941	v_hsk25_1279	国籍	guójí	quốc tịch	名	2	2	2	2	ctx_bank_010;ctx_x_embassy_form_011	28;70	daily	source_pack_daily	False	16559	False	False
+942	v_hsk25_1769	网址	wǎngzhǐ	trang web · địa chỉ web · URL	名	2	2	2	2	ctx_x_online_shop_011;ctx_x_film_radio_011	48;60	daily	source_pack_daily	False	18528	False	False
+943	v_hsk25_1971	转发	zhuǎnfā	truyền đi · chuyển tiếp (thư, SMS, gói dữ liệu) · chuyển lại · đăng lại (một bài từ ấn phẩm khác)	动	2	2	2	3	ctx_x_online_shop_011;ctx_x_film_radio_011	48;60	daily	source_pack_daily	False	20946	False	False
+944	v_hsk25_1383	节假日	jiéjiàrì	ngày nghỉ công cộng	名	2	2	2	2	ctx_x_zoo_family_011;ctx_x_family_homecoming_011	57;59	daily	source_pack_daily	False	26503	False	False
+945	v_hsk25_1166	动车	dòngchē	(Trung Quốc) tàu cao tốc (loại D hoặc C) · toa động lực · tàu nhiều toa (viết tắt của 動車組|动车组[dong4 che1 zu3])	名	2	2	2	4	ctx_train_008;ctx_lostbag_010	3;32	daily	source_pack_daily	False		False	False
+946	v_hsk25_1938	之	zhī	(trợ từ sở hữu, tương đương trong văn học của 的[de5]) · anh · cô · nó	助	2	2	2	2	ctx_x_museum_history_011;ctx_x_protect_team_011	71;77	work	source_pack_work	False	245	False	False
+947	v_hsk25_1897	与	yǔ	và · đưa cho · cùng với	介、连	2	2	2	3	ctx_x_legal_advice_011;ctx_x_online_course_011	62;69	work	source_pack_work	False	267	False	False
+948	v_hsk25_1082	成为	chéngwéi	trở thành; biến thành	动	2	2	2	2	ctx_goals_010;ctx_market_010	29;30	work	source_pack_work	False	356	False	False
+949	v_hsk25_1782	无法	wúfǎ	không thể; không có khả năng	动	2	2	2	2	ctx_scholarship_010;ctx_officeit_010	14;22	work	source_pack_work	False	417	False	False
+950	v_hsk25_1902	原因	yuányīn	nguyên nhân · nguồn gốc · nguyên nhân gốc · lý do · Lượng từ: 個|个[ge4]	名	2	2	2	3	ctx_x_business_trip_011;ctx_x_factory_stock_011	50;75	work	source_pack_work	False	434	False	False
+951	v_hsk25_1015	保证	bǎozhèng	bảo đảm · đảm bảo · bảo chứng · bảo vệ · cam kết · LT:個|个[ge4]	动、名	3	3	3	3	ctx_shipment_008;ctx_x_heat_break_011;ctx_x_shift_clock_011	1;36;41	work	source_pack_work	False	446	False	False
+952	v_hsk25_1393	进行	jìnxíng	tiến hành · thực hiện · đang tiến hành · trong quá trình · làm · tiếp tục · thực thi	动	2	2	2	2	ctx_interview_008;ctx_exam_008	6;7	work	source_pack_work	False	519	False	False
+953	v_hsk25_1079	成功	chénggōng		动、形	2	2	2	2	ctx_goals_010;ctx_x_protect_team_011	29;77	work	source_pack_work	False	535	True	False
+954	v_hsk25_1809	想法	xiǎngfǎ	cách nghĩ; ý kiến; quan niệm · nghĩ cách (làm gì đó) · LT:個|个[ge4]	名	3	3	3	3	ctx_x_school_new_term_011;ctx_x_work_meeting_011;ctx_x_online_course_011	52;66;69	work	source_pack_work	False	694	False	False
+955	v_hsk25_1176	对于	duìyú	về; liên quan đến (cái gì đó); đối với	介	2	2	2	2	ctx_x_legal_advice_011;ctx_x_work_meeting_011	62;66	work	source_pack_work	False	724	False	False
+956	v_hsk25_1533	能力	nénglì	năng lực · khả năng · LT:個|个[ge4]	名	2	2	2	2	ctx_interview_008;ctx_exam_008	6;7	work	source_pack_work	False	754	False	False
+957	v_hsk25_1110	错误	cuòwù	sai lầm; sai; không đúng · lỗi; sai sót · LT:個|个[ge4]	形、名	3	3	3	3	ctx_exam_008;ctx_x_inspection_table_011;ctx_x_factory_stock_011	7;35;75	work	source_pack_work	False	787	False	False
+958	v_hsk25_1006	按	àn	nhấn · đẩy · để sang một bên hoặc gác lại · kiểm soát · kiềm chế · đặt tay lên · kiểm tra hoặc tham khảo · theo · dựa vào · (của biên tập viên hoặc tác giả) đưa ra bình luận	动、介	5	5	5	5	ctx_x_factory_orders_011;ctx_x_inspection_table_011;ctx_x_machine_layout_011;ctx_x_training_day_011;ctx_x_legal_advice_011	34;35;37;40;62	work	source_pack_work	False	836	False	False
+959	v_hsk25_1987	组	zǔ		名、（动、量）	3	3	3	3	ctx_x_inspection_table_011;ctx_x_school_exams_011;ctx_x_factory_stock_011	35;51;75	work	source_pack_work	False	861	True	False
+960	v_hsk25_1936	正确	zhèngquè	đúng; chính xác; phải; hợp lý	形	2	2	2	2	ctx_x_shift_clock_011;ctx_x_legal_advice_011	41;62	work	source_pack_work	False	951	False	False
+961	v_hsk25_1747	同时	tóngshí	đồng thời; cùng lúc	名、连	2	2	2	2	ctx_x_factory_orders_011;ctx_x_heat_break_011	34;36	work	source_pack_work	False	966	False	False
+962	v_hsk25_1748	同样	tóngyàng	giống nhau; bằng nhau; tương tự · tương tự; cũng; nữa	形	2	2	2	2	ctx_x_training_day_011;ctx_x_factory_stock_011	40;75	work	source_pack_work	False	1012	False	False
+963	v_hsk25_1331	技术	jìshù	công nghệ; kỹ thuật; kỹ năng · LT:門|门[men2],種|种[zhong3],項|项[xiang4]	名	2	2	2	3	ctx_officeit_010;ctx_market_010	22;30	work	source_pack_work	False	1335	False	False
+964	v_hsk25_1446	困难	kùnnan	khó khăn · thử thách · tình cảnh eo hẹp · tình huống khó khăn	形、名	2	2	2	2	ctx_exam_008;ctx_goals_010	7;29	work	source_pack_work	False	1338	False	False
+965	v_hsk25_1651	剩	shèng		动	2	2	2	2	ctx_x_shift_clock_011;ctx_x_factory_stock_011	41;75	work	source_pack_work	False	1513	True	False
+966	v_hsk25_1999	作用	zuòyòng	tác động đến; ảnh hưởng · hành động; chức năng; hoạt động · tác động; kết quả; hiệu quả · mục đích; ý định · hậu tố -ation, -tion, v.v., như trong 抑制作用[yi4 zhi4 zuo4 yong4], ức chế	名、（动）	2	2	2	2	ctx_market_010;ctx_x_work_meeting_011	30;66	work	source_pack_work	False	1563	False	False
+967	v_hsk25_1815	小组	xiǎozǔ	nhóm	名	3	3	3	3	ctx_x_factory_orders_011;ctx_x_work_meeting_011;ctx_x_factory_stock_011	34;66;75	work	source_pack_work	False	1644	False	False
+968	v_hsk25_1969	专业	zhuānyè	chuyên môn · lĩnh vực chuyên ngành · ngành học chính (ở đại học) · ngành · LT:門|门[men2],個|个[ge4] · chuyên nghiệp	名、形	3	3	3	3	ctx_interview_008;ctx_scholarship_010;ctx_goals_010	6;14;29	work	source_pack_work	False	1668	False	False
+969	v_hsk25_1575	千万	qiānwàn	mười triệu · vô số · nhiều · một người nhất định phải	副	2	2	2	2	ctx_x_fire_notice_011;ctx_x_school_exams_011	38;51	work	source_pack_work	False	1708	False	False
+970	v_hsk25_1319	基本	jīběn	cơ bản · nền tảng · chính · yếu tố cơ bản	形、副	2	2	2	2	ctx_x_factory_orders_011;ctx_x_training_day_011	34;40	work	source_pack_work	False	1748	False	False
+971	v_hsk25_1023	倍	bèi	(hai, ba, v.v.) lần · gấp bội · tăng hoặc nhân lên	量	2	2	2	2	ctx_x_factory_orders_011;ctx_x_factory_stock_011	34;75	work	source_pack_work	False	1789	False	False
+972	v_hsk25_1399	经验	jīngyàn	kinh nghiệm · trải nghiệm	名	2	2	2	3	ctx_interview_008;ctx_scholarship_010	6;14	work	source_pack_work	False	1793	False	False
+973	v_hsk25_1244	各	gè	mỗi · từng	代、副	2	2	2	3	ctx_x_school_new_term_011;ctx_x_work_meeting_011	52;66	work	source_pack_work	False	1878	False	False
+974	v_hsk25_1531	能否	néngfǒu	có hay không · có thể hay không · có khả thi không?		2	2	2	2	ctx_x_shift_clock_011;ctx_x_work_meeting_011	41;66	work	source_pack_work	False	2112	False	False
+975	v_hsk25_1752	图	tú	sơ đồ · hình ảnh · bức vẽ · biểu đồ · bản đồ · LT:張|张[zhang1] · lên kế hoạch · am mưu · cố gắng · theo đuổi · tìm kiếm	名、（动）	2	2	2	3	ctx_x_inspection_table_011;ctx_x_machine_layout_011	35;37	work	source_pack_work	False	2156	False	False
+976	v_biaozhun_01	标准	biāozhǔn	tiêu chuẩn; chuẩn mực; tiêu chí · (tính từ) chuẩn · tốt; đúng; phù hợp với tiêu chuẩn	名、形	3	3	3	5	ctx_shipment_008;ctx_x_inspection_table_011;ctx_x_work_meeting_011	1;35;66	work	source_pack_work	False	2238	False	False
+977	v_hsk25_1273	管理	guǎnlǐ	giám sát · quản lý · quản trị · sự quản lý · sự quản trị · LT:個|个[ge4]	动	2	2	2	2	ctx_market_010;ctx_x_machine_layout_011	30;37	work	source_pack_work	False	2262	False	False
+978	v_hsk25_1608	然而	rán’ér	tuy nhiên; nhưng	连	2	2	2	2	ctx_officeit_010;ctx_market_010	22;30	work	source_pack_work	False	2563	False	False
+979	v_hsk25_1061	材料	cáiliào	(nguyên) liệu · dữ liệu · (bóng) người có tiềm năng làm việc	名	3	3	3	3	ctx_shipment_008;ctx_x_factory_orders_011;ctx_x_factory_stock_011	1;34;75	work	source_pack_work	False	3040	False	False
+980	v_hsk25_1845	严格	yángé	nghiêm ngặt · khắt khe · chặt chẽ · nghiêm túc	形、动	2	2	2	2	ctx_x_inspection_table_011;ctx_x_work_meeting_011	35;66	work	source_pack_work	False	3180	False	False
+981	v_hsk25_1431	课程	kèchéng	khóa học · chương trình học · LT:堂[tang2],節|节[jie2],門|门[men2]	名	2	2	2	5	ctx_x_training_day_011;ctx_x_online_course_011	40;69	work	source_pack_work	False	3228	False	False
+982	v_hsk25_1658	实际	shíjì	thực tế · thực hành · thực tiễn · thực · sự thật	名、形	4	4	4	5	ctx_interview_008;ctx_deadline_008;ctx_goals_010;ctx_x_factory_stock_011	6;12;29;75	work	source_pack_work	False	3238	False	False
+983	v_hsk25_1256	工人	gōngrén	công nhân · Lượng từ: 個|个[ge4], 名[ming2]	名	6	6	6	10	ctx_market_010;ctx_x_factory_orders_011;ctx_x_machine_layout_011;ctx_x_fire_notice_011;ctx_x_training_day_011;ctx_x_work_meeting_011	30;34;37;38;40;66	work	source_pack_work	False	3454	False	False
+984	v_hsk25_1072	厂	chǎng	nhà máy · sân · kho · xưởng · công xưởng · cơ xưởng (công nghiệp)	名	4	4	4	4	ctx_x_factory_orders_011;ctx_x_heat_break_011;ctx_x_salary_discussion_011;ctx_x_shift_clock_011	34;36;39;41	work	source_pack_work	False	3739	False	False
+985	v_hsk25_1323	积极	jījí	chủ động · năng động · sôi nổi · tích cực (quan điểm) · chủ động đối phó	形	2	2	2	2	ctx_x_training_day_011;ctx_x_work_meeting_011	40;66	work	source_pack_work	False	3839	False	False
+986	v_hsk25_1692	数量	shùliàng	số lượng (LT:個|个[ge4]) · thuộc về số lượng · (toán) đại lượng vô hướng	名	3	3	3	3	ctx_shipment_008;ctx_x_factory_orders_011;ctx_x_factory_stock_011	1;34;75	work	source_pack_work	False	4547	False	False
+987	v_hsk25_1567	其次	qícì	tiếp theo · thứ hai	代	2	2	2	2	ctx_shipment_008;ctx_library_010	1;20	work	source_pack_work	False	5248	False	False
+988	v_hsk25_1909	阅读	yuèdú	đọc · việc đọc	动	3	3	3	4	ctx_exam_008;ctx_library_010;ctx_officeit_010	7;20;22	work	source_pack_work	False	5363	False	False
+989	v_hsk25_1246	各个	gègè	mỗi · từng riêng · lần lượt, từng người một	代、副	2	2	2	2	ctx_x_factory_orders_011;ctx_x_training_day_011	34;40	work	source_pack_work	False	5806	False	False
+990	v_hege_01	合格	hégé	đáp ứng tiêu chuẩn yêu cầu · đủ tiêu chuẩn · đủ điều kiện (cử tri, v.v.)	形	2	2	2	4	ctx_shipment_008;ctx_x_inspection_table_011	1;35	work	source_pack_work	False	7060	False	False
+991	v_hsk25_1299	互联网	hùliánwǎng	Internet	名	2	2	2	2	ctx_officeit_010;ctx_market_010	22;30	work	source_pack_work	False	7302	False	False
+992	v_hsk25_1433	课堂	kètáng	lớp học · LT:間|间[jian1]	名	2	2	2	2	ctx_x_training_day_011;ctx_x_language_club_011	40;53	work	source_pack_work	False	8409	False	False
+993	v_hsk25_1158	点头	diǎntóu	gật đầu	动	2	2	2	2	ctx_x_shift_clock_011;ctx_x_radio_episode_011	41;74	work	source_pack_work	False	8749	False	False
+994	v_hsk25_1801	现有	xiànyǒu	hiện có · hiện nay có sẵn	动、形	2	2	2	2	ctx_x_factory_orders_011;ctx_x_work_meeting_011	34;66	work	source_pack_work	False	8814	False	False
+995	v_hsk25_1017	报考	bàokǎo	đăng ký dự thi	动	2	2	2	2	ctx_scholarship_010;ctx_goals_010	14;29	work	source_pack_work	False	39895	False	False
+996	v_hsk25_1778	文章	wénzhāng	bài viết · bài luận · tác phẩm văn học · văn bản · nghĩa ẩn · LT:篇[pian1],段[duan4],頁|页[ye4]	名	2	2	2	2	ctx_exam_008;ctx_library_010	7;20	hsk	source_pack_hsk	False	2221	False	False
+997	v_hsk25_1018	报名	bàomíng	đăng ký · ghi tên · nộp đơn · đăng ký nhập học · ghi danh · tuyển	动	2	2	2	2	ctx_scholarship_010;ctx_x_online_course_011	14;69	hsk	source_pack_hsk	False	7147	False	False
+998	v_hsk25_1202	分为	fēnwéi	chia thành (các phần); phân chia	动	2	2	2	2	ctx_x_school_exams_011;ctx_x_online_course_011	51;69	hsk	source_pack_hsk	False	13932	False	False
+999	v_hsk25_1563	普通话	pǔtōnghuà	Quan Thoại (ngôn ngữ phổ thông) · Phổ thông thoại (lời nói chung của tiếng Trung Quốc) · lời nói thông thường	名	2	2	2	2	ctx_x_school_new_term_011;ctx_x_language_club_011	52;53	hsk	source_pack_hsk	False	21306	False	False
+1000	v_hsk25_1440	口语	kǒuyǔ	lời nói thông thường · ngôn ngữ nói · ngôn ngữ thông tục · vu khống · tin đồn · LT:門|门[men2]	名	2	2	2	2	ctx_library_010;ctx_x_online_course_011	20;69	hsk	source_pack_hsk	False	28442	False	False
