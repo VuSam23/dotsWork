@@ -177,3 +177,26 @@ Cân bằng mức suy luận theo độ khó nhiệm vụ:
 - Model: `zaka-standard` (nếu có)
 - Reasoning Effort: `Default`
 
+---
+
+## 9. GitHub push (2027-01-01)
+
+**Trạng thái: PASS**
+
+- Repo: `https://github.com/VuSam23/dotsWork`
+- Branch: `zaka-review` (không chạm `main`)
+- Commit: `5ea7006a2d95a0f03decf8aefc7c8971535ad36f` (root-commit)
+- Message: `Upload Hanzi Lab current source and Zaka audit`
+- File: **2.740** · MP3: **1.928** (qua Git LFS 3.8.1)
+- PR link: `https://github.com/VuSam23/dotsWork/pull/new/zaka-review`
+- Test: `node test.cjs` → **PASS** (3/3 suite)
+
+**Đã tạo mới:** `.git` (git init), `.gitignore` (mở rộng), `.gitattributes` (LFS: mp3/wav/ogg/m4a/png/jpg/woff/ttf)
+
+**Đã loại khỏi repo:** `.env*`, `*.pem/key/pfx/p12`, `id_rsa*`, `credentials.json`, `learner_state*.json`, `study_profile*.json`, `hanzi_lab_practice_backup*.json`, `courseDrafts*.json`, `*.log` (trừ `release15/qa/*.log`), `*.zip/7z/rar/tar/bundle`, `__pycache__`, `node_modules`, file tạm `_*`
+
+**Secrets scan:** sạch. 3 hit `ZAKA_API_KEY` chỉ là tên biến môi trường + placeholder `sk-your-key` trong `tools/zaka_batch/`, không phải key thật.
+
+**Lưu ý cho phiên sau:** push lần đầu mất ~75 giây do 1.928 object LFS. Nếu push lại bị treo, kiểm tra process `git`/`git-lfs` chồng nhau rồi kill hết trước khi chạy lại.
+
+
